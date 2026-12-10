@@ -14,6 +14,49 @@ corpus-wide changes from 2026-08-02 forward.
 - 2026-12-03 — **Agency registry names flagged in #466 (DAS 588, 260, 258, 404), re-derived from the 2025 ORS held in this corpus: all five current names already resolve; no registry row changed.** Each name was read from the section's own `## Full text`, never from a bill. ORS 326.430(1)(a) (`ors-326.430`): "The Department of Early Learning and Care is established."; ORS 476.020(1) (`ors-476.020`): "The Department of the State Fire Marshal is established."; ORS 401.052(1) (`ors-401.052`): "The Oregon Department of Emergency Management is established."; ORS 151.213(1) (`ors-151.213`): "The Oregon Public Defense Commission is established in the executive branch of state government." All four are 2025 Edition documents. The sections' history lines give session-law citations only (for example `2021 c.539 §2`, `2023 c.554 §3`, `2023 c.281 §§2,77,100`), not effective dates, and no mirrored ORS section prints the old names (Early Learning Division, Office of State Fire Marshal, Office of Emergency Management, Public Defense Services Commission: 0 sections), so the corpus's statute text establishes the current names but cannot show that each is the same body as the registry row. The rows therefore keep their OAR-chapter name (`unverified-oar-title`, 404 aside) and carry the current name as an alias, as #455 left them; no effective date is recorded, because none is in the corpus. `link_budget_codes.py --selftest` gains a proof that the five strings (the four names and "State Fire Marshal") resolve through `catalog_agencies.resolve`; it fails when an alias is removed. Open for the owner: whether to promote `name` for 404 (ORS 151.213 is already its enabling authority; #455 question 3) and whether to add a "was part of, now separate" relation kind for 588, 260 and 258 (#455 question 10), without which promoting them would derive an `administered_by` relation the statute ends.
 
 ### Fixed
+- 2026-12-09 — **A rule whose History records a passed sunset is no longer treated as active (#444, operator directive 2026-10-08).** Reverses #441's last-word reading.
+  - **The rule.** `legal_status.history_force()` returns the latest passed `Sunset on <date>` unless the rule's own History carries a permanent `adopt filed ..., effective <date>` action dated after it (`HistoryForce.restored` keeps that line). An amendment, a minor correction or a renumbering is not one; a line whose date cannot be read is ambiguous and is not active; no date or status is inferred. The Bulletin still wins (`resolve()` returns its status unchanged and `force_fields()` records nothing beside it). Selftest fixtures are real mirrored History text (436-060-0018, 150-309-0260, 808-002-0320, 411-033-0020); no mirrored rule has a post-sunset `adopt`, so the re-adoption fixtures put a real `adopt filed` action (DOA 18-2023, oar-603-076-0018) in front of a real sunset History (oar-808-005-0010).
+  - **Re-measured on main 2026-12-09.** 52 rules print `Sunset on` in their History (same as 2026-10-07): 19 already `repealed`, 33 `current`. Of the 33: 0 carry a post-sunset `adopt filed` or any Bulletin action (`_meta/bulletin-worklist.yml`, August 2026, names none of the 52). Only 5 have any History action dated after the sunset at all (436-060-0018 amended 2020-2025, 150-309-0260 minor correction 2024-06-25, 808-002-0280 minor correction 2024-08-09, 808-002-0320 amend effective 2017-12-01, 808-002-0500 amend 2021-07-20), all plain amend or minor correction; the other 28 print no action dated after 2017-09-28 (their "later action" is the new record's older history, or a renumbering effective 2017-05-30 for 411-033-0020).
+  - **Status changes (33, `current` -> `repealed`, `repeal_basis: "sunset 2017-09-28 (History)"`); no rule kept active.** Rule text untouched; only `status` and `repeal_basis` changed.
+
+    | Rule | Newest History action (verbatim) | Sunset text (verbatim) |
+    |---|---|---|
+    | 150-309-0260 | `REV 41-2024, minor correction filed 06/25/2024, effective 06/25/2024 Renumbered from 150-309.360,` | `Sunset on 09-28-2017` (x2) |
+    | 411-033-0020 | `Renumbered from 411-030-0090 by APD 12-2017, f. & cert. ef. 5-30-17` | `Sunset on 09-28-2017` |
+    | 436-060-0018 | `WCD 5-2025, amend filed 12/23/2025, effective 01/01/2026` | `Sunset on 09-28-2017` |
+    | 808-002-0120 | `LCB 3-1999, f. & cert. ef. 11-17-99, Renumbered from 808-002-0010` | `Sunset on 09-28-2017` |
+    | 808-002-0140 | `LCB 3-1999, f. & cert. ef. 11-17-99, Renumbered from 808-002-0010` | `Sunset on 09-28-2017` |
+    | 808-002-0160 | `LCB 3-1999, f. & cert. ef. 11-17-99, Renumbered from 808-002-0010` | `Sunset on 09-28-2017` |
+    | 808-002-0200 | `LCB 4-2016, f. & cert. ef. 5-23-16` | `Sunset on 09-28-2017` |
+    | 808-002-0240 | `LCB 1-2014, f. 1-28-14, cert. ef. 2-1-14` | `Sunset on 09-28-2017` |
+    | 808-002-0280 | `LCB 9-2024, minor correction filed 08/09/2024, effective 08/09/2024` | `Sunset on 09-28-2017` |
+    | 808-002-0300 | `LCB 9-2015, f. 12-22-15, cert. ef. 1-1-16` | `Sunset on 09-28-2017` |
+    | 808-002-0320 | `LCB 8-2017, amend filed 11/29/2017, effective 12/01/2017` | `Sunset on 09-28-2017` |
+    | 808-002-0340 | `LCB 10-2008, f. & cert. ef. 11-6-08` | `Sunset on 09-28-2017` |
+    | 808-002-0360 | `LCB 6-2014, f. 5-30-14, cert. ef. 6-1-14` | `Sunset on 09-28-2017` |
+    | 808-002-0420 | `LCB 10-2008, f. & cert. ef. 11-6-08` | `Sunset on 09-28-2017` |
+    | 808-002-0440 | `LCB 3-1999, f. & cert. ef. 11-17-99, Renumbered from 808-002-0010` | `Sunset on 09-28-2017` |
+    | 808-002-0480 | `LCB 5-2017, f. 7-27-17, cert. ef. 8-1-17` | `Sunset on 09-28-2017` |
+    | 808-002-0500 | `LCB 3-2021, amend filed 07/20/2021, effective 07/20/2021` | `Sunset on 09-28-2017` |
+    | 808-002-0520 | `LCB 3-1999, f. & cert. ef. 11-17-99, Renumbered from 808-002-0010` | `Sunset on 09-28-2017` |
+    | 808-002-0560 | `LCB 1-2000, f. & cert. ef. 2-1-00` | `Sunset on 09-28-2017` |
+    | 808-002-0580 | `LCB 3-1999, f. & cert. ef. 11-17-99, Renumbered from 808-002-0010` | `Sunset on 09-28-2017` |
+    | 808-002-0620 | `LCB 4-2016, f. & cert. ef. 5-23-16` | `Sunset on 09-28-2017` |
+    | 808-002-0680 | `LCB 3-2006, f. & cert. ef. 8-2-06` | `Sunset on 09-28-2017` |
+    | 808-002-0760 | `LCB 3-1999, f. & cert. ef. 11-17-99, Renumbered from 808-002-0010` | `Sunset on 09-28-2017` |
+    | 808-002-0780 | `LCB 9-2015, f. 12-22-15, cert. ef. 1-1-16` | `Sunset on 09-28-2017` |
+    | 808-002-0800 | `LCB 3-1999, f. & cert. ef. 11-17-99, Renumbered from 808-002-0010` | `Sunset on 09-28-2017` |
+    | 808-002-0820 | `LCB 10-2008, f. & cert. ef. 11-6-08` | `Sunset on 09-28-2017` |
+    | 808-002-0880 | `LCB 1-2004, f. 1-27-04, cert. ef. 2-1-04` | `Sunset on 09-28-2017` |
+    | 808-009-0090 | `LCB 3-2000, f. & cert. ef. 7-26-00` | `Sunset on 09-28-2017` |
+    | 808-009-0300 | `LCB 1-2000, f. & cert. ef. 2-1-00, Renumbered from 808-005-0010` | `Sunset on 09-28-2017` |
+    | 808-009-0320 | `LCB 1-2000, f. & cert. ef. 2-1-00, Renumbered from 808-005-0010` | `Sunset on 09-28-2017` |
+    | 808-009-0335 | `LCB 1-2000, f. & cert. ef. 2-1-00, Renumbered from 808-001-0035` | `Sunset on 09-28-2017` |
+    | 808-009-0340 | `LCB 11-2008, f. & cert. ef. 11-6-08 Reverted to` | `Sunset on 09-28-2017` |
+    | 808-009-0420 | `LCB 2-2003, f. 1-31-03, cert. ef. 2-1-03` | `Sunset on 09-28-2017` |
+
+  - **Left as they are:** the 19 already-repealed sunset rules; the lapsed suspension fields on `309-035-0275`, `735-063-0265`, `735-063-0268` (a calendar change `enrich_oar.py` would clear, not part of #444; the nightly `--check` judges them as of `retrieved`). Undecided because the History is not in the repo: none.
+
 - 2026-12-05 — **`ingest_oar.py --selftest` no longer makes a live request to secure.sos.state.or.us, and fails if it ever does again.** The gate timed out after 120 s on main's scheduled run and on a pin PR (2026-12-05) and died on "Connection reset by peer" on 2026-12-04; when the site answers it takes about 0.5 s. The #338 fixture (`_renumbered_out_exists_stamps_path`) stubbed the module global `fetch`, but `cmd_ingest` has called `fetch_page` since #442, so the fixture fetched rule 125-800-0005 for real on every run. It now stubs `fetch_page` with a result of the same shape (`body`, `url`) and still goes red when the #338 regression is put back. The selftest also blocks and counts socket connects and DNS lookups for its whole run and fails with its own line if any are tried. Run with all connects blocked, the other 51 `--selftest` gates in `tests/gates.py` make no connection except `check_source_urls.py`, whose loopback server is documented as its offline check.
 
 - 2026-12-02 — **`check-links` `source-urls`: an OARD fetch that fails on the search-page hop is "could not check", not a soft-404.** The weekly job stayed red after #461: 9, 80 and 59 FAILs on 2026-11-16, 11-23 and 11-30. The 50 failures each of the last two logs lists share no URL, and every one reads `soft-404: redirected to …ruleSearchResults.action…, then URLError` (timed out or connection refused). `src/check_source_urls.py` took a redirect to `ruleSearchResults.action` anywhere in the chain as proof the rule is gone. It is not: every rule number, live or not, is first sent there. Measured 2026-12-02: `150-311-0710`, `812-030-0300` and `836-071-0148` each go `view.action` → `ruleSearchResults.action` → `viewSingleRule.action` (200), while `999-999-9999` stops on `ruleSearchResults.action` (200). Only the final URL is evidence now; a fault on the hop is retried like any other and, if it does not clear, is a warning under the 2026-11-18 rule. A rule that ends on the search page still fails. The selftest gains a live rule that hops through the search page, and its two "hop then 503 / refused" cases now expect could-not-check.
