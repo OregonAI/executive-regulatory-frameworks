@@ -305,7 +305,11 @@ def resolve(*, bulletin=None, history_repealed=None, existing=None,
 #
 #   a SUNSET whose date has passed  -> `status: repealed`, basis recorded from the History
 #                                      (`repeal_basis: sunset 2017-09-28 (History)`). A future
-#                                      sunset leaves the rule current.
+#                                      sunset leaves the rule current. (#444, 2026-10-08: the
+#                                      only exception is a permanent `adopt filed` action in
+#                                      the rule's own History dated after the sunset; an
+#                                      amendment or renumbering after it is not one, and an
+#                                      ambiguous record is not active. See `_sunset()`.)
 #   a SUSPENSION that is the NEWEST History action and has not been lifted
 #                                   -> stays `status: current`; the suspension is recorded
 #                                      (`suspended_by`, `suspended_effective`,
@@ -318,7 +322,7 @@ def resolve(*, bulletin=None, history_repealed=None, existing=None,
 # suspension (stamped `superseded` with `legal_status_action`) is never also described by a
 # History-derived field that could contradict it. Where the Bulletin is silent, the History
 # is the evidence there is, and it is read the way the repeal is: from the rule's own text,
-# never inferred. The sunset test is deliberately the CONSERVATIVE one -- see `_sunset()`.
+# never inferred. The sunset test reads the operator's directive (#444) -- see `_sunset()`.
 SUNSET_RE = re.compile(r"Sunset on (\d{1,2})[-/](\d{1,2})[-/](\d{4})")
 _DATE_RE = re.compile(r"\b(\d{1,2})[-/](\d{1,2})[-/](\d{4}|\d{2})\b")
 _ACTION_ID = r"[A-Z]{2,8} \d+-\d{4}"
@@ -332,7 +336,7 @@ SUSPEND_LEADING_RE = re.compile(
     rf"^Suspended by ({_ACTION_ID}(?:\(Temp\))?)(.*?)(?= {_ACTION_ID}|$)")
 
 TEMP_RULE_MAX_DAYS = 180   # ORS 183.335(6): a temporary rule (or suspension) lasts at most 180 days
-HistoryForce = namedtuple("HistoryForce", "sunset suspension")
+HistoryForce = namedtuple("HistoryForce", "sunset suspension restored", defaults=(None,))
 Suspension = namedtuple("Suspension", "by effective through")
 
 
@@ -349,30 +353,45 @@ def _parse_date(m, short_year_pivot=30):
         return None
 
 
-def _sunset(history: str, today):
-    """The date of an operative, passed sunset in `history`, or None.
+# A permanent filing that ADOPTS the rule: "DOA 18-2023, adopt filed 04/28/2023, effective
+# 05/01/2023". `temporary adopt` does not match (the id is followed by ", temporary"), and
+# neither does `amend`, `minor correction`, `renumber` or the old `f. & cert. ef.` style,
+# whose line does not say what the filing did. Measured on the mirror 2026-12-09, `adopt` is
+# the only verb OARD prints for a filing that puts a rule text into force.
+ADOPT_RE = re.compile(
+    rf"({_ACTION_ID}), adopt filed \d{{2}}/\d{{2}}/\d{{4}}, effective (\d{{2}}/\d{{2}}/\d{{4}})")
 
-    CONSERVATIVE ON PURPOSE. OARD merges the History of every record that ever held a
-    number, so a `Sunset on` can sit in the MIDDLE of a History that goes on to a later
-    amendment (oar-808-002-0280: sunset 2017, minor correction 2024) or that is followed by
-    the old record's own history (oar-411-033-0020, renumbered; the old number sunset). Such
-    a sunset is an earlier version's, and calling the rule repealed on it would publish a
-    false claim about Oregon law. So a sunset counts only when it is the last word the
-    History has: its date has passed, no other date in the History is later than it, no
-    renumbering precedes it, and no bracketed prior-record history follows it. The same
-    newest-action principle `enrich_oar.parse_history` applies to a repeal."""
+
+def _sunset(history: str, today):
+    """(sunset, restored) for `history`: the date of an operative passed sunset, or None, and
+    the permanent adoption that put the rule back in force after it, or None.
+
+    THE OPERATOR'S DIRECTIVE (#444, 2026-10-08): a rule whose History records a sunset that
+    has passed is NOT ACTIVE. This reverses #441's narrower default, which let a later
+    amendment or a renumbering stand as proof the sunset belonged to an earlier version. OARD
+    merges the History of every record that ever held a number, so a `Sunset on` can sit in
+    the middle of a History, and the directive does not read that as an earlier version's:
+    only an explicit action in the rule's OWN History, dated AFTER the sunset, that put the
+    rule back into force lifts it -- a permanent `adopt filed` action whose effective date is
+    later than the sunset (`restored` is that action, kept so the one rule kept active can be
+    cited). An amendment, a minor correction or a renumbering is not one, and a line whose
+    date cannot be read is ambiguous, and ambiguity is NOT active. No date is inferred.
+
+    The sunset that governs is the LATEST passed one; an adoption dated before it lifts
+    nothing, and a sunset still ahead of `today` is not a loss of force yet."""
+    passed = []
     for s in SUNSET_RE.finditer(history):
         when = _parse_date(s.groups())
-        if when is None or when > today:
-            continue
-        before, after = history[:s.start()], history[s.end():]
-        others = [_parse_date(m) for m in _DATE_RE.findall(before + " " + after)]
-        if any(d and d > when for d in others):
-            continue
-        if "Renumbered from" in before or "[" in after:
-            continue
-        return when
-    return None
+        if when is not None and when <= today:
+            passed.append(when)
+    if not passed:
+        return None, None
+    sunset = max(passed)
+    for a in ADOPT_RE.finditer(history):
+        eff = _parse_date(a.group(2).replace("/", "-").split("-"))
+        if eff is not None and eff > sunset:
+            return None, (eff, a.group(0))
+    return sunset, None
 
 
 def _suspension(history: str, today):
@@ -412,7 +431,8 @@ def history_force(history, today=None) -> HistoryForce:
     today = today or date.today()
     if not history:
         return HistoryForce(None, None)
-    return HistoryForce(_sunset(history, today), _suspension(history, today))
+    sunset, restored = _sunset(history, today)
+    return HistoryForce(sunset, _suspension(history, today), restored)
 
 
 def force_fields(status, force, bulletin=None, history_repealed=None) -> dict:
@@ -1643,16 +1663,69 @@ def _proof_history_force(check) -> None:
     check("a FUTURE sunset is not a loss of force: the rule stays current",
           history_force("Sunset on 05/08/2030 OASC 1-2004, f. 1-15-04 cert. ef. 1-16-04 ",
                         today).sunset is None)
-    check("a sunset a later action follows is the earlier version's, not the rule's "
-          "(oar-808-002-0280: LCB 9-2024 minor correction)",
-          history_force("LCB 9-2024, minor correction filed 08/09/2024, effective 08/09/2024 "
-                        "LCB 1-2000, f. & cert. ef. 2-1-00 Sunset on 09-28-2017 LCB 1-1988, "
-                        "f. 1-26-88, cert. ef. 2-1-88 ", today).sunset is None)
-    check("a sunset after a renumbering and followed by the old record's bracketed history "
-          "is the old number's (oar-411-033-0020)",
+    # #444 (operator directive 2026-10-08): a passed sunset is a loss of force UNLESS the
+    # rule's own History carries a permanent `adopt filed` action dated after it. Each History
+    # below is the rule's real mirrored line (named beside it); the expected value is the
+    # directive's, not what the parser returned.
+    amended = ("WCD 5-2025, amend filed 12/23/2025, effective 01/01/2026 WCD 14-2024, amend "
+               "filed 06/07/2024, effective 07/01/2024 WCD 14-2022, amend filed 12/20/2022, "
+               "effective 01/01/2024 WCD 6-2022, amend filed 07/05/2022, effective 09/01/2022 "
+               "WCD 7-2020, amend filed 03/13/2020, effective 04/01/2020 WCD 6-2016, f. 11-28-16, "
+               "cert. ef. 1-1-17 WCD 3-2009, f. 12-1-09, cert. ef. 1-1-10 WCD 5-2008, f. 12-15-08, "
+               "cert. ef. 1-1-09 WCD 10-2007, f. 11-1-07, cert. ef. 1-1-08 WCD 9-2004, f. 10-26-04, "
+               "cert. ef. 1-1-05 WCD 2-2004, f. 2-19-04, cert. ef. 2-29-04, Renumbered from "
+               "436-030-0045 Sunset on 09-28-2017 ")
+    check("a sunset then plain amendments is NOT active (oar-436-060-0018, amended 2020-2025)",
+          history_force(amended, today).sunset == date(2017, 9, 28)
+          and history_force(amended, today).restored is None)
+    check("a sunset then a minor correction is NOT active (oar-150-309-0260)",
+          history_force("REV 41-2024, minor correction filed 06/25/2024, effective 06/25/2024 "
+                        "Renumbered from 150-309.360, REV 26-2016, f. 8-12-16, cert. ef. 9-1-16 "
+                        "RD 9-1997, f. & cert. ef. 12-31-97 RD 8-1991, f. 12-30-91, cert. ef. "
+                        "12-31-91 Sunset on 09-28-2017 Reverted to Sunset on 09-28-2017 "
+                        "TC 3-1980(Temp), f. & cert. ef. 5-20-80 ", today).sunset
+          == date(2017, 9, 28))
+    check("a sunset then an old-style `f. & cert. ef.` filing dated after it is NOT active: "
+          "the line does not say it adopted (oar-808-002-0320, LCB 8-2017 amend 12/01/2017)",
+          history_force("LCB 8-2017, amend filed 11/29/2017, effective 12/01/2017 LCB 9-2015, "
+                        "f. 12-22-15, cert. ef. 1-1-16 LCB 3-1999, f. & cert. ef. 11-17-99, "
+                        "Renumbered from 808-002-0010 LC 3, f. & ef. 2-7-77 Sunset on 09-28-2017 ",
+                        today).sunset == date(2017, 9, 28))
+    check("a sunset with a renumbering only is NOT active, and the renumbering is not an "
+          "exception by itself (oar-411-033-0020)",
           history_force("Renumbered from 411-030-0090 by APD 12-2017, f. & cert. ef. 5-30-17 "
                         "SSD 4-1993, f. 4-30-93, cert. ef. 6-1-93 Sunset on 09-28-2017 "
-                        "[SSD 4-1993, f. 4-30-93, cert. ef. 6-1-93] ", today).sunset is None)
+                        "[SSD 4-1993, f. 4-30-93, cert. ef. 6-1-93] ", today).sunset
+          == date(2017, 9, 28))
+    check("a renumber filed after the sunset is not a re-adoption either",
+          history_force("OHA 9-2020, renumber filed 02/03/2020, effective 02/03/2020 "
+                        "SPD 4-1993, f. 4-30-93, cert. ef. 6-1-93 Sunset on 09-28-2017 ",
+                        today).sunset == date(2017, 9, 28))
+    # No mirrored rule has a post-sunset adoption (measured 2026-12-09: 0 of 52), so the
+    # re-adoption fixtures put a REAL permanent adopt action, verbatim off oar-603-076-0018's
+    # History (DOA 18-2023), in front of a real sunset History (oar-808-005-0010).
+    sun = "Sunset on 09-28-2017 LCB 1-2000, f. & cert. ef. 2-1-00 LCB 2-1990, f. 7-27-90, cert. ef. 8-1-90 "
+    readopt = "DOA 18-2023, adopt filed 04/28/2023, effective 05/01/2023 " + sun
+    f = history_force(readopt, today)
+    check("a sunset then a permanent adopt filed after it IS active, and the line is kept",
+          f.sunset is None and f.restored == (date(2023, 5, 1),
+          "DOA 18-2023, adopt filed 04/28/2023, effective 05/01/2023"))
+    check("an adopt dated BEFORE the sunset restores nothing",
+          history_force("LCB 1-2000, f. & cert. ef. 2-1-00 DOA 3-2016, adopt filed 04/28/2016, "
+                        "effective 05/01/2016 " + sun, today).sunset == date(2017, 9, 28))
+    check("a TEMPORARY adopt after the sunset restores nothing (a temporary rule is not a "
+          "permanent filing)",
+          history_force("DOA 18-2023, temporary adopt filed 04/28/2023, effective 05/01/2023 "
+                        "through 10/27/2023 " + sun, today).sunset == date(2017, 9, 28))
+    check("an adopt whose effective date cannot be read is ambiguous, so NOT active",
+          history_force("DOA 18-2023, adopt filed 04/28/2023 " + sun, today).sunset
+          == date(2017, 9, 28))
+    check("an adopt followed by a LATER sunset: the later sunset governs (not active)",
+          history_force("Sunset on 05/08/2023 DOA 18-2016, adopt filed 04/28/2016, effective "
+                        "05/01/2016 Sunset on 09-28-2012 ", today).sunset == date(2023, 5, 8))
+    check("a future sunset is still active with a re-adoption in front of it",
+          history_force("Sunset on 05/08/2030 DOA 18-2023, adopt filed 04/28/2023, effective "
+                        "05/01/2023 " + sun, today).sunset is None)
     check("no History, no force claim", history_force("", today) == HistoryForce(None, None))
     s = history_force("ELECT 14-2026, temporary suspend filed 07/01/2026, effective "
                       "07/01/2026 through 12/27/2026 ELECT 20-2009, f. & cert. ef. 12-31-09 ",

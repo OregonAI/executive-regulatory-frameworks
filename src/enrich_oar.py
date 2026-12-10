@@ -415,6 +415,23 @@ def selftest() -> int:
           == "superseded"
           and derive(sunset_body, "oar-125-010-0005", reg, "superseded",
                      today=today)["force"] == {})
+    # #444: a sunset then a plain amendment is NOT active (oar-436-060-0018's shape), a
+    # sunset then a permanent adopt filed after it IS active, and the Bulletin still wins.
+    amended_body = ("## Full text\n\nText.\n\nHistory: WCD 7-2020, amend filed 03/13/2020, "
+                    "effective 04/01/2020 WCD 6-2016, f. 11-28-16, cert. ef. 1-1-17 Sunset on "
+                    "09-28-2017 \n")
+    da = derive(amended_body, "oar-125-010-0005", reg, existing_status="current", today=today)
+    check("a sunset then an amendment, with the document already `current`, is repealed",
+          da["status"] == "repealed"
+          and da["force"] == {"repeal_basis": "sunset 2017-09-28 (History)"})
+    readopt_body = ("## Full text\n\nText.\n\nHistory: DOA 18-2023, adopt filed 04/28/2023, "
+                    "effective 05/01/2023 Sunset on 09-28-2017 LCB 1-2000, f. & cert. ef. 2-1-00\n")
+    dr = derive(readopt_body, "oar-125-010-0005", reg, existing_status="current", today=today)
+    check("a sunset then a permanent adopt filed after it is not repealed by the sunset",
+          dr["status"] == "current" and dr["force"] == {})
+    check("...and the Bulletin still wins over a re-adoption",
+          derive(readopt_body, "oar-125-010-0005", reg, "repealed", today=today)["status"]
+          == "repealed")
     susp_body = ("## Full text\n\nText.\n\nHistory: ELECT 14-2026, temporary suspend filed "
                  "07/01/2026, effective 07/01/2026 through 12/27/2026 ELECT 20-2009, f. & "
                  "cert. ef. 12-31-09\n")
