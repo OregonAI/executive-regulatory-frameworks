@@ -20,8 +20,8 @@ counts:
   documents_affected: 4533
   dead_citations: 5496
   corpus_gap_not_ingested: 0
-  lapsed_but_current: 66
-  rule_predates_statute_amendment: 4354
+  lapsed_but_current: 33
+  rule_predates_statute_amendment: 4361
   malformed_citations: 66
 dead_citations_by_cause:
   chapter_absent: 86
@@ -16577,8 +16577,6 @@ dead_citations:
 lapsed_but_current:
 - rule: oar-137-025-0530
   evidence: expire after December 31, 2007
-- rule: oar-150-309-0260
-  evidence: Sunset on 09-28-2017 Reverted to Sunset on 09-28-2017 TC 3-1980
 - rule: oar-165-020-0445
   evidence: expire June 30, 2019; (b) Position 2, term to expire June 30, 2019
 - rule: oar-170-061-0200
@@ -16593,12 +16591,8 @@ lapsed_but_current:
   evidence: expires July 1, 2016
 - rule: oar-410-173-0015
   evidence: expire when an Individual is found to be no longer eligible for 1915
-- rule: oar-411-033-0020
-  evidence: Sunset on 09-28-2017 [SSD 4-1993
 - rule: oar-411-054-0065
   evidence: expires on December 31st, 2020
-- rule: oar-436-060-0018
-  evidence: Sunset on 09-28-2017 [WCD 5-1990
 - rule: oar-437-002-0095
   evidence: expire, or until July 1, 1996
 - rule: oar-437-004-6001
@@ -16625,66 +16619,6 @@ lapsed_but_current:
   evidence: expire on June 14, 1995
 - rule: oar-735-060-0050
   evidence: expire on April 30, 2024
-- rule: oar-808-002-0120
-  evidence: Sunset on 09-28-2017
-- rule: oar-808-002-0140
-  evidence: Sunset on 09-28-2017
-- rule: oar-808-002-0160
-  evidence: Sunset on 09-28-2017
-- rule: oar-808-002-0200
-  evidence: Sunset on 09-28-2017
-- rule: oar-808-002-0240
-  evidence: Sunset on 09-28-2017
-- rule: oar-808-002-0280
-  evidence: Sunset on 09-28-2017
-- rule: oar-808-002-0300
-  evidence: Sunset on 09-28-2017
-- rule: oar-808-002-0320
-  evidence: Sunset on 09-28-2017
-- rule: oar-808-002-0340
-  evidence: Sunset on 09-28-2017
-- rule: oar-808-002-0360
-  evidence: Sunset on 09-28-2017
-- rule: oar-808-002-0420
-  evidence: Sunset on 09-28-2017
-- rule: oar-808-002-0440
-  evidence: Sunset on 09-28-2017
-- rule: oar-808-002-0480
-  evidence: Sunset on 09-28-2017
-- rule: oar-808-002-0500
-  evidence: Sunset on 09-28-2017
-- rule: oar-808-002-0520
-  evidence: Sunset on 09-28-2017
-- rule: oar-808-002-0560
-  evidence: Sunset on 09-28-2017
-- rule: oar-808-002-0580
-  evidence: Sunset on 09-28-2017
-- rule: oar-808-002-0620
-  evidence: Sunset on 09-28-2017
-- rule: oar-808-002-0680
-  evidence: Sunset on 09-28-2017
-- rule: oar-808-002-0760
-  evidence: Sunset on 09-28-2017
-- rule: oar-808-002-0780
-  evidence: Sunset on 09-28-2017
-- rule: oar-808-002-0800
-  evidence: Sunset on 09-28-2017
-- rule: oar-808-002-0820
-  evidence: Sunset on 09-28-2017
-- rule: oar-808-002-0880
-  evidence: Sunset on 09-28-2017
-- rule: oar-808-009-0090
-  evidence: Sunset on 09-28-2017 LCB 1-2000
-- rule: oar-808-009-0300
-  evidence: Sunset on 09-28-2017 LCB 1-2000
-- rule: oar-808-009-0320
-  evidence: Sunset on 09-28-2017 LCB 1-2000
-- rule: oar-808-009-0335
-  evidence: Sunset on 09-28-2017 LCB 1-2000
-- rule: oar-808-009-0340
-  evidence: Sunset on 09-28-2017 LCB 1-2000
-- rule: oar-808-009-0420
-  evidence: Sunset on 09-28-2017 LCB 1-2000
 - rule: oar-812-006-0162
   evidence: expires January 2, 2022
 - rule: oar-845-006-0370

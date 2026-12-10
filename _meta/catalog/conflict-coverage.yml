@@ -10,8 +10,8 @@ summary:
   sections-partial: 26
   unscreened: 15
   chapter: 225
-  sections_screened_total: 5087
-  sections_with_rules_total: 7192
+  sections_screened_total: 5086
+  sections_with_rules_total: 7191
 chapters:
 - chapter: '192'
   depth: sections-partial
@@ -28,11 +28,11 @@ chapters:
   sections_with_rules: 34
   sections_screened: 4
   n_agencies: 23
-  n_rules: 733
+  n_rules: 732
   audit_cited: true
   runs:
   - haiku-scan-2026-07-31
-  priority: 1098.9
+  priority: 1098.1
 - chapter: '414'
   depth: sections-partial
   sections_with_rules: 65
@@ -78,11 +78,11 @@ chapters:
   sections_with_rules: 113
   sections_screened: 2
   n_agencies: 10
-  n_rules: 673
+  n_rules: 672
   audit_cited: false
   runs:
   - haiku-scan-2026-07-31
-  priority: 254.8
+  priority: 254.6
 - chapter: '443'
   depth: sections-partial
   sections_with_rules: 69
@@ -98,10 +98,10 @@ chapters:
   sections_with_rules: 51
   sections_screened: 0
   n_agencies: 9
-  n_rules: 598
+  n_rules: 597
   audit_cited: false
   runs: []
-  priority: 220.1
+  priority: 219.9
 - chapter: '179'
   depth: sections-partial
   sections_with_rules: 18
@@ -729,7 +729,7 @@ chapters:
   sections_with_rules: 48
   sections_screened: 48
   n_agencies: 128
-  n_rules: 778
+  n_rules: 774
   audit_cited: true
   runs:
   - das-v5-think-2026-07
@@ -1714,7 +1714,7 @@ chapters:
   sections_with_rules: 12
   sections_screened: 12
   n_agencies: 3
-  n_rules: 54
+  n_rules: 53
   audit_cited: false
   runs:
   - haiku-chapter-2026-10-09
@@ -2191,7 +2191,7 @@ chapters:
   sections_with_rules: 11
   sections_screened: 11
   n_agencies: 27
-  n_rules: 98
+  n_rules: 97
   audit_cited: false
   runs:
   - haiku-chapter-2026-10-09
@@ -2199,10 +2199,10 @@ chapters:
   priority: 0.0
 - chapter: '671'
   depth: chapter
-  sections_with_rules: 59
-  sections_screened: 59
+  sections_with_rules: 58
+  sections_screened: 58
   n_agencies: 8
-  n_rules: 273
+  n_rules: 251
   audit_cited: false
   runs:
   - das-v5-think-2026-07
