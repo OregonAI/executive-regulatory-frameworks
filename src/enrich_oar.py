@@ -415,10 +415,11 @@ def selftest() -> int:
           == "superseded"
           and derive(sunset_body, "oar-125-010-0005", reg, "superseded",
                      today=today)["force"] == {})
-    # #444: a sunset then a plain amendment is NOT active, a sunset then a permanent adopt
-    # filed after it IS active, and the Bulletin still wins. CONSTRUCTED bodies: the amend and
-    # adopt actions are verbatim from oar-436-060-0018 and oar-603-076-0018, but the Histories
-    # joined from them are typed here, not mirrored text.
+    # #444: an OWN-record sunset then a plain amendment is NOT active, a sunset then a permanent
+    # adopt filed after it IS active, a sunset in a predecessor number's record is ignored, and
+    # the Bulletin still wins. CONSTRUCTED bodies: the amend and adopt actions are verbatim from
+    # oar-436-060-0018 and oar-603-076-0018, but the Histories joined from them are typed here,
+    # not mirrored text; the bracketed body is CUT from oar-436-060-0018.
     amended_body = ("## Full text\n\nText.\n\nHistory: WCD 7-2020, amend filed 03/13/2020, "
                     "effective 04/01/2020 WCD 6-2016, f. 11-28-16, cert. ef. 1-1-17 Sunset on "
                     "09-28-2017 \n")
@@ -426,6 +427,14 @@ def selftest() -> int:
     check("a sunset then an amendment, with the document already `current`, is repealed",
           da["status"] == "repealed"
           and da["force"] == {"repeal_basis": "sunset 2017-09-28 (History)"})
+    bracket_body = ("## Full text\n\nText.\n\nHistory: WCD 5-2025, amend filed 12/23/2025, "
+                    "effective 01/01/2026 WCD 2-2004, f. 2-19-04, cert. ef. 2-29-04, Renumbered "
+                    "from 436-030-0045 Sunset on 09-28-2017 [WCD 5-1990(Temp), f. 6-18-90, cert. "
+                    "ef. 7-1-90; Renumbered to 436-060-0018 by WCD 2-2004, f. 2-19-04 cert. ef. "
+                    "2-29-04]\n")
+    db = derive(bracket_body, "oar-125-010-0005", reg, existing_status="current", today=today)
+    check("a sunset in a predecessor's bracketed record leaves a `current` rule current",
+          db["status"] == "current" and db["force"] == {})
     readopt_body = ("## Full text\n\nText.\n\nHistory: DOA 18-2023, adopt filed 04/28/2023, "
                     "effective 05/01/2023 Sunset on 09-28-2017 LCB 1-2000, f. & cert. ef. 2-1-00\n")
     dr = derive(readopt_body, "oar-125-010-0005", reg, existing_status="current", today=today)

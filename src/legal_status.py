@@ -303,13 +303,15 @@ def resolve(*, bulletin=None, history_repealed=None, existing=None,
 # Two things a rule's History can say about force that are not a repeal, and the operator's
 # decision on #441 (2026-10-07) for each:
 #
-#   a SUNSET whose date has passed  -> `status: repealed`, basis recorded from the History
+#   a SUNSET in the rule's OWN record whose date has passed
+#                                   -> `status: repealed`, basis recorded from the History
 #                                      (`repeal_basis: sunset 2017-09-28 (History)`). A future
-#                                      sunset leaves the rule current. (#444, 2026-10-08: the
-#                                      only exception is a permanent `adopt filed` action in
-#                                      the rule's own History dated after the sunset; an
-#                                      amendment or renumbering after it is not one, and an
-#                                      ambiguous record is not active. See `_sunset()`.)
+#                                      sunset leaves the rule current. (#444: the only exception
+#                                      is a permanent `adopt filed` action in the rule's own
+#                                      History dated after the sunset; an amendment is not one.
+#                                      Owner, 2026-12-11: a sunset in a PREDECESSOR number's
+#                                      record, or one the History does not place, does not
+#                                      count at all. See `sunset_records()` and `_sunset()`.)
 #   a SUSPENSION that is the NEWEST History action and has not been lifted
 #                                   -> stays `status: current`; the suspension is recorded
 #                                      (`suspended_by`, `suspended_effective`,
@@ -362,28 +364,63 @@ ADOPT_RE = re.compile(
     rf"({_ACTION_ID}), adopt filed \d{{2}}/\d{{2}}/\d{{4}}, effective (\d{{2}}/\d{{2}}/\d{{4}})")
 
 
+# WHOSE RECORD A SUNSET IS IN (#444, owner's decision 2026-12-11). OARD merges the History of
+# every record that ever held a rule's number, newest record first, so a `Sunset on` printed in
+# a History is not always the present rule's. Three forms of a PREDECESSOR's record, each
+# found in the text itself (never from a rule number):
+#   predecessor-bracket  the sunset is followed by `[`: the old record is printed in brackets
+#                        after it (`[...; Renumbered to 436-060-0018 by ...]`, or the old
+#                        number renumbering out: `[...; Renumbered by LCB 3-1999 ...]`).
+#   predecessor-tail     the History has a `Renumbered from` before the sunset, and everything
+#                        after the sunset is the History of the old document printed again:
+#                        every action id after it was already printed above it.
+#   undecided            a `Renumbered from` before the sunset, but the text after it is
+#                        neither: the History does not say whose sunset it is.
+# Anything else is `own`. Only an `own` sunset counts. `undecided` is NOT counted (the status
+# stays as it was before this directive) and review_queue.py lists each one for the owner.
+RENUMBERED_FROM_RE = re.compile(r"renumbered from", re.I)
+_ACTION_IN_TEXT_RE = re.compile(r"\b[A-Z]{1,8} \d+-\d{4}\b")
+
+
+def sunset_records(history: str) -> list:
+    """[(date, kind)] for every `Sunset on` in `history` whose date can be read, in order of
+    appearance. kind: `own`, `predecessor-bracket`, `predecessor-tail` or `undecided` (see the
+    note above). Pure: the date a sunset is judged against is not an input here."""
+    out = []
+    for s in SUNSET_RE.finditer(history):
+        when = _parse_date(s.groups())
+        if when is None:
+            continue
+        before, after = history[:s.start()], history[s.end():]
+        if "[" in after:
+            kind = "predecessor-bracket"
+        elif RENUMBERED_FROM_RE.search(before):
+            repeated = set(_ACTION_IN_TEXT_RE.findall(after))
+            kind = ("predecessor-tail"
+                    if repeated and repeated <= set(_ACTION_IN_TEXT_RE.findall(before))
+                    else "undecided")
+        else:
+            kind = "own"
+        out.append((when, kind))
+    return out
+
+
 def _sunset(history: str, today):
     """(sunset, restored) for `history`: the date of an operative passed sunset, or None, and
     the permanent adoption that put the rule back in force after it, or None.
 
-    THE OPERATOR'S DIRECTIVE (#444, 2026-10-08): a rule whose History records a sunset that
-    has passed is NOT ACTIVE. This reverses #441's narrower default, which let a later
-    amendment or a renumbering stand as proof the sunset belonged to an earlier version. OARD
-    merges the History of every record that ever held a number, so a `Sunset on` can sit in
-    the middle of a History, and the directive does not read that as an earlier version's:
-    only an explicit action in the rule's OWN History, dated AFTER the sunset, that put the
-    rule back into force lifts it -- a permanent `adopt filed` action whose effective date is
-    later than the sunset (`restored` is that action, kept so the one rule kept active can be
-    cited). An amendment, a minor correction or a renumbering is not one, and a line whose
-    date cannot be read is ambiguous, and ambiguity is NOT active. No date is inferred.
-
-    The sunset that governs is the LATEST passed one; an adoption dated before it lifts
-    nothing, and a sunset still ahead of `today` is not a loss of force yet."""
-    passed = []
-    for s in SUNSET_RE.finditer(history):
-        when = _parse_date(s.groups())
-        if when is not None and when <= today:
-            passed.append(when)
+    THE OPERATOR'S DIRECTIVE (#444, 2026-10-08), NARROWED BY THE OWNER (2026-12-11): a passed
+    sunset in the rule's OWN record means the rule is NOT ACTIVE. A sunset in a predecessor
+    number's record (see `sunset_records()`) does not count, and neither does one the History
+    does not place: no date or status is inferred. Among own sunsets the one that governs is
+    the LATEST passed one. An own sunset is lifted only by an explicit action in the rule's own
+    History dated AFTER it that put the rule back into force: a permanent `adopt filed` action
+    whose effective date is later than the sunset (`restored` keeps that action so the one rule
+    kept active can be cited). An amendment or a minor correction is not one, and a line whose
+    date cannot be read is ambiguous, and ambiguity is NOT active. A sunset still ahead of
+    `today` is not a loss of force yet."""
+    passed = [when for when, kind in sunset_records(history)
+              if kind == "own" and when <= today]
     if not passed:
         return None, None
     sunset = max(passed)
@@ -1646,9 +1683,9 @@ def _proof_resolve(check) -> None:
 
 def _proof_history_force(check) -> None:
     """What a rule's OWN History says about force beyond a repeal (#441): a sunset that has
-    passed, a suspension nobody has lifted. Every History string is a real one off a
-    committed document (named beside it), so the expected values come from OARD's text and
-    not from re-running the parser. `today` is a parameter: nothing here depends on the
+    passed, a suspension nobody has lifted. Each History is labelled verbatim, cut, spliced or
+    constructed beside it, so the expected values come from OARD's text and the decision, not
+    from re-running the parser. `today` is a parameter: nothing here depends on the
     day the proof runs."""
     from datetime import date
     today = date(2026, 10, 7)
@@ -1665,55 +1702,101 @@ def _proof_history_force(check) -> None:
     check("a FUTURE sunset is not a loss of force: the rule stays current",
           history_force("Sunset on 05/08/2030 OASC 1-2004, f. 1-15-04 cert. ef. 1-16-04 ",
                         today).sunset is None)
-    # #444 (operator directive 2026-10-08): a passed sunset is a loss of force UNLESS the
-    # rule's own History carries a permanent `adopt filed` action dated after it. Provenance of
-    # every fixture is stated beside it: VERBATIM (exact mirrored text), CUT (exact mirrored
-    # actions of the named rule with the middle or the bracketed predecessor record dropped),
-    # SPLICED (exact mirrored pieces from two rules joined), or CONSTRUCTED (typed here, not
-    # mirrored text). The expected value is the directive's, not what the parser returned.
-    # CUT from oar-436-060-0018: its own actions verbatim through the sunset; the bracketed
-    # record that follows the sunset in the mirrored text is dropped.
-    amended = ("WCD 5-2025, amend filed 12/23/2025, effective 01/01/2026 WCD 14-2024, amend "
-               "filed 06/07/2024, effective 07/01/2024 WCD 14-2022, amend filed 12/20/2022, "
-               "effective 01/01/2024 WCD 6-2022, amend filed 07/05/2022, effective 09/01/2022 "
-               "WCD 7-2020, amend filed 03/13/2020, effective 04/01/2020 WCD 6-2016, f. 11-28-16, "
-               "cert. ef. 1-1-17 WCD 3-2009, f. 12-1-09, cert. ef. 1-1-10 WCD 5-2008, f. 12-15-08, "
-               "cert. ef. 1-1-09 WCD 10-2007, f. 11-1-07, cert. ef. 1-1-08 WCD 9-2004, f. 10-26-04, "
-               "cert. ef. 1-1-05 WCD 2-2004, f. 2-19-04, cert. ef. 2-29-04, Renumbered from "
-               "436-030-0045 Sunset on 09-28-2017 ")
-    check("a sunset then plain amendments is NOT active (oar-436-060-0018, amended 2020-2025)",
-          history_force(amended, today).sunset == date(2017, 9, 28)
-          and history_force(amended, today).restored is None)
-    # CUT from oar-150-309-0260: the History verbatim except the trailing `150-310(Note)`.
-    check("a sunset then a minor correction is NOT active (oar-150-309-0260)",
-          history_force("REV 41-2024, minor correction filed 06/25/2024, effective 06/25/2024 "
-                        "Renumbered from 150-309.360, REV 26-2016, f. 8-12-16, cert. ef. 9-1-16 "
-                        "RD 9-1997, f. & cert. ef. 12-31-97 RD 8-1991, f. 12-30-91, cert. ef. "
-                        "12-31-91 Sunset on 09-28-2017 Reverted to Sunset on 09-28-2017 "
-                        "TC 3-1980(Temp), f. & cert. ef. 5-20-80 ", today).sunset
-          == date(2017, 9, 28))
-    # CUT from oar-808-002-0320: four of its actions verbatim and in order (LCB 8-2017, LCB
-    # 9-2015, LCB 3-1999, LC 3); the other actions and the bracketed record are dropped.
-    check("a sunset then a permanent amend filed after it is NOT active: the line says amend, "
-          "not adopt (oar-808-002-0320, LCB 8-2017 amend 12/01/2017)",
-          history_force("LCB 8-2017, amend filed 11/29/2017, effective 12/01/2017 LCB 9-2015, "
-                        "f. 12-22-15, cert. ef. 1-1-16 LCB 3-1999, f. & cert. ef. 11-17-99, "
-                        "Renumbered from 808-002-0010 LC 3, f. & ef. 2-7-77 Sunset on 09-28-2017 ",
-                        today).sunset == date(2017, 9, 28))
-    # CUT from oar-411-033-0020: its first and its oldest action verbatim and in order, the
-    # actions between them and the bracketed record dropped.
-    check("a sunset with a renumbering only is NOT active, and the renumbering is not an "
-          "exception by itself (oar-411-033-0020)",
+    # #444 (operator directive 2026-10-08): a passed sunset in the rule's OWN record is a loss of
+    # force UNLESS the record carries a permanent `adopt filed` action dated after it.
+    # #444, narrowed by the owner's decision of 2026-12-11: a sunset counts only when it is in
+    # the rule's OWN record. OARD merges the History of every record that ever held a number,
+    # so a `Sunset on` can be the predecessor number's; that one does not make the present rule
+    # inactive. Provenance of every fixture is stated beside it: VERBATIM (the whole mirrored
+    # History), CUT (exact mirrored actions with the named part dropped), SPLICED (exact mirrored
+    # pieces joined) or CONSTRUCTED (typed here, not mirrored text). The expected values are the
+    # decision's, not what the parser returned.
+    #
+    # PREDECESSOR'S RECORD, form 1: the sunset opens a bracketed old record. VERBATIM
+    # oar-436-060-0018 (amended through 2026-01-01; the bracket ends "Renumbered to 436-060-0018").
+    bracketed_renumbered_to = (
+        "WCD 5-2025, amend filed 12/23/2025, effective 01/01/2026 WCD 14-2024, amend filed "
+        "06/07/2024, effective 07/01/2024 WCD 14-2022, amend filed 12/20/2022, effective "
+        "01/01/2024 WCD 6-2022, amend filed 07/05/2022, effective 09/01/2022 WCD 7-2020, amend "
+        "filed 03/13/2020, effective 04/01/2020 WCD 6-2016, f. 11-28-16, cert. ef. 1-1-17 "
+        "WCD 3-2009, f. 12-1-09, cert. ef. 1-1-10 WCD 5-2008, f. 12-15-08, cert. ef. 1-1-09 "
+        "WCD 10-2007, f. 11-1-07, cert. ef. 1-1-08 WCD 9-2004, f. 10-26-04, cert. ef. 1-1-05 "
+        "WCD 2-2004, f. 2-19-04, cert. ef. 2-29-04, Renumbered from 436-030-0045 Sunset on "
+        "09-28-2017 [WCD 5-1990(Temp), f. 6-18-90, cert. ef. 7-1-90; WCD 31-1990, f. 12-10-90, "
+        "cert. ef. 12-26-90; WCD 5-1992, f. 1-17-92, cert. ef. 2-20-92; WCD 12-1994, f. 11-18-94, "
+        "cert. ef. 1-1-95; WCD 8-1996, f. 2-14-96, cert. ef. 2-18-96; WCD 17-1997, f. 12-22-97, "
+        "cert. ef. 1-15-98; WCD 9-2000, f. 11-13-00, cert. ef. 1-1-01; WCD 10-2001, f. 11-16-01, "
+        "cert. ef. 1-1-02; Renumbered to 436-060-0018 by WCD 2-2004, f. 2-19-04 cert. ef. "
+        "2-29-04] ")
+    check("a sunset inside a bracketed old record ending `Renumbered to` is the predecessor's: "
+          "the present rule is not made inactive (oar-436-060-0018)",
+          history_force(bracketed_renumbered_to, today).sunset is None)
+    # CUT from oar-411-033-0020: its first and its oldest own action and the whole bracketed
+    # record verbatim; the actions between them dropped.
+    check("...the same for the `[... Renumbered to 411-033-0020 ...]` record (oar-411-033-0020)",
           history_force("Renumbered from 411-030-0090 by APD 12-2017, f. & cert. ef. 5-30-17 "
                         "SSD 4-1993, f. 4-30-93, cert. ef. 6-1-93 Sunset on 09-28-2017 "
-                        "[SSD 4-1993, f. 4-30-93, cert. ef. 6-1-93] ", today).sunset
-          == date(2017, 9, 28))
-    # SPLICED: the renumbering action is verbatim from oar-690-602-1300 (the form real
-    # Histories use for a new-style renumbering); the sunset tail is the one in the line above.
-    check("a new-style renumbering filed after the sunset is not a re-adoption either",
+                        "[SSD 4-1993, f. 4-30-93, cert. ef. 6-1-93; Renumbered to 411-033-0020 "
+                        "by APD 12-2017, f. & cert. ef. 5-30-17] ", today).sunset is None)
+    # CUT from oar-808-002-0320: four own actions verbatim and in order (LCB 8-2017, LCB 9-2015,
+    # LCB 3-1999, LC 3); the other actions and the middle of the bracket are dropped. The bracket
+    # ends "Renumbered by LCB 3-1999" (the old number renumbered OUT), not "Renumbered to".
+    check("...and a bracket that ends `Renumbered by` (808-002-0010 renumbered out), with a "
+          "permanent amend filed after the sunset (oar-808-002-0320, LCB 8-2017)",
+          history_force("LCB 8-2017, amend filed 11/29/2017, effective 12/01/2017 LCB 9-2015, "
+                        "f. 12-22-15, cert. ef. 1-1-16 LCB 3-1999, f. & cert. ef. 11-17-99, "
+                        "Renumbered from 808-002-0010 LC 3, f. & ef. 2-7-77 Sunset on 09-28-2017 "
+                        "[LC 3, f. & ef. 2-7-77; LCB 1-1999, f. & cert. ef. 2-11-99; Renumbered "
+                        "by LCB 3-1999 f. & cert. ef. 11-17-99] ", today).sunset is None)
+    # PREDECESSOR'S RECORD, form 2: after the sunset comes the History of a separate predecessor
+    # document, printed in full. VERBATIM oar-808-009-0300; the tail is oar-808-005-0010's whole
+    # History, which is itself the `leading` record above.
+    tail_of_predecessor = (
+        "LCB 1-2000, f. & cert. ef. 2-1-00, Renumbered from 808-005-0010 LSCB 2-1995, f. 8-8-95, "
+        "cert. ef. 8-15-95 LCB 2-1990, f. 7-27-90, cert. ef. 8-1-90 LCB 1-1988, f. 1-26-88, "
+        "cert. ef. 2-1-88 " + leading)
+    check("a sunset that opens the History of a separate predecessor document (every action "
+          "after it already printed above it) is the predecessor's (oar-808-009-0300)",
+          history_force(tail_of_predecessor, today).sunset is None)
+    # UNDECIDED: VERBATIM oar-150-309-0260. The sunset sits after a `Renumbered from`, so it is
+    # not the leading record's, but nothing after it is a bracket or a repeat of the predecessor
+    # (`TC 3-1980(Temp)` is printed nowhere above), so the History does not say whose it is.
+    # The supervisor's ruling, reversible by the owner: not counted, status stays as main holds.
+    undecided = ("REV 41-2024, minor correction filed 06/25/2024, effective 06/25/2024 Renumbered "
+                 "from 150-309.360, REV 26-2016, f. 8-12-16, cert. ef. 9-1-16 RD 9-1997, f. & cert. "
+                 "ef. 12-31-97 RD 8-1991, f. 12-30-91, cert. ef. 12-31-91 Sunset on 09-28-2017 "
+                 "Reverted to Sunset on 09-28-2017 TC 3-1980(Temp), f. & cert. ef. 5-20-80 "
+                 "150-310(Note) ")
+    check("a sunset after a renumbering that the History does not place is not counted "
+          "(oar-150-309-0260: printed twice, no bracket, no repeat)",
+          history_force(undecided, today).sunset is None)
+    check("...and it is reported as undecided, so a person is shown it",
+          [k for _, k in sunset_records(undecided)] == ["undecided", "undecided"])
+    check("sunset_records names each form",
+          [k for _, k in sunset_records(bracketed_renumbered_to)] == ["predecessor-bracket"]
+          and [k for _, k in sunset_records(tail_of_predecessor)] == ["predecessor-tail"]
+          and [k for _, k in sunset_records(leading)] == ["own"])
+    # OWN RECORD: the sunset is the rule's. VERBATIM oar-660-001-0105: the sunset sits in the
+    # middle of a one-record History (no renumbering, no bracket) and still counts.
+    check("a sunset in the middle of a one-record History is the rule's own (oar-660-001-0105)",
+          history_force("LCD 1-1978, f. & ef. 1-19-78 Reverted to LCD 1-1978, f. & ef. 1-19-78 "
+                        "Sunset on 09-28-2017 LCD 11(Temp), f. & ef. 9-16-77 thru 1-13-78 ",
+                        today).sunset == date(2017, 9, 28))
+    # CONSTRUCTED: plain amendments and a minor correction typed in front of oar-808-005-0010's
+    # own-record sunset (VERBATIM `leading`). No mirrored rule has an own sunset and a later
+    # amendment, so the case is built; the directive says it stays inactive.
+    amended = ("REV 41-2024, minor correction filed 06/25/2024, effective 06/25/2024 WCD 7-2020, "
+               "amend filed 03/13/2020, effective 04/01/2020 " + leading)
+    check("an OWN-record sunset then plain amendments and a minor correction is NOT active",
+          history_force(amended, today).sunset == date(2017, 9, 28)
+          and history_force(amended, today).restored is None)
+    # CONSTRUCTED: a new-style renumbering filed after the sunset (the action is verbatim off
+    # oar-690-602-1300) puts the sunset in the predecessor's record: the sunset is not counted.
+    check("a new-style `renumbered from` action printed above the sunset makes the sunset the "
+          "predecessor's, not an own-record loss of force",
           history_force("WRD 5-2025, renumbered from 690-602-0013, filed 04/02/2025, effective "
                         "04/02/2025 SSD 4-1993, f. 4-30-93, cert. ef. 6-1-93 Sunset on 09-28-2017 ",
-                        today).sunset == date(2017, 9, 28))
+                        today).sunset is None)
     # No mirrored rule has a post-sunset adoption (measured 2026-12-09: 0 of 52), so the
     # re-adoption fixtures are SPLICED: `sun` is oar-808-005-0010's whole History, VERBATIM;
     # the `DOA 18-2023, adopt filed ...` action is verbatim off oar-603-076-0018 and is placed
