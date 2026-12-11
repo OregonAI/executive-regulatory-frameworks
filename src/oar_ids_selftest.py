@@ -126,6 +126,25 @@ def _older_record(check) -> None:
     reg = load_registry_by_chapter()
     check("the enricher keeps a versioned document's `superseded` (it is a reader)",
           derive(body, "oar-581-023-0006-v1", reg, None, "superseded")["status"] == "superseded")
+    # THE OLDER RECORD'S DATE (#439 review S1): the older record prints the newer record's whole
+    # History, so its newest action is not its own filing. No date is invented: effective_date
+    # is unknown (null) and source_version says the History is shared.
+    older = derive(body, "oar-581-023-0006-v1", reg, None, "superseded")
+    check("an older record's effective date is unknown, not the newer text's",
+          older["effective_date"] is None and older["shared_history"] is True)
+    check("...and its source_version says both records print one History, naming no action",
+          "History" in older["source_version"] and "oar-581-023-0006" in older["source_version"]
+          and "ODE 3-2021" not in older["source_version"])
+    from enrich_oar import expected_mismatch
+    check("...a document that still states the newer text's date is a mismatch",
+          "effective_date" in expected_mismatch({"effective_date": "2021-01-28", **{
+              k: older[k] for k in ("legal_authority", "statutes_implemented", "agency",
+                                    "issuing_body", "status")}}, older)
+          and "effective_date" not in expected_mismatch({"effective_date": None, **{
+              k: older[k] for k in ("legal_authority", "statutes_implemented", "agency",
+                                    "issuing_body", "status")}}, older))
+    check("a versioned record that is a different rule keeps the date of its own History",
+          derive(body, "oar-581-023-0006-v1", reg, None, "current")["effective_date"] == "2021-01-28")
     check("...but a PLAIN id carrying `superseded` is re-derived as before",
           derive(body, "oar-581-023-0006", reg, None, "superseded")["status"] == "current")
 
