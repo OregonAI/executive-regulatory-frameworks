@@ -127,7 +127,7 @@ yet ingested) via `python3 src/catalog_agencies.py "<name>"` or the MCP
 | Oregon Business Development Department | executive branch | unknown | 827 | 827 | 0 | 0 | — |
 | Oregon Criminal Justice Commission | executive branch | unknown | 195 | 195 | 0 | 0 | — |
 | Oregon Department of Aviation | executive branch | unknown | 173 | 173 | 0 | 0 | — |
-| Department of Education | executive branch | unknown | 1018 | 1018 | 0 | 0 | — |
+| Department of Education | executive branch | unknown | 1019 | 1019 | 0 | 0 | — |
 | Oregon Department of Education, Early Learning Division | executive branch | unknown | 685 | 685 | 0 | 0 | — |
 | Fair Dismissal Appeals Board | executive branch | unknown | 31 | 31 | 0 | 0 | — |
 | Youth Development Division | executive branch | unknown | 45 | 45 | 0 | 0 | — |
@@ -188,7 +188,7 @@ yet ingested) via `python3 src/catalog_agencies.py "<name>"` or the MCP
 | Secretary of State, Audits Division | constitutional elected | unknown | 44 | 44 | 0 | 0 | 2026-08-01 |
 | Secretary of State, Business Services Division | constitutional elected | unknown | 33 | 33 | 0 | 0 | 2026-08-01 |
 | Secretary of State, Corporation Division | constitutional elected | unknown | 153 | 153 | 0 | 0 | 2026-08-01 |
-| Secretary of State, Elections Division | constitutional elected | unknown | 120 | 120 | 0 | 0 | 2026-08-01 |
+| Secretary of State, Elections Division | constitutional elected | unknown | 126 | 125 | 0 | 0 | 2026-08-01 |
 | Southern Oregon University | executive branch | unknown | 10 | 10 | 0 | 0 | — |
 | State Board of Architect Examiners | semi-independent | unknown | 32 | 32 | 0 | 0 | — |
 | State Board of Tax Practitioners | executive branch | unknown | 48 | 48 | 0 | 0 | — |
