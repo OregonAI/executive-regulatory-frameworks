@@ -112,7 +112,7 @@ The document prints a different date than its listing of record (known site typo
 - `agencies/department-of-administrative-services/accounting-manual/oam-15-60-25.md` — document's printed date differs from the listing of record (see Curator notes)
 - `agencies/department-of-administrative-services/accounting-manual/oam-45-20-00.md` — document's printed date differs from the listing of record (see Curator notes)
 
-## Unlinked rules/policies/procedures/standards — no graph edges (349)
+## Unlinked rules/policies/procedures/standards — no graph edges (354)
 
 `src/link_graph.py` found no authority citation (or, for procedures, no `_PR` naming match) connecting this document to anything else in the corpus. Itemized entries usually mean the source's authority text doesn't match the extractor's citation patterns — check the source and either fix the citation text or add a hand-authored relationship. Per-chapter aggregate entries are rules whose own cited authority is chapter-level or not in the corpus — correct non-links, nothing to fix.
 
@@ -297,7 +297,13 @@ The document prints a different date than its listing of record (known site typo
 - `rules/165/ (25 rules)` — correct non-links — 25 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/165/014/oar-165-014-0090.md` — rule has zero relationship edges — link_graph.py found no authority citation (or naming pair) to resolve; add/verify one manually
 - `rules/165/016/oar-165-016-9901.md` — rule has zero relationship edges — link_graph.py found no authority citation (or naming pair) to resolve; add/verify one manually
-- `rules/165/020/oar-165-020-0125.md` — rule has zero relationship edges — link_graph.py found no authority citation (or naming pair) to resolve; add/verify one manually
+- `rules/165/020/oar-165-020-0125-v25304.md` — rule has zero relationship edges — link_graph.py found no authority citation (or naming pair) to resolve; add/verify one manually
+- `rules/165/020/oar-165-020-0125-v25305.md` — rule has zero relationship edges — link_graph.py found no authority citation (or naming pair) to resolve; add/verify one manually
+- `rules/165/020/oar-165-020-0125-v25309.md` — rule has zero relationship edges — link_graph.py found no authority citation (or naming pair) to resolve; add/verify one manually
+- `rules/165/020/oar-165-020-0125-v25312.md` — rule has zero relationship edges — link_graph.py found no authority citation (or naming pair) to resolve; add/verify one manually
+- `rules/165/020/oar-165-020-0125-v25315.md` — rule has zero relationship edges — link_graph.py found no authority citation (or naming pair) to resolve; add/verify one manually
+- `rules/165/020/oar-165-020-0125-v25319.md` — rule has zero relationship edges — link_graph.py found no authority citation (or naming pair) to resolve; add/verify one manually
+- `rules/165/020/oar-165-020-0125-v25321.md` — rule has zero relationship edges — link_graph.py found no authority citation (or naming pair) to resolve; add/verify one manually
 - `rules/166/ (93 rules)` — correct non-links — 79 cite only chapter-level authority (no section to link to); 14 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/167/ (20 rules)` — correct non-links — 3 cite only chapter-level authority (no section to link to); 17 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/170/ (18 rules)` — correct non-links — 18 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
@@ -359,8 +365,7 @@ The document prints a different date than its listing of record (known site typo
 - `rules/543/ (5 rules)` — correct non-links — 4 cite only chapter-level authority (no section to link to); 1 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/573/ (10 rules)` — correct non-links — 10 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/575/ (119 rules)` — correct non-links — 78 cite only chapter-level authority (no section to link to); 41 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
-- `rules/581/ (273 rules)` — correct non-links — 18 cite only chapter-level authority (no section to link to); 255 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
-- `rules/581/023/oar-581-023-0006.md` — rule has zero relationship edges — link_graph.py found no authority citation (or naming pair) to resolve; add/verify one manually
+- `rules/581/ (274 rules)` — correct non-links — 18 cite only chapter-level authority (no section to link to); 256 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/582/ (1 rules)` — correct non-links — 1 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/583/ (5 rules)` — correct non-links — 5 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/584/ (78 rules)` — correct non-links — 73 cite only chapter-level authority (no section to link to); 5 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
@@ -1781,7 +1786,7 @@ by directory:
 - `rules/165/013/`: 4 documents
 - `rules/165/014/`: 10 documents
 - `rules/165/016/`: 3 documents
-- `rules/165/020/`: 9 documents
+- `rules/165/020/`: 15 documents
 - `rules/165/022/`: 8 documents
 - `rules/165/024/`: 6 documents
 - `rules/165/025/`: 4 documents
@@ -3129,7 +3134,7 @@ by directory:
 - `rules/581/020/`: 52 documents
 - `rules/581/021/`: 93 documents
 - `rules/581/022/`: 65 documents
-- `rules/581/023/`: 23 documents
+- `rules/581/023/`: 24 documents
 - `rules/581/024/`: 29 documents
 - `rules/581/025/`: 4 documents
 - `rules/581/026/`: 26 documents

@@ -41,6 +41,7 @@ sys.path.insert(0, str(Path(__file__).parent))
 
 import yaml
 
+from oar_ids import is_version_id, pinned_rsn, rule_number, split_id  # noqa: F401 (pinned_rsn re-exported: one regex, #439)
 from repo_lib import REPO_ROOT, Checks, content_files, parse_frontmatter
 
 CATALOG = REPO_ROOT / "_meta/catalog/oar.yml"
@@ -51,8 +52,6 @@ VERSION_URL = OARD + "/viewSingleRule.action?ruleVrsnRsn={rsn}"
 # The row of a chapter listing: the rule number is the link text, the record is the href's
 # ruleVrsnRsn (a session id sits between, which is why the pattern skips to the parameter).
 LISTING_LINK_RE = re.compile(r"<a href='[^']*?ruleVrsnRsn=(\d+)'>(\d{3}-\d{3}-\d{4})</a>")
-PINNED_RE = re.compile(r'^source_url:\s*"?https://secure\.sos\.state\.or\.us/oard/'
-                       r'viewSingleRule\.action\?ruleVrsnRsn=(\d+)', re.M)
 
 CURRENT, AMENDED, NOT_LISTED, AMBIGUOUS = "current", "amended", "not_listed", "ambiguous"
 Resolution = namedtuple("Resolution", "number pinned rsn state")
@@ -127,22 +126,15 @@ def version_url(rsn: str) -> str:
     return VERSION_URL.format(rsn=rsn)
 
 
-def pinned_rsn(text: str):
-    """The ruleVrsnRsn a document's `source_url` is pinned at, or None."""
-    block = re.match(r"\A---\n(.*?)\n---\n", text, re.S)
-    m = PINNED_RE.search(block.group(1) if block else text)
-    return m.group(1) if m else None
-
-
 def pinned_documents(paths=None) -> dict:
     """{rule number: (path, pinned rsn)} for every OAR document pinned to a record."""
     out = {}
     for p in (paths if paths is not None else content_files()):
-        if not p.stem.startswith("oar-"):
-            continue
+        if not p.stem.startswith("oar-") or is_version_id(p.stem):
+            continue    # a versioned document IS its record (#439): nothing to resolve
         rsn = pinned_rsn(p.read_text(encoding="utf-8"))
         if rsn:
-            out[p.stem[len("oar-"):]] = (p, rsn)
+            out[rule_number(p.stem)] = (p, rsn)
     return out
 
 
@@ -171,7 +163,9 @@ def sync_manifest(manifest: dict, resolutions: dict) -> list:
     last saw, so drift sees the new record as a change. Returns the ids moved."""
     moved = []
     for s in manifest.get("sources") or []:
-        r = resolutions.get(s["id"][len("oar-"):]) if s["id"].startswith("oar-") else None
+        parts = split_id(s["id"])
+        # a versioned entry IS its record (#439): it is never moved to the rule's current one
+        r = resolutions.get(parts[0]) if parts and parts[1] is None else None
         if r is not None and r.state == AMENDED and "viewSingleRule" in s["url"]:
             s["url"] = version_url(r.rsn)
             moved.append(s["id"])
@@ -260,10 +254,10 @@ def cmd_check() -> int:
     urls = {s["id"]: s["url"] for s in manifest.get("sources") or []}
     docs = {}
     for p in content_files():
-        if p.stem.startswith("oar-"):
+        if p.stem.startswith("oar-") and not is_version_id(p.stem):
             text = p.read_text(encoding="utf-8")
             if pinned_rsn(text) or VIA_KEY in text[:4000]:
-                docs[p.stem[len("oar-"):]] = text
+                docs[rule_number(p.stem)] = text
     problems = check_documents(docs, urls)
     for p in problems:
         print("FAIL", p)

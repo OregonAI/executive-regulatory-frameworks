@@ -5037,6 +5037,41 @@ sources:
   sha256: 0757637c745937445b384eeb772e4ed678dd625d0e9e79fe8524ba0e3519b1ea
   last_checked: '2026-09-10'
   notes: Filing Process and Deadlines for Measure 120 Arguments and Statements
+- id: oar-165-020-0125-v25304
+  url: https://secure.sos.state.or.us/oard/viewSingleRule.action?ruleVrsnRsn=25304
+  sha256: bd8cc887084bbf3f0964e09fbf891e0273548a83c2f1ca9471ffd87ab128eeb8
+  last_checked: '2026-12-10'
+  notes: Adjusting Terms of Special District Board Members; Ukiah School Dist., Umatilla Co.
+- id: oar-165-020-0125-v25305
+  url: https://secure.sos.state.or.us/oard/viewSingleRule.action?ruleVrsnRsn=25305
+  sha256: b467730d7516e3cce3cc09d5918ce6251eb1cd22b5a3185ada57152992290fc2
+  last_checked: '2026-12-10'
+  notes: 'Adjusting Terms of Special District Board Members; Unity Community Hall Recreation Dist., '
+- id: oar-165-020-0125-v25309
+  url: https://secure.sos.state.or.us/oard/viewSingleRule.action?ruleVrsnRsn=25309
+  sha256: 85e218110013bd5f78f0fc8fc62afc6e46dca5b66cf8a129230891051692037d
+  last_checked: '2026-12-10'
+  notes: Adjusting Terms of Special District Board Members; Rajneeshpuram Rural Fire Protection Dis
+- id: oar-165-020-0125-v25312
+  url: https://secure.sos.state.or.us/oard/viewSingleRule.action?ruleVrsnRsn=25312
+  sha256: 6f033dfcbef6400c3e26821f35c3da71644c5c4ced8e5cf83fbb4726b44133f7
+  last_checked: '2026-12-10'
+  notes: Adjusting Terms of Special District Board Members; Lake Creek Rural Fire Protection Dist.,
+- id: oar-165-020-0125-v25315
+  url: https://secure.sos.state.or.us/oard/viewSingleRule.action?ruleVrsnRsn=25315
+  sha256: 50927fcaf13c0ca170b29cbff6edd568a37cbc6a4ad79493d1ac9cab9d4f2c2f
+  last_checked: '2026-12-10'
+  notes: Adjusting Terms of Special District Board Members; Moro Rural Fire Protection Dist.,Sherma
+- id: oar-165-020-0125-v25319
+  url: https://secure.sos.state.or.us/oard/viewSingleRule.action?ruleVrsnRsn=25319
+  sha256: e7ffdb254bd5fd2e9ad90b0d2a0fb40f42dd7738a7570383a217b6b7ca0d4284
+  last_checked: '2026-12-10'
+  notes: 'Adjusting Terms of Special District Board Members; Wallowa Lake Water Supply and Sanitary '
+- id: oar-165-020-0125-v25321
+  url: https://secure.sos.state.or.us/oard/viewSingleRule.action?ruleVrsnRsn=25321
+  sha256: 16e0bf0d8ba1e627d09aadc20ae1deb2603dec8b724dc4b1015ad448cc08df56
+  last_checked: '2026-12-11'
+  notes: Adjusting Terms of Special District Board Members; Northern Wasco Co. Parks and Recreation
 - id: oar-165-024-0005
   url: https://secure.sos.state.or.us/oard/view.action?ruleNumber=165-024-0005
   sha256: f87711d32b90807532292d8b641997611bd453d61e08521a1928d2452f84ad9d
@@ -20146,6 +20181,16 @@ sources:
   sha256: a554ea3d1939e0c762b6ee0de9910c9f4316a1b9ece321c75f4622fbdd6a153e
   last_checked: '2026-08-28'
   notes: Menstrual Dignity for Students
+- id: oar-581-023-0006
+  url: https://secure.sos.state.or.us/oard/viewSingleRule.action?ruleVrsnRsn=276369
+  sha256: b4271930877eec316093d90d9813bd73bd681b4881b81d8632f9ddb7e23b0eef
+  last_checked: '2026-12-10'
+  notes: Student Accounting Records and State Reporting
+- id: oar-581-023-0006-v260963
+  url: https://secure.sos.state.or.us/oard/viewSingleRule.action?ruleVrsnRsn=260963
+  sha256: b71bf718000ae13e28e379a5374619e8a111b0f0b4ff0cd1b5214455b05f7615
+  last_checked: '2026-12-10'
+  notes: Student Accounting Records and State Reporting
 - id: oar-581-026-1000
   url: https://secure.sos.state.or.us/oard/view.action?ruleNumber=581-026-1000
   sha256: 37c2b844104b1f20f967da053c7d206c7faba70f7b23117b10639a82e2426292

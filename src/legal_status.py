@@ -265,7 +265,7 @@ emitted_rules = _LEDGER.emitted_rules
 
 
 def resolve(*, bulletin=None, history_repealed=None, existing=None,
-            history_sunset=None) -> str:
+            history_sunset=None, older_record=False) -> str:
     """The legal status a rule document must carry. THE ONLY PLACE THIS IS DECIDED.
 
     Every argument is what one caller happens to know, and `None` means "this caller has
@@ -291,6 +291,15 @@ def resolve(*, bulletin=None, history_repealed=None, existing=None,
         return bulletin
     if history_sunset is not None:
         return "repealed"
+    if history_repealed:
+        return "repealed"
+    if older_record and existing == "superseded":
+        # #439: `older_record` says the document is a versioned one (`oar-<number>-v<rsn>`);
+        # an ingest marked `--superseded` made it the OLDER text of a rule OARD also holds in
+        # a newer record. It is out of force only if its own History says so (the lines
+        # above); otherwise it stays `superseded`, the shared schema's word for which version
+        # of the text this is. A versioned document that is a different RULE is not touched.
+        return "superseded"
     if history_repealed is not None:
         return "repealed" if history_repealed else UNKNOWN_BUT_SERVED
     if existing in LEGAL_STATUS_VALUES:
@@ -369,8 +378,10 @@ ADOPT_RE = re.compile(
 # a History is not always the present rule's. Three forms of a PREDECESSOR's record, each
 # found in the text itself (never from a rule number):
 #   predecessor-bracket  the sunset is IMMEDIATELY followed by `[` (a `[` further down does
-#                        not count): the old record is printed in brackets
-#                        after it (`[...; Renumbered to 436-060-0018 by ...]`, or the old
+#                        not count) and the bracket says `Renumber` (#439: a bracket that does
+#                        not is the rule's own record, e.g. `[SD 1-1986, f. & ef. 1-13-86 thru
+#                        6-30-89]`; all 26 brackets measured 2026-12-11 say it): the old record
+#                        is printed in brackets after it (`[...; Renumbered to 436-060-0018 by ...]`, or the old
 #                        number renumbering out: `[...; Renumbered by LCB 3-1999 ...]`).
 #   predecessor-tail     the History has a `Renumbered from` before the sunset, and everything
 #                        after the sunset is the History of the old document printed again:
@@ -384,6 +395,17 @@ RENUMBERED_FROM_RE = re.compile(r"renumbered from", re.I)
 _ACTION_IN_TEXT_RE = re.compile(rf"\b{_ACTION_ID}\b")
 
 
+def _bracket(text: str) -> str:
+    """The bracketed run that opens `text` (which starts with `[`), to its matching `]`, or to
+    the end of the text where it never closes. Brackets may nest."""
+    depth = 0
+    for i, ch in enumerate(text):
+        depth += (ch == "[") - (ch == "]")
+        if depth == 0:
+            return text[:i + 1]
+    return text
+
+
 def sunset_records(history: str) -> list:
     """[(date, kind)] for every `Sunset on` in `history` whose date can be read, in order of
     appearance. kind: `own`, `predecessor-bracket`, `predecessor-tail` or `undecided` (see the
@@ -394,7 +416,7 @@ def sunset_records(history: str) -> list:
         if when is None:
             continue
         before, after = history[:s.start()], history[s.end():]
-        if after.lstrip().startswith("["):
+        if after.lstrip().startswith("[") and "renumber" in _bracket(after.lstrip()).lower():
             kind = "predecessor-bracket"
         elif RENUMBERED_FROM_RE.search(before):
             repeated = _ACTION_IN_TEXT_RE.findall(after)
@@ -1082,6 +1104,10 @@ def rule_number(doc_id: str) -> str:
     """`oar-125-010-0005` -> `125-010-0005`, the key both the OAR catalog and the Bulletin
     worklist use. One place, because two call sites slicing `[4:]` by hand is the same
     second copy this module refuses everywhere else."""
+    from oar_ids import split_id  # #439: a versioned id is a record of the same number
+    parts = split_id(doc_id)
+    if parts:
+        return parts[0]
     return doc_id[4:] if doc_id.startswith("oar-") else doc_id
 
 
@@ -1779,6 +1805,15 @@ def _proof_history_force(check) -> None:
           [k for _, k in sunset_records(bracketed_renumbered_to)] == ["predecessor-bracket"]
           and [k for _, k in sunset_records(tail_of_predecessor)] == ["predecessor-tail"]
           and [k for _, k in sunset_records(leading)] == ["own"])
+    # REVIEW OF 2026-12-11 (#439): a bracket is a predecessor's record only when it says the
+    # old number was renumbered. VERBATIM oar-165-020-0125 rsn 25321 (Northern Wasco): the
+    # bracket after the sunset is the record's OWN 1986 filing and its end date, naming no
+    # other number. The sunset is the rule's own, so the rule is repealed.
+    own_bracket = "Sunset on 09-28-2017 [SD 1-1986, f. & ef. 1-13-86 thru 6-30-89] "
+    check("a sunset followed by a bracket that does not say Renumber is the rule's own "
+          "(oar-165-020-0125 rsn 25321)",
+          [k for _, k in sunset_records(own_bracket)] == ["own"]
+          and history_force(own_bracket, today).sunset == date(2017, 9, 28))
     # REVIEW OF 2026-12-10: the bracket form counts only when the `[` IMMEDIATELY follows the
     # sunset. CONSTRUCTED: an own sunset typed in front of the VERBATIM oar-461-135-1250 History,
     # whose bracket is a suspended temporary record of the SAME number, further down.

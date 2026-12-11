@@ -40490,11 +40490,53 @@
    "path": "rules/165/020/oar-165-020-0055.md"
   },
   {
-   "id": "oar-165-020-0125",
-   "title": "returned 12 results",
+   "id": "oar-165-020-0125-v25304",
+   "title": "Adjusting Terms of Special District Board Members; Ukiah School Dist., Umatilla Co.",
    "doc_type": "rule",
-   "status": "current",
-   "path": "rules/165/020/oar-165-020-0125.md"
+   "status": "repealed",
+   "path": "rules/165/020/oar-165-020-0125-v25304.md"
+  },
+  {
+   "id": "oar-165-020-0125-v25305",
+   "title": "Adjusting Terms of Special District Board Members; Unity Community Hall Recreation Dist., Baker Co.",
+   "doc_type": "rule",
+   "status": "repealed",
+   "path": "rules/165/020/oar-165-020-0125-v25305.md"
+  },
+  {
+   "id": "oar-165-020-0125-v25309",
+   "title": "Adjusting Terms of Special District Board Members; Rajneeshpuram Rural Fire Protection Dist., Wasco Co.",
+   "doc_type": "rule",
+   "status": "repealed",
+   "path": "rules/165/020/oar-165-020-0125-v25309.md"
+  },
+  {
+   "id": "oar-165-020-0125-v25312",
+   "title": "Adjusting Terms of Special District Board Members; Lake Creek Rural Fire Protection Dist., Jackson",
+   "doc_type": "rule",
+   "status": "repealed",
+   "path": "rules/165/020/oar-165-020-0125-v25312.md"
+  },
+  {
+   "id": "oar-165-020-0125-v25315",
+   "title": "Adjusting Terms of Special District Board Members; Moro Rural Fire Protection Dist.,Sherman Co.",
+   "doc_type": "rule",
+   "status": "repealed",
+   "path": "rules/165/020/oar-165-020-0125-v25315.md"
+  },
+  {
+   "id": "oar-165-020-0125-v25319",
+   "title": "Adjusting Terms of Special District Board Members; Wallowa Lake Water Supply and Sanitary Authority, Wallowa Co.",
+   "doc_type": "rule",
+   "status": "repealed",
+   "path": "rules/165/020/oar-165-020-0125-v25319.md"
+  },
+  {
+   "id": "oar-165-020-0125-v25321",
+   "title": "Adjusting Terms of Special District Board Members; Northern Wasco Co. Parks and Recreation Dist., Wasco Co.",
+   "doc_type": "rule",
+   "status": "repealed",
+   "path": "rules/165/020/oar-165-020-0125-v25321.md"
   },
   {
    "id": "oar-165-020-0445",
@@ -175115,10 +175157,17 @@
   },
   {
    "id": "oar-581-023-0006",
-   "title": "returned 2 results",
+   "title": "Student Accounting Records and State Reporting",
    "doc_type": "rule",
    "status": "current",
    "path": "rules/581/023/oar-581-023-0006.md"
+  },
+  {
+   "id": "oar-581-023-0006-v260963",
+   "title": "Student Accounting Records and State Reporting",
+   "doc_type": "rule",
+   "status": "superseded",
+   "path": "rules/581/023/oar-581-023-0006-v260963.md"
   },
   {
    "id": "oar-581-023-0008",
@@ -883948,6 +883997,11 @@
    "from": "oar-581-022-2515",
    "to": "ors-326.545",
    "type": "implements"
+  },
+  {
+   "from": "oar-581-023-0006",
+   "to": "oar-581-023-0006-v260963",
+   "type": "supersedes"
   },
   {
    "from": "oar-581-023-0008",

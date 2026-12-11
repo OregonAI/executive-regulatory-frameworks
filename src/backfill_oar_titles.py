@@ -72,7 +72,8 @@ def main():
 
     n_diff = n_patched = n_incomplete = n_no_snapshot = 0
     for p in files:
-        rule = p.stem.replace("oar-", "")
+        from oar_ids import rule_number
+        rule = rule_number(p.stem)
         html_path = REPO_ROOT / "_meta/snapshots" / f"{p.stem}.html"
         if not html_path.exists():
             n_no_snapshot += 1

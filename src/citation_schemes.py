@@ -53,7 +53,7 @@ ORS_SECTION_TOKEN = r"\d{3,4}"
 ORS_C = re.compile(
     rf"\bORS\s+(\d\.{ORS_SECTION_TOKEN})\s*$"
     rf"|(?:ORS\s*)?(\d{{2,3}}[A-Za-z]?\.{ORS_SECTION_TOKEN})\s*$", re.I)
-OAR_RULE_C = re.compile(r"(?:OAR\s*)?(\d{3}-\d{3}-\d{4})\s*$", re.I)
+OAR_RULE_C = re.compile(r"(?:OAR\s*)?(\d{3}-\d{3}-\d{4})(?:-v(\d+))?\s*$", re.I)
 OAR_DIV_C = re.compile(r"(?:OAR\s*)?(\d{3}-\d{3})\s*$", re.I)
 EO_C = re.compile(r"(?:EO|Executive\s+Order)\s*(?:No\.?\s*)?(?:20)?(\d{2})-(\d{1,2})\s*$", re.I)
 NUMS_C = re.compile(r"(?:DAS|policy|statewide policy|OAM)?\s*([\d]{2,3}[.\-][\d]{3}[.\-][\d]{2,4})\s*$", re.I)
@@ -552,10 +552,28 @@ def _resolve_or_const(m):
 
 
 def _resolve_oar_rule(m, nodes):
+    from oar_ids import version_id, versions_of
+    if m.group(2):          # a citation that names an OARD record (#439)
+        vid = version_id(m.group(1), m.group(2))
+        return [vid] if vid in nodes else []
     served = _renumber(m.group(1))
     cid = f"oar-{served}"
     if served != m.group(1):
         return [cid], f"OAR {m.group(1)} was renumbered; current rule is {served}"
+    # THE PLAIN ID KEEPS ITS MEANING (ADR 0006). Where OARD holds more than one record under
+    # the number and one is the rule's current text, the plain id is still what the citation
+    # resolves to, and the answer names the others. Where no single rule holds the number there
+    # is no plain document: the citation resolves to nothing and names every record (the
+    # precedent is the Oregon Constitution's ambiguous numeral, above).
+    others = versions_of(served, nodes)
+    if others and cid not in nodes:
+        return [], (f"OARD gave OAR {served} to more than one rule, so no single rule is "
+                    f"{served}. This citation names none of them: cite one of "
+                    f"{', '.join(others)} (each is a record of its own, mirrored by "
+                    f"ruleVrsnRsn).")
+    if others:
+        return [cid], (f"OARD holds more than one record under OAR {served}; the other "
+                       f"record(s) are mirrored as {', '.join(others)}")
     return [cid]
 
 
@@ -819,6 +837,7 @@ def _selftest() -> int:
     _proof_the_gate_can_watch_the_two_forms_disagree(ck)
     _proof_a_lost_flag_actually_fails_a_gate(ck)
     _proof_ors_holding_documents_refuses_unreadable_dir(ck)
+    _proof_a_number_with_several_records_resolves_to_its_plain_id(ck)
     fw = _load_framework()
     if fw is not None:
         _proof_registration_stores_the_flag(ck, fw)
@@ -831,6 +850,55 @@ def _selftest() -> int:
         _proof_ors_chapter_and_section_widths(ck, fw)
         _proof_ors_does_not_shadow_das_oam_number(ck, fw)
     return ck.report("citation-schemes selftest")
+
+
+def _proof_a_number_with_several_records_resolves_to_its_plain_id(ck):
+    """#439. A bare number resolves to the plain id, whether that document is the one current
+    record (581-023-0006) or the stub that says no single rule holds the number
+    (165-020-0125): the id a citation already names never moves, and the note says what else
+    OARD holds under it so the caller is not left believing the plain id is the whole story.
+    A citation that names a record (`OAR 581-023-0006-v260963`) resolves to that record."""
+    nodes = {"oar-581-023-0006", "oar-581-023-0006-v260963", "oar-581-023-0008"}
+    m = OAR_RULE_C.match("OAR 581-023-0006")
+    got = _resolve_oar_rule(m, nodes)
+    ids, note = got if isinstance(got, tuple) else (got, None)
+    ck("a bare number resolves to the plain id", ids == ["oar-581-023-0006"])
+    ck("...and the answer names the other record", "oar-581-023-0006-v260963" in (note or ""))
+    m = OAR_RULE_C.match("OAR 581-023-0008")
+    ck("a number with one record resolves exactly as before, with no note",
+       _resolve_oar_rule(m, nodes) == ["oar-581-023-0008"])
+    # A NUMBER NO SINGLE RULE HOLDS (165-020-0125): no plain document, so the bare citation
+    # resolves to NOTHING and names every record, as the Oregon Constitution's ambiguous
+    # numeral does -- choosing one would be a guess between rules with different text.
+    shared = {"oar-165-020-0125-v25304", "oar-165-020-0125-v25305", "oar-165-020-0020"}
+    ids, note = _resolve_oar_rule(OAR_RULE_C.match("OAR 165-020-0125"), shared)
+    ck("a number with only versioned documents resolves to nothing", ids == [])
+    ck("...and names every record, so none is missed",
+       all(v in (note or "") for v in ("oar-165-020-0125-v25304", "oar-165-020-0125-v25305"))
+       and "oar-165-020-0020" not in (note or ""))
+    ck("a number the corpus does not hold at all still resolves to its plain id, as before",
+       _resolve_oar_rule(OAR_RULE_C.match("OAR 165-020-0999"), shared) == ["oar-165-020-0999"])
+    # THE CATALOG AND THE RESOLVER NAME THE SAME RECORDS (#439 review): over the real corpus, the
+    # versions a catalog row lists are exactly what the bare citation names, so a later version
+    # cannot be missed.
+    import yaml
+    from oar_ids import catalog_rows
+    disk = {p.stem for p in (REPO_ROOT / "rules").rglob("oar-*.md")}
+    rows = catalog_rows(yaml.safe_load((REPO_ROOT / "_meta/catalog/oar.yml").read_text()))
+    for number, row in sorted(rows.items()):
+        if not row["versions"]:
+            continue
+        ids, note = (lambda g: g if isinstance(g, tuple) else (g, None))(
+            _resolve_oar_rule(OAR_RULE_C.match(f"OAR {number}"), disk))
+        ck(f"the citation OAR {number} names exactly the versions its catalog row lists",
+           all(v in (note or "") for v in row["versions"])
+           and len(set(re.findall(rf"oar-{number}-v\d+", note or ""))) == len(row["versions"]))
+    m = OAR_RULE_C.match("OAR 581-023-0006-v260963")
+    ck("a citation naming a record resolves to that record",
+       bool(m) and _resolve_oar_rule(m, nodes) == ["oar-581-023-0006-v260963"])
+    ck("a citation naming a record the corpus does not hold resolves to nothing",
+       bool(OAR_RULE_C.match("OAR 581-023-0006-v1"))
+       and _resolve_oar_rule(OAR_RULE_C.match("OAR 581-023-0006-v1"), nodes) == [])
 
 
 def _proof_a_lost_flag_actually_fails_a_gate(ck):

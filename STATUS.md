@@ -1,12 +1,12 @@
 # STATUS — Oregon Executive Regulatory Frameworks
 
-Generated 2026-12-06. Non-authoritative; see DISCLAIMER.md.
+Generated 2026-12-11. Non-authoritative; see DISCLAIMER.md.
 
 ## Documents by type
 
 | doc_type | count |
 |---|---|
-| rule | 42897 |
+| rule | 42904 |
 | statute | 39220 |
 | policy | 676 |
 | executive_order | 526 |
@@ -18,15 +18,15 @@ Generated 2026-12-06. Non-authoritative; see DISCLAIMER.md.
 | procedure | 14 |
 | external_reference | 1 |
 
-**Total: 83968**
+**Total: 83975**
 
 ## Source manifest
 
-8513 declared source(s) across 20 group(s) in `sources`.
+8522 declared source(s) across 20 group(s) in `sources`.
 
 ## Freshness (reverify every 90 days)
 
-83968 of 83968 document(s) overdue for re-verification.
+83975 of 83975 document(s) overdue for re-verification.
 
 | id | doc_type | last_verified |
 |---|---|---|
@@ -80,5 +80,5 @@ Generated 2026-12-06. Non-authoritative; see DISCLAIMER.md.
 | ors-1.199 | statute | never |
 | ors-1.200 | statute | never |
 | ors-1.202 | statute | never |
-| … | *83918 more* | |
+| … | *83925 more* | |
 

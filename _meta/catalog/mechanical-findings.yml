@@ -1,32 +1,32 @@
 note: 'Conflict candidates decidable BY CODE — no model involved. A hand-labelled taxonomy of the 137
   frontier-pilot candidates found 29% of them were of these four deterministic types, and a regex finds
   far more of them than the models did: the pilot reported 21 dead citations in total, this scan finds
-  1,955 DISTINCT dead targets, cited 5,496 times across 4,533 documents. READ THE DISTINCT COUNT, NOT
+  1,956 DISTINCT dead targets, cited 5,502 times across 4,535 documents. READ THE DISTINCT COUNT, NOT
   THE OCCURRENCES: they differ by ~2.7x because a single repealed section is cited by many rules — ORS
   184.616 alone is cited by 727 of them. Occurrences are the blast radius; distinct targets are the number
   of things to actually resolve, and they are heavily concentrated, so the top handful clear thousands
   of documents. The magnitude is expected: Oregon has renumbered wholesale (ORS 181 to 181A in 2015, ORS
   279 split into 279A/B/C in 2003, the 2015 higher-education restructuring), and every rule written before
-  those still cites the old numbers. A decades-spanning corpus of 42,897 rules showing NO stale citations
+  those still cites the old numbers. A decades-spanning corpus of 42,904 rules showing NO stale citations
   would be the surprising result. Verified against the live source: six sampled flagged sections were
   all genuinely absent, and a live control section was correctly not flagged. Everything here is a CANDIDATE,
   not a finding, and not legally reviewed. The model''s budget belongs on the other 71% — what a rule
   omits, adds without authority, or redefines — which SYSTEM_V3 enumerates and which explicitly disqualifies
   these four types so the two passes do not overlap.'
-scanned_rules: 42897
+scanned_rules: 42904
 counts:
-  distinct_dead_targets: 1955
-  dead_citation_occurrences: 5496
-  documents_affected: 4533
-  dead_citations: 5496
+  distinct_dead_targets: 1956
+  dead_citation_occurrences: 5502
+  documents_affected: 4535
+  dead_citations: 5502
   corpus_gap_not_ingested: 0
   lapsed_but_current: 66
   rule_predates_statute_amendment: 4354
   malformed_citations: 66
 dead_citations_by_cause:
   chapter_absent: 86
-  oar_unclassified: 1028
-  renumbered_or_repealed: 4382
+  oar_unclassified: 1032
+  renumbered_or_repealed: 4384
 cause_meanings:
   renumbered_or_repealed: the chapter is current, but this section has left its table of contents
   chapter_absent: no such ORS chapter page exists upstream
@@ -7936,6 +7936,24 @@ dead_citations:
   cause: oar_unclassified
 - rule: oar-581-022-2515
   cites: ORS 329.545
+  cause: renumbered_or_repealed
+- rule: oar-581-023-0006
+  cites: OAR 581-022-1210
+  cause: oar_unclassified
+- rule: oar-581-023-0006
+  cites: OAR 584-036-0011
+  cause: oar_unclassified
+- rule: oar-581-023-0006
+  cites: ORS 336.135
+  cause: renumbered_or_repealed
+- rule: oar-581-023-0006-v260963
+  cites: OAR 581-022-1210
+  cause: oar_unclassified
+- rule: oar-581-023-0006-v260963
+  cites: OAR 584-036-0011
+  cause: oar_unclassified
+- rule: oar-581-023-0006-v260963
+  cites: ORS 336.135
   cause: renumbered_or_repealed
 - rule: oar-581-023-0008
   cites: ORS 36.051

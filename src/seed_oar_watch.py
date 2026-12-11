@@ -40,6 +40,7 @@ from repo_lib import REPO_ROOT, SNAPSHOT_DIR, content_hash  # noqa: E402
 from check_updates import check_schema  # noqa: E402  (#199: the shared group-schema gate)
 import ingest_status  # noqa: E402  (#336: the held/not-held partition, read not restated)
 import oar_current_version  # noqa: E402  (#440: pinned documents are watched at their record)
+from oar_ids import rule_number  # noqa: E402  (#439: the one reader of a rule number off an id)
 
 MANIFEST = REPO_ROOT / "_meta/sources/oar.yml"
 WORKLIST = REPO_ROOT / "_meta/bulletin-worklist.yml"
@@ -183,9 +184,14 @@ def cmd_seed() -> int:
     return 0
 
 
+def watched_numbers(man: dict) -> set:
+    """The rule NUMBERS the manifest watches: a record `oar-<number>-v<rsn>` watches its number."""
+    return {rule_number(s["id"]) for s in man.get("sources") or []}
+
+
 def findings(man: dict, catalog: dict, worklist: dict) -> list:
     out = []
-    watched = {s["id"][4:] for s in man.get("sources") or []}
+    watched = watched_numbers(man)
     named = named_by(worklist) & set(held_rules(catalog))
 
     missing = named - watched
@@ -231,7 +237,7 @@ def cmd_check() -> int:
     worklist = yaml.safe_load(WORKLIST.read_text())
     bad = findings(man, catalog, worklist)
 
-    watched = {s["id"][4:] for s in man.get("sources") or []}
+    watched = watched_numbers(man)
     held = held_rules(catalog)
     named = named_by(worklist) & set(held)
     # `watched - named` is NOT the rolling sample. It is every watched rule the CURRENT

@@ -496,8 +496,9 @@ Single-context — `CONTEXT.md` and `docs/adr/` at the repo root. See
   (`history_force().restored` holds that line in memory only, no field records it, and no rule
   is kept active today); a date that cannot be read is ambiguous, and ambiguity is not active.
   A sunset in a PREDECESSOR number's record does not count: `legal_status.sunset_records()`
-  reads it off the text (never a rule number) as `predecessor-bracket` (a `[` IMMEDIATELY follows it: the
-  old record in brackets; a `[` further down does not count), `predecessor-tail` (a
+  reads it off the text (never a rule number) as `predecessor-bracket` (a `[` IMMEDIATELY follows it and the
+  bracket says `Renumber`: the old record in brackets; a `[` further down does not count, and
+  a bracket without `Renumber` is the rule's own record, so its sunset is `own`: #439), `predecessor-tail` (a
   `Renumbered from` precedes it and what follows is at least two actions that are the ordered
   suffix of the actions printed above it: the old document's History again) or
   `undecided` (a `Renumbered from` precedes it and the History says no more). Only `own` counts;
@@ -520,6 +521,36 @@ Single-context — `CONTEXT.md` and `docs/adr/` at the repo root. See
   longer carries keeps its pinned last-in-force record (`current_version_listed: false`); an
   unreadable listing is refused, never read as a repeal. Every pinned document says so
   (`current_version_via: "chapter-listing"`), gated by `oar_current_version.py --check`.
+  A NUMBER OARD GIVES TO MORE THAN ONE RECORD HAS A VERSIONED ID (#439, owner decision
+  2026-12-11). `oar-<number>` is the cited id and never moves where a rule holds it (ADR 0006);
+  each further OARD record under that number is its own document `oar-<number>-v<ruleVrsnRsn>`
+  (file `oar-<number>-v<rsn>.md` beside the plain one, snapshot
+  `_meta/snapshots/oar-<number>-v<rsn>.*`), and `src/oar_ids.py` is the only code that reads or
+  writes that shape: any tool that needs a rule number from a document id, a file stem or a
+  manifest id calls `oar_ids.rule_number()` (a versioned id is never a rule number itself), and
+  the pinned-record regex is `oar_ids.PINNED_RE`, defined once. The rsn is OARD's own id for the
+  record, so the suffix is derived from the source, never chosen, and a versioned document pins
+  that record in `source_url`. Two cases: (a) two records of ONE rule (581-023-0006): the plain
+  id is the CURRENT record, which is an INFERENCE stated in the CHANGELOG (OARD's pages and
+  listing do not mark one, record numbers are not chronological; the basis is the text and the
+  History: nothing later than the newer record's last action exists to have removed its text);
+  the older record is `-v<rsn>`, `status: superseded`
+  (`legal_status.resolve(older_record=True)`, kept by the enricher while its own History does not
+  say otherwise), its `effective_date` is `null` and its `source_version` says the page prints
+  the newer record's History (`enrich_oar.derive`, `shared_history`), and the plain document
+  lists it under `relationships.supersedes`; (b) several DIFFERENT rules given one number
+  (165-020-0125): each is `-v<rsn>` with its own title and its own status from its own History,
+  and there is NO plain document (the Oregon Constitution's ambiguous-numeral precedent): the
+  catalog row stays, `status: not_sliceable`, no `path`, with its `versions`, and a citation to
+  the bare number resolves to nothing and names every record. The catalog row of a number lists
+  its documents under `versions`, and `oar_ids.py --check` holds that list equal to the
+  documents on disk (the citation resolver names the versioned documents it finds, so the two
+  cannot disagree). `ingest_oar.py --ingest-record NUMBER=RSN [--superseded]` writes a record
+  and never overwrites a document; `--share-number NUMBER` retires a plain-id document that is a
+  search-results page and refuses a real rule or an id another document names. A versioned
+  document is not resolved through the chapter listing (`oar_current_version.pinned_documents`
+  skips it, `sync_manifest` never moves its manifest entry): its record IS its identity, and a
+  later amendment of that rule is a new record.
   THE MONTHLY REPORT FILES ONE ISSUE, AND IT RUNS BESIDE HASHING (#231, ADR 0006).
   `python3 src/bulletin_report.py` reads the committed worklist and the drift run's
   `changed-sources.tsv` and prints ONE issue's worth of finding — counts by action and by

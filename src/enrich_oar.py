@@ -41,6 +41,7 @@ sys.path.insert(0, str(Path(__file__).parent))
 
 import yaml
 
+from oar_ids import is_version_id, plain_id
 from legal_status import (FORCE_FIELD_KEYS, bulletin_status_by_rule, force_fields,
                           history_force, resolve, retrieved_as_of, rule_number)
 from repo_lib import REPO_ROOT, Checks, content_files, parse_frontmatter
@@ -193,6 +194,15 @@ def derive(body: str, doc_id: str, registry_by_chapter: dict, bulletin_status=No
     d["source_version"] = (f"{action_id}, effective {eff}" if action_id and eff
                            else action_id)
     d["renumbered_from"] = renum
+    # #439 (review S1): an OLDER record of a rule (a versioned document carrying `superseded`)
+    # prints the newer record's whole History, so the newest action is not its own filing. Its
+    # date is unknown -- null, as the repo records an unknown -- and no action is stamped.
+    d["shared_history"] = bool(is_version_id(doc_id) and existing_status == "superseded")
+    if d["shared_history"]:
+        d["effective_date"] = None
+        d["source_version"] = (f"the page prints the History of the rule's newer record "
+                               f"({plain_id(rule_number(doc_id))}); this record's own filing "
+                               f"is not printed")
     # THE ENRICHER NO LONGER DECIDES THE LEGAL STATUS, and this line is why the gate in
     # `legal_status.py` exists. It used to read `"repealed" if repealed else "current"`,
     # which made this module a second writer of a claim about Oregon law AND its enforcer:
@@ -207,7 +217,8 @@ def derive(body: str, doc_id: str, registry_by_chapter: dict, bulletin_status=No
     # one writer; the fields that record it are `legal_status.force_fields()`'s.
     force = history_force(m.group(1) if m else None, today)
     d["status"] = resolve(bulletin=bulletin_status, history_repealed=repealed,
-                          existing=existing_status, history_sunset=force.sunset)
+                          existing=existing_status, history_sunset=force.sunset,
+                          older_record=is_version_id(doc_id))
     d["force"] = force_fields(d["status"], force, bulletin=bulletin_status,
                               history_repealed=repealed)
     ch = doc_id.split("-")[1]
@@ -264,6 +275,8 @@ def apply(path: Path, d: dict) -> bool:
     if d["effective_date"]:
         text = re.sub(r'^effective_date: .*$', f'effective_date: "{d["effective_date"]}"',
                       text, count=1, flags=re.M)
+    elif d.get("shared_history"):
+        text = re.sub(r'^effective_date: .*$', 'effective_date: null', text, count=1, flags=re.M)
     if d["source_version"]:
         text = re.sub(r'^source_version: .*$', f'source_version: "{d["source_version"]}"',
                       text, count=1, flags=re.M)
@@ -313,6 +326,10 @@ def expected_mismatch(fm: dict, d: dict) -> list:
         bad.append("statutes_implemented")
     if d["effective_date"] and str(fm.get("effective_date") or "") != d["effective_date"]:
         bad.append("effective_date")
+    if d.get("shared_history") and fm.get("effective_date") is not None:
+        bad.append("effective_date")      # an older record has no date of its own to state
+    if d.get("shared_history") and fm.get("source_version") != d["source_version"]:
+        bad.append("source_version")
     if fm.get("agency") != d["agency"]:
         bad.append("agency")
     # THE ISSUING BODY, COMPARED RATHER THAN ASSUMED. This field was written by `apply()`
