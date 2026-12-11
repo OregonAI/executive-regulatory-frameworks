@@ -561,9 +561,16 @@ def _resolve_oar_rule(m, nodes):
     if served != m.group(1):
         return [cid], f"OAR {m.group(1)} was renumbered; current rule is {served}"
     # THE PLAIN ID KEEPS ITS MEANING (ADR 0006). Where OARD holds more than one record under
-    # the number the plain id is still what the citation resolves to -- the current record, or
-    # the stub that says no single rule holds the number -- and the answer names the others.
+    # the number and one is the rule's current text, the plain id is still what the citation
+    # resolves to, and the answer names the others. Where no single rule holds the number there
+    # is no plain document: the citation resolves to nothing and names every record (the
+    # precedent is the Oregon Constitution's ambiguous numeral, above).
     others = versions_of(served, nodes)
+    if others and cid not in nodes:
+        return [], (f"OARD gave OAR {served} to more than one rule, so no single rule is "
+                    f"{served}. This citation names none of them: cite one of "
+                    f"{', '.join(others)} (each is a record of its own, mirrored by "
+                    f"ruleVrsnRsn).")
     if others:
         return [cid], (f"OARD holds more than one record under OAR {served}; the other "
                        f"record(s) are mirrored as {', '.join(others)}")
@@ -860,6 +867,32 @@ def _proof_a_number_with_several_records_resolves_to_its_plain_id(ck):
     m = OAR_RULE_C.match("OAR 581-023-0008")
     ck("a number with one record resolves exactly as before, with no note",
        _resolve_oar_rule(m, nodes) == ["oar-581-023-0008"])
+    # A NUMBER NO SINGLE RULE HOLDS (165-020-0125): no plain document, so the bare citation
+    # resolves to NOTHING and names every record, as the Oregon Constitution's ambiguous
+    # numeral does -- choosing one would be a guess between rules with different text.
+    shared = {"oar-165-020-0125-v25304", "oar-165-020-0125-v25305", "oar-165-020-0020"}
+    ids, note = _resolve_oar_rule(OAR_RULE_C.match("OAR 165-020-0125"), shared)
+    ck("a number with only versioned documents resolves to nothing", ids == [])
+    ck("...and names every record, so none is missed",
+       all(v in (note or "") for v in ("oar-165-020-0125-v25304", "oar-165-020-0125-v25305"))
+       and "oar-165-020-0020" not in (note or ""))
+    ck("a number the corpus does not hold at all still resolves to its plain id, as before",
+       _resolve_oar_rule(OAR_RULE_C.match("OAR 165-020-0999"), shared) == ["oar-165-020-0999"])
+    # THE CATALOG AND THE RESOLVER NAME THE SAME RECORDS (#439 review): over the real corpus, the
+    # versions a catalog row lists are exactly what the bare citation names, so a later version
+    # cannot be missed.
+    import yaml
+    from oar_ids import catalog_rows
+    disk = {p.stem for p in (REPO_ROOT / "rules").rglob("oar-*.md")}
+    rows = catalog_rows(yaml.safe_load((REPO_ROOT / "_meta/catalog/oar.yml").read_text()))
+    for number, row in sorted(rows.items()):
+        if not row["versions"]:
+            continue
+        ids, note = (lambda g: g if isinstance(g, tuple) else (g, None))(
+            _resolve_oar_rule(OAR_RULE_C.match(f"OAR {number}"), disk))
+        ck(f"the citation OAR {number} names exactly the versions its catalog row lists",
+           all(v in (note or "") for v in row["versions"])
+           and len(set(re.findall(rf"oar-{number}-v\d+", note or ""))) == len(row["versions"]))
     m = OAR_RULE_C.match("OAR 581-023-0006-v260963")
     ck("a citation naming a record resolves to that record",
        bool(m) and _resolve_oar_rule(m, nodes) == ["oar-581-023-0006-v260963"])

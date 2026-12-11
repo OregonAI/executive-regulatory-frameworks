@@ -228,83 +228,6 @@ def record_document(number: str, rsn: str, plan, status: str):
     return vid, body.replace("{FT}", plan.full_text)
 
 
-def disambiguation_body(number, ch, div, records, held, source_url, status) -> str:
-    """The plain-id document for a number that several DIFFERENT rules were given (#439): not
-    a rule and not rule text. It exists so that the id a citation already names resolves to
-    something true -- that OARD holds no single rule under this number, and which records it
-    does hold -- instead of to a search page presented as law. It carries no `## Full text`
-    (AGENTS.md: curator text only under At a glance, Curator notes, Cross-references).
-    `status` arrives from `legal_status.resolve()` like every other document's: the pointer is
-    not a rule, so nothing here decides it. `records`: [{id, rsn, title, force}] mirrored documents; `held`: [{rsn, title, why}]
-    records this corpus does not mirror, and why."""
-    rows = "\n".join(f"- [{r['id']}]({r['id']}.md) -- {r['title']} (OARD record {r['rsn']}; "
-                     f"status `{r['force']}`)" for r in records)
-    hold = "\n".join(f"- OARD record {h['rsn']} -- {h['title']}: NOT mirrored yet ({h['why']})"
-                     for h in held) or "- none"
-    return f"""---
-schema_version: 1
-corpus: "executive-regulatory-frameworks"
-jurisdiction: "oregon"
-id: oar-{number}
-title: "OAR {number}: one number, several rules"
-doc_type: rule
-citation: "OAR {number}"
-authority_level: administrative_rule
-issuing_body: "Adopting agency per the rule text; compiled by the Secretary of State Administrative Rules Unit"
-agency: statewide
-legal_authority: []
-source_url: "{source_url}"
-source_format: html
-retrieved: "{TODAY}"
-upstream_tracking: none
-effective_date: null
-last_reviewed: null
-source_version: "As served by OARD {TODAY}"
-status: {status}
-supersedes: null
-content_mode: stub
-stub_reason: "OARD holds no single rule under {number}: the number was given to several different rules, each mirrored as its own document (#439)."
-last_verified: ""
-verified_by: ""
-maintainer: "@morficflux"
-relationships:
-  implements: []
-  implemented_by: []
-  references_external: []
-  related: []
-  supersedes: []
-tags: ["oar", "chapter-{ch}", "division-{div}"]
----
-
-> **NON-AUTHORITATIVE — AI-friendly reference only.** This is a curated copy, not the
-> official text. Verify against OARD:
-> <{source_url}> (retrieved {TODAY}).
-
-# OAR {number}: one number, several rules
-
-## At a glance
-
-OARD gave the number {number} to {len(records) + len(held)} different rules, so no single rule
-is "OAR {number}". This document is a pointer, not a rule and not rule text: each rule is
-mirrored verbatim as its own document, listed below.
-
-## Curator notes
-
-OARD's search for this number lists every record that carries it and no rule page of its own,
-which is why this id used to hold a search-results page (#251, #439). Each record below is
-mirrored from its own `viewSingleRule.action?ruleVrsnRsn=` page; its status is derived from its
-own History by `legal_status.py`.
-
-## Cross-references
-
-{rows}
-
-Records OARD lists under this number that this corpus does not mirror:
-
-{hold}
-"""
-
-
 # Exactly the fields `cmd_ingest`'s loop ever assigns onto a rule row (`r["status"] = ...`,
 # `r["note"] = ...`, `r["served_as"] = ...`, `r["path"] = ...`). `_write_catalog_merged`
 # below copies only these, by number, onto the matching row already on disk -- never a
@@ -669,7 +592,8 @@ def cmd_ingest_record(pairs, superseded=False):
         vid = version_id(number, rsn)
         out = oar_rule_path(number, rsn=rsn)
         plain = oar_rule_path(number)
-        if number not in rows or not plain.exists():
+        if number not in rows or not (plain.exists()
+                                      or rows[number][1].get("status") == "not_sliceable"):
             print(f"REFUSED {number}: no catalogued row and plain document to be a version of")
             failed += 1
             continue
@@ -722,10 +646,35 @@ def cmd_ingest_record(pairs, superseded=False):
     return 1 if failed else 0
 
 
-def cmd_disambiguate(number, held):
-    """`--disambiguate NUMBER [--not-mirrored RSN=TITLE|WHY ...]` (#439): replace a document that
-    is a search-results page with `disambiguation_body` over the versions the catalog row
-    names. Refuses a document that is not a results page, and a number with no versions."""
+def shared_number_row(row: dict) -> dict:
+    """The catalog row of a number OARD gave to several DIFFERENT rules (#439, owner ruling
+    2026-12-11 following the Oregon Constitution's ambiguous-numeral precedent): no single rule is
+    that number, so there is no document under the plain id. The row says so in the ingest
+    vocabulary's own word for it, `not_sliceable` (more than one rule shares the number), carries
+    no path, and keeps `versions`, which `oar_ids.py --check` holds equal to the documents on
+    disk. A row with no versioned document is refused: it would name nothing."""
+    if not row.get("versions"):
+        raise ValueError(f"{row.get('number')}: no versioned document to name (run --ingest-record)")
+    out = {k: v for k, v in row.items() if k != "path"}
+    out["status"] = "not_sliceable"
+    out["note"] = (f"OARD gave this number to more than one rule, so no single rule is OAR "
+                   f"{row['number']} and there is no document under the plain id; each rule is "
+                   f"mirrored as its own document, listed under versions (#439)")
+    return out
+
+
+def mentions_plain_id(number: str, text: str) -> bool:
+    """True when `text` names the plain id `oar-<number>` (not a versioned id of that number)."""
+    return re.search(rf"\boar-{re.escape(number)}(?![\d-]|-v)", text) is not None
+
+
+def cmd_share_number(number):
+    """`--share-number NUMBER` (#439): retire the document under a plain id that never held a
+    rule -- a search-results page, or the pointer an earlier version of this branch wrote -- for
+    a number several different rules share. Refuses anything that is not one of those (a real
+    rule is never touched), refuses a number with no versioned document, and refuses while any
+    other document names the plain id. The catalog row is kept (no path drops a row, #276) and
+    becomes `not_sliceable` (`shared_number_row`)."""
     cat = yaml.safe_load(CATALOG.read_text())
     rows = _catalog_rows(cat)
     out = oar_rule_path(number)
@@ -733,34 +682,39 @@ def cmd_disambiguate(number, held):
         print(f"REFUSED {number}: no catalogued row and document")
         return 1
     chapter, row = rows[number]
-    if not may_replace(out.read_text(encoding="utf-8", errors="replace")):
+    text = out.read_text(encoding="utf-8", errors="replace")
+    if not (may_replace(text) or re.search(r"^content_mode: stub$", text, re.M)):
         print(f"REFUSED {number}: the document is not a search-results page; "
-              "this path never overwrites a real rule")
+              "this path never removes a real rule")
         return 1
-    versions = row.get("versions") or []
-    if not versions:
-        print(f"REFUSED {number}: no versioned document to point at (run --ingest-record first)")
+    try:
+        shared = shared_number_row(row)
+    except ValueError as e:
+        print(f"REFUSED {e}")
         return 1
-    records = []
-    for v in versions:
-        text = (REPO_ROOT / v["path"]).read_text(encoding="utf-8")
-        m = re.search(r'^title: "(.*)"$', text, re.M)
-        st = re.search(r"^status: (\w+)$", text, re.M)
-        records.append({"id": v["id"], "rsn": v["rsn"], "title": m.group(1), "force": st.group(1)})
-    ch, div, _ = number.split("-")
-    listing = next(c["url"] for c in cat["chapters"] if c["chapter"] == chapter)
-    was = re.search(r"^status: (\w+)$", out.read_text(encoding="utf-8"), re.M)
-    status = resolve(bulletin=bulletin_status_by_rule(cat).get(number),
-                     existing=was.group(1) if was else None)
-    out.write_text(disambiguation_body(number, ch, div, records, held, listing, status))
-    for ext in ("html", "txt"):          # the search page was this document's "source"
+    plain = f"oar-{number}"
+    cited = []                  # a corpus DOCUMENT (frontmatter) naming the id; a view or a log does not
+    for p in REPO_ROOT.rglob("*.md"):
+        if p == out or p.name.startswith(plain + "-v") or ".git" in p.parts:
+            continue
+        t = p.read_text(encoding="utf-8", errors="replace")
+        if t.startswith("---\n") and mentions_plain_id(number, t):
+            cited.append(str(p.relative_to(REPO_ROOT)))
+    if cited:
+        print(f"REFUSED {number}: {plain} is named by {', '.join(cited[:5])}"
+              f"{' ...' if len(cited) > 5 else ''}")
+        return 1
+    out.unlink()
+    for ext in ("html", "txt"):          # a search page was this document's "source"
         (SNAPSHOT_DIR / f"oar-{number}.{ext}").unlink(missing_ok=True)
-    row["note"] = (f"OARD gave this number to more than one rule, so no single rule is OAR "
-                   f"{number}; this document points at each rule's own document, mirrored by "
-                   f"ruleVrsnRsn (#439)")
-    _write_catalog_merged(cat, {chapter})
-    print(f"disambiguation record written for {number}: {len(records)} version(s), "
-          f"{len(held)} not mirrored")
+    row.clear()
+    row.update(shared)
+    for d in next(c for c in cat["chapters"] if c["chapter"] == chapter)["divisions"]:
+        if any(r is row for r in (d.get("rules") or [])):
+            d["status"] = division_status(d["rules"])      # the aggregate that reads the row
+    _write_catalog_merged(cat, {chapter}, clear={number: ("path",)})
+    print(f"{plain} retired: {number} is shared by {len(shared['versions'])} rule(s), row "
+          f"not_sliceable")
     return 0
 
 
@@ -1073,6 +1027,14 @@ def _division_status_round_trips_to_disk() -> bool:
         return back["chapters"][0]["divisions"][0]["status"] == recomputed
 
 
+def _refuses(fn) -> bool:
+    try:
+        fn()
+    except ValueError:
+        return True
+    return False
+
+
 def _proof_versioned_records(check, plan):
     """#439: a second record under one number is its own document, `oar-<number>-v<rsn>`."""
     vid, body = record_document("586-030-0025", "153282", plan, "current")
@@ -1091,21 +1053,23 @@ def _proof_versioned_records(check, plan):
           and record_status(superseded=False, bulletin=None) == "current")
     check("...but the Bulletin still wins over it, as everywhere (ADR 0006) (#439)",
           record_status(superseded=True, bulletin="repealed") == "repealed")
-    recs = [{"id": "oar-165-020-0125-v25304", "rsn": "25304", "force": "repealed",
-             "title": "Adjusting Terms; Ukiah School Dist."}]
-    held = [{"rsn": "25321", "title": "Adjusting Terms; Northern Wasco", "why": "status undecided"}]
-    stub = disambiguation_body("165-020-0125", "165", "020", recs, held, "https://x/listing",
-                              "current")
-    check("the disambiguation record lists each versioned document and what it is (#439)",
-          "oar-165-020-0125-v25304" in stub and "Ukiah" in stub and "repealed" in stub)
-    check("...names a record it does not mirror, with the reason (#439)",
-          "25321" in stub and "status undecided" in stub)
-    check("...is a stub: no verbatim text, no search-page text, no Full text heading (#439)",
-          "content_mode: stub" in stub and "## Full text" not in stub
-          and not is_search_results_page(ws_only(stub)) and "New Search" not in stub
-          and "\nupstream_tracking: none\n" in stub)
-    check("...and keeps the plain id and citation the number was always cited by (#439)",
-          "\nid: oar-165-020-0125\n" in stub and 'citation: "OAR 165-020-0125"' in stub)
+    # A NUMBER SEVERAL DIFFERENT RULES SHARE (165-020-0125, #439 review): no plain document, the
+    # catalog row says `not_sliceable` and keeps its versions (the Oregon Constitution's
+    # ambiguous-numeral precedent). Nothing here writes a pointer document.
+    row = {"number": "165-020-0125", "status": "ingested",
+           "path": "rules/165/020/oar-165-020-0125.md", "note": "old",
+           "versions": [{"id": "oar-165-020-0125-v25304", "rsn": "25304", "path": "p"}]}
+    shared = shared_number_row(row)
+    check("a number several rules share becomes not_sliceable with no path (#439)",
+          shared["status"] == "not_sliceable" and "path" not in shared)
+    check("...keeps its versions and says why in its note (#439)",
+          shared["versions"] == row["versions"] and "more than one rule" in shared["note"])
+    check("...and a number with no versioned document cannot be marked shared (#439)",
+          _refuses(lambda: shared_number_row({"number": "1-1-1", "status": "ingested"})))
+    check("a mention of the plain id is found, a mention of a versioned id is not (#439)",
+          mentions_plain_id("165-020-0125", "see oar-165-020-0125 and x") is True
+          and mentions_plain_id("165-020-0125", "see oar-165-020-0125-v25304") is False
+          and mentions_plain_id("165-020-0125", "oar-165-020-01250") is False)
 
 
 def selftest() -> int:
@@ -1334,10 +1298,9 @@ def main():
     ap.add_argument("--superseded", action="store_true",
                     help="with --ingest-record: these are OLDER records of a rule the plain "
                          "document carries in a newer one")
-    ap.add_argument("--disambiguate", metavar="NUMBER",
-                    help="turn a search-results document into the pointer to its versions (#439)")
-    ap.add_argument("--not-mirrored", action="append", default=[], metavar="RSN|TITLE|WHY",
-                    help="with --disambiguate: a record deliberately not mirrored, and why")
+    ap.add_argument("--share-number", metavar="NUMBER",
+                    help="retire the plain-id document of a number several different rules "
+                         "share; its row becomes not_sliceable and keeps its versions (#439)")
     ap.add_argument("--skip-group", action="store_true",
                     help="mass-import mode: no per-rule update-group entries (see cmd_ingest)")
     ap.add_argument("--selftest", action="store_true")
@@ -1352,12 +1315,8 @@ def main():
         except ValueError as e:
             ap.error(str(e))
         sys.exit(cmd_ingest_record(pairs, a.superseded))
-    elif a.disambiguate:
-        held = []
-        for h in a.not_mirrored:
-            rsn, title, why = h.split("|", 2)
-            held.append({"rsn": rsn, "title": title, "why": why})
-        sys.exit(cmd_disambiguate(a.disambiguate, held))
+    elif a.share_number:
+        sys.exit(cmd_share_number(a.share_number))
     elif a.ingest_version:
         try:
             pairs = parse_version_pairs(a.ingest_version)

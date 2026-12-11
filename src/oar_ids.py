@@ -6,14 +6,16 @@
 
 THE SCHEME (owner decision, 2026-12-11). A document is `oar-<number>` -- the id ADR 0006
 says is cited, and it never changes. When OARD holds more than one RECORD under one number,
-the records past the first are `oar-<number>-v<ruleVrsnRsn>`: the rsn is OARD's own id for
+every record but the plain one is `oar-<number>-v<ruleVrsnRsn>`: the rsn is OARD's own id for
 the record, so the suffix is derived from the source and cannot be chosen.
 
   * two records of ONE rule (581-023-0006: the same rule before and after an amendment):
     the current record keeps the plain id, the other is `-v<rsn>`;
   * several DIFFERENT rules that were given one number (165-020-0125: seven special-district
-    rules): no record is "the" rule, so each is `-v<rsn>` and the plain id is a stub that
-    says so and lists them.
+    rules): no record is "the" rule, so every record is `-v<rsn>`, there is no plain document,
+    and the catalog row says `not_sliceable` (more than one rule shares the number). A citation
+    to the bare number resolves to nothing and names the records, as the Oregon Constitution's
+    ambiguous numeral does.
 
 This module is the one place that reads or writes that shape. It imports NOTHING from the
 rest of `src/`, anywhere, even inside a function (everything else imports it, and
@@ -89,11 +91,34 @@ def pinned_rsn(text: str):
     return m.group(1) if m else None
 
 
-def problems(docs: dict) -> list:
-    """`docs`: {doc id: document text}. What is wrong with the versioned ids among them.
-    Pure, so the selftest can feed it a broken set."""
+SHARED_STATUS = "not_sliceable"      # the catalog's word: no single rule holds this number
+
+
+def problems(docs: dict, rows: dict = None) -> list:
+    """`docs`: {doc id: document text}. `rows`: {number: {"status", "versions": [ids]}} from the
+    catalog. What is wrong with the versioned ids among them. Pure, so the selftest can feed it
+    a broken set.
+
+    A number's versioned documents on disk are exactly the ids its catalog row lists under
+    `versions`, so `citation_schemes` (which names the versioned documents it finds) and the
+    catalog can never disagree about them. A number whose row says no single rule holds it
+    (`not_sliceable`) has no plain document; every other versioned number needs one."""
+    rows = rows or {}
     out = []
     seen = {}
+    shared = {n for n, r in rows.items() if r.get("status") == SHARED_STATUS}
+    for number in sorted(shared):
+        if plain_id(number) in docs:
+            out.append(f"{plain_id(number)}: the catalog says no single rule holds {number} "
+                       f"({SHARED_STATUS}), so there is no plain document for it")
+    numbers = {split_id(d)[0] for d in docs if split_id(d) and split_id(d)[1]}
+    numbers |= {n for n, r in rows.items() if r.get("versions")}
+    for number in sorted(numbers):
+        on_disk = versions_of(number, docs)
+        listed = sorted(rows.get(number, {}).get("versions") or [])
+        if sorted(on_disk) != listed:
+            out.append(f"{number}: the documents on disk {on_disk} are not the versions its "
+                       f"catalog row lists {listed}")
     for doc_id in sorted(docs):
         parts = split_id(doc_id)
         if not parts:
@@ -104,7 +129,7 @@ def problems(docs: dict) -> list:
             if pinned != suffix:
                 out.append(f"{doc_id}: its id says record {suffix} but its source_url pins "
                            f"{pinned or 'no record'}")
-            if plain_id(number) not in docs:
+            if plain_id(number) not in docs and number not in shared:
                 out.append(f"{doc_id}: there is no {plain_id(number)} for this number to be a "
                            f"version of -- a version with no plain id is uncitable by number")
         if pinned:
@@ -115,11 +140,26 @@ def problems(docs: dict) -> list:
     return out
 
 
+def catalog_rows(catalog: dict) -> dict:
+    """{number: {"status", "versions": [ids]}} for the catalog rows that matter here: those that
+    list versioned documents or are `not_sliceable`."""
+    out = {}
+    for c in catalog.get("chapters") or []:
+        for d in c.get("divisions") or []:
+            for r in d.get("rules") or []:
+                vs = [v["id"] for v in r.get("versions") or []]
+                if vs or r.get("status") == SHARED_STATUS:
+                    out[r["number"]] = {"status": r.get("status"), "versions": vs}
+    return out
+
+
 def cmd_check() -> int:
-    root = Path(__file__).resolve().parent.parent / "rules"
+    import yaml
+    repo = Path(__file__).resolve().parent.parent
     docs = {p.stem: p.read_text(encoding="utf-8", errors="replace")
-            for p in sorted(root.rglob("oar-*.md"))}
-    bad = problems(docs)
+            for p in sorted((repo / "rules").rglob("oar-*.md"))}
+    rows = catalog_rows(yaml.safe_load((repo / "_meta/catalog/oar.yml").read_text()))
+    bad = problems(docs, rows)
     n = sum(1 for d in docs if is_version_id(d))
     for b in bad:
         print(f"  FAIL [a-versioned-id-is-its-own-record] {b}")
@@ -127,7 +167,8 @@ def cmd_check() -> int:
         print(f"\n{len(bad)} problem(s) across {n} versioned document(s).")
         return 1
     print(f"OAR ids: {len(docs):,} rule document(s); {n} versioned; every one pins the record "
-          f"its id names, has its plain id, and no record is mirrored twice.")
+          f"its id names, has its plain id (or its number is catalogued not_sliceable), is "
+          f"listed on its catalog row, and no record is mirrored twice.")
     return 0
 
 

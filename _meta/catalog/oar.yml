@@ -15997,7 +15997,7 @@ chapters:
       path: rules/165/016/oar-165-016-9901.md
   - division: '20'
     title: SPECIAL DISTRICT ELECTIONS
-    status: ingested
+    status: partially_ingested
     rules:
     - number: 165-020-0007
       status: ingested
@@ -16021,10 +16021,10 @@ chapters:
       status: ingested
       path: rules/165/020/oar-165-020-0055.md
     - number: 165-020-0125
-      status: ingested
-      path: rules/165/020/oar-165-020-0125.md
-      note: OARD gave this number to more than one rule, so no single rule is OAR 165-020-0125; this document
-        points at each rule's own document, mirrored by ruleVrsnRsn (#439)
+      status: not_sliceable
+      note: OARD gave this number to more than one rule, so no single rule is OAR 165-020-0125 and there
+        is no document under the plain id; each rule is mirrored as its own document, listed under versions
+        (#439)
       versions:
       - id: oar-165-020-0125-v25304
         rsn: '25304'

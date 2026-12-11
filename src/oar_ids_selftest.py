@@ -52,15 +52,38 @@ def selftest() -> int:
         return ('source_url: "https://secure.sos.state.or.us/oard/viewSingleRule.action'
                 f'?ruleVrsnRsn={rsn}"\n')
     good = {"oar-1-1": "", "oar-581-023-0006": doc(2), "oar-581-023-0006-v1": doc(1)}
+    listed = {"581-023-0006": {"status": "ingested", "versions": ["oar-581-023-0006-v1"]}}
     check("a plain id and a version that pins its own record are consistent",
-          problems({"oar-581-023-0006": doc(2), "oar-581-023-0006-v1": doc(1)}) == [])
+          problems({"oar-581-023-0006": doc(2), "oar-581-023-0006-v1": doc(1)}, listed) == [])
     check("a version whose source_url pins another record is caught",
           problems({"oar-581-023-0006": doc(2), "oar-581-023-0006-v1": doc(7)}) != [])
     check("a version with no plain id is caught",
           problems({"oar-581-023-0006-v1": doc(1)}) != [])
     check("one record mirrored by two documents is caught",
           problems({"oar-581-023-0006": doc(1), "oar-581-023-0006-v1": doc(1)}) != [])
-    check("a corpus with no versions has nothing to report", problems(good) == [])
+    check("a corpus whose catalog lists its versions has nothing to report",
+          problems(good, listed) == [] and problems({"oar-581-023-0008": ""}, {}) == [])
+    # A NUMBER NO SINGLE RULE HOLDS (165-020-0125, #439 review): the catalog row says
+    # `not_sliceable`, the plain id is NOT a document (the Oregon Constitution's ambiguous
+    # numeral resolves to nothing and names the alternatives), and each record is `-v<rsn>`.
+    shared = {"oar-165-020-0125-v1": doc(1), "oar-165-020-0125-v2": doc(2)}
+    row = {"165-020-0125": {"status": "not_sliceable",
+                            "versions": ["oar-165-020-0125-v1", "oar-165-020-0125-v2"]}}
+    check("versions of a number the catalog says no single rule holds need no plain id",
+          problems(shared, row) == [])
+    check("...but a plain document under such a number is caught",
+          problems({**shared, "oar-165-020-0125": doc(3)}, row) != [])
+    check("...and without that catalog row the same versions are still caught",
+          problems(shared, {}) != [])
+    # THE CATALOG AND THE DISK NAME THE SAME RECORDS, so the citation resolver (which names
+    # the versioned documents it finds) can never miss one the catalog lists, or the reverse.
+    check("a record on disk the catalog row does not list is caught",
+          problems({**shared, "oar-165-020-0125-v3": doc(3)}, row) != [])
+    check("a record the catalog row lists that is not on disk is caught",
+          problems({"oar-165-020-0125-v1": doc(1)}, row) != [])
+    one = {"581-023-0006": {"status": "ingested", "versions": ["oar-581-023-0006-v1"]}}
+    check("a number with a plain document and its listed record is consistent",
+          problems({"oar-581-023-0006": doc(2), "oar-581-023-0006-v1": doc(1)}, one) == [])
     _readers(check)
     _older_record(check)
     _version_files(check)

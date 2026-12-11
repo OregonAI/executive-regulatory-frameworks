@@ -106,7 +106,9 @@ def oar_review_items(oar: dict, statuses=None) -> list:
             if not isinstance(rules, list):
                 continue
             for r in rules:
-                if r.get("status") in statuses:
+                if r.get("status") in statuses and not r.get("versions"):
+                    # a row that lists `versions` (#439) is a number several rules share, each
+                    # mirrored as its own document: resolved, nothing for a person to verify.
                     # display_note() drops merge_divisions's carry-forward history suffix
                     # (#270 follow-up) -- redundant here, since a renumbered/not_served/
                     # not_sliceable/needs_registry row's own note already says why it's
@@ -498,6 +500,19 @@ def cmd_selftest() -> int:
           "OAR 1-1-0001" in registry_only)
     check("...and not in the renumbered/not_served/not_sliceable bucket",
           "OAR 1-1-0001" not in renumbered_only)
+
+    # #439: a number several different rules share is `not_sliceable` BECAUSE each rule is its own
+    # versioned document (resolved, nothing for a person to verify); one with no versions is not.
+    shared = {"chapters": [{"chapter": "1", "divisions": [{"division": "1", "rules": [
+        {"number": "1-1-0003", "status": "not_sliceable", "note": "search page"},
+        {"number": "1-1-0004", "status": "not_sliceable", "note": "shared",
+         "versions": [{"id": "oar-1-1-0004-v1", "rsn": "1", "path": "p"}]},
+    ]}]}]}
+    got = {label for label, _ in oar_review_items(shared)}
+    check("a not_sliceable row with no versioned document is still queued",
+          "OAR 1-1-0003" in got)
+    check("...one whose rules are each mirrored as a versioned document is resolved, not queued",
+          "OAR 1-1-0004" not in got)
 
     # #444 (owner, 2026-12-11): a sunset the History does not place is not counted, so a person
     # is shown each one. VERBATIM oar-150-309-0260 (undecided) and oar-808-005-0010 (own: it is

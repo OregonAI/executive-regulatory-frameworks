@@ -75,16 +75,6 @@ def spellings(text: str):
     return (m.group(1) if m else None), label, prose, len(hits)
 
 
-STUB_RE = re.compile(r"^content_mode: stub$", re.M)
-
-
-def _is_stub_pointer(text: str) -> bool:
-    """A document that says it is a stub, holds no `## Full text` and carries neither hash
-    spelling: it reproduces nothing, so there is nothing to hash (#439)."""
-    fm, _, prose, _ = spellings(text)
-    return bool(STUB_RE.search(text)) and "## Full text" not in text and fm is None and prose is None
-
-
 def findings(site: str, body: str, text: str) -> list:
     """Every rule this module declares, decided from the document's text alone."""
     fm, label, prose, n_prose = spellings(text)
@@ -97,7 +87,7 @@ def findings(site: str, body: str, text: str) -> list:
             f"{prose[:16]}…. corpus-verify-provenance reads only the first, so the second "
             f"is a hash a reader can follow and nothing checks — re-stamp both or neither"))
 
-    if body in MIRRORED_BODIES and (fm is None or prose is None) and not _is_stub_pointer(text):
+    if body in MIRRORED_BODIES and (fm is None or prose is None):
         missing = "the frontmatter source_sha256" if fm is None else "the provenance line's sha256"
         out.append(Failure(
             "a-mirrored-law-document-declares-its-source-hash-in-both-places", site,
@@ -218,20 +208,6 @@ def cmd_selftest() -> int:
                 FM_RE.sub("source_sha256: null", text, count=1)):
         fails.append("FAIL an-agency-document-declaring-the-hash-once-is-not-a-finding: "
                      "the 107 that legitimately do would fail this gate on arrival")
-
-    # A STUB IS NOT A REPRODUCTION (#439): the pointer a number several rules share holds no
-    # official text, so it carries no hash. The exemption is as narrow as it can be -- the
-    # document must say `content_mode: stub`, have no `## Full text`, and carry NEITHER
-    # spelling; a stub with one spelling, or a "stub" that still holds rule text, is caught.
-    stub = ("---\ncontent_mode: stub\n---\n\n## At a glance\n\nA pointer.\n")
-    if findings("rules/1/2/oar-1.md", "rules", stub):
-        fails.append("FAIL a-stub-pointer-is-not-a-reproduction: it holds no text to hash")
-    _case(fails, "a-stub-carrying-one-spelling-is-still-caught",
-          "a-mirrored-law-document-declares-its-source-hash-in-both-places",
-          "rules/1/2/oar-1.md", "rules", stub + f"· sha256 `{'d' * 64}`")
-    _case(fails, "a-document-calling-itself-a-stub-while-holding-rule-text-is-caught",
-          "a-mirrored-law-document-declares-its-source-hash-in-both-places",
-          "rules/1/2/oar-1.md", "rules", stub + "\n## Full text\n\n(1) Rule text.\n")
 
     # NOTHING IN THIS PROOF WROTE TO THE WORKING TREE (#252). Every rule above was decided
     # from a string; this asserts the file behind them is untouched.
