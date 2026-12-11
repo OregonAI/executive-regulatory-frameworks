@@ -265,7 +265,7 @@ emitted_rules = _LEDGER.emitted_rules
 
 
 def resolve(*, bulletin=None, history_repealed=None, existing=None,
-            history_sunset=None) -> str:
+            history_sunset=None, older_record=False) -> str:
     """The legal status a rule document must carry. THE ONLY PLACE THIS IS DECIDED.
 
     Every argument is what one caller happens to know, and `None` means "this caller has
@@ -291,6 +291,15 @@ def resolve(*, bulletin=None, history_repealed=None, existing=None,
         return bulletin
     if history_sunset is not None:
         return "repealed"
+    if history_repealed:
+        return "repealed"
+    if older_record and existing == "superseded":
+        # #439: `older_record` says the document is a versioned one (`oar-<number>-v<rsn>`);
+        # an ingest marked `--superseded` made it the OLDER text of a rule OARD also holds in
+        # a newer record. It is out of force only if its own History says so (the lines
+        # above); otherwise it stays `superseded`, the shared schema's word for which version
+        # of the text this is. A versioned document that is a different RULE is not touched.
+        return "superseded"
     if history_repealed is not None:
         return "repealed" if history_repealed else UNKNOWN_BUT_SERVED
     if existing in LEGAL_STATUS_VALUES:
@@ -1082,6 +1091,10 @@ def rule_number(doc_id: str) -> str:
     """`oar-125-010-0005` -> `125-010-0005`, the key both the OAR catalog and the Bulletin
     worklist use. One place, because two call sites slicing `[4:]` by hand is the same
     second copy this module refuses everywhere else."""
+    from oar_ids import split_id  # #439: a versioned id is a record of the same number
+    parts = split_id(doc_id)
+    if parts:
+        return parts[0]
     return doc_id[4:] if doc_id.startswith("oar-") else doc_id
 
 

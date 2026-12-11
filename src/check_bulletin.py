@@ -943,7 +943,8 @@ def audit(doc, coverage, catalogued, last_checked) -> list:
 
 def held_rules() -> set:
     """Every OAR rule number this corpus holds a document for."""
-    return {p.stem[len("oar-"):] for p in RULES_DIR.rglob("oar-*.md")}
+    from oar_ids import rule_number  # a versioned record is the same number (#439)
+    return {rule_number(p.stem) for p in RULES_DIR.rglob("oar-*.md")}
 
 
 def mirrored_chapters() -> set:

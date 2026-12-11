@@ -16023,9 +16023,27 @@ chapters:
     - number: 165-020-0125
       status: ingested
       path: rules/165/020/oar-165-020-0125.md
-      note: 'OARD serves a search-results list for this number rather than a rule -- more than one rule
-        shares it -- so this document''s full text is that list, not the rule (#251). Kept rather than
-        deleted: ADR 0006, deleting breaks every citation to it'
+      note: OARD gave this number to more than one rule, so no single rule is OAR 165-020-0125; this document
+        points at each rule's own document, mirrored by ruleVrsnRsn (#439)
+      versions:
+      - id: oar-165-020-0125-v25304
+        rsn: '25304'
+        path: rules/165/020/oar-165-020-0125-v25304.md
+      - id: oar-165-020-0125-v25305
+        rsn: '25305'
+        path: rules/165/020/oar-165-020-0125-v25305.md
+      - id: oar-165-020-0125-v25309
+        rsn: '25309'
+        path: rules/165/020/oar-165-020-0125-v25309.md
+      - id: oar-165-020-0125-v25312
+        rsn: '25312'
+        path: rules/165/020/oar-165-020-0125-v25312.md
+      - id: oar-165-020-0125-v25315
+        rsn: '25315'
+        path: rules/165/020/oar-165-020-0125-v25315.md
+      - id: oar-165-020-0125-v25319
+        rsn: '25319'
+        path: rules/165/020/oar-165-020-0125-v25319.md
     - number: 165-020-0445
       status: ingested
       path: rules/165/020/oar-165-020-0445.md
@@ -82231,9 +82249,12 @@ chapters:
     - number: 581-023-0006
       status: ingested
       path: rules/581/023/oar-581-023-0006.md
-      note: 'OARD serves a search-results list for this number rather than a rule -- more than one rule
-        shares it -- so this document''s full text is that list, not the rule (#251). Kept rather than
-        deleted: ADR 0006, deleting breaks every citation to it'
+      note: OARD's results for this number list more than one record; this document mirrors ruleVrsnRsn=276369,
+        the record that prints 581-023-0006 (#439)
+      versions:
+      - id: oar-581-023-0006-v260963
+        rsn: '260963'
+        path: rules/581/023/oar-581-023-0006-v260963.md
     - number: 581-023-0008
       status: ingested
       path: rules/581/023/oar-581-023-0008.md

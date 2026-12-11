@@ -520,6 +520,28 @@ Single-context — `CONTEXT.md` and `docs/adr/` at the repo root. See
   longer carries keeps its pinned last-in-force record (`current_version_listed: false`); an
   unreadable listing is refused, never read as a repeal. Every pinned document says so
   (`current_version_via: "chapter-listing"`), gated by `oar_current_version.py --check`.
+  A NUMBER OARD GIVES TO MORE THAN ONE RECORD HAS A VERSIONED ID (#439, owner decision
+  2026-12-11). `oar-<number>` is the cited id and never moves (ADR 0006); each further OARD
+  record under that number is its own document `oar-<number>-v<ruleVrsnRsn>` (file
+  `oar-<number>-v<rsn>.md` beside the plain one, snapshot `_meta/snapshots/oar-<number>-v<rsn>.*`),
+  and `src/oar_ids.py` is the only code that reads or writes that shape: any tool that needs a
+  rule number from a document id or file stem calls `oar_ids.rule_number()`, never slices the
+  string. The rsn is OARD's own id for the record, so the suffix is derived from the source,
+  never chosen, and a versioned document pins that record in `source_url` (`oar_ids.py --check`).
+  Two cases: (a) two records of ONE rule (581-023-0006): the plain id is the CURRENT record,
+  decided from OARD's own pages and the rule's History and stated in the CHANGELOG; the older
+  record is `-v<rsn>`, `status: superseded` (`legal_status.resolve(older_record=True)`, kept
+  by the enricher while its own History does not say otherwise), and the plain document lists it
+  under `relationships.supersedes`; (b) several DIFFERENT rules given one number
+  (165-020-0125): each is `-v<rsn>` with its own title and its own status from its own History,
+  and the plain id is a `content_mode: stub` pointer (no `## Full text`, no hash, listed in
+  `check_links_scope.KNOWN_UNCOVERED`) that names them and any record not yet mirrored. The
+  catalog row of the number lists its documents under `versions`. `ingest_oar.py
+  --ingest-record NUMBER=RSN [--superseded]` and `--disambiguate NUMBER` write them; neither
+  overwrites a document. A citation `OAR <number>` resolves to the plain id and the answer names
+  the other records; `OAR <number>-v<rsn>` resolves to that record. A versioned document is not
+  resolved through the chapter listing (`oar_current_version.pinned_documents` skips it): its
+  record IS its identity, and a later amendment of that rule is a new record.
   THE MONTHLY REPORT FILES ONE ISSUE, AND IT RUNS BESIDE HASHING (#231, ADR 0006).
   `python3 src/bulletin_report.py` reads the committed worklist and the drift run's
   `changed-sources.tsv` and prints ONE issue's worth of finding — counts by action and by

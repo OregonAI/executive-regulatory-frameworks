@@ -41,6 +41,7 @@ sys.path.insert(0, str(Path(__file__).parent))
 
 import yaml
 
+from oar_ids import is_version_id
 from repo_lib import REPO_ROOT, Checks, content_files, parse_frontmatter
 
 CATALOG = REPO_ROOT / "_meta/catalog/oar.yml"
@@ -138,8 +139,8 @@ def pinned_documents(paths=None) -> dict:
     """{rule number: (path, pinned rsn)} for every OAR document pinned to a record."""
     out = {}
     for p in (paths if paths is not None else content_files()):
-        if not p.stem.startswith("oar-"):
-            continue
+        if not p.stem.startswith("oar-") or is_version_id(p.stem):
+            continue    # a versioned document IS its record (#439): nothing to resolve
         rsn = pinned_rsn(p.read_text(encoding="utf-8"))
         if rsn:
             out[p.stem[len("oar-"):]] = (p, rsn)
@@ -260,7 +261,7 @@ def cmd_check() -> int:
     urls = {s["id"]: s["url"] for s in manifest.get("sources") or []}
     docs = {}
     for p in content_files():
-        if p.stem.startswith("oar-"):
+        if p.stem.startswith("oar-") and not is_version_id(p.stem):
             text = p.read_text(encoding="utf-8")
             if pinned_rsn(text) or VIA_KEY in text[:4000]:
                 docs[p.stem[len("oar-"):]] = text

@@ -119,7 +119,7 @@ def assigned_string_constants(node) -> set:
     return set()
 
 
-def oar_rule_path(number: str, root: Path = REPO_ROOT) -> Path:
+def oar_rule_path(number: str, root: Path = REPO_ROOT, rsn=None) -> Path:
     """Where an OAR rule document for `number` lives (or would live) on disk --
     rules/{chapter}/{division}/oar-{number}.md. THE ONE DEFINITION (#334 code review):
     `ingest_oar.py`'s renumbered-write site and `catalog_oar.py`'s
@@ -128,8 +128,8 @@ def oar_rule_path(number: str, root: Path = REPO_ROOT) -> Path:
     fields, just not yet closed for this one. `root` is a parameter, not always
     `REPO_ROOT`, so a `--selftest` can point this at a temporary directory and prove the
     disk check both ways without touching or depending on the real `rules/` tree."""
-    ch, div, _ = number.split("-")
-    return root / "rules" / ch / div / f"oar-{number}.md"
+    from oar_ids import rule_path  # #439: the plain and the versioned layout, one definition
+    return rule_path(number, rsn, root)
 
 
 def source_groups():
@@ -1062,9 +1062,11 @@ def snapshot_slice(doc_id: str, snapshot_id: str, raw_text: str) -> str:
     if doc_id.startswith("oar-"):
         # OARD page text includes site chrome; the rule text runs from the rule number
         # heading to OARD's bookmark hint.
-        num = doc_id.replace("oar-", "").replace("-", "-")
+        from oar_ids import rule_number  # a versioned id's text is found by the RULE number
         norm = ws_only(raw_text)
-        rule_num = doc_id.replace("oar-", "")
+        rule_num = rule_number(doc_id)
+        if rule_num == doc_id:           # not an OAR rule id: the old reading
+            rule_num = doc_id.replace("oar-", "")
         i = norm.find(rule_num)
         j = norm.find("Please use this link to bookmark")
         if i > -1:

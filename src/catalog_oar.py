@@ -571,6 +571,10 @@ FIELDS = {
     # `renumbered` -- `served-as-tracks-renumbered` below, not `required` here for the same
     # reason `path` is not: "required" means every row, and most rows are never renumbered.
     "served_as": FieldSpec((INGEST,), required=False),
+    # THE DOCUMENTS A NUMBER HAS BESIDE ITS PLAIN ONE (#439): `{id, rsn, path}` per OARD record
+    # mirrored as `oar-<number>-v<rsn>`. Written by `ingest_oar.py --ingest-record`; nothing else
+    # may create it, and `oar_ids.py --check` is what says each one is its own record.
+    "versions": FieldSpec((INGEST,), required=False),
     "reingest_action": FieldSpec((REINGEST,), required=False),
     "reingest_notice": FieldSpec((REINGEST,), required=False),
     "reingest_refused": FieldSpec((REINGEST,), required=False),

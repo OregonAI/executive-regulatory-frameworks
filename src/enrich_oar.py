@@ -41,6 +41,7 @@ sys.path.insert(0, str(Path(__file__).parent))
 
 import yaml
 
+from oar_ids import is_version_id
 from legal_status import (FORCE_FIELD_KEYS, bulletin_status_by_rule, force_fields,
                           history_force, resolve, retrieved_as_of, rule_number)
 from repo_lib import REPO_ROOT, Checks, content_files, parse_frontmatter
@@ -207,7 +208,8 @@ def derive(body: str, doc_id: str, registry_by_chapter: dict, bulletin_status=No
     # one writer; the fields that record it are `legal_status.force_fields()`'s.
     force = history_force(m.group(1) if m else None, today)
     d["status"] = resolve(bulletin=bulletin_status, history_repealed=repealed,
-                          existing=existing_status, history_sunset=force.sunset)
+                          existing=existing_status, history_sunset=force.sunset,
+                          older_record=is_version_id(doc_id))
     d["force"] = force_fields(d["status"], force, bulletin=bulletin_status,
                               history_repealed=repealed)
     ch = doc_id.split("-")[1]

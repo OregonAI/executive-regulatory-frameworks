@@ -151,12 +151,12 @@ def plan_version_document(number: str, rsn: str, raw: bytes, final_url: str) -> 
 # Bulletin filed, resurrecting the rule silently and publishing a false statement about
 # Oregon law under provenance. The value now arrives from `legal_status.resolve()`, which is
 # the only thing that decides it (ADR 0006).
-def doc_body(rule, title_line, url, sha, ch, div, status):
+def doc_body(rule, title_line, url, sha, ch, div, status, doc_id=None):
     return f"""---
 schema_version: 1
 corpus: "executive-regulatory-frameworks"
 jurisdiction: "oregon"
-id: oar-{rule}
+id: {doc_id or f"oar-{rule}"}
 title: "{title_line.replace(chr(34), chr(39))}"
 doc_type: rule
 citation: "OAR {rule}"
@@ -209,11 +209,107 @@ history are in the full text below.
 """
 
 
+def record_status(superseded: bool, bulletin=None) -> str:
+    """The legal status a NEW record document is born with (#439). An OLDER record of a rule
+    OARD still holds in a newer one is `superseded` -- the shared schema's word for "which
+    version of the text this is" -- and the Bulletin outranks it, as it outranks everything
+    (`legal_status.resolve` is the only place that is decided)."""
+    return resolve(bulletin=bulletin, existing="superseded" if superseded else None)
+
+
+def record_document(number: str, rsn: str, plan, status: str):
+    """(id, document text) for the OARD record `rsn` of rule `number`, which already passed
+    `plan_version_document`: the versioned id (`oar_ids`), the rule number in the citation, the
+    record's own page as source. The text is `plan.full_text` as the page printed it."""
+    from oar_ids import version_id
+    ch, div, _ = number.split("-")
+    vid = version_id(number, rsn)
+    body = doc_body(number, plan.title, plan.url, plan.sha, ch, div, status, doc_id=vid)
+    return vid, body.replace("{FT}", plan.full_text)
+
+
+def disambiguation_body(number, ch, div, records, held, source_url, status) -> str:
+    """The plain-id document for a number that several DIFFERENT rules were given (#439): not
+    a rule and not rule text. It exists so that the id a citation already names resolves to
+    something true -- that OARD holds no single rule under this number, and which records it
+    does hold -- instead of to a search page presented as law. It carries no `## Full text`
+    (AGENTS.md: curator text only under At a glance, Curator notes, Cross-references).
+    `status` arrives from `legal_status.resolve()` like every other document's: the pointer is
+    not a rule, so nothing here decides it. `records`: [{id, rsn, title, force}] mirrored documents; `held`: [{rsn, title, why}]
+    records this corpus does not mirror, and why."""
+    rows = "\n".join(f"- [{r['id']}]({r['id']}.md) -- {r['title']} (OARD record {r['rsn']}; "
+                     f"status `{r['force']}`)" for r in records)
+    hold = "\n".join(f"- OARD record {h['rsn']} -- {h['title']}: NOT mirrored yet ({h['why']})"
+                     for h in held) or "- none"
+    return f"""---
+schema_version: 1
+corpus: "executive-regulatory-frameworks"
+jurisdiction: "oregon"
+id: oar-{number}
+title: "OAR {number}: one number, several rules"
+doc_type: rule
+citation: "OAR {number}"
+authority_level: administrative_rule
+issuing_body: "Adopting agency per the rule text; compiled by the Secretary of State Administrative Rules Unit"
+agency: statewide
+legal_authority: []
+source_url: "{source_url}"
+source_format: html
+retrieved: "{TODAY}"
+upstream_tracking: none
+effective_date: null
+last_reviewed: null
+source_version: "As served by OARD {TODAY}"
+status: {status}
+supersedes: null
+content_mode: stub
+stub_reason: "OARD holds no single rule under {number}: the number was given to several different rules, each mirrored as its own document (#439)."
+last_verified: ""
+verified_by: ""
+maintainer: "@morficflux"
+relationships:
+  implements: []
+  implemented_by: []
+  references_external: []
+  related: []
+  supersedes: []
+tags: ["oar", "chapter-{ch}", "division-{div}"]
+---
+
+> **NON-AUTHORITATIVE — AI-friendly reference only.** This is a curated copy, not the
+> official text. Verify against OARD:
+> <{source_url}> (retrieved {TODAY}).
+
+# OAR {number}: one number, several rules
+
+## At a glance
+
+OARD gave the number {number} to {len(records) + len(held)} different rules, so no single rule
+is "OAR {number}". This document is a pointer, not a rule and not rule text: each rule is
+mirrored verbatim as its own document, listed below.
+
+## Curator notes
+
+OARD's search for this number lists every record that carries it and no rule page of its own,
+which is why this id used to hold a search-results page (#251, #439). Each record below is
+mirrored from its own `viewSingleRule.action?ruleVrsnRsn=` page; its status is derived from its
+own History by `legal_status.py`.
+
+## Cross-references
+
+{rows}
+
+Records OARD lists under this number that this corpus does not mirror:
+
+{hold}
+"""
+
+
 # Exactly the fields `cmd_ingest`'s loop ever assigns onto a rule row (`r["status"] = ...`,
 # `r["note"] = ...`, `r["served_as"] = ...`, `r["path"] = ...`). `_write_catalog_merged`
 # below copies only these, by number, onto the matching row already on disk -- never a
 # whole row, and never anything about which rows or divisions exist.
-_CHECKPOINT_FIELDS = ("status", "note", "served_as", "path")
+_CHECKPOINT_FIELDS = ("status", "note", "served_as", "path", "versions")
 
 
 def _write_catalog_merged(cat, my_chapters, clear=None):
@@ -524,6 +620,12 @@ def cmd_ingest_version(pairs):
             gsrc[doc_id]["sha256"] = plan.sha
             if "last_checked" in gsrc[doc_id]:
                 gsrc[doc_id]["last_checked"] = TODAY
+        else:
+            # every rule this corpus mirrors is watched from the day it arrives (ADR 0006);
+            # a document that was a results page was never watched, because its page was not
+            # a rule's
+            gsrc[doc_id] = {"id": doc_id, "url": plan.url, "sha256": plan.sha,
+                            "last_checked": TODAY, "notes": plan.title[:90]}
         made += 1
         time.sleep(0.5)
     if made:
@@ -532,6 +634,134 @@ def cmd_ingest_version(pairs):
         _write_catalog_merged(cat, chapters, clear=cleared)
     print(f"replaced {made}, refused {failed}")
     return 1 if failed else 0
+
+
+def _catalog_rows(cat):
+    return {r["number"]: (c["chapter"], r) for c in cat["chapters"]
+            for d in (c.get("divisions") or []) for r in (d.get("rules") or [])}
+
+
+def _set_version(row, entry):
+    """Record a versioned document on its number's catalog row (`versions`, by rsn)."""
+    kept = [v for v in row.get("versions", []) if str(v["rsn"]) != str(entry["rsn"])]
+    row["versions"] = sorted(kept + [entry], key=lambda v: int(v["rsn"]))
+
+
+def cmd_ingest_record(pairs, superseded=False):
+    """`--ingest-record NUMBER=RSN ...` (#439): mirror OARD's record RSN of rule NUMBER as its own
+    document `oar-NUMBER-vRSN`, beside the plain `oar-NUMBER`, which must already exist. Never
+    overwrites a document, fetches only that record's own page, refuses a results page or a page
+    that prints another number, and records the version on the number's catalog row and in the
+    drift manifest (every mirrored rule is watched, ADR 0006). `superseded` marks the record an
+    older one of the same rule and the plain document as superseding it."""
+    from enrich_oar import apply as enrich_apply
+    from enrich_oar import derive as enrich_derive
+    from enrich_oar import load_registry_by_chapter
+    registry_by_ch = load_registry_by_chapter()
+    cat = yaml.safe_load(CATALOG.read_text())
+    bulletin = bulletin_status_by_rule(cat)
+    group = yaml.safe_load(GROUP.read_text())
+    gsrc = {s["id"]: s for s in group["sources"]}
+    rows = _catalog_rows(cat)
+    made, failed, chapters = 0, 0, set()
+    for number, rsn in pairs:
+        from oar_ids import version_id
+        vid = version_id(number, rsn)
+        out = oar_rule_path(number, rsn=rsn)
+        plain = oar_rule_path(number)
+        if number not in rows or not plain.exists():
+            print(f"REFUSED {number}: no catalogued row and plain document to be a version of")
+            failed += 1
+            continue
+        if out.exists():
+            print(f"REFUSED {vid}: already exists; this path never overwrites a document")
+            failed += 1
+            continue
+        try:
+            fetched = fetch_page(VERSION_URL.format(rsn=rsn))
+        except Exception as e:
+            print(f"FETCH FAILED {number} ({rsn}): {e}")
+            failed += 1
+            continue
+        plan = plan_version_document(number, rsn, fetched.body, fetched.url)
+        if plan.refusal:
+            print(f"REFUSED {number} ({rsn}): {plan.refusal}")
+            failed += 1
+            continue
+        status = record_status(superseded, bulletin.get(number))
+        _, body = record_document(number, rsn, plan, status)
+        out.write_text(body)
+        try:
+            enrich_apply(out, enrich_derive(plan.full_text, vid, registry_by_ch,
+                                            bulletin.get(number), status))
+        except SystemExit as e:
+            out.unlink(missing_ok=True)
+            print(f"NEEDS REGISTRY {vid}: {e}")
+            failed += 1
+            continue
+        (SNAPSHOT_DIR / f"{vid}.html").write_bytes(plan.raw)
+        (SNAPSHOT_DIR / f"{vid}.txt").write_text(plan.text, encoding="utf-8")
+        chapter, row = rows[number]
+        chapters.add(chapter)
+        _set_version(row, {"id": vid, "rsn": str(rsn), "path": str(out.relative_to(REPO_ROOT))})
+        gsrc[vid] = {"id": vid, "url": plan.url, "sha256": plan.sha, "last_checked": TODAY,
+                     "notes": plan.title[:90]}
+        if superseded:
+            text = plain.read_text(encoding="utf-8")
+            if f"    - {vid}\n" not in text:
+                new = text.replace("  supersedes: []\n", f"  supersedes:\n    - {vid}\n", 1)
+                plain.write_text(new)
+        print(f"wrote {vid} ({status})")
+        made += 1
+        time.sleep(0.5)
+    if made:
+        group["sources"] = sorted(gsrc.values(), key=lambda s: s["id"])
+        GROUP.write_text(yaml.safe_dump(group, sort_keys=False, allow_unicode=True, width=110))
+        _write_catalog_merged(cat, chapters)
+    print(f"wrote {made}, refused {failed}")
+    return 1 if failed else 0
+
+
+def cmd_disambiguate(number, held):
+    """`--disambiguate NUMBER [--not-mirrored RSN=TITLE|WHY ...]` (#439): replace a document that
+    is a search-results page with `disambiguation_body` over the versions the catalog row
+    names. Refuses a document that is not a results page, and a number with no versions."""
+    cat = yaml.safe_load(CATALOG.read_text())
+    rows = _catalog_rows(cat)
+    out = oar_rule_path(number)
+    if number not in rows or not out.exists():
+        print(f"REFUSED {number}: no catalogued row and document")
+        return 1
+    chapter, row = rows[number]
+    if not may_replace(out.read_text(encoding="utf-8", errors="replace")):
+        print(f"REFUSED {number}: the document is not a search-results page; "
+              "this path never overwrites a real rule")
+        return 1
+    versions = row.get("versions") or []
+    if not versions:
+        print(f"REFUSED {number}: no versioned document to point at (run --ingest-record first)")
+        return 1
+    records = []
+    for v in versions:
+        text = (REPO_ROOT / v["path"]).read_text(encoding="utf-8")
+        m = re.search(r'^title: "(.*)"$', text, re.M)
+        st = re.search(r"^status: (\w+)$", text, re.M)
+        records.append({"id": v["id"], "rsn": v["rsn"], "title": m.group(1), "force": st.group(1)})
+    ch, div, _ = number.split("-")
+    listing = next(c["url"] for c in cat["chapters"] if c["chapter"] == chapter)
+    was = re.search(r"^status: (\w+)$", out.read_text(encoding="utf-8"), re.M)
+    status = resolve(bulletin=bulletin_status_by_rule(cat).get(number),
+                     existing=was.group(1) if was else None)
+    out.write_text(disambiguation_body(number, ch, div, records, held, listing, status))
+    for ext in ("html", "txt"):          # the search page was this document's "source"
+        (SNAPSHOT_DIR / f"oar-{number}.{ext}").unlink(missing_ok=True)
+    row["note"] = (f"OARD gave this number to more than one rule, so no single rule is OAR "
+                   f"{number}; this document points at each rule's own document, mirrored by "
+                   f"ruleVrsnRsn (#439)")
+    _write_catalog_merged(cat, {chapter})
+    print(f"disambiguation record written for {number}: {len(records)} version(s), "
+          f"{len(held)} not mirrored")
+    return 0
 
 
 # ---------------------------------------------------------------------------------
@@ -843,6 +1073,41 @@ def _division_status_round_trips_to_disk() -> bool:
         return back["chapters"][0]["divisions"][0]["status"] == recomputed
 
 
+def _proof_versioned_records(check, plan):
+    """#439: a second record under one number is its own document, `oar-<number>-v<rsn>`."""
+    vid, body = record_document("586-030-0025", "153282", plan, "current")
+    check("a record's document id is the versioned id and says so in its frontmatter (#439)",
+          vid == "oar-586-030-0025-v153282" and "\nid: oar-586-030-0025-v153282\n" in body)
+    check("...it still cites the RULE number, and pins its own record (#439)",
+          'citation: "OAR 586-030-0025"' in body
+          and "source_url: \"" + VERSION_URL.format(rsn="153282") in body)
+    check("...and its text is the page's, under the shared Full text heading (#439)",
+          "## Full text\n\n586-030-0025" in body.replace("{FT}", "") or "Preliminary motions" in body)
+    check("a plain document is written exactly as before: the id parameter is optional (#439)",
+          "\nid: oar-586-030-0025\n" in doc_body("586-030-0025", "T", "u", "0" * 64, "586", "030",
+                                                 "current"))
+    check("an older record of a rule is `superseded`; nothing says so for the others (#439)",
+          record_status(superseded=True, bulletin=None) == "superseded"
+          and record_status(superseded=False, bulletin=None) == "current")
+    check("...but the Bulletin still wins over it, as everywhere (ADR 0006) (#439)",
+          record_status(superseded=True, bulletin="repealed") == "repealed")
+    recs = [{"id": "oar-165-020-0125-v25304", "rsn": "25304", "force": "repealed",
+             "title": "Adjusting Terms; Ukiah School Dist."}]
+    held = [{"rsn": "25321", "title": "Adjusting Terms; Northern Wasco", "why": "status undecided"}]
+    stub = disambiguation_body("165-020-0125", "165", "020", recs, held, "https://x/listing",
+                              "current")
+    check("the disambiguation record lists each versioned document and what it is (#439)",
+          "oar-165-020-0125-v25304" in stub and "Ukiah" in stub and "repealed" in stub)
+    check("...names a record it does not mirror, with the reason (#439)",
+          "25321" in stub and "status undecided" in stub)
+    check("...is a stub: no verbatim text, no search-page text, no Full text heading (#439)",
+          "content_mode: stub" in stub and "## Full text" not in stub
+          and not is_search_results_page(ws_only(stub)) and "New Search" not in stub
+          and "\nupstream_tracking: none\n" in stub)
+    check("...and keeps the plain id and citation the number was always cited by (#439)",
+          "\nid: oar-165-020-0125\n" in stub and 'citation: "OAR 165-020-0125"' in stub)
+
+
 def selftest() -> int:
     check = Checks()
     tree = ast.parse(Path(__file__).read_text())
@@ -1044,6 +1309,8 @@ def selftest() -> int:
     check("--ingest-version arguments are validated: NUMBER=RSN passes, a bare number is "
           "refused with a message rather than an unpacking crash", ok and bad_refused)
 
+    _proof_versioned_records(check, plan)
+
     # An offline gate stays offline: see `_block_network`. Last, so it counts every fixture.
     restore_network()
     check("this selftest opened no network connection (a stub that misses the function "
@@ -1061,6 +1328,16 @@ def main():
     ap.add_argument("--ingest-version", nargs="+", metavar="NUMBER=RSN",
                     help="replace a search-results-page document with the OARD rule record "
                          "at ruleVrsnRsn=RSN (#439)")
+    ap.add_argument("--ingest-record", nargs="+", metavar="NUMBER=RSN",
+                    help="mirror OARD record RSN of NUMBER as its own document "
+                         "oar-NUMBER-vRSN, beside the plain id (#439)")
+    ap.add_argument("--superseded", action="store_true",
+                    help="with --ingest-record: these are OLDER records of a rule the plain "
+                         "document carries in a newer one")
+    ap.add_argument("--disambiguate", metavar="NUMBER",
+                    help="turn a search-results document into the pointer to its versions (#439)")
+    ap.add_argument("--not-mirrored", action="append", default=[], metavar="RSN|TITLE|WHY",
+                    help="with --disambiguate: a record deliberately not mirrored, and why")
     ap.add_argument("--skip-group", action="store_true",
                     help="mass-import mode: no per-rule update-group entries (see cmd_ingest)")
     ap.add_argument("--selftest", action="store_true")
@@ -1069,6 +1346,18 @@ def main():
         sys.exit(selftest())
     elif a.enumerate:
         cmd_enumerate(a.enumerate)
+    elif a.ingest_record:
+        try:
+            pairs = parse_version_pairs(a.ingest_record)
+        except ValueError as e:
+            ap.error(str(e))
+        sys.exit(cmd_ingest_record(pairs, a.superseded))
+    elif a.disambiguate:
+        held = []
+        for h in a.not_mirrored:
+            rsn, title, why = h.split("|", 2)
+            held.append({"rsn": rsn, "title": title, "why": why})
+        sys.exit(cmd_disambiguate(a.disambiguate, held))
     elif a.ingest_version:
         try:
             pairs = parse_version_pairs(a.ingest_version)

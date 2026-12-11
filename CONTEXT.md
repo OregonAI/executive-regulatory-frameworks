@@ -184,8 +184,8 @@ _Avoid_: Enabling statute, creating ORS, organic act — all three presuppose a 
 Whether a rule is in force. It lives in the document's `status` frontmatter field, whose values
 corpus-toolkit's schema fixes as `current | superseded | repealed | proposed | draft`, and it
 is a claim about Oregon law. Measured over the committed corpus: 40,752
-<!--census:legal_status_docs.status_current--> rules read `current`, 2,108
-<!--census:legal_status_docs.status_repealed--> `repealed` and 37
+<!--census:legal_status_docs.status_current--> rules read `current`, 2,114
+<!--census:legal_status_docs.status_repealed--> `repealed` and 38
 <!--census:legal_status_docs.status_superseded--> `superseded`, computed by
 `legal_status.document_status_counts()` and printed on every `legal_status.py --check` run
 — a DIFFERENT MEASUREMENT from that module's own `census()`, which counts WRITE SITES in
@@ -609,7 +609,7 @@ RECORDED baseline, written to `changed-sources.tsv`. It is the second of ADR 000
 signals and it is OBSERVATION of what is served, where the Bulletin is AUTHORITY about what
 was filed — neither arbitrates the other, and the disagreement is the finding. Its universe
 is the manifest, not the corpus: `_meta/sources/oar.yml` now watches
-6,950 <!--census:oar_watch.watched--> individual rule pages across
+6,958 <!--census:oar_watch.watched--> individual rule pages across
 146 <!--census:oar_watch.watched_chapters--> chapters — grown from the
 484 <!--observed:2026-08-28--> pages in four chapters #247 found the manifest holding, which
 is what made THE OVERLAP ZERO true when it was written and false now, gated rather than

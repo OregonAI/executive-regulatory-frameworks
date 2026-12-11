@@ -64,6 +64,8 @@ SAFE = re.compile(r"^[A-Za-z0-9_./-]+$")
 KNOWN_UNCOVERED = {
     ".out-of-scope/dhs-policy-transmittals-full-ingest.md":
         "our own decision record, hidden dir; shares the `/dhs-` prefix with the verbatim DHS policies",
+    "rules/165/020/oar-165-020-0125.md":
+        "our own pointer (content_mode stub, #439); shares the `rules/` prefix with the verbatim rules",
     "executive-orders/eo-12-09.md": "summary EO; shares the `executive-orders/eo-` prefix with 524 verbatim EOs",
     "executive-orders/eo-16-15.md": "summary EO; shares the `executive-orders/eo-` prefix with 524 verbatim EOs",
     "agencies/department-of-administrative-services/accounting-manual/oam-55-30-00-appendix-b.md":
