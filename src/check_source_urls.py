@@ -52,6 +52,12 @@ because a 403 cannot be told from a withdrawn page. KNOWN_BLOCKED is the federal
 mechanism: a host that refuses our runners with a recorded status is reported unverifiable,
 and only while it keeps answering that exact status.
 
+ESCALATION (#462). `--previous-record FILE` / `--record-out FILE` carry a small JSON record of the
+URLs that were "could not check" (throttled) between weekly runs; a URL in both this run's record
+and the previous one fails the job (exit 1), naming both dates. A missing or unreadable record is
+"no previous run" with a `::notice`. See `evaluate_escalation` for exactly which verdicts count.
+The flags do nothing unless the workflow passes them.
+
 Network-dependent, so it runs in the weekly `check-links` workflow, never as a per-PR gate.
 """
 from __future__ import annotations
@@ -61,6 +67,7 @@ import concurrent.futures as cf
 import datetime as dt
 import errno
 import hashlib
+import json
 import http.server
 import math
 import os
@@ -603,6 +610,88 @@ def _outcome_for_test():
     return code, sum(1 for l in buf.getvalue().splitlines() if l.startswith("::warning title=source-urls"))
 
 
+def _selftest_escalation(eq) -> None:
+    """#462: the same URL 'could not check' in two consecutive runs fails; once only warns."""
+    A, B = "http://h.example/a", "http://h.example/b"
+    T = lambda d="timed out": ("throttled", d)  # noqa: E731
+    OK = ("ok", "HTTP 200")
+    d1, d2 = "2026-12-07", "2026-12-14"
+
+    # first run: no previous record -> nothing fails; this run's inconclusive URL is recorded
+    f, w, rec = evaluate_escalation(None, {A: T(), B: OK}, d1)
+    eq("first run: no failures", f, [])
+    eq("first run: record names the date and only the inconclusive URL",
+       (rec["date"], sorted(rec["urls"])), (d1, [A]))
+    eq("first run: record keeps the reason", rec["urls"][A]["reason"], "timed out")
+
+    # once inconclusive: previous record is clean -> still only a warning (no failure)
+    f, w, rec = evaluate_escalation({"version": 1, "date": d1, "urls": {}}, {A: T()}, d2)
+    eq("once inconclusive: no failure", f, [])
+    eq("once inconclusive: recorded", sorted(rec["urls"]), [A])
+
+    # twice in a row: fails, names URL and both dates
+    prev = {"version": 1, "date": d1, "urls": {A: {"verdict": "throttled", "reason": "timed out"}}}
+    f, w, rec = evaluate_escalation(prev, {A: T(), B: OK}, d2)
+    eq("twice inconclusive: one failure", len(f), 1)
+    eq("failure names the URL and both dates", all(s in f[0] for s in (A, d1, d2)), True)
+    eq("twice inconclusive: still recorded for next week", sorted(rec["urls"]), [A])
+
+    # recovered URL: previous inconclusive, now ok -> no failure, dropped from the record
+    f, w, rec = evaluate_escalation(prev, {A: OK}, d2)
+    eq("recovered: no failure", f, [])
+    eq("recovered: dropped from record", rec["urls"], {})
+
+    # removed from the corpus (or outside this week's window): not in results -> no failure, dropped
+    f, w, rec = evaluate_escalation(prev, {B: OK}, d2)
+    eq("removed URL: no failure", f, [])
+    eq("removed URL: dropped from record", rec["urls"], {})
+
+    # a dead link in this run is the existing fail path, not an escalation
+    f, w, rec = evaluate_escalation(prev, {A: ("fail", "HTTP 404")}, d2)
+    eq("dead link is not escalated here and is not recorded", (f, rec["urls"]), ([], {}))
+
+    # not-checked (deadline) and blocked (recorded host) never escalate and are not recorded
+    pb = {"version": 1, "date": d1, "urls": {A: {"verdict": "throttled", "reason": "x"},
+                                              B: {"verdict": "throttled", "reason": "x"}}}
+    f, w, rec = evaluate_escalation(pb, {A: ("not-checked", "deadline"), B: ("blocked", "403")}, d2)
+    eq("not-checked / blocked do not escalate", (f, rec["urls"]), ([], {}))
+
+    # corrupt records are treated as no previous run, never a failure
+    for name, bad in (("not a dict", ["x"]), ("string", "oops"), ("no urls", {"date": d1}),
+                      ("urls wrong type", {"date": d1, "urls": [A]}), ("no date", {"urls": {A: {}}})):
+        f, w, rec = evaluate_escalation(bad, {A: T()}, d2)
+        eq(f"corrupt record ({name}): no failure", f, [])
+        eq(f"corrupt record ({name}): this run still recorded", sorted(rec["urls"]), [A])
+    f, w, rec = evaluate_escalation({"version": 1, "date": d1, "urls": {A: "junk", B: {"verdict": "throttled", "reason": "r"}}},
+                                    {A: T(), B: T()}, d2)
+    eq("one malformed entry is ignored, the good one still escalates", (len(f), B in f[0]), (1, True))
+
+    # same URL, different reasons: still the same URL inconclusive twice; both reasons named
+    prev_r = {"version": 1, "date": d1, "urls": {A: {"verdict": "throttled", "reason": "Connection refused"}}}
+    f, w, rec = evaluate_escalation(prev_r, {A: T("timed out")}, d2)
+    eq("different reasons escalate", len(f), 1)
+    eq("both reasons are named", all(s in f[0] for s in ("Connection refused", "timed out")), True)
+
+    # the record file: missing -> notice (never a failure); unreadable -> notice; round trip
+    import tempfile
+    with tempfile.TemporaryDirectory() as td:
+        p = Path(td) / "rec.json"
+        got, note = load_record(p)
+        eq("missing record: none + notice", (got, "no previous record" in note), (None, True))
+        p.write_text("{not json", encoding="utf-8")
+        got, note = load_record(p)
+        eq("unreadable record: none + notice", (got, "unreadable" in note), (None, True))
+        _, _, rec = evaluate_escalation(None, {A: T()}, d1)
+        write_record(p, rec)
+        got, note = load_record(p)
+        eq("round trip", (got, note), (rec, ""))
+        eq("no path means no previous run", load_record(None)[0], None)
+
+    # wiring: escalation makes the job exit 1 even when nothing else failed
+    eq("escalation failure exits 1", _exit_code({"throttled": [1]}, ["x"]), 1)
+    eq("no escalation, no fail exits 0", _exit_code({"throttled": [1]}, []), 0)
+
+
 def selftest() -> int:
     fails = []
 
@@ -719,6 +808,7 @@ def selftest() -> int:
         eq("warnings capped at 20 plus a count", (len(wm), "5 more" in wm[-1]), (21, True))
         eq("no warnings when nothing is uncheckable", _warning_lines({"ok": [1], "fail": [("u", "d")]}), [])
         eq("verdicts -> exit: fail beats could-not-check", _exit_code({"fail": [1], "not-checked": [1]}), 1)
+        _selftest_escalation(eq)
     finally:
         srv.shutdown()
 
@@ -740,6 +830,8 @@ def main() -> int:
     ap.add_argument("--week", type=int, default=None, help="rotation index (default: ISO-ordinal week of today)")
     ap.add_argument("--workers", type=int, default=WORKERS)
     ap.add_argument("--deadline-minutes", type=float, default=DEADLINE_MINUTES)
+    ap.add_argument("--previous-record", default=None, help="JSON record of the last run's could-not-check URLs (#462)")
+    ap.add_argument("--record-out", default=None, help="write this run's could-not-check record here (#462)")
     a = ap.parse_args()
     if a.check:
         return check()
@@ -777,13 +869,93 @@ def main() -> int:
     if tally["blocked"] or tally["throttled"]:
         print(f"{len(tally['blocked']) + len(tally['throttled'])} URL(s) could not be verified "
               f"(blocked/throttled); not confirmed reachable (warning, not a failure).")
-    return _emit_outcome(tally)
+    escalated: list[str] = []
+    if a.previous_record or a.record_out:
+        previous, notice = load_record(a.previous_record)
+        if notice:
+            print(f"::notice title=source-urls escalation::{_one_line(notice)}")
+        escalated, warns, record = evaluate_escalation(previous, res, dt.date.today().isoformat())
+        for m in warns:
+            print(f"::warning title=source-urls escalation::{_one_line(m)}")
+        for m in escalated:
+            print(f"::error title=source-urls could not check twice::{_one_line(m)}")
+        if a.record_out:
+            write_record(a.record_out, record)
+    return _emit_outcome(tally, escalated)
 
 
-def _exit_code(tally) -> int:
-    """1 = a source_url is really unreachable; 0 otherwise. Could-not-check results (blocked,
-    throttled, not-checked) are warned about (_warning_lines), never a failure."""
-    return 1 if tally.get("fail") else 0
+def _exit_code(tally, escalated=()) -> int:
+    """1 = a source_url is really unreachable, or one was "could not check" two runs in a row
+    (`escalated`); 0 otherwise. A single could-not-check result (blocked, throttled, not-checked)
+    is warned about (_warning_lines), never a failure."""
+    return 1 if tally.get("fail") or escalated else 0
+
+
+# ESCALATION (#462). A host that stays unreachable would warn every week and never go red. The run
+# writes a small JSON record of the URLs that were "could not check" (see below), the weekly job
+# carries it to the next run (Actions cache, never a commit to main), and a URL that is in this
+# run's record AND the previous run's fails the job, naming both dates.
+#
+# WHICH VERDICTS COUNT. Only "throttled": a timeout, refusal/reset, 5xx or 429 on the last attempt,
+# i.e. the host did not answer us. "blocked" is KNOWN_BLOCKED's own rule (a recorded host,
+# reported unverifiable and warned about while it keeps answering that status) and does not
+# escalate; "not-checked" is the deadline running out, which says nothing about the host. Neither
+# is recorded, so neither can be the first half of a pair. A URL missing from this run's results
+# (removed from the corpus, or outside this week's rotating window) is dropped from the record:
+# "two runs in a row" means checked in both. NOTE the bulk OARD host is visited once per
+# CYCLE_WEEKS, so its URLs are never checked in two consecutive runs; this escalates only URLs
+# the plan visits every run (the small hosts).
+RECORD_VERSION = 1
+ESCALATING = ("throttled",)
+
+
+def evaluate_escalation(previous, results, today: str):
+    """(previous record, this run's {url: (verdict, detail)}, date) -> (failures, warnings, new record).
+
+    `previous` is whatever was parsed from the carried file (None = no previous run); anything not
+    shaped like a record, or an entry not shaped like one, counts as no previous run for it: a bad
+    record never fails the job. The new record holds only this run's escalating URLs."""
+    warnings: list[str] = []
+    prev_date, prev_urls = None, {}
+    if previous is not None:
+        if (isinstance(previous, dict) and isinstance(previous.get("date"), str)
+                and isinstance(previous.get("urls"), dict)):
+            prev_date, prev_urls = previous["date"], previous["urls"]
+        else:
+            warnings.append("previous record is not in the expected shape; treated as no previous run")
+    now = {u: str(d) for u, (v, d) in results.items() if v in ESCALATING}
+    failures = []
+    for u in sorted(now):
+        before = prev_urls.get(u)
+        if prev_date is None or not isinstance(before, dict):
+            continue
+        failures.append(f"{u} could not be checked on {prev_date} ({before.get('reason', 'unknown reason')}) "
+                        f"and again on {today} ({now[u]})")
+    record = {"version": RECORD_VERSION, "date": today,
+              "urls": {u: {"verdict": "throttled", "reason": now[u]} for u in sorted(now)}}
+    return failures, warnings, record
+
+
+def load_record(path):
+    """-> (parsed record or None, notice). Missing or unreadable is "no previous run", never an error."""
+    if path is None:
+        return None, "no previous record path given; treated as no previous run"
+    try:
+        text = Path(path).read_text(encoding="utf-8")
+    except FileNotFoundError:
+        return None, f"no previous record at {path} (first run, or the cache was evicted); treated as no previous run"
+    except OSError as e:
+        return None, f"previous record unreadable ({e}); treated as no previous run"
+    try:
+        return json.loads(text), ""
+    except ValueError as e:
+        return None, f"previous record unreadable ({e}); treated as no previous run"
+
+
+def write_record(path, record) -> None:
+    p = Path(path)
+    p.parent.mkdir(parents=True, exist_ok=True)
+    p.write_text(json.dumps(record, indent=1, sort_keys=True) + "\n", encoding="utf-8")
 
 
 WARN_CAP = 20
@@ -806,14 +978,16 @@ def _warning_lines(tally) -> list[str]:
     return lines
 
 
-def _emit_outcome(tally) -> int:
+def _emit_outcome(tally, escalated=()) -> int:
     """Step summary, one warning annotation per could-not-check URL, and the exit code."""
     _step_summary(tally)
     for line in _warning_lines(tally):
         print(line)
-    code = _exit_code(tally)
-    if code == 1:
+    code = _exit_code(tally, escalated)
+    if tally.get("fail"):
         print(f"{len(tally['fail'])} of our own source_url(s) are unreachable", file=sys.stderr)
+    if escalated:
+        print(f"{len(escalated)} source_url(s) could not be checked two runs in a row", file=sys.stderr)
     return code
 
 
