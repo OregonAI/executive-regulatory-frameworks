@@ -10,6 +10,7 @@ corpus-wide changes from 2026-08-02 forward.
 
 ## [Unreleased]
 
+### Changed
 - 2026-12-11 — **`check-links` `source-urls`: a URL "could not check" in two consecutive weekly runs fails (#462); the workflow is not wired yet.** `src/check_source_urls.py` gains `--previous-record` and `--record-out` and a pure `evaluate_escalation(previous, results, date)`. Only `throttled` results (timeout, refused/reset, 5xx, 429 after the retries) are recorded; `blocked` (KNOWN_BLOCKED, empty today) and `not-checked` (deadline) never escalate. A URL not checked this run, or recovered, is dropped from the record. A missing or corrupt record is "no previous run" with a `::notice`. Real dead links still fail at once. The bulk OARD URLs are visited once per 34 weeks, so only URLs checked every run (the small hosts) can escalate. The job does not pass the flags yet: no `actions/cache` is pinned in this repo or the toolkit, so carrying the record is left to the owner. `--selftest` covers first run, once, twice, recovered, removed, corrupt record and differing reasons.
 
 ### Verified

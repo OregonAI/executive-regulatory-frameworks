@@ -687,6 +687,58 @@ def _selftest_escalation(eq) -> None:
         eq("round trip", (got, note), (rec, ""))
         eq("no path means no previous run", load_record(None)[0], None)
 
+    # the wiring in main(): _escalate prints the notice/error lines, writes the record, returns failures
+    import contextlib
+    import io
+    import tempfile as _tf
+    global ESCALATING
+    with _tf.TemporaryDirectory() as td:
+        prev_p, out_p = Path(td) / "prev.json", Path(td) / "sub" / "out.json"
+
+        def run(prev, res, day):
+            buf = io.StringIO()
+            with contextlib.redirect_stdout(buf):
+                esc = _escalate(prev, out_p, res, day)
+            return esc, buf.getvalue()
+
+        esc, out = run(prev_p, {A: T()}, d1)
+        eq("wiring: missing record prints a ::notice", "::notice title=source-urls escalation::" in out, True)
+        eq("wiring: first run does not escalate", esc, [])
+        eq("wiring: record written", sorted(json.loads(out_p.read_text())["urls"]), [A])
+        prev_p.write_text(out_p.read_text(), encoding="utf-8")
+        esc, out = run(prev_p, {A: T()}, d2)
+        eq("wiring: second run escalates", len(esc), 1)
+        eq("wiring: ::error names the URL and both dates",
+           [l for l in out.splitlines() if l.startswith("::error title=source-urls could not check twice::")
+            and all(x in l for x in (A, d1, d2))] != [], True)
+        eq("wiring: escalation yields exit 1", _exit_code({}, esc), 1)
+        prev_p.write_text("[]", encoding="utf-8")
+        esc, out = run(prev_p, {A: T()}, d2)
+        eq("wiring: wrong-shaped record is a ::notice, not a ::warning",
+           ("::notice title=source-urls escalation::" in out, "::warning" in out, esc), (True, False, []))
+        eq("wiring: nothing requested writes nothing", _escalate(None, None, {A: T()}, d2), [])
+        # the record keeps the actual verdict
+        old_esc = ESCALATING
+        ESCALATING = ("throttled", "blocked")
+        try:
+            _, _, rec = evaluate_escalation(None, {A: ("blocked", "403")}, d1)
+        finally:
+            ESCALATING = old_esc
+        eq("record keeps the actual verdict", rec["urls"][A]["verdict"], "blocked")
+        # the step summary names escalated URLs
+        sp = Path(td) / "summary.md"
+        old_env = os.environ.get("GITHUB_STEP_SUMMARY")
+        os.environ["GITHUB_STEP_SUMMARY"] = str(sp)
+        try:
+            with contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(io.StringIO()):
+                _emit_outcome({"throttled": [(A, "x")]}, [f"{A} twice"])
+        finally:
+            if old_env is None:
+                del os.environ["GITHUB_STEP_SUMMARY"]
+            else:
+                os.environ["GITHUB_STEP_SUMMARY"] = old_env
+        eq("summary names escalated URLs", "twice" in sp.read_text(), True)
+
     # wiring: escalation makes the job exit 1 even when nothing else failed
     eq("escalation failure exits 1", _exit_code({"throttled": [1]}, ["x"]), 1)
     eq("no escalation, no fail exits 0", _exit_code({"throttled": [1]}, []), 0)
@@ -871,17 +923,24 @@ def main() -> int:
               f"(blocked/throttled); not confirmed reachable (warning, not a failure).")
     escalated: list[str] = []
     if a.previous_record or a.record_out:
-        previous, notice = load_record(a.previous_record)
-        if notice:
-            print(f"::notice title=source-urls escalation::{_one_line(notice)}")
-        escalated, warns, record = evaluate_escalation(previous, res, dt.date.today().isoformat())
-        for m in warns:
-            print(f"::warning title=source-urls escalation::{_one_line(m)}")
-        for m in escalated:
-            print(f"::error title=source-urls could not check twice::{_one_line(m)}")
-        if a.record_out:
-            write_record(a.record_out, record)
+        escalated = _escalate(a.previous_record, a.record_out, res, dt.date.today().isoformat())
     return _emit_outcome(tally, escalated)
+
+
+def _escalate(previous_path, record_out, res, today: str) -> list[str]:
+    """The escalation step of main(): read the carried record, print the ::notice / ::error lines,
+    write this run's record (when asked), and return the failures."""
+    previous, notice = load_record(previous_path)
+    if notice:
+        print(f"::notice title=source-urls escalation::{_one_line(notice)}")
+    escalated, notes, record = evaluate_escalation(previous, res, today)
+    for m in notes:  # a record of the wrong shape is "no previous run" too: a notice, as for a missing one
+        print(f"::notice title=source-urls escalation::{_one_line(m)}")
+    for m in escalated:
+        print(f"::error title=source-urls could not check twice::{_one_line(m)}")
+    if record_out:
+        write_record(record_out, record)
+    return escalated
 
 
 def _exit_code(tally, escalated=()) -> int:
@@ -923,16 +982,16 @@ def evaluate_escalation(previous, results, today: str):
             prev_date, prev_urls = previous["date"], previous["urls"]
         else:
             warnings.append("previous record is not in the expected shape; treated as no previous run")
-    now = {u: str(d) for u, (v, d) in results.items() if v in ESCALATING}
+    now = {u: (v, str(d)) for u, (v, d) in results.items() if v in ESCALATING}
     failures = []
     for u in sorted(now):
         before = prev_urls.get(u)
         if prev_date is None or not isinstance(before, dict):
             continue
         failures.append(f"{u} could not be checked on {prev_date} ({before.get('reason', 'unknown reason')}) "
-                        f"and again on {today} ({now[u]})")
+                        f"and again on {today} ({now[u][1]})")
     record = {"version": RECORD_VERSION, "date": today,
-              "urls": {u: {"verdict": "throttled", "reason": now[u]} for u in sorted(now)}}
+              "urls": {u: {"verdict": now[u][0], "reason": now[u][1]} for u in sorted(now)}}
     return failures, warnings, record
 
 
@@ -980,7 +1039,7 @@ def _warning_lines(tally) -> list[str]:
 
 def _emit_outcome(tally, escalated=()) -> int:
     """Step summary, one warning annotation per could-not-check URL, and the exit code."""
-    _step_summary(tally)
+    _step_summary(tally, escalated)
     for line in _warning_lines(tally):
         print(line)
     code = _exit_code(tally, escalated)
@@ -991,13 +1050,15 @@ def _emit_outcome(tally, escalated=()) -> int:
     return code
 
 
-def _step_summary(tally) -> None:
+def _step_summary(tally, escalated=()) -> None:
     path = os.environ.get("GITHUB_STEP_SUMMARY")
     if not path:
         return
     lines = ["## Could not check", "", "| verdict | URLs |", "|---|---|"]
     for v in ("ok", "fail", "blocked", "throttled", "not-checked"):
         lines.append(f"| {v} | {len(tally.get(v, []))} |")
+    if escalated:
+        lines += ["", f"### Could not check two runs in a row ({len(escalated)})", ""] + [f"- {m}" for m in escalated]
     try:
         with open(path, "a", encoding="utf-8") as f:
             f.write("\n".join(lines) + "\n")
