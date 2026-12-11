@@ -98,6 +98,12 @@ Documents whose own source (or the listing of record) marks them draft/proposed.
 - `agencies/department-of-administrative-services/accounting-manual/oam-50-60-00.md` — status: draft — Effective date as printed: TBD
 - `agencies/department-of-administrative-services/accounting-manual/oam-75-30-02.md` — status: proposed — Effective date as printed: not applicable (form)
 
+## Rules whose sunset the History does not place (1)
+
+Under the owner's 2026-12-11 decision (#444) a sunset counts only in the rule's OWN record. These Histories print one that is neither in a bracketed old record nor the repeated History of a predecessor document, yet follow a `Renumbered from`, so the text does not say whose it is. The sunset is not counted and the rule keeps the status it had; the supervisor's ruling is reversible. Confirm against the Oregon Bulletin or OARD, then say so on #478 (the issue filed for 150-309-0260).
+
+- `rules/150/309/oar-150-309-0260.md` — History prints a sunset it does not place (a `Renumbered from` above it, no bracketed old record and no repeat of the old document after it), so the sunset is NOT counted and the status is unchanged; confirm or repeal. History: REV 41-2024, minor correction filed 06/25/2024, effective 06/25/2024 Renumbered from 150-309.360, REV 26-2016, f. 8-12-16, cert. ef. 9-1-16 RD 9-1997, f. & cert. ef. 12-31-97 RD 8-1991, f. 12-30-91, cert. ef. 12-31-91 Sunset on 09-28-2017 Reverted to Sunset on 09-28-2017 TC 3-1980(Temp), f. & cert. ef. 5-20-80 150-310(Note)
+
 ## Source/listing discrepancies (3)
 
 The document prints a different date than its listing of record (known site typos). This repo records what the document prints; each file's Curator notes explain. Review once; no fix needed unless upstream corrects itself.
