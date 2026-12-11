@@ -330,7 +330,7 @@ def render(q, cat_items, body_counts):
             "nor the repeated History of a predecessor document, yet follow a `Renumbered "
             "from`, so the text does not say whose it is. The sunset is not counted and the "
             "rule keeps the status it had; the supervisor's ruling is reversible. Confirm "
-            "against the Oregon Bulletin or OARD, then say so on #444.",
+            "against the Oregon Bulletin or OARD, then say so on #478 (the issue filed for 150-309-0260).",
             q["sunset"])
 
     section("Source/listing discrepancies",

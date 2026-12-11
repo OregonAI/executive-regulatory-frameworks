@@ -368,18 +368,20 @@ ADOPT_RE = re.compile(
 # every record that ever held a rule's number, newest record first, so a `Sunset on` printed in
 # a History is not always the present rule's. Three forms of a PREDECESSOR's record, each
 # found in the text itself (never from a rule number):
-#   predecessor-bracket  the sunset is followed by `[`: the old record is printed in brackets
+#   predecessor-bracket  the sunset is IMMEDIATELY followed by `[` (a `[` further down does
+#                        not count): the old record is printed in brackets
 #                        after it (`[...; Renumbered to 436-060-0018 by ...]`, or the old
 #                        number renumbering out: `[...; Renumbered by LCB 3-1999 ...]`).
 #   predecessor-tail     the History has a `Renumbered from` before the sunset, and everything
 #                        after the sunset is the History of the old document printed again:
-#                        every action id after it was already printed above it.
+#                        the action ids after it (at least two) are the ordered suffix of
+#                        the ids printed above it.
 #   undecided            a `Renumbered from` before the sunset, but the text after it is
 #                        neither: the History does not say whose sunset it is.
 # Anything else is `own`. Only an `own` sunset counts. `undecided` is NOT counted (the status
 # stays as it was before this directive) and review_queue.py lists each one for the owner.
 RENUMBERED_FROM_RE = re.compile(r"renumbered from", re.I)
-_ACTION_IN_TEXT_RE = re.compile(r"\b[A-Z]{1,8} \d+-\d{4}\b")
+_ACTION_IN_TEXT_RE = re.compile(rf"\b{_ACTION_ID}\b")
 
 
 def sunset_records(history: str) -> list:
@@ -392,12 +394,13 @@ def sunset_records(history: str) -> list:
         if when is None:
             continue
         before, after = history[:s.start()], history[s.end():]
-        if "[" in after:
+        if after.lstrip().startswith("["):
             kind = "predecessor-bracket"
         elif RENUMBERED_FROM_RE.search(before):
-            repeated = set(_ACTION_IN_TEXT_RE.findall(after))
+            repeated = _ACTION_IN_TEXT_RE.findall(after)
+            printed = _ACTION_IN_TEXT_RE.findall(before)
             kind = ("predecessor-tail"
-                    if repeated and repeated <= set(_ACTION_IN_TEXT_RE.findall(before))
+                    if len(repeated) >= 2 and printed[-len(repeated):] == repeated
                     else "undecided")
         else:
             kind = "own"
@@ -415,8 +418,8 @@ def _sunset(history: str, today):
     does not place: no date or status is inferred. Among own sunsets the one that governs is
     the LATEST passed one. An own sunset is lifted only by an explicit action in the rule's own
     History dated AFTER it that put the rule back into force: a permanent `adopt filed` action
-    whose effective date is later than the sunset (`restored` keeps that action so the one rule
-    kept active can be cited). An amendment or a minor correction is not one, and a line whose
+    whose effective date is later than the sunset (`restored` keeps that action so a restored
+    rule's line can be cited). An amendment or a minor correction is not one, and a line whose
     date cannot be read is ambiguous, and ambiguity is NOT active. A sunset still ahead of
     `today` is not a loss of force yet."""
     passed = [when for when, kind in sunset_records(history)
@@ -1731,8 +1734,8 @@ def _proof_history_force(check) -> None:
     check("a sunset inside a bracketed old record ending `Renumbered to` is the predecessor's: "
           "the present rule is not made inactive (oar-436-060-0018)",
           history_force(bracketed_renumbered_to, today).sunset is None)
-    # CUT from oar-411-033-0020: its first and its oldest own action and the whole bracketed
-    # record verbatim; the actions between them dropped.
+    # CUT from oar-411-033-0020: its first and its oldest own action and the bracket's first
+    # and last entries; the actions between them dropped.
     check("...the same for the `[... Renumbered to 411-033-0020 ...]` record (oar-411-033-0020)",
           history_force("Renumbered from 411-030-0090 by APD 12-2017, f. & cert. ef. 5-30-17 "
                         "SSD 4-1993, f. 4-30-93, cert. ef. 6-1-93 Sunset on 09-28-2017 "
@@ -1776,6 +1779,41 @@ def _proof_history_force(check) -> None:
           [k for _, k in sunset_records(bracketed_renumbered_to)] == ["predecessor-bracket"]
           and [k for _, k in sunset_records(tail_of_predecessor)] == ["predecessor-tail"]
           and [k for _, k in sunset_records(leading)] == ["own"])
+    # REVIEW OF 2026-12-10: the bracket form counts only when the `[` IMMEDIATELY follows the
+    # sunset. CONSTRUCTED: an own sunset typed in front of the VERBATIM oar-461-135-1250 History,
+    # whose bracket is a suspended temporary record of the SAME number, further down.
+    own_before_samenumber_bracket = (
+        "Sunset on 05/08/2025 SSP 26-2021, amend filed 03/24/2021, effective 04/01/2021 "
+        "SSP 15-2016, f. & cert. ef. 4-1-16 SSP 30-2012, f. 9-28-12, cert. ef. 10-1-12 "
+        "SSP 15-2012(Temp), f. & cert. ef. 4-13-12 thru 10-9-12 SSP 14-2012(Temp), f. & cert. "
+        "ef. 4-12-12 thru 10-9-12 [SSP 13-2011(Temp), f. & cert. ef. 6-15-11 thru 12-12-11; "
+        "Suspended by SSP 14 2011(Temp), f. & cert. ef. 6-29-11 thru 12-12-11] SSP 41-2010, "
+        "f. 12-30-10, cert. ef. 1-1-11 ")
+    check("an own sunset printed before a later same-number bracket is the rule's own "
+          "(constructed over oar-461-135-1250)",
+          history_force(own_before_samenumber_bracket, today).sunset == date(2025, 5, 8)
+          and [k for _, k in sunset_records(own_before_samenumber_bracket)] == ["own"])
+    # CONSTRUCTED: an own sunset typed in front of the VERBATIM oar-436-060-0018 History, whose
+    # predecessor's bracket comes further down.
+    own_before_predecessor_bracket = "Sunset on 05/08/2025 " + bracketed_renumbered_to
+    check("an own sunset printed before a History whose predecessor bracket comes further down "
+          "is the rule's own (constructed over oar-436-060-0018)",
+          history_force(own_before_predecessor_bracket, today).sunset == date(2025, 5, 8)
+          and [k for _, k in sunset_records(own_before_predecessor_bracket)][0] == "own")
+    # CONSTRUCTED: one repeated action after an own sunset is not the old document's History
+    # again. The tail form needs the ORDERED SUFFIX of the actions above it, at least two ids.
+    own_then_one_repeat = ("WRD 5-2025, renumbered from 690-602-0013, filed 04/02/2025, effective "
+                           "04/02/2025 SSD 4-1993, f. 4-30-93, cert. ef. 6-1-93 Sunset on "
+                           "09-28-2017 Reverted to SSD 4-1993, f. 4-30-93, cert. ef. 6-1-93 ")
+    check("one action repeated after a sunset is not a predecessor's tail: the sunset is not "
+          "classed predecessor-tail",
+          [k for _, k in sunset_records(own_then_one_repeat)] != ["predecessor-tail"])
+    # CONSTRUCTED: two ids repeated after the sunset, but out of order against the actions above.
+    out_of_order = ("REV 26-2016, f. 8-12-16 RD 9-1997, f. 12-31-97 RD 8-1991, f. 12-30-91 "
+                    "Renumbered from 150-309.360 Sunset on 09-28-2017 RD 8-1991, f. 12-30-91 "
+                    "RD 9-1997, f. 12-31-97 ")
+    check("two actions repeated after a sunset in a different order are not a predecessor's tail",
+          [k for _, k in sunset_records(out_of_order)] != ["predecessor-tail"])
     # OWN RECORD: the sunset is the rule's. VERBATIM oar-660-001-0105: the sunset sits in the
     # middle of a one-record History (no renumbering, no bracket) and still counts.
     check("a sunset in the middle of a one-record History is the rule's own (oar-660-001-0105)",
