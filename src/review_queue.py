@@ -19,7 +19,7 @@ import yaml
 # a key is how a reader silently stops finding what the writer writes -- the arrangement
 # `CADENCES`/`recheck` and `CURATED_KEYS`/`FIELDS` already use in this repo.
 from catalog_oar import CLAIMED_ELSEWHERE_DIVISION_MARK, CONFIRMED_EMPTY_DIVISION_MARK, display_note
-from legal_status import ACTION_KEY, CATALOG_KEY, NOTICE_KEY
+from legal_status import ACTION_KEY, CATALOG_KEY, HIST_LINE_RE, NOTICE_KEY, sunset_records
 from repo_lib import REPO_ROOT, Checks, content_files, parse_frontmatter
 # THE INGEST-STATUS WORDS THIS QUEUE MUST SURFACE, IMPORTED RATHER THAN RESPELLED (#336):
 # `("renumbered", "not_served", "not_sliceable")` used to be this module's own literal,
@@ -117,6 +117,20 @@ def oar_review_items(oar: dict, statuses=None) -> list:
     return out
 
 
+def undecided_sunset_item(body: str):
+    """The review line for a rule whose History prints a sunset that the History does not
+    place (`legal_status.sunset_records()` kind `undecided`, #444), or None. READ off the
+    History through the one classifier, never a second reading of it. Such a sunset is not
+    counted, so the rule keeps the status it had; a person decides whether it is the rule's."""
+    m = HIST_LINE_RE.search(body)
+    if not m or not any(k == "undecided" for _, k in sunset_records(m.group(1))):
+        return None
+    return ("History prints a sunset it does not place (a `Renumbered from` above it, no "
+            "bracketed old record and no repeat of the old document after it), so the sunset is "
+            "NOT counted and the status is unchanged; confirm or repeal. History: "
+            + m.group(1).strip())
+
+
 def scan():
     q = {
         "exception": [],   # content_exception docs — zero machine verification
@@ -126,6 +140,7 @@ def scan():
         "discrepancy": [], # curator-noted source/listing discrepancies
         "unlinked": [],    # rule/policy/procedure/standard with zero graph edges
         "eo_sequence": [], # EO signature dates that contradict their own numbering
+        "sunset": [],      # rules whose History prints a sunset it does not place (#444)
     }
     # OAR rules that are CORRECT non-links (chapter-level or not-ingested authority)
     # are aggregated per chapter — at mass-import scale, thousands of itemized
@@ -151,6 +166,10 @@ def scan():
                     break
         if fm.get("status") in ("proposed", "draft"):
             q["pending"].append((rel, f"status: {fm['status']} — {fm.get('source_version', '')[:80]}"))
+        if fm.get("doc_type") == "rule" and "Sunset on" in body:
+            note = undecided_sunset_item(body)
+            if note:
+                q["sunset"].append((rel, note))
         if "Date discrepancy" in body:
             q["discrepancy"].append((rel, "document's printed date differs from the listing of record (see Curator notes)"))
         if fm.get("doc_type") in LINKABLE_DOC_TYPES:
@@ -304,6 +323,15 @@ def render(q, cat_items, body_counts):
             "draft/proposed. No action needed until the upstream finalizes them "
             "(`/check-updates` will notice); review only if you need to know what's coming.",
             q["pending"])
+
+    section("Rules whose sunset the History does not place",
+            "Under the owner's 2026-12-11 decision (#444) a sunset counts only in the rule's "
+            "OWN record. These Histories print one that is neither in a bracketed old record "
+            "nor the repeated History of a predecessor document, yet follow a `Renumbered "
+            "from`, so the text does not say whose it is. The sunset is not counted and the "
+            "rule keeps the status it had; the supervisor's ruling is reversible. Confirm "
+            "against the Oregon Bulletin or OARD, then say so on #444.",
+            q["sunset"])
 
     section("Source/listing discrepancies",
             "The document prints a different date than its listing of record (known site "
@@ -470,6 +498,24 @@ def cmd_selftest() -> int:
           "OAR 1-1-0001" in registry_only)
     check("...and not in the renumbered/not_served/not_sliceable bucket",
           "OAR 1-1-0001" not in renumbered_only)
+
+    # #444 (owner, 2026-12-11): a sunset the History does not place is not counted, so a person
+    # is shown each one. VERBATIM oar-150-309-0260 (undecided) and oar-808-005-0010 (own: it is
+    # the rule's whole record, so it is NOT listed).
+    undecided = ("History: REV 41-2024, minor correction filed 06/25/2024, effective 06/25/2024 "
+                 "Renumbered from 150-309.360, REV 26-2016, f. 8-12-16, cert. ef. 9-1-16 RD 9-1997, "
+                 "f. & cert. ef. 12-31-97 RD 8-1991, f. 12-30-91, cert. ef. 12-31-91 Sunset on "
+                 "09-28-2017 Reverted to Sunset on 09-28-2017 TC 3-1980(Temp), f. & cert. ef. "
+                 "5-20-80 150-310(Note) \n")
+    own = ("History: Sunset on 09-28-2017 LCB 1-2000, f. & cert. ef. 2-1-00 LSCB 2-1995, f. 8-8-95, "
+           "cert. ef. 8-15-95 LCB 2-1990, f. 7-27-90, cert. ef. 8-1-90 LCB 1-1988, f. 1-26-88, "
+           "cert. ef. 2-1-88 \n")
+    hit = undecided_sunset_item("## Full text\n\nText.\n\n" + undecided)
+    check("a sunset the History does not place is listed, with the History quoted",
+          hit is not None and "Sunset on 09-28-2017" in hit and "150-309.360" in hit)
+    check("an own-record sunset is not listed",
+          undecided_sunset_item("## Full text\n\nText.\n\n" + own) is None)
+    check("a body with no History is not listed", undecided_sunset_item("## Full text\n") is None)
 
     return check.report()
 
