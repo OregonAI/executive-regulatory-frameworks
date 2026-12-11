@@ -1511,7 +1511,7 @@
   {
    "slug": "department-of-consumer-and-business-services-workers-compensation-division",
    "name": "Department of Consumer and Business Services, Workers' Compensation Division",
-   "rules": 458,
+   "rules": 459,
    "parent": "department-of-consumer-and-business-services",
    "group": "department-of-consumer-and-business-services",
    "group_name": "Department of Consumer and Business Services",
@@ -1750,7 +1750,7 @@
   {
    "slug": "department-of-human-services-aging-and-people-with-disabilities-and-developmental-disabilities",
    "name": "Department of Human Services, Aging and People with Disabilities and Developmental Disabilities",
-   "rules": 1091,
+   "rules": 1092,
    "parent": "department-of-human-services",
    "group": "department-of-human-services",
    "group_name": "Department of Human Services",
@@ -1985,7 +1985,7 @@
   {
    "slug": "department-of-revenue",
    "name": "Department of Revenue",
-   "rules": 980,
+   "rules": 981,
    "parent": null,
    "group": "department-of-revenue",
    "group_name": "Department of Revenue",
@@ -2552,7 +2552,7 @@
   {
    "slug": "landscape-contractors-board",
    "name": "State Landscape Contractors Board",
-   "rules": 189,
+   "rules": 215,
    "parent": null,
    "group": "landscape-contractors-board",
    "group_name": "State Landscape Contractors Board",
