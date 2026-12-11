@@ -56,7 +56,7 @@ ESCALATION (#462). `--previous-record FILE` / `--record-out FILE` carry a small 
 URLs that were "could not check" (throttled) between weekly runs; a URL in both this run's record
 and the previous one fails the job (exit 1), naming both dates. A missing or unreadable record is
 "no previous run" with a `::notice`. See `evaluate_escalation` for exactly which verdicts count.
-The flags do nothing unless the workflow passes them.
+The scheduled `source-urls` job passes them (artifact `source-urls-record`; `--check` fails if it stops).
 
 Network-dependent, so it runs in the weekly `check-links` workflow, never as a per-PR gate.
 """
@@ -349,6 +349,40 @@ def lychee_wiring_problems(wf: dict) -> list[str]:
     return bad
 
 
+def record_wiring_problems(wf: dict) -> list[str]:
+    """Pure (#462): what is wrong with how the weekly job carries the escalation record from one
+    scheduled run to the next. The job that runs this script must (1) fetch the last scheduled
+    run's record BEFORE it, (2) pass --previous-record and --record-out, (3) save the record
+    AFTER it with `if: always()` (a failed escalation run must still record, or the next run
+    cannot see two in a row), and (4) do (1) and (3) on the schedule only, never on a pull request."""
+    jobs = [j for j in wf["jobs"].values()
+            if any("src/check_source_urls.py" in (s.get("run") or "") for s in j.get("steps", []))]
+    if not jobs:
+        return []  # the "does not run" problem is reported by check() itself
+    steps = jobs[0]["steps"]
+    at = next(i for i, s in enumerate(steps) if "src/check_source_urls.py" in (s.get("run") or ""))
+    run = steps[at]["run"]
+    bad = []
+    for flag in ("--previous-record", "--record-out"):
+        if flag not in run:
+            bad.append(f"the source-urls step does not pass {flag}; the escalation record is never read or written (#462)")
+    fetch = [s for s in steps[:at] if "fetch_previous_record.sh" in (s.get("run") or "")]
+    save = [s for s in steps[at + 1:] if "actions/upload-artifact" in (s.get("uses") or "")]
+    if not fetch:
+        bad.append("no step before check_source_urls.py runs src/fetch_previous_record.sh; "
+                   "the previous run's record is never restored (#462)")
+    if not save:
+        bad.append("no step after check_source_urls.py uploads the record (actions/upload-artifact) (#462)")
+    elif "always()" not in str(save[0].get("if", "")):
+        bad.append("the record upload has no `if: always()`; a failed escalation run would not record, "
+                   "so the next run could not see two in a row (#462)")
+    for what, found in (("restore", fetch), ("upload", save)):
+        if found and "github.event_name == 'schedule'" not in str(found[0].get("if", "")):
+            bad.append(f"the record {what} step is not limited to `github.event_name == 'schedule'`; "
+                       "only the weekly run may read or write the record (#462)")
+    return bad
+
+
 def check() -> int:
     """Offline. The arithmetic the weekly job's claim rests on, and its wiring."""
     docs, man, uncovered = coverage()
@@ -391,6 +425,7 @@ def check() -> int:
     if "schedule" not in (wf.get(True) or wf.get("on") or {}):
         bad.append("check-links.yml has no schedule; the source_url check would only run by hand")
     bad += lychee_wiring_problems(wf)
+    bad += record_wiring_problems(wf)
     for m in bad:
         print("FAIL", m, file=sys.stderr)
     return 1 if bad else 0
@@ -861,6 +896,8 @@ def selftest() -> int:
         eq("no warnings when nothing is uncheckable", _warning_lines({"ok": [1], "fail": [("u", "d")]}), [])
         eq("verdicts -> exit: fail beats could-not-check", _exit_code({"fail": [1], "not-checked": [1]}), 1)
         _selftest_escalation(eq)
+        _selftest_record_wiring(eq)
+        _selftest_fetch_script(eq)
     finally:
         srv.shutdown()
 
@@ -943,6 +980,90 @@ def _escalate(previous_path, record_out, res, today: str) -> list[str]:
     return escalated
 
 
+def _selftest_record_wiring(eq) -> None:
+    """#462: the workflow must carry the record from one scheduled run to the next. Each rule below
+    is proved able to fail on a copy of a good job, and the real workflow is read by `--check`."""
+    import copy
+    good = {"jobs": {"source-urls": {"steps": [
+        {"uses": "actions/checkout@v4"},
+        {"name": "restore", "if": "github.event_name == 'schedule'",
+         "run": 'bash src/fetch_previous_record.sh "$RUNNER_TEMP/prev"'},
+        {"name": "check", "run": "python3 src/check_source_urls.py --previous-record x --record-out y"},
+        {"uses": "actions/upload-artifact@v7", "if": "always() && github.event_name == 'schedule'"},
+    ]}}}
+    eq("good record wiring has no problems", record_wiring_problems(good), [])
+
+    def broken(mutate):
+        wf = copy.deepcopy(good)
+        mutate(wf["jobs"]["source-urls"]["steps"])
+        return len(record_wiring_problems(wf))
+
+    eq("no --previous-record is a problem",
+       broken(lambda s: s[2].update(run=s[2]["run"].replace("--previous-record x", ""))), 1)
+    eq("no --record-out is a problem",
+       broken(lambda s: s[2].update(run=s[2]["run"].replace("--record-out y", ""))), 1)
+    eq("no restore step is a problem", broken(lambda s: s.pop(1)), 1)
+    eq("restore after the check is a problem", broken(lambda s: s.insert(3, s.pop(1))), 1)
+    eq("save without if: always() is a problem", broken(lambda s: s[3].update({"if": "github.event_name == 'schedule'"})), 1)
+    eq("no save step is a problem", broken(lambda s: s.pop(3)), 1)
+    eq("a restore that also runs on pull requests is a problem", broken(lambda s: s[1].pop("if")), 1)
+    eq("a save that also runs on pull requests is a problem", broken(lambda s: s[3].update({"if": "always()"})), 1)
+
+
+FETCH_SCRIPT = ROOT / "src" / "fetch_previous_record.sh"
+
+
+def _selftest_fetch_script(eq) -> None:
+    """#462: the shell that finds the last scheduled run's record with `gh` and the default token.
+    A fake `gh` on PATH stands in for GitHub; no network."""
+    import subprocess
+    import tempfile
+    with tempfile.TemporaryDirectory() as td:
+        td = Path(td)
+        (td / "bin").mkdir()
+        fake = td / "bin" / "gh"
+        fake.write_text(
+            "#!/bin/bash\n"
+            'echo "$*" >> "$FAKE_LOG"\n'
+            'if [ "$1 $2" = "run list" ]; then\n'
+            '  [ -n "$FAKE_LIST_FAILS" ] && { echo "HTTP 403" >&2; exit 1; }\n'
+            '  for i in $FAKE_IDS; do echo "$i"; done; exit 0\n'
+            "fi\n"
+            'if [ "$1 $2" = "run download" ]; then\n'
+            '  id="$3"; dir=""\n'
+            '  while [ $# -gt 0 ]; do [ "$1" = "-D" ] && dir="$2"; shift; done\n'
+            '  case " $FAKE_HAVE " in *" $id "*) mkdir -p "$dir"; echo "{\\"from\\": $id}" > "$dir/record.json"; exit 0;; esac\n'
+            '  echo "no artifact" >&2; exit 1\n'
+            "fi\n"
+            "exit 2\n")
+        fake.chmod(0o755)
+
+        def run(name, ids, have, list_fails=False):
+            out, log = td / name, td / (name + ".log")
+            env = {"PATH": f"{td / 'bin'}:{os.environ['PATH']}", "FAKE_IDS": ids, "FAKE_HAVE": have,
+                   "FAKE_LOG": str(log), "GITHUB_REPOSITORY": "o/r", "GITHUB_RUN_ID": "300", "GH_TOKEN": "t"}
+            if list_fails:
+                env["FAKE_LIST_FAILS"] = "1"
+            r = subprocess.run(["bash", str(FETCH_SCRIPT), str(out)], env=env, capture_output=True, text=True, timeout=60)
+            rec = out / "record.json"
+            got = json.loads(rec.read_text())["from"] if rec.exists() else None
+            return r.returncode, got, r.stdout, log.read_text() if log.exists() else ""
+
+        rc, got, so, log = run("a", "300 250 200", "250 200")
+        eq("newest earlier run with a record wins; the current run is skipped", (rc, got), (0, 250))
+        eq("only scheduled runs of this workflow on main are listed",
+           all(w in log for w in ("--event schedule", "--branch main", "check-links.yml")), True)
+        eq("the current run is never downloaded", "run download 300" in log, False)
+        rc, got, so, log = run("b", "300 250 200", "200")
+        eq("a run without the artifact is passed over for the next one", (rc, got), (0, 200))
+        rc, got, so, log = run("c", "300 250", "")
+        eq("no record anywhere: exit 0, nothing written, a notice", (rc, got, "::notice" in so), (0, None, True))
+        rc, got, so, log = run("d", "", "")
+        eq("no earlier run at all: exit 0 with a notice", (rc, got, "::notice" in so), (0, None, True))
+        rc, got, so, log = run("e", "250", "250", list_fails=True)
+        eq("a failed listing is a notice, never a failure", (rc, got, "::notice" in so), (0, None, True))
+
+
 def _exit_code(tally, escalated=()) -> int:
     """1 = a source_url is really unreachable, or one was "could not check" two runs in a row
     (`escalated`); 0 otherwise. A single could-not-check result (blocked, throttled, not-checked)
@@ -952,7 +1073,7 @@ def _exit_code(tally, escalated=()) -> int:
 
 # ESCALATION (#462). A host that stays unreachable would warn every week and never go red. The run
 # writes a small JSON record of the URLs that were "could not check" (see below), the weekly job
-# carries it to the next run (Actions cache, never a commit to main), and a URL that is in this
+# carries it to the next run (a workflow artifact read back with `gh`, see src/fetch_previous_record.sh; never a commit to main), and a URL that is in this
 # run's record AND the previous run's fails the job, naming both dates.
 #
 # WHICH VERDICTS COUNT. Only "throttled": a timeout, refusal/reset, 5xx or 429 on the last attempt,
@@ -1002,7 +1123,7 @@ def load_record(path):
     try:
         text = Path(path).read_text(encoding="utf-8")
     except FileNotFoundError:
-        return None, f"no previous record at {path} (first run, or the cache was evicted); treated as no previous run"
+        return None, f"no previous record at {path} (first run, or the artifact expired); treated as no previous run"
     except OSError as e:
         return None, f"previous record unreadable ({e}); treated as no previous run"
     try:
