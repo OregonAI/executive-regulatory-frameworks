@@ -29,6 +29,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 # below and catalog_oar.py's own marks (CLAIMED_ELSEWHERE_DIVISION_MARK etc., imported by
 # review_queue.py the same way).
 from ingest_oar import SEARCH_RESULTS_MARK, is_search_results_page  # noqa: E402
+from oar_ids import rule_number  # noqa: E402
 from repo_lib import REPO_ROOT, ws_only  # noqa: E402
 
 CATALOG = REPO_ROOT / "_meta/catalog/oar.yml"
@@ -50,7 +51,7 @@ def survey(root: Path = None, notes: dict = None):
         checked += 1
         if not is_search_results_page(ws_only(p.read_text(encoding="utf-8", errors="replace"))):
             continue
-        number = p.stem.replace("oar-", "")
+        number = rule_number(p.stem)
         if MARK in notes.get(number, ""):
             recorded += 1
         else:

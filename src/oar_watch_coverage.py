@@ -40,6 +40,7 @@ import yaml
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from repo_lib import REPO_ROOT  # noqa: E402
+from oar_ids import rule_number  # noqa: E402
 
 MANIFEST = REPO_ROOT / "_meta/sources/oar.yml"
 WORKLIST = REPO_ROOT / "_meta/bulletin-worklist.yml"
@@ -61,7 +62,7 @@ class Failure:
 
 def measure(manifest: dict, worklist: dict, mirrored_chapters: set) -> dict:
     """Everything this gate decides from, taken once."""
-    watched = {s["id"][4:] for s in manifest["sources"]}
+    watched = {rule_number(s["id"]) for s in manifest["sources"]}
     by_chapter = collections.Counter(n.split("-")[0] for n in watched)
     named = {r["number"] for r in worklist.get("rules", [])}
     return {

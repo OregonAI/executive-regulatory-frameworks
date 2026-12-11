@@ -31,8 +31,8 @@ from pathlib import Path
 
 NUMBER = r"\d{3}-\d{3}-\d{4}"
 ID_RE = re.compile(rf"^oar-({NUMBER})(?:-v(\d+))?$")
-# the rsn is read off a pinned source_url, the same shape `oar_current_version` owns
-_PINNED_RE = re.compile(r'^source_url:\s*"?https://secure\.sos\.state\.or\.us/oard/'
+# the rsn is read off a pinned source_url: the one definition of that shape
+PINNED_RE = re.compile(r'^source_url:\s*"?https://secure\.sos\.state\.or\.us/oard/'
                         r'viewSingleRule\.action\?ruleVrsnRsn=(\d+)', re.M)
 
 
@@ -87,7 +87,10 @@ def versions_of(number: str, ids) -> list:
 
 
 def pinned_rsn(text: str):
-    m = _PINNED_RE.search(text)
+    """The ruleVrsnRsn a document's `source_url` is pinned at, or None. THE ONE READER: scoped to
+    the frontmatter when the text has one, the whole text otherwise (a fragment)."""
+    block = re.match(r"\A---\n(.*?)\n---\n", text, re.S)
+    m = PINNED_RE.search(block.group(1) if block else text)
     return m.group(1) if m else None
 
 
