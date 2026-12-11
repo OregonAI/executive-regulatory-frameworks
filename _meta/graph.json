@@ -40490,13 +40490,6 @@
    "path": "rules/165/020/oar-165-020-0055.md"
   },
   {
-   "id": "oar-165-020-0125",
-   "title": "OAR 165-020-0125: one number, several rules",
-   "doc_type": "rule",
-   "status": "current",
-   "path": "rules/165/020/oar-165-020-0125.md"
-  },
-  {
    "id": "oar-165-020-0125-v25304",
    "title": "Adjusting Terms of Special District Board Members; Ukiah School Dist., Umatilla Co.",
    "doc_type": "rule",
@@ -40537,6 +40530,13 @@
    "doc_type": "rule",
    "status": "repealed",
    "path": "rules/165/020/oar-165-020-0125-v25319.md"
+  },
+  {
+   "id": "oar-165-020-0125-v25321",
+   "title": "Adjusting Terms of Special District Board Members; Northern Wasco Co. Parks and Recreation Dist., Wasco Co.",
+   "doc_type": "rule",
+   "status": "repealed",
+   "path": "rules/165/020/oar-165-020-0125-v25321.md"
   },
   {
    "id": "oar-165-020-0445",
