@@ -5067,6 +5067,11 @@ sources:
   sha256: e7ffdb254bd5fd2e9ad90b0d2a0fb40f42dd7738a7570383a217b6b7ca0d4284
   last_checked: '2026-12-10'
   notes: 'Adjusting Terms of Special District Board Members; Wallowa Lake Water Supply and Sanitary '
+- id: oar-165-020-0125-v25321
+  url: https://secure.sos.state.or.us/oard/viewSingleRule.action?ruleVrsnRsn=25321
+  sha256: 16e0bf0d8ba1e627d09aadc20ae1deb2603dec8b724dc4b1015ad448cc08df56
+  last_checked: '2026-12-11'
+  notes: Adjusting Terms of Special District Board Members; Northern Wasco Co. Parks and Recreation
 - id: oar-165-024-0005
   url: https://secure.sos.state.or.us/oard/view.action?ruleNumber=165-024-0005
   sha256: f87711d32b90807532292d8b641997611bd453d61e08521a1928d2452f84ad9d
