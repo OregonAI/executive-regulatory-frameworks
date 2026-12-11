@@ -1,10 +1,12 @@
 #!/bin/bash
 # Fetch the escalation record (#462) the last scheduled `check-links` run uploaded, using only
 # `gh` and the workflow's default token. Usage: fetch_previous_record.sh OUTDIR
-# Needs GH_TOKEN, GITHUB_REPOSITORY and GITHUB_RUN_ID (all set by the workflow). Newest first, it
-# tries each earlier scheduled run on main (failed runs included: the artifact is uploaded with
-# `if: always()`) until one still has the artifact. Never fails: no record is "no previous run",
-# which check_source_urls.py reports as a ::notice. OUTDIR/record.json exists only when one was found.
+# Needs GH_TOKEN, GITHUB_REPOSITORY and GITHUB_RUN_ID (all set by the workflow). It tries
+# ONLY the newest earlier scheduled run on main (a failed run included: the artifact is uploaded
+# with `if: always()`). If that run left no record (timed out, crashed, artifact expired) there
+# is no previous run: walking back to an older record would call a URL "two runs in a row" that
+# the newest run never checked. Never fails: no record is "no previous run", which
+# check_source_urls.py reports as a ::notice. OUTDIR/record.json exists only when one was found.
 out="${1:?usage: fetch_previous_record.sh OUTDIR}"
 name="source-urls-record"
 mkdir -p "$out"
@@ -20,6 +22,7 @@ for id in $ids; do
     echo "previous record: run $id"
     exit 0
   fi
+  break
 done
-echo "::notice title=source-urls escalation::no earlier scheduled run has a record (first run, or its artifact expired); treated as no previous run"
+echo "::notice title=source-urls escalation::the newest earlier scheduled run has no record (first run, or its artifact expired or was never uploaded); treated as no previous run"
 exit 0

@@ -349,6 +349,16 @@ def lychee_wiring_problems(wf: dict) -> list[str]:
     return bad
 
 
+_SCHEDULE_ONLY = "github.event_name == 'schedule'"
+
+
+def _conjuncts(step: dict) -> list[str]:
+    """A step's `if` split on `&&`, each part whole and trimmed, so that a part must BE
+    `always()` or the schedule test (a substring match would accept `!always()` or `... || true`)."""
+    text = " ".join(str(step.get("if", "")).replace("${{", " ").replace("}}", " ").split())
+    return [part.strip() for part in text.split("&&")]
+
+
 def record_wiring_problems(wf: dict) -> list[str]:
     """Pure (#462): what is wrong with how the weekly job carries the escalation record from one
     scheduled run to the next. The job that runs this script must (1) fetch the last scheduled
@@ -373,11 +383,11 @@ def record_wiring_problems(wf: dict) -> list[str]:
                    "the previous run's record is never restored (#462)")
     if not save:
         bad.append("no step after check_source_urls.py uploads the record (actions/upload-artifact) (#462)")
-    elif "always()" not in str(save[0].get("if", "")):
+    elif "always()" not in _conjuncts(save[0]):
         bad.append("the record upload has no `if: always()`; a failed escalation run would not record, "
                    "so the next run could not see two in a row (#462)")
     for what, found in (("restore", fetch), ("upload", save)):
-        if found and "github.event_name == 'schedule'" not in str(found[0].get("if", "")):
+        if found and _SCHEDULE_ONLY not in _conjuncts(found[0]):
             bad.append(f"the record {what} step is not limited to `github.event_name == 'schedule'`; "
                        "only the weekly run may read or write the record (#462)")
     return bad
@@ -993,21 +1003,31 @@ def _selftest_record_wiring(eq) -> None:
     ]}}}
     eq("good record wiring has no problems", record_wiring_problems(good), [])
 
-    def broken(mutate):
+    def broken(mutate, word):
+        """The problems found in a mutated copy: exactly one, and it names `word`."""
         wf = copy.deepcopy(good)
         mutate(wf["jobs"]["source-urls"]["steps"])
-        return len(record_wiring_problems(wf))
+        found = record_wiring_problems(wf)
+        return len(found), bool(found) and word in found[0]
 
+    sched = "github.event_name == 'schedule'"
     eq("no --previous-record is a problem",
-       broken(lambda s: s[2].update(run=s[2]["run"].replace("--previous-record x", ""))), 1)
+       broken(lambda s: s[2].update(run=s[2]["run"].replace("--previous-record x", "")), "--previous-record"), (1, True))
     eq("no --record-out is a problem",
-       broken(lambda s: s[2].update(run=s[2]["run"].replace("--record-out y", ""))), 1)
-    eq("no restore step is a problem", broken(lambda s: s.pop(1)), 1)
-    eq("restore after the check is a problem", broken(lambda s: s.insert(3, s.pop(1))), 1)
-    eq("save without if: always() is a problem", broken(lambda s: s[3].update({"if": "github.event_name == 'schedule'"})), 1)
-    eq("no save step is a problem", broken(lambda s: s.pop(3)), 1)
-    eq("a restore that also runs on pull requests is a problem", broken(lambda s: s[1].pop("if")), 1)
-    eq("a save that also runs on pull requests is a problem", broken(lambda s: s[3].update({"if": "always()"})), 1)
+       broken(lambda s: s[2].update(run=s[2]["run"].replace("--record-out y", "")), "--record-out"), (1, True))
+    eq("no restore step is a problem", broken(lambda s: s.pop(1), "never restored"), (1, True))
+    eq("restore after the check is a problem", broken(lambda s: s.insert(3, s.pop(1)), "never restored"), (1, True))
+    eq("save without if: always() is a problem",
+       broken(lambda s: s[3].update({"if": sched}), "always()"), (1, True))
+    eq("a negated always() is a problem",
+       broken(lambda s: s[3].update({"if": f"!always() && {sched}"}), "always()"), (1, True))
+    eq("no save step is a problem", broken(lambda s: s.pop(3), "uploads the record"), (1, True))
+    eq("a restore that also runs on pull requests is a problem",
+       broken(lambda s: s[1].pop("if"), "limited to"), (1, True))
+    eq("a restore whose condition is always true is a problem",
+       broken(lambda s: s[1].update({"if": f"{sched} || true"}), "limited to"), (1, True))
+    eq("a save that also runs on pull requests is a problem",
+       broken(lambda s: s[3].update({"if": "always()"}), "limited to"), (1, True))
 
 
 FETCH_SCRIPT = ROOT / "src" / "fetch_previous_record.sh"
@@ -1055,7 +1075,8 @@ def _selftest_fetch_script(eq) -> None:
            all(w in log for w in ("--event schedule", "--branch main", "check-links.yml")), True)
         eq("the current run is never downloaded", "run download 300" in log, False)
         rc, got, so, log = run("b", "300 250 200", "200")
-        eq("a run without the artifact is passed over for the next one", (rc, got), (0, 200))
+        eq("only the newest earlier run is tried: no record there is no previous run, never an older one",
+           (rc, got, "::notice" in so, "run download 200" in log), (0, None, True, False))
         rc, got, so, log = run("c", "300 250", "")
         eq("no record anywhere: exit 0, nothing written, a notice", (rc, got, "::notice" in so), (0, None, True))
         rc, got, so, log = run("d", "", "")
@@ -1073,8 +1094,9 @@ def _exit_code(tally, escalated=()) -> int:
 
 # ESCALATION (#462). A host that stays unreachable would warn every week and never go red. The run
 # writes a small JSON record of the URLs that were "could not check" (see below), the weekly job
-# carries it to the next run (a workflow artifact read back with `gh`, see src/fetch_previous_record.sh; never a commit to main), and a URL that is in this
-# run's record AND the previous run's fails the job, naming both dates.
+# carries it to the next run (a workflow artifact read back with `gh`, see
+# src/fetch_previous_record.sh; never a commit to main), and a URL that is in this run's record
+# AND the previous run's fails the job, naming both dates.
 #
 # WHICH VERDICTS COUNT. Only "throttled": a timeout, refusal/reset, 5xx or 429 on the last attempt,
 # i.e. the host did not answer us. "blocked" is KNOWN_BLOCKED's own rule (a recorded host,
@@ -1123,7 +1145,7 @@ def load_record(path):
     try:
         text = Path(path).read_text(encoding="utf-8")
     except FileNotFoundError:
-        return None, f"no previous record at {path} (first run, or the artifact expired); treated as no previous run"
+        return None, f"no previous record at {path} (a first run, an expired artifact, or a manual run that restores none); treated as no previous run"
     except OSError as e:
         return None, f"previous record unreadable ({e}); treated as no previous run"
     try:
