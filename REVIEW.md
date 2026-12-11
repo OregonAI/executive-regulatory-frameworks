@@ -98,6 +98,12 @@ Documents whose own source (or the listing of record) marks them draft/proposed.
 - `agencies/department-of-administrative-services/accounting-manual/oam-50-60-00.md` — status: draft — Effective date as printed: TBD
 - `agencies/department-of-administrative-services/accounting-manual/oam-75-30-02.md` — status: proposed — Effective date as printed: not applicable (form)
 
+## Rules whose sunset the History does not place (1)
+
+Under the owner's 2026-12-11 decision (#444) a sunset counts only in the rule's OWN record. These Histories print one that is neither in a bracketed old record nor the repeated History of a predecessor document, yet follow a `Renumbered from`, so the text does not say whose it is. The sunset is not counted and the rule keeps the status it had; the supervisor's ruling is reversible. Confirm against the Oregon Bulletin or OARD, then say so on #444.
+
+- `rules/150/309/oar-150-309-0260.md` — History prints a sunset it does not place (a `Renumbered from` above it, no bracketed old record and no repeat of the old document after it), so the sunset is NOT counted and the status is unchanged; confirm or repeal. History: REV 41-2024, minor correction filed 06/25/2024, effective 06/25/2024 Renumbered from 150-309.360, REV 26-2016, f. 8-12-16, cert. ef. 9-1-16 RD 9-1997, f. & cert. ef. 12-31-97 RD 8-1991, f. 12-30-91, cert. ef. 12-31-91 Sunset on 09-28-2017 Reverted to Sunset on 09-28-2017 TC 3-1980(Temp), f. & cert. ef. 5-20-80 150-310(Note)
+
 ## Source/listing discrepancies (3)
 
 The document prints a different date than its listing of record (known site typos). This repo records what the document prints; each file's Curator notes explain. Review once; no fix needed unless upstream corrects itself.
@@ -284,7 +290,7 @@ The document prints a different date than its listing of record (known site typo
 - `rules/128/ (15 rules)` — correct non-links — 9 cite only chapter-level authority (no section to link to); 6 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/137/ (125 rules)` — correct non-links — 10 cite only chapter-level authority (no section to link to); 115 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/141/ (243 rules)` — correct non-links — 107 cite only chapter-level authority (no section to link to); 136 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
-- `rules/150/ (45 rules)` — correct non-links — 45 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
+- `rules/150/ (44 rules)` — correct non-links — 44 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/160/ (64 rules)` — correct non-links — 64 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/161/ (34 rules)` — correct non-links — 34 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/162/ (4 rules)` — correct non-links — 1 cite only chapter-level authority (no section to link to); 3 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
@@ -331,14 +337,14 @@ The document prints a different date than its listing of record (known site typo
 - `rules/409/ (27 rules)` — correct non-links — 27 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/409/015/oar-409-015-0022.md` — rule has zero relationship edges — link_graph.py found no authority citation (or naming pair) to resolve; add/verify one manually
 - `rules/410/ (99 rules)` — correct non-links — 99 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
-- `rules/411/ (7 rules)` — correct non-links — 7 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
+- `rules/411/ (6 rules)` — correct non-links — 6 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/411/340/oar-411-340-0135.md` — rule has zero relationship edges — link_graph.py found no authority citation (or naming pair) to resolve; add/verify one manually
 - `rules/413/ (54 rules)` — correct non-links — 54 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/414/ (146 rules)` — correct non-links — 19 cite only chapter-level authority (no section to link to); 127 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/415/ (7 rules)` — correct non-links — 7 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/416/ (8 rules)` — correct non-links — 8 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/419/ (1 rules)` — correct non-links — 1 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
-- `rules/436/ (9 rules)` — correct non-links — 9 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
+- `rules/436/ (8 rules)` — correct non-links — 8 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/437/ (2 rules)` — correct non-links — 2 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/437/081/oar-437-081-0879.md` — rule has zero relationship edges — link_graph.py found no authority citation (or naming pair) to resolve; add/verify one manually
 - `rules/437/081/oar-437-081-0985.md` — rule has zero relationship edges — link_graph.py found no authority citation (or naming pair) to resolve; add/verify one manually
@@ -419,7 +425,7 @@ The document prints a different date than its listing of record (known site typo
 - `rules/801/ (16 rules)` — correct non-links — 16 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/804/ (7 rules)` — correct non-links — 1 cite only chapter-level authority (no section to link to); 6 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/806/ (2 rules)` — correct non-links — 2 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
-- `rules/808/ (64 rules)` — correct non-links — 5 cite only chapter-level authority (no section to link to); 59 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
+- `rules/808/ (38 rules)` — correct non-links — 5 cite only chapter-level authority (no section to link to); 33 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/808/001/oar-808-001-0035.md` — rule has zero relationship edges — link_graph.py found no authority citation (or naming pair) to resolve; add/verify one manually
 - `rules/808/005/oar-808-005-0010.md` — rule has zero relationship edges — link_graph.py found no authority citation (or naming pair) to resolve; add/verify one manually
 - `rules/809/ (7 rules)` — correct non-links — 6 cite only chapter-level authority (no section to link to); 1 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority

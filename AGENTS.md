@@ -488,14 +488,20 @@ Single-context — `CONTEXT.md` and `docs/adr/` at the repo root. See
   A RULE'S OWN HISTORY CAN ALSO SAY IT SUNSET OR IS SUSPENDED (#441, operator decision
   2026-10-07). `legal_status.history_force()` reads two things from the History text, and
   `resolve()` / `force_fields()` are the only code that turns them into a status and fields:
-  a `Sunset on <date>` that has PASSED is `status: repealed` with
-  `repeal_basis: "sunset <date> (History)"` (a future sunset stays current). #444 (operator
-  directive 2026-10-08) reversed #441's narrower reading: a later amendment, minor correction
-  or renumbering does NOT lift the sunset. The ONE exception is a permanent
-  `adopt filed ..., effective <date>` action in the rule's own History with an effective date
-  after the sunset (`history_force().restored` holds that line in memory only; no frontmatter field or REVIEW.md line records it, and no rule is kept active today); a record that does not say
-  so, or whose date cannot be read, is not active, and no date or status is inferred. A
-  suspension that is the NEWEST History action and has not ended stays
+  a `Sunset on <date>` that has PASSED and is in the rule's OWN record is `status: repealed`
+  with `repeal_basis: "sunset <date> (History)"` (a future sunset stays current). #444 (owner
+  directive 2026-10-08, narrowed 2026-12-11): a later amendment, minor correction or
+  renumbering does not lift an own-record sunset; the ONE exception is a permanent
+  `adopt filed ..., effective <date>` action with an effective date after the sunset
+  (`history_force().restored` holds that line in memory only, no field records it, and no rule
+  is kept active today); a date that cannot be read is ambiguous, and ambiguity is not active.
+  A sunset in a PREDECESSOR number's record does not count: `legal_status.sunset_records()`
+  reads it off the text (never a rule number) as `predecessor-bracket` (a `[` follows it: the
+  old record in brackets), `predecessor-tail` (a `Renumbered from` precedes it and what
+  follows only repeats actions already printed: the old document's History again) or
+  `undecided` (a `Renumbered from` precedes it and the History says no more). Only `own` counts;
+  `undecided` is not counted, the status stays as it was, and `review_queue.py` lists the rule
+  in REVIEW.md for the owner. A suspension that is the NEWEST History action and has not ended stays
   `current` with `suspended_by`, `suspended_effective` and `suspended_through` (an older
   suspension that ended records nothing). THE BULLETIN STAYS AUTHORITATIVE where it has
   spoken: `resolve()` returns its status unchanged and `force_fields()` records nothing for
