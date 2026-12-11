@@ -82253,7 +82253,8 @@ chapters:
       status: ingested
       path: rules/581/023/oar-581-023-0006.md
       note: OARD's results for this number list more than one record; this document mirrors ruleVrsnRsn=276369,
-        the record that prints 581-023-0006 (#439)
+        taken as the rule's current record (an inference from the text and the History, see the CHANGELOG
+        entry for 439); the other record is listed under versions
       versions:
       - id: oar-581-023-0006-v260963
         rsn: '260963'

@@ -535,7 +535,9 @@ def cmd_ingest_version(pairs):
         cleared[number] = [k for k in REFUSED_KEYS if row.pop(k, None) is not None]
         row["path"] = str(out.relative_to(REPO_ROOT))
         row["note"] = (f"OARD's results for this number list more than one record; this document "
-                       f"mirrors ruleVrsnRsn={rsn}, the record that prints {number} (#439)")
+                       f"mirrors ruleVrsnRsn={rsn}, taken as the rule's current record (an inference "
+                       f"from the text and the History, see the CHANGELOG entry for 439); the other record is "
+                       f"listed under versions")
         if doc_id in gsrc:
             # only the keys the entry already carries: its `notes` (where the baseline
             # came from) stays true, and a key the entry never had is not invented.
