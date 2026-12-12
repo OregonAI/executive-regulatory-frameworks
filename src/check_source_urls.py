@@ -359,7 +359,12 @@ def _conjuncts(step: dict) -> list[str]:
     return [part.strip() for part in text.split("&&")]
 
 
-def record_wiring_problems(wf: dict) -> list[str]:
+def _norm_path(path: str) -> str:
+    """A workflow path with the two spellings of the runner temp folder made equal, quotes dropped."""
+    return str(path).replace("${{ runner.temp }}", "$RUNNER_TEMP").replace('"', "").strip()
+
+
+def record_wiring_problems(wf: dict, script_text: str | None = None) -> list[str]:
     """Pure (#462): what is wrong with how the weekly job carries the escalation record from one
     scheduled run to the next. The job that runs this script must (1) fetch the last scheduled
     run's record BEFORE it, (2) pass --previous-record and --record-out, (3) save the record
@@ -390,6 +395,25 @@ def record_wiring_problems(wf: dict) -> list[str]:
         if found and _SCHEDULE_ONLY not in _conjuncts(found[0]):
             bad.append(f"the record {what} step is not limited to `github.event_name == 'schedule'`; "
                        "only the weekly run may read or write the record (#462)")
+    # The two halves must meet: a rename on one side would leave the record never found and the
+    # escalation silently never firing.
+    script_text = (ROOT / "src" / "fetch_previous_record.sh").read_text() if script_text is None else script_text
+    named = re.search(r'^name="([^"]+)"', script_text, re.M)
+    if save:
+        with_ = save[0].get("with") or {}
+        if not named or with_.get("name") != named.group(1):
+            bad.append("the record upload's artifact name is not the one src/fetch_previous_record.sh downloads (#462)")
+        if with_.get("if-no-files-found") != "ignore":
+            bad.append("the record upload does not set `if-no-files-found: ignore`; a run that wrote no record "
+                       "would fail on the upload (#462)")
+        out = re.search(r"--record-out\s+(\S+)", run)
+        if out and _norm_path(out.group(1)) != _norm_path(with_.get("path", "")):
+            bad.append("the record upload path is not the file the check writes with --record-out (#462)")
+    if fetch:
+        folder = re.search(r"fetch_previous_record\.sh\s+(\S+)", fetch[0]["run"])
+        prev = re.search(r"--previous-record\s+(\S+)", run)
+        if folder and prev and _norm_path(prev.group(1)) != _norm_path(folder.group(1)) + "/record.json":
+            bad.append("--previous-record is not record.json in the folder src/fetch_previous_record.sh writes to (#462)")
     return bad
 
 
@@ -998,8 +1022,11 @@ def _selftest_record_wiring(eq) -> None:
         {"uses": "actions/checkout@v4"},
         {"name": "restore", "if": "github.event_name == 'schedule'",
          "run": 'bash src/fetch_previous_record.sh "$RUNNER_TEMP/prev"'},
-        {"name": "check", "run": "python3 src/check_source_urls.py --previous-record x --record-out y"},
-        {"uses": "actions/upload-artifact@v7", "if": "always() && github.event_name == 'schedule'"},
+        {"name": "check", "run": 'python3 src/check_source_urls.py --previous-record "$RUNNER_TEMP/prev/record.json" '
+                                 '--record-out "$RUNNER_TEMP/out/record.json"'},
+        {"uses": "actions/upload-artifact@v7", "if": "always() && github.event_name == 'schedule'",
+         "with": {"name": "source-urls-record", "path": "${{ runner.temp }}/out/record.json",
+                  "if-no-files-found": "ignore"}},
     ]}}}
     eq("good record wiring has no problems", record_wiring_problems(good), [])
 
@@ -1012,9 +1039,9 @@ def _selftest_record_wiring(eq) -> None:
 
     sched = "github.event_name == 'schedule'"
     eq("no --previous-record is a problem",
-       broken(lambda s: s[2].update(run=s[2]["run"].replace("--previous-record x", "")), "--previous-record"), (1, True))
+       broken(lambda s: s[2].update(run=s[2]["run"].replace('--previous-record "$RUNNER_TEMP/prev/record.json"', "")), "--previous-record"), (1, True))
     eq("no --record-out is a problem",
-       broken(lambda s: s[2].update(run=s[2]["run"].replace("--record-out y", "")), "--record-out"), (1, True))
+       broken(lambda s: s[2].update(run=s[2]["run"].replace('--record-out "$RUNNER_TEMP/out/record.json"', "")), "--record-out"), (1, True))
     eq("no restore step is a problem", broken(lambda s: s.pop(1), "never restored"), (1, True))
     eq("restore after the check is a problem", broken(lambda s: s.insert(3, s.pop(1)), "never restored"), (1, True))
     eq("save without if: always() is a problem",
@@ -1028,6 +1055,24 @@ def _selftest_record_wiring(eq) -> None:
        broken(lambda s: s[1].update({"if": f"{sched} || true"}), "limited to"), (1, True))
     eq("a save that also runs on pull requests is a problem",
        broken(lambda s: s[3].update({"if": "always()"}), "limited to"), (1, True))
+    # The two halves must meet (the record would silently never be found otherwise).
+    eq("an upload under another artifact name is a problem",
+       broken(lambda s: s[3]["with"].update(name="other"), "artifact name"), (1, True))
+    eq("an upload of another file than --record-out is a problem",
+       broken(lambda s: s[3]["with"].update(path="${{ runner.temp }}/x/record.json"), "--record-out"), (1, True))
+    eq("an upload that errors on a missing record is a problem",
+       broken(lambda s: s[3]["with"].update({"if-no-files-found": "error"}), "ignore"), (1, True))
+    eq("an upload with no if-no-files-found is a problem",
+       broken(lambda s: s[3]["with"].pop("if-no-files-found"), "ignore"), (1, True))
+    eq("a --previous-record in another folder than the fetch script's is a problem",
+       broken(lambda s: s[2].update(run=s[2]["run"].replace("/prev/record.json", "/q/record.json")), "--previous-record"), (1, True))
+    eq("a --previous-record that is not record.json is a problem",
+       broken(lambda s: s[2].update(run=s[2]["run"].replace("/prev/record.json", "/prev/other.json")), "--previous-record"), (1, True))
+    renamed = FETCH_SCRIPT.read_text().replace('name="source-urls-record"', 'name="renamed"')
+    eq("the fetch script downloading another artifact name is a problem",
+       (renamed != FETCH_SCRIPT.read_text(), [m for m in record_wiring_problems(good, renamed) if "artifact name" in m] != []),
+       (True, True))
+    eq("the real fetch script and the good job meet", record_wiring_problems(good, FETCH_SCRIPT.read_text()), [])
 
 
 FETCH_SCRIPT = ROOT / "src" / "fetch_previous_record.sh"
@@ -1058,13 +1103,13 @@ def _selftest_fetch_script(eq) -> None:
             "exit 2\n")
         fake.chmod(0o755)
 
-        def run(name, ids, have, list_fails=False):
+        def run(name, ids, have, list_fails=False, script=None):
             out, log = td / name, td / (name + ".log")
             env = {"PATH": f"{td / 'bin'}:{os.environ['PATH']}", "FAKE_IDS": ids, "FAKE_HAVE": have,
                    "FAKE_LOG": str(log), "GITHUB_REPOSITORY": "o/r", "GITHUB_RUN_ID": "300", "GH_TOKEN": "t"}
             if list_fails:
                 env["FAKE_LIST_FAILS"] = "1"
-            r = subprocess.run(["bash", str(FETCH_SCRIPT), str(out)], env=env, capture_output=True, text=True, timeout=60)
+            r = subprocess.run(["bash", str(script or FETCH_SCRIPT), str(out)], env=env, capture_output=True, text=True, timeout=60)
             rec = out / "record.json"
             got = json.loads(rec.read_text())["from"] if rec.exists() else None
             return r.returncode, got, r.stdout, log.read_text() if log.exists() else ""
@@ -1074,6 +1119,8 @@ def _selftest_fetch_script(eq) -> None:
         eq("only scheduled runs of this workflow on main are listed",
            all(w in log for w in ("--event schedule", "--branch main", "check-links.yml")), True)
         eq("the current run is never downloaded", "run download 300" in log, False)
+        eq("the download asks for the artifact the upload names, by `-n`", "-n source-urls-record" in log, True)
+        eq("only completed runs are listed", "--status completed" in log, True)
         rc, got, so, log = run("b", "300 250 200", "200")
         eq("only the newest earlier run is tried: no record there is no previous run, never an older one",
            (rc, got, "::notice" in so, "run download 200" in log), (0, None, True, False))
@@ -1083,6 +1130,20 @@ def _selftest_fetch_script(eq) -> None:
         eq("no earlier run at all: exit 0 with a notice", (rc, got, "::notice" in so), (0, None, True))
         rc, got, so, log = run("e", "250", "250", list_fails=True)
         eq("a failed listing is a notice, never a failure", (rc, got, "::notice" in so), (0, None, True))
+
+        def mutant_log(name, old, new):
+            """The gh calls of a copy of the script with `old` replaced by `new`."""
+            text = FETCH_SCRIPT.read_text()
+            assert old in text, old
+            copy_ = td / (name + ".sh")
+            copy_.write_text(text.replace(old, new))
+            return run(name, "300 250", "250", script=copy_)[3]
+
+        eq("a script that drops `-n` is caught", "-n source-urls-record" in mutant_log("m1", " -n \"$name\"", ""), False)
+        eq("a script that downloads another artifact name is caught",
+           "-n source-urls-record" in mutant_log("m2", 'name="source-urls-record"', 'name="renamed"'), False)
+        eq("a script that drops `--status completed` is caught",
+           "--status completed" in mutant_log("m3", "--status completed ", ""), False)
 
 
 def _exit_code(tally, escalated=()) -> int:
