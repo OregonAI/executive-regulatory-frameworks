@@ -365,11 +365,16 @@ def _norm_path(path: str) -> str:
 
 
 def record_wiring_problems(wf: dict, script_text: str | None = None) -> list[str]:
-    """Pure (#462): what is wrong with how the weekly job carries the escalation record from one
+    """(#462): what is wrong with how the weekly job carries the escalation record from one
     scheduled run to the next. The job that runs this script must (1) fetch the last scheduled
     run's record BEFORE it, (2) pass --previous-record and --record-out, (3) save the record
     AFTER it with `if: always()` (a failed escalation run must still record, or the next run
-    cannot see two in a row), and (4) do (1) and (3) on the schedule only, never on a pull request."""
+    cannot see two in a row), and (4) do (1) and (3) on the schedule only, never on a pull request;
+    and the two halves must meet: (5) the upload's artifact name is the one the fetch script
+    downloads (read from the script text, `src/fetch_previous_record.sh` unless given), (6) the
+    upload sets `if-no-files-found: ignore`, (7) the upload path is the file --record-out writes,
+    (8) --previous-record is record.json in the fetch script's output folder. Both `--flag path`
+    and `--flag=path` are read; a flag whose path cannot be read is itself a problem."""
     jobs = [j for j in wf["jobs"].values()
             if any("src/check_source_urls.py" in (s.get("run") or "") for s in j.get("steps", []))]
     if not jobs:
@@ -397,7 +402,7 @@ def record_wiring_problems(wf: dict, script_text: str | None = None) -> list[str
                        "only the weekly run may read or write the record (#462)")
     # The two halves must meet: a rename on one side would leave the record never found and the
     # escalation silently never firing.
-    script_text = (ROOT / "src" / "fetch_previous_record.sh").read_text() if script_text is None else script_text
+    script_text = FETCH_SCRIPT.read_text() if script_text is None else script_text
     named = re.search(r'^name="([^"]+)"', script_text, re.M)
     if save:
         with_ = save[0].get("with") or {}
@@ -406,13 +411,17 @@ def record_wiring_problems(wf: dict, script_text: str | None = None) -> list[str
         if with_.get("if-no-files-found") != "ignore":
             bad.append("the record upload does not set `if-no-files-found: ignore`; a run that wrote no record "
                        "would fail on the upload (#462)")
-        out = re.search(r"--record-out\s+(\S+)", run)
-        if out and _norm_path(out.group(1)) != _norm_path(with_.get("path", "")):
+        out = re.search(r"--record-out[\s=]+([^\s-]\S*)", run)
+        if "--record-out" in run and not out:
+            bad.append("the path after --record-out cannot be read, so the upload path cannot be checked (#462)")
+        elif out and _norm_path(out.group(1)) != _norm_path(with_.get("path", "")):
             bad.append("the record upload path is not the file the check writes with --record-out (#462)")
     if fetch:
         folder = re.search(r"fetch_previous_record\.sh\s+(\S+)", fetch[0]["run"])
-        prev = re.search(r"--previous-record\s+(\S+)", run)
-        if folder and prev and _norm_path(prev.group(1)) != _norm_path(folder.group(1)) + "/record.json":
+        prev = re.search(r"--previous-record[\s=]+([^\s-]\S*)", run)
+        if "--previous-record" in run and not prev:
+            bad.append("the path after --previous-record cannot be read, so it cannot be checked against the fetch folder (#462)")
+        elif folder and prev and _norm_path(prev.group(1)) != _norm_path(folder.group(1)) + "/record.json":
             bad.append("--previous-record is not record.json in the folder src/fetch_previous_record.sh writes to (#462)")
     return bad
 
@@ -1068,6 +1077,16 @@ def _selftest_record_wiring(eq) -> None:
        broken(lambda s: s[2].update(run=s[2]["run"].replace("/prev/record.json", "/q/record.json")), "--previous-record"), (1, True))
     eq("a --previous-record that is not record.json is a problem",
        broken(lambda s: s[2].update(run=s[2]["run"].replace("/prev/record.json", "/prev/other.json")), "--previous-record"), (1, True))
+    eq("the `=` spelling of --record-out pointing elsewhere is a problem",
+       broken(lambda s: s[2].update(run=s[2]["run"].replace('--record-out "$RUNNER_TEMP/out/record.json"', '--record-out="$RUNNER_TEMP/else/record.json"')), "--record-out"), (1, True))
+    eq("the `=` spelling of --previous-record in another folder is a problem",
+       broken(lambda s: s[2].update(run=s[2]["run"].replace('--previous-record "$RUNNER_TEMP/prev/record.json"', '--previous-record="$RUNNER_TEMP/q/record.json"')), "--previous-record"), (1, True))
+    eq("the `=` spelling with the right paths is no problem",
+       broken(lambda s: s[2].update(run=s[2]["run"].replace("--previous-record ", "--previous-record=").replace("--record-out ", "--record-out=")), "x"), (0, False))
+    eq("a --record-out with no readable path is a problem",
+       broken(lambda s: s[2].update(run=s[2]["run"].replace('--record-out "$RUNNER_TEMP/out/record.json"', "--record-out")), "--record-out"), (1, True))
+    eq("a --previous-record with no readable path is a problem",
+       broken(lambda s: s[2].update(run=s[2]["run"].replace('--previous-record "$RUNNER_TEMP/prev/record.json"', "--previous-record")), "--previous-record"), (1, True))
     renamed = FETCH_SCRIPT.read_text().replace('name="source-urls-record"', 'name="renamed"')
     eq("the fetch script downloading another artifact name is a problem",
        (renamed != FETCH_SCRIPT.read_text(), [m for m in record_wiring_problems(good, renamed) if "artifact name" in m] != []),
@@ -1134,11 +1153,13 @@ def _selftest_fetch_script(eq) -> None:
         def mutant_log(name, old, new):
             """The gh calls of a copy of the script with `old` replaced by `new`."""
             text = FETCH_SCRIPT.read_text()
-            assert old in text, old
             copy_ = td / (name + ".sh")
             copy_.write_text(text.replace(old, new))
             return run(name, "300 250", "250", script=copy_)[3]
 
+        eq("the mutants' target text is in the script",
+           [t in FETCH_SCRIPT.read_text() for t in (' -n "$name"', 'name="source-urls-record"', "--status completed ")],
+           [True, True, True])
         eq("a script that drops `-n` is caught", "-n source-urls-record" in mutant_log("m1", " -n \"$name\"", ""), False)
         eq("a script that downloads another artifact name is caught",
            "-n source-urls-record" in mutant_log("m2", 'name="source-urls-record"', 'name="renamed"'), False)
