@@ -207,16 +207,50 @@ class LocalIndexIsNeverShipped(unittest.TestCase):
         self.assertIn("_meta/embeddings/", [ln.strip() for ln in lines])
 
     def test_git_ignores_every_file_of_a_local_index(self):
-        # `.gitignore` here is `_meta/embeddings/*` plus an exception for the one tracked file
-        # (`projection.2d.json`), not the folder line the other corpora carry, so ask git.
+        # `.gitignore` here is `_meta/embeddings/*`, not the folder line the other corpora carry,
+        # so ask git.
         for name in ("meta.json", "vectors.i8.npy", "chunks.jsonl"):
             p = subprocess.run(["git", "check-ignore", "-q", f"_meta/embeddings/{name}"], cwd=ROOT)
             self.assertEqual(p.returncode, 0, f"_meta/embeddings/{name} is not ignored by git")
 
-    def test_the_tracked_projection_stays_tracked(self):
-        # Still tracked: the published topic map's input (src/build_topic_map.py).
-        p = subprocess.run(["git", "check-ignore", "-q", "_meta/embeddings/projection.2d.json"], cwd=ROOT)
-        self.assertEqual(p.returncode, 1, "projection.2d.json must not be ignored")
+
+class TheTopicMapIsRetired(unittest.TestCase):
+    """Owner decision 2026-12-14 (#483): the semantic topic map and its UMAP projection are gone."""
+    GONE = ("_meta/embeddings/projection.2d.json", "src/build_topic_projection.py",
+            "src/build_topic_map.py", "viz/topic-map.html")
+
+    def test_the_files_are_gone(self):
+        for rel in self.GONE:
+            self.assertFalse((ROOT / rel).exists(), rel)
+
+    def test_the_site_build_does_not_list_the_page(self):
+        import importlib.util
+        spec = importlib.util.spec_from_file_location("build_site", ROOT / "src" / "build_site.py")
+        mod = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(mod)
+        self.assertNotIn("topic-map.html", [v[1] for v in mod.VIZZES])
+
+    def test_the_gate_list_does_not_name_the_gate(self):
+        gates = (ROOT / "tests" / "gates.py").read_text(encoding="utf-8")
+        self.assertNotIn("topic map", gates.lower())
+        self.assertNotIn("build_topic_map", gates)
+
+    def test_nothing_refers_to_the_removed_modules_or_page(self):
+        pat = re.compile(r"build_topic_map|build_topic_projection|topic-map\.html|projection\.2d")
+        tracked = subprocess.run(["git", "ls-files"], cwd=ROOT, capture_output=True, text=True,
+                                 check=True).stdout.splitlines()
+        for rel in tracked:
+            if rel in ("CHANGELOG.md", "tests/test_image.py") or not (ROOT / rel).is_file():
+                continue
+            try:
+                text = (ROOT / rel).read_text(encoding="utf-8")
+            except UnicodeDecodeError:
+                continue
+            self.assertIsNone(pat.search(text), rel)
+
+    def test_the_bulletin_workflow_does_not_say_requirements_pull_torch(self):
+        text = (ROOT / ".github" / "workflows" / "bulletin-report.yml").read_text(encoding="utf-8")
+        self.assertNotIn("pulls torch", text)
 
 
 class TheDocumentFloorStillHolds(unittest.TestCase):

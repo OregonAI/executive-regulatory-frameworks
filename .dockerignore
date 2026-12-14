@@ -3,9 +3,7 @@ _meta/.cache/
 __pycache__/
 # A local index kept here for development is not copied: the image builds its own, in the
 # Dockerfile's first stage, from the documents it holds, and serves it from /embeddings. A
-# copied-in index would be one the image did not build from its own content. (This also keeps
-# the tracked projection.2d.json, the topic map's input, out of the image: the server never
-# reads it.)
+# copied-in index would be one the image did not build from its own content.
 _meta/embeddings/
 # 1.04 GiB, and NOT read at runtime. Snapshots are the provenance evidence for
 # corpus-verify-provenance; grep confirms zero references to them anywhere under
