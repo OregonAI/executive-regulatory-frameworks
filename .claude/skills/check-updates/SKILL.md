@@ -87,7 +87,6 @@ changes.
        python3 src/build_policy_age_data.py && python3 src/build_policy_age.py
        python3 src/build_governor_priorities_data.py && python3 src/build_governor_priorities.py
        python3 src/build_conflict_candidates_data.py && python3 src/build_conflict_candidates.py
-       python3 src/build_topic_map.py            # reads the committed UMAP projection
 
        # NOT run here: the semantic index. The Docker image builds its own from the
        # content it holds (Dockerfile stage 1), so there is nothing to rebuild by hand.
