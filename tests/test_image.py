@@ -236,21 +236,17 @@ class TheTopicMapIsRetired(unittest.TestCase):
         self.assertNotIn("build_topic_map", gates)
 
     def test_nothing_refers_to_the_removed_modules_or_page(self):
-        pat = re.compile(r"build_topic_map|build_topic_projection|topic-map\.html|projection\.2d")
-        tracked = subprocess.run(["git", "ls-files"], cwd=ROOT, capture_output=True, text=True,
-                                 check=True).stdout.splitlines()
-        for rel in tracked:
-            if rel in ("CHANGELOG.md", "tests/test_image.py") or not (ROOT / rel).is_file():
-                continue
-            try:
-                text = (ROOT / rel).read_text(encoding="utf-8")
-            except UnicodeDecodeError:
-                continue
-            self.assertIsNone(pat.search(text), rel)
+        pat = r"build_topic_map|build_topic_projection|topic-map\.html|projection\.2d"
+        out = subprocess.run(["git", "grep", "-l", "-I", "-E", pat, "--", ".",
+                              ":(exclude)CHANGELOG.md", ":(exclude)tests/test_image.py"],
+                             cwd=ROOT, capture_output=True, text=True)
+        self.assertEqual(out.returncode, 1, out.stdout)
 
     def test_the_bulletin_workflow_does_not_say_requirements_pull_torch(self):
         text = (ROOT / ".github" / "workflows" / "bulletin-report.yml").read_text(encoding="utf-8")
         self.assertNotIn("pulls torch", text)
+        self.assertNotIn("holds the", text)
+        self.assertIn("the rest of requirements.txt is pyyaml, installed above", text)
 
 
 class TheDocumentFloorStillHolds(unittest.TestCase):
