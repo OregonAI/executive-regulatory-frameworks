@@ -12,13 +12,12 @@ The generic engine and FastMCP wrapper live in [corpus-toolkit](https://github.c
 (`corpus_toolkit.mcp.framework` / `corpus_toolkit.mcp.server`, pinned in
 `requirements.txt`) — SQLite FTS5 index cached at `_meta/.cache/fts.db` (auto-rebuilt
 when the repo changes), graph queries over `_meta/graph.json`. This corpus supplies
-only its own data and three plugin modules (`_meta/corpus.yml`'s `plugins:` block):
+only its own data and two plugin modules (`_meta/corpus.yml`'s `plugins:` block):
 
 - `src/citation_schemes.py` — ORS/OAR/EO/DAS citation regex, OAR renumbering-map
   lookup, ORS repealed-disposition annotation
 - `src/snapshot_slice.py` — adapter for `repo_lib.snapshot_slice`'s ITCS/ORS-chapter/OAR
   shared-snapshot slicing rules
-- `src/semantic_search.py` — the vector-search layer (see below)
 
 Run `corpus-mcp-serve --config _meta/corpus.yml` (stdio by default, `--http` for
 streamable-HTTP).
@@ -30,29 +29,26 @@ similarity only), or `hybrid` (default — fuse both with reciprocal-rank fusion
 Hybrid finds conceptually-related wording that keyword search misses (e.g. "kickback"
 → "unlawful gratuity", "telework" → "remote work").
 
-The vector index is an **offline-built, gitignored artifact** under `_meta/embeddings/`
-(`vectors.i8.npy` int8 + `chunks.jsonl` + `meta.json`) — build it locally to enable
-semantic search; a fresh clone has none and the server starts up keyword-only. Produced by
-`python3 src/build_embeddings.py` after any ingest (`--check` is a CI staleness gate that
-soft-passes when the index isn't built). Documents are chunked (title-prefixed,
-paragraph-boundary chunking — `chunk_text()`); each chunk is embedded and L2-normalized,
-int8-quantized so cosine ≈ int32 dot ÷ 127². `--backend auto` picks the embedding model
-based on available hardware: `sentence-transformers` (default `BAAI/bge-m3`, 1024-dim,
-fp16 on GPU) when a CUDA GPU is present, else `model2vec` (static, CPU-fast, lower
-quality) as the CPU-appropriate fallback. `--model` overrides the default to A/B another
-model. `bge-m3`'s 8192-token context embeds a whole chunk; the `BAAI/bge-large-en-v1.5`
-it replaced capped at 512 tokens and silently truncated ~40% of each one. Only bge-m3's
-dense head is used — the lexical arm of the hybrid is FTS5/BM25, fused by RRF.
+The vector index is **built in the Docker image** (`Dockerfile`, stage 1: the static
+`minishlab/potion-retrieval-32M` model pinned in `_meta/corpus.yml` and checked against
+`_meta/semantic-model.manifest.json`, then `corpus-build-semantic-index`) from the documents
+the image holds, and served from `/embeddings` (`CORPUS_EMBEDDINGS_DIR`/`CORPUS_SEMANTIC_DIR`):
+`vectors.i8.npy` (int8) + `chunks.jsonl` + `meta.json`. It is never committed. The image holds
+no model: a query is encoded by the shared encoder at `CORPUS_SEMANTIC_ENCODER_URL`, which
+must serve the model recorded in `meta.json`; if it serves another, `GET <path>/healthz`
+answers 503. Documents are chunked (title-prefixed, paragraph-boundary chunking), each chunk
+is embedded and L2-normalized, and int8-quantized so cosine is about int32 dot divided by
+127². The lexical arm of the hybrid is FTS5/BM25, fused by RRF. Details: corpus-toolkit
+`docs/semantic.md`.
 
-**Dependency policy:** the base install stays stdlib-only. Vector math (`numpy`) and the
-embedding model (`sentence-transformers`/`torch` or `model2vec`) live in the optional
-`requirements-embeddings.txt`. The query side (`src/semantic_search.py`) lazily imports
-them and **falls back to keyword-only** search whenever the artifact, numpy, or the model
-is absent — so a minimal install works unchanged, and semantic search "lights up" only
-where the extras and a locally-built index are present. Building the full-corpus index
-requires the extras; the query side additionally needs the same model to encode the
-incoming query (its name is recorded in `meta.json` precisely so the query side always
-reconstructs the same one the vectors were built with).
+For local development, `corpus-build-semantic-index` (toolkit extra `semantic-build`) can write
+an index under `_meta/embeddings/`, which git ignores. The older repo-local builder
+`python3 src/build_embeddings.py` (default `BAAI/bge-m3`, 1024-dim, needs
+`requirements-embeddings.txt`) still exists, but the deployed image does not use it.
+
+**Until the cluster change that removes the old volume lands**, the deployed pod mounts the
+earlier bge-m3 index at `/embeddings`, which shadows the one in the image, and keeps using the
+bge-m3 encoder; the two switch together in that change.
 
 ## Local setup (stdio)
 

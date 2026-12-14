@@ -1,8 +1,8 @@
 # Optional extra: semantic/vector search for the MCP server.
 # The base install (requirements.txt) stays stdlib-only + the toolkit's mcp[cli] extra;
-# the query engine (src/semantic_search.py) lazily imports these and falls back to
-# keyword-only search when they're absent. Install only to BUILD the vector index
-# (src/build_embeddings.py) or to SERVE semantic queries.
+# serving needs none of these: the image builds its own index (Dockerfile stage 1) and the
+# toolkit encodes queries. Install only for the older repo-local builder
+# (src/build_embeddings.py).
 numpy
 # Only needed to compute the 2-D topic-map projection (src/build_topic_projection.py, run
 # once after a re-embed). The committed projection cache + the HTML generator

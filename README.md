@@ -48,7 +48,7 @@ _meta/               Corpus config, schemas, templates, intake skill, source man
 src/                 Ingestion, catalog, and derived-view tooling. Frontmatter
                      validation, provenance verification, change detection, and the
                      MCP server come from corpus-toolkit (pinned in requirements.txt);
-                     src/citation_schemes.py, snapshot_slice.py, and semantic_search.py
+                     src/citation_schemes.py and snapshot_slice.py
                      are this corpus's plugins into that framework.
 ```
 

@@ -368,6 +368,9 @@ GATES = (
     Gate('...and the source_url check must be able to fail (loopback server, no network)',
          ('python3', 'src/check_source_urls.py', '--selftest'),
          tier='pr', serial=True, timeout=300),
+    Gate('The image must build its search index in a build stage, from the one toolkit pin (#483)',
+         ('python3', '-m', 'unittest', 'discover', '-s', 'tests', '-p', 'test_image.py'),
+         tier='pr', serial=False, timeout=120),
 )
 
 
