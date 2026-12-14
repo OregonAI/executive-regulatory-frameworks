@@ -92,8 +92,8 @@ jobs:
       - run: pip install pyyaml
       # Install the toolkit at the SERVING pin -- the exact tag requirements.txt names and the
       # Dockerfile bakes -- so these gates prove the toolkit this corpus actually ships. ONLY that
-      # line: this repo's requirements.txt also pulls torch and sentence-transformers for
-      # serve-time semantic search, which no CI gate touches. The reusable workflows run the CI
+      # line: the other lines of requirements.txt serve the app and no CI gate needs them.
+      # The reusable workflows run the CI
       # track at `@v1` (corpus-toolkit ADR-0014); requirements.txt is the one pin left to move.
       - run: pip install "$(grep -E '^corpus-toolkit' requirements.txt)"
       # content_hash normalizes PDFs via pdftotext, same as the drift workflow. Without it
