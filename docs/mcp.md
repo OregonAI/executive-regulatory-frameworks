@@ -12,13 +12,12 @@ The generic engine and FastMCP wrapper live in [corpus-toolkit](https://github.c
 (`corpus_toolkit.mcp.framework` / `corpus_toolkit.mcp.server`, pinned in
 `requirements.txt`) — SQLite FTS5 index cached at `_meta/.cache/fts.db` (auto-rebuilt
 when the repo changes), graph queries over `_meta/graph.json`. This corpus supplies
-only its own data and three plugin modules (`_meta/corpus.yml`'s `plugins:` block):
+only its own data and two plugin modules (`_meta/corpus.yml`'s `plugins:` block):
 
 - `src/citation_schemes.py` — ORS/OAR/EO/DAS citation regex, OAR renumbering-map
   lookup, ORS repealed-disposition annotation
 - `src/snapshot_slice.py` — adapter for `repo_lib.snapshot_slice`'s ITCS/ORS-chapter/OAR
   shared-snapshot slicing rules
-- `src/semantic_search.py` — the vector-search layer (see below)
 
 Run `corpus-mcp-serve --config _meta/corpus.yml` (stdio by default, `--http` for
 streamable-HTTP).

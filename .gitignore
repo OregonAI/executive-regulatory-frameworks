@@ -37,8 +37,8 @@ _meta/.cache/conflict-runs/
 
 # A local copy of the semantic vector index (chunks.jsonl, vectors.i8.npy, meta.json), for
 # development only. The image builds its own at /embeddings from the documents it holds
-# (`corpus-build-semantic-index`, Dockerfile stage 1); nothing is committed, mounted or
-# uploaded. It must stay ignored: a populated folder that git does not ignore would add
+# (`corpus-build-semantic-index`, Dockerfile stage 1); nothing is committed or
+# uploaded (the cluster still mounts the old index over /embeddings until its own change). It must stay ignored: a populated folder that git does not ignore would add
 # `?? _meta/embeddings/...` to `git status --porcelain`, half of the FTS cache key, so the
 # index stamped at image build would be judged stale and rebuilt on the first request.
 # (`src/build_embeddings.py`, the older repo-local builder, writes here too.)

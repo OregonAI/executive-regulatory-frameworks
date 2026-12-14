@@ -28,7 +28,8 @@
 
 # STAGE 1 -- THE SEMANTIC INDEX (executive-regulatory-frameworks#483, corpus-toolkit#256). The
 # vector index is built HERE, from the content this image holds, so it cannot drift from it and
-# nothing is built by hand on a GPU host, uploaded or mounted. Only /embeddings leaves this
+# nothing is built by hand on a GPU host or uploaded (the cluster mounts the old index over
+# /embeddings until its own change; see the serving stage). Only /embeddings leaves this
 # stage: the fetched model (~131 MB) and model2vec (the `semantic-build` extra) stay behind,
 # because queries are encoded at run time by the shared encoder (set
 # CORPUS_SEMANTIC_ENCODER_URL when you run the image).

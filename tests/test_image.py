@@ -121,7 +121,7 @@ class FinalImageHoldsOnlyTheIndex(unittest.TestCase):
         self.assertIn("/embeddings/meta.json", body)
         self.assertIn("n_documents", body)
         self.assertIn("build_index", body)
-        self.assertRegex(body, r"n_documents[^;]*(==|!=)[^;]*n_documents|raise SystemExit|assert ")
+        self.assertRegex(body, r"assert\s+n\s*==\s*m")
 
     def test_the_fts_index_step_and_the_serving_command_remain(self):
         body = "\n".join(final_stage())
