@@ -7,6 +7,5 @@ corpus-toolkit[mcp,semantic] @ git+https://github.com/OregonAI/corpus-toolkit@v1
 # CORPUS_SEMANTIC_ENCODER_URL, which must serve that same model -- vectors from a different
 # model are in a different space and the scores are meaningless rather than merely worse.
 #
-#
 # Nothing else is installed for serving: torch and sentence-transformers (and the PyTorch CPU wheel
 # index) were removed with the old local bge-m3 builder (#483, #485).

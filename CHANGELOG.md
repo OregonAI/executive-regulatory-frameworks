@@ -10,6 +10,9 @@ corpus-wide changes from 2026-08-02 forward.
 
 ## [Unreleased]
 
+### Removed
+- 2026-12-14 — **The old local embeddings design is retired (#483, #485).** Deleted `src/build_embeddings.py` (the repo-local bge-m3 builder), its `build_embeddings --check` gate and `requirements-embeddings.txt`; `requirements.txt` no longer installs `torch`, `sentence-transformers` or the PyTorch CPU wheel index. The image builds its index with the toolkit's static-model builder and queries are encoded by the shared encoder, so the serving path imports none of them (the server import path was run with both packages blocked). `tests/test_image.py` now pins their absence. **Left in place:** `_meta/embeddings/projection.2d.json`, its `.gitignore` exception, `src/build_topic_projection.py` and the topic map (`viz/topic-map.html`, its gate and its entry on the published site): the map is user-facing, so whether to keep or retire it is a separate decision.
+
 ### Added
 - 2026-12-13 — **The `Dockerfile` builds the semantic (vector) index in the image build (#483, corpus-toolkit#256).** Stage 1 fetches the pinned static CPU model (`corpus-fetch-semantic-model`, checked against `_meta/semantic-model.manifest.json`) and builds the index (`corpus-build-semantic-index`); the serving image copies only `/embeddings` and sets `CORPUS_EMBEDDINGS_DIR`/`CORPUS_SEMANTIC_DIR`, so it holds the index for exactly its own content and no model, and the build fails if the index and the corpus disagree on document count.
   - **Config.** `_meta/corpus.yml` `plugins:` names `semantic_backend` (`model2vec`), `semantic_model` (`minishlab/potion-retrieval-32M`) and `semantic_model_revision` (a commit); the manifest is byte-identical to corpus-template's. Stage 1's toolkit install is derived from `requirements.txt` (still the only pin site), not from `requirements-embeddings.txt`, which here is the old hand-built index's toolchain.
