@@ -865,9 +865,10 @@ Semantic/vector search is wired in through the toolkit's `corpus_toolkit.semanti
 (Dockerfile stage 1, the pinned static model in `_meta/corpus.yml`) and served from
 `/embeddings`; it is never committed. Queries are encoded by the encoder at
 `CORPUS_SEMANTIC_ENCODER_URL`, which must serve the same model (a mismatch makes `/healthz`
-answer 503). `tests/test_image.py`, run as a gate, pins the Dockerfile shape. The older
-repo-local builder `src/build_embeddings.py` and `requirements-embeddings.txt` remain for local
-experiments only. Never hand-edit the vector artifact.
+answer 503). `tests/test_image.py`, run as a gate, pins the Dockerfile shape. The old
+repo-local builder (`src/build_embeddings.py`, bge-m3) and its `requirements-embeddings.txt`
+are gone (#483), and so are torch and sentence-transformers (#485). For a local index use the
+toolkit's `corpus-build-semantic-index`. Never hand-edit the vector artifact.
 
 ## Validation commands
 

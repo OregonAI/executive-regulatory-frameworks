@@ -2,9 +2,9 @@
 """Operationalize the conflict-candidates analysis that the 2026-07 pilot ran by hand.
 
 The pilot's output was already LLM-generated; only the *process* was manual. This makes
-it repeatable, attributable, and safe to re-run. It never runs at CI time — like
-build_embeddings.py, it produces a committed artifact offline and CI validates that
-artifact deterministically (build_conflict_candidates_data.py).
+it repeatable, attributable, and safe to re-run. It never runs at CI time — it produces a
+committed artifact offline and CI validates that artifact deterministically
+(build_conflict_candidates_data.py).
 
 UNIT OF ANALYSIS. The pilot fed one whole ORS chapter per request. That does not scale:
 ORS 409's implementing rules come to ~1.09M tokens, past any context window, and ORS 179

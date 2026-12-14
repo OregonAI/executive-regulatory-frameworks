@@ -28,8 +28,7 @@
 
 # STAGE 1 -- THE SEMANTIC INDEX (executive-regulatory-frameworks#483, corpus-toolkit#256). The
 # vector index is built HERE, from the content this image holds, so it cannot drift from it and
-# nothing is built by hand on a GPU host or uploaded (the cluster mounts the old index over
-# /embeddings until its own change; see the serving stage). Only /embeddings leaves this
+# nothing is built by hand on a GPU host or uploaded. Only /embeddings leaves this
 # stage: the fetched model (~131 MB) and model2vec (the `semantic-build` extra) stay behind,
 # because queries are encoded at run time by the shared encoder (set
 # CORPUS_SEMANTIC_ENCODER_URL when you run the image).
@@ -41,8 +40,7 @@ WORKDIR /repo
 # swaps the extras for [semantic-build], so the build stage installs the very ref the image
 # serves with and a release moves ONE file. Never write a version here: the org Renovate
 # preset moves requirements*.txt and workflows, not a Dockerfile, so a literal tag here would
-# be left behind by the next release (tests/test_image.py fails if one appears). NOT
-# requirements-embeddings.txt: in this repo that file is the old hand-built index's toolchain.
+# be left behind by the next release (tests/test_image.py fails if one appears).
 COPY requirements.txt .
 RUN pip install --no-cache-dir "$(sed -n 's/^\(corpus-toolkit\)\[[^]]*\] @/\1[semantic-build] @/p' requirements.txt)"
 # The fetch needs only corpus.yml and the manifest, so it stays cached until one of them
@@ -66,7 +64,7 @@ COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
 COPY . .
 # The index, and ONLY the index, from stage 1 (never /model, never /repo). Mounting a volume
-# over /embeddings at run time replaces it (the cluster does until its own change lands).
+# over /embeddings at run time replaces it.
 COPY --from=embeddings /embeddings /embeddings
 ENV CORPUS_EMBEDDINGS_DIR=/embeddings CORPUS_SEMANTIC_DIR=/embeddings
 # pre-build the FTS index so first request is instant (~70s at this corpus's size)

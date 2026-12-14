@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Compute the 2-D UMAP projection of the document embeddings and cache it.
 
-Run-once-after-embeddings step (like build_embeddings.py). UMAP over 68k int8 vectors is
+Run-once step over a local embeddings index. UMAP over 68k int8 vectors is
 minutes of compute and stochastic, so we do it once with a fixed seed and commit the small
 projected result; build_topic_map.py (the HTML generator) just reads this cache. The cache
 carries the embeddings fingerprint so it can be detected as stale after a re-embed.

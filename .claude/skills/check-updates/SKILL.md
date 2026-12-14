@@ -89,9 +89,8 @@ changes.
        python3 src/build_conflict_candidates_data.py && python3 src/build_conflict_candidates.py
        python3 src/build_topic_map.py            # reads the committed UMAP projection
 
-       # NOT run here: src/build_embeddings.py. It needs a GPU and a 2.3 GB model, its
-       # artifact is gitignored, and its CI gate soft-passes when absent — so semantic
-       # search silently keeps serving the previous index until someone rebuilds it.
+       # NOT run here: the semantic index. The Docker image builds its own from the
+       # content it holds (Dockerfile stage 1), so there is nothing to rebuild by hand.
 
    Then write a `Source-Updated` entry in the affected body's `CHANGELOG.md`
    (what changed, old→new hash prefixes, any TODO markers left for human review),

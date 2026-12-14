@@ -42,13 +42,11 @@ is embedded and L2-normalized, and int8-quantized so cosine is about int32 dot d
 `docs/semantic.md`.
 
 For local development, `corpus-build-semantic-index` (toolkit extra `semantic-build`) can write
-an index under `_meta/embeddings/`, which git ignores. The older repo-local builder
-`python3 src/build_embeddings.py` (default `BAAI/bge-m3`, 1024-dim, needs
-`requirements-embeddings.txt`) still exists, but the deployed image does not use it.
+an index under `_meta/embeddings/`, which git ignores. The older repo-local bge-m3
+builder (`src/build_embeddings.py`) and its `requirements-embeddings.txt` were removed (#483).
 
-**Until the cluster change that removes the old volume lands**, the deployed pod mounts the
-earlier bge-m3 index at `/embeddings`, which shadows the one in the image, and keeps using the
-bge-m3 encoder; the two switch together in that change.
+The deployed pod serves the index built in its image, encoded by the shared static encoder;
+it no longer mounts the old bge-m3 index.
 
 ## Local setup (stdio)
 

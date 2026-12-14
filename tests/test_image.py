@@ -168,14 +168,35 @@ class OneToolkitPinSite(unittest.TestCase):
             f"corpus-toolkit[semantic-build] @ git+https://github.com/OregonAI/corpus-toolkit@{tag}")
 
 
-class RequirementsEmbeddingsIsNotTheStageOneInstall(unittest.TestCase):
-    # This repo's `requirements-embeddings.txt` is NOT the template's build-extra file: it is the
-    # old hand-built index's toolchain (umap, torch, sentence-transformers). Stage 1 takes its
-    # install from `requirements.txt` instead, so a release still moves one file.
+class TheOldIndexToolchainIsGone(unittest.TestCase):
+    # #483 / #485: the image builds its index with the toolkit's static-model builder and queries
+    # are encoded by the shared encoder, so the repo-local bge-m3 builder and the packages only it
+    # needed (torch, sentence-transformers) must not come back.
+    def test_the_repo_local_builder_and_its_requirements_are_deleted(self):
+        self.assertFalse((ROOT / "src" / "build_embeddings.py").exists())
+        self.assertFalse((ROOT / "requirements-embeddings.txt").exists())
+
+    def test_serving_requirements_do_not_install_torch_or_sentence_transformers(self):
+        reqs = (ROOT / "requirements.txt").read_text(encoding="utf-8")
+        lines = [ln.split("#")[0].strip().lower() for ln in reqs.splitlines()]
+        for ln in lines:
+            self.assertNotRegex(ln, r"^(torch|sentence[-_]transformers)\b", ln)
+            self.assertNotIn("download.pytorch.org", ln)
+
     def test_dockerfile_never_reads_requirements_embeddings(self):
         text = (ROOT / "Dockerfile").read_text(encoding="utf-8")
         code = "\n".join(ln for ln in text.splitlines() if not ln.lstrip().startswith("#"))
         self.assertNotIn("requirements-embeddings", code)
+
+    def test_nothing_that_runs_imports_them(self):
+        pat = re.compile(r"^\s*(import|from)\s+(torch|sentence_transformers)\b", re.M)
+        for folder in ("src", "tests"):
+            for f in (ROOT / folder).rglob("*.py"):
+                self.assertIsNone(pat.search(f.read_text(encoding="utf-8")), f.name)
+
+    def test_the_gate_list_does_not_name_the_removed_builder(self):
+        gates = (ROOT / "tests" / "gates.py").read_text(encoding="utf-8")
+        self.assertNotIn("build_embeddings", gates)
 
 
 class LocalIndexIsNeverShipped(unittest.TestCase):
@@ -193,7 +214,7 @@ class LocalIndexIsNeverShipped(unittest.TestCase):
             self.assertEqual(p.returncode, 0, f"_meta/embeddings/{name} is not ignored by git")
 
     def test_the_tracked_projection_stays_tracked(self):
-        # Left alone on purpose by this change; a later change decides its fate.
+        # Still tracked: the published topic map's input (src/build_topic_map.py).
         p = subprocess.run(["git", "check-ignore", "-q", "_meta/embeddings/projection.2d.json"], cwd=ROOT)
         self.assertEqual(p.returncode, 1, "projection.2d.json must not be ignored")
 
