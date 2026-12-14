@@ -41,7 +41,6 @@ _meta/.cache/conflict-runs/
 # uploaded. It must stay ignored: a populated folder that git does not ignore would add
 # `?? _meta/embeddings/...` to `git status --porcelain`, half of the FTS cache key, so the
 # index stamped at image build would be judged stale and rebuilt on the first request.
-# (`src/build_embeddings.py`, the older repo-local builder, writes here too.)
 _meta/embeddings/*
 # ...except the 2-D projection, which is small and IS a committed CI input (build_topic_map).
 !_meta/embeddings/projection.2d.json

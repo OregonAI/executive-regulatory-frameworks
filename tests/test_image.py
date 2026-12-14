@@ -191,7 +191,7 @@ class TheOldIndexToolchainIsGone(unittest.TestCase):
     def test_nothing_that_runs_imports_them(self):
         pat = re.compile(r"^\s*(import|from)\s+(torch|sentence_transformers)\b", re.M)
         for folder in ("src", "tests"):
-            for f in (ROOT / folder).glob("*.py"):
+            for f in (ROOT / folder).rglob("*.py"):
                 self.assertIsNone(pat.search(f.read_text(encoding="utf-8")), f.name)
 
     def test_the_gate_list_does_not_name_the_removed_builder(self):
