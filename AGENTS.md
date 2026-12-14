@@ -860,15 +860,14 @@ notes: [docs/mcp.md](docs/mcp.md). The generic query engine
 logic and snapshot-slicing rules plug in via `src/citation_schemes.py` and
 `src/snapshot_slice.py` (see `_meta/corpus.yml`'s `plugins:` block). Its FTS cache lives
 in `_meta/.cache/` (gitignored) and rebuilds automatically when the repo changes.
-Semantic/vector search is optional and additive, wired in via `src/semantic_search.py`:
-it uses an int8 vector index under `_meta/embeddings/` (built offline by
-`src/build_embeddings.py`, refreshed after ingests). **The index is NOT committed** —
-`.gitignore` excludes it, so a fresh clone and CI both lack it and the `--check` gate
-soft-passes rather than verifying anything. Rebuild it by hand after an ingest; nothing
-will tell you it is stale. It needs the
-extras in `requirements-embeddings.txt` (numpy + a local embedding model); when those are
-absent the engine transparently falls back to keyword-only. Never hand-edit the vector
-artifact.
+Semantic/vector search is wired in through the toolkit's `corpus_toolkit.semantic.search`
+(`_meta/corpus.yml` `plugins:`). The int8 vector index is **built in the Docker image**
+(Dockerfile stage 1, the pinned static model in `_meta/corpus.yml`) and served from
+`/embeddings`; it is never committed. Queries are encoded by the encoder at
+`CORPUS_SEMANTIC_ENCODER_URL`, which must serve the same model (a mismatch makes `/healthz`
+answer 503). `tests/test_image.py`, run as a gate, pins the Dockerfile shape. The older
+repo-local builder `src/build_embeddings.py` and `requirements-embeddings.txt` remain for local
+experiments only. Never hand-edit the vector artifact.
 
 ## Validation commands
 

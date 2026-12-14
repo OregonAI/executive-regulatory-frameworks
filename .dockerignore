@@ -1,12 +1,11 @@
 .venv/
 _meta/.cache/
 __pycache__/
-# The embeddings artifact is MOUNTED, not copied: docker-compose.yml bind-mounts
-# /home/dzinck/mcp-assets/embeddings over /repo/_meta/embeddings read-only. Excluding it here
-# keeps 253 MiB of vectors out of the image and out of the registry, and lets the artifact be
-# replaced without a rebuild. (An earlier version of this comment said numpy was absent and
-# the vectors were unreadable dead weight — that stopped being true when serve-time semantic
-# search was enabled; requirements.txt now installs torch + sentence-transformers.)
+# A local index kept here for development is not copied: the image builds its own, in the
+# Dockerfile's first stage, from the documents it holds, and serves it from /embeddings. A
+# copied-in index would be one the image did not build from its own content. (This also keeps
+# the tracked projection.2d.json, the topic map's input, out of the image: the server never
+# reads it.)
 _meta/embeddings/
 # 1.04 GiB, and NOT read at runtime. Snapshots are the provenance evidence for
 # corpus-verify-provenance; grep confirms zero references to them anywhere under

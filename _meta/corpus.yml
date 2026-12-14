@@ -87,6 +87,19 @@ plugins:
   # encoder live in one process instead of one per corpus. Seven copies of bge-m3 is
   # ~14.8 GiB against a 14.1 GiB host; that is why six sibling corpora had no semantic
   # search at all until now.
+  #
+  # THE INDEX IS BUILT IN THE IMAGE (#483, corpus-toolkit#256). The Dockerfile's first stage
+  # fetches the model pinned by the three keys below (every file checked against
+  # _meta/semantic-model.manifest.json), builds the index from the documents the image holds,
+  # and leaves it at /embeddings (CORPUS_EMBEDDINGS_DIR). Queries are encoded by the shared
+  # encoder named by CORPUS_SEMANTIC_ENCODER_URL, so the serving image holds neither the model
+  # nor model2vec. A local index in `_meta/embeddings/` (gitignored, except the tracked
+  # projection.2d.json) is for development only. To change the model: change all three keys
+  # and regenerate the manifest (corpus-toolkit docs/semantic.md, "Building the index in the
+  # image build"). The keys go HERE: the toolkit reads them from `plugins:` only.
+  semantic_backend: "model2vec"
+  semantic_model: "minishlab/potion-retrieval-32M"
+  semantic_model_revision: "6fc8051fab2a1e0ee76689cf08c853792ac285e7"
   semantic_search_module: "corpus_toolkit.semantic.search"
   issuing_body_registry: "_meta/catalog/agencies.yml"
   issuing_body_registry_key: "organizations"
