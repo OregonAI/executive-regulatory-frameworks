@@ -229,15 +229,23 @@ CHECK_RULES = (
 # ------------------------------------------------------------------ what the Bulletin said
 
 
-class Census(namedtuple("Census", "bulletin url retrieved filings rows by_action "
+class Census(namedtuple("Census", "bulletin url retrieved filings rows named by_action "
                                   "by_state unread gaps unknown_targets")):
     """Everything the committed worklist says, counted. Nothing derived from a fetch.
 
     `by_action` and `by_state` are Counters over the SAME rows, so each is a partition of
     `rows` and either one disagreeing with it is a row that was dropped on the way to the
-    report -- which is the one way a report like this passes by carrying less."""
+    report -- which is the one way a report like this passes by carrying less.
+
+    `named` is every rule the bulletin was filed against: the ones with a row, and the ones a
+    filing leaves open. A filing nobody could read names nothing here."""
 
     __slots__ = ()
+
+    def filings_unread(self) -> int:
+        """Filings, not entries: the count `check_bulletin.py` refuses to write past."""
+        return check_bulletin.filings_lost((u.get("filing"), u.get("reason"))
+                                           for u in self.unread)
 
 
 def months_unread(bulletin: str, today) -> int:
@@ -276,6 +284,7 @@ def census(worklist) -> Census:
         retrieved=str(worklist.get("retrieved") or ""),
         filings=worklist.get("filings"),
         rows=rows,
+        named={str(r.get("number")) for r in rows} | set(legal_status.rules_left_open(worklist)),
         by_action=Counter(str(r.get("action")) for r in rows),
         by_state=Counter(str(r.get("corpus_state")) for r in rows),
         unread=list(worklist.get("unread_filings") or []),
@@ -570,7 +579,8 @@ class Report(namedtuple("Report", "census disagreement drift_path unread_months"
         if d is None and self.census.rows:
             out.append(("the disagreement could not be computed: no hash observation", 1))
         out += [("rule actions filed", len(c.rows)),
-                ("filings this reader could not open", len(c.unread)),
+                ("filings that could not be read, or leave open what is in force",
+                 c.filings_unread()),
                 ("rules missing from a chapter this corpus mirrors", len(c.gaps)),
                 ("renumbers whose destination the filing did not state",
                  len(c.unknown_targets))]
@@ -671,12 +681,13 @@ def issue_body(r: Report) -> str:
 
     L += ["## Unknowns", ""]
     if c.unread:
-        L += [f"**{len(c.unread)} filing(s) could not be read**, so the rules they name "
-              "are not in the worklist for a reason that is not *nothing happened to "
-              "them*:", ""]
+        L += [f"**{c.filings_unread()} filing(s) could not be read, or leave open what is in "
+              "force**, so the rules they are about are not in the worklist for a reason that "
+              "is not *nothing happened to them*:", ""]
         for u in c.unread:
             link = f" — {u.get('url')}" if u.get("url") else ""
-            L += [f"- `{u.get('filing')}` ({u.get('reason')}){link}"]
+            rules = f" about {', '.join(u['rules'])}" if u.get("rules") else ""
+            L += [f"- `{u.get('filing')}` ({u.get('reason')}){rules}{link}"]
         L += [""]
     else:
         L += ["Every filing in the operative table was read.", ""]
@@ -706,7 +717,7 @@ def check_body(r: Report, body: str) -> list:
         if str(u.get("filing")) not in body:
             failures.append(Failure(
                 "an-unread-filing-reaches-the-report", str(u.get("filing")),
-                "is a filing this reader could not open and the issue body does not name "
+                "is a filing whose rules nobody knows and the issue body does not name "
                 "it. Its rules are missing from the worklist for a reason that is not "
                 "`nothing happened to them`, and an issue that does not say so publishes "
                 "a parse failure as a quiet month"))
@@ -754,7 +765,7 @@ def issues_for(r: Report) -> list:
     """The issues this run files: exactly one, or none.
 
     A LIST, so `the-run-files-one-issue` has something to count. The number this returns
-    is the whole of ADR 0006's "one issue per run, not per rule": August 2026 named 549
+    is the whole of ADR 0006's "one issue per run, not per rule": a month files hundreds of
     rule actions and a 25-issue cap makes per-rule filing a way of reporting 25 of them."""
     if not r.should_file():
         return []
@@ -1160,10 +1171,9 @@ def build() -> tuple:
             "so with the same confidence it uses for a rule that genuinely has no source")]
     path = drift_path()
     observation = read_drift(path, manifest)
-    named = {str(r.get("number")) for r in c.rows}
-    d = classify(named, observation)
+    d = classify(c.named, observation)
     failures = check_census(c, check_bulletin.ACTIONS, check_bulletin.CORPUS_STATES)
-    failures += check_disagreement(named, observation, d)
+    failures += check_disagreement(c.named, observation, d)
     return Report(census=c, disagreement=d, drift_path=path.name,
                   unread_months=months_unread(c.bulletin, date.today())), failures
 
@@ -1311,8 +1321,7 @@ def _observe(tmp, manifest, *moved, unseeded=()):
 
 def _report_of(worklist, observation, unread_months=0) -> Report:
     c = census(worklist)
-    named = {str(r.get("number")) for r in c.rows}
-    return Report(census=c, disagreement=classify(named, observation),
+    return Report(census=c, disagreement=classify(c.named, observation),
                   drift_path=DRIFT_FILE, unread_months=unread_months)
 
 
@@ -1366,6 +1375,15 @@ def _proof_the_body_carries_what_it_counts(check) -> None:
     check("a body that dropped the unread filing is caught",
           any(f.rule == "an-unread-filing-reaches-the-report"
               for f in check_body(r, body.replace("AON 12-2026", "AON 99-9999"))))
+    # Two reasons, one filing; and what is said of it is true of a filing that was read too.
+    twice = _report_of(_fixture_worklist(("999-001-0010", "amend", "held"), unread=[
+        {"filing": "AON 12-2026", "reason": "action-line-truncated"},
+        {"filing": "AON 12-2026", "reason": "effect-unclear", "rules": ["999-001-0040"]}]), None)
+    check("a filing listed for two reasons is one filing, in the issue and in what files it",
+          "**1 filing(s) could not be read, or leave open what is in force**" in issue_body(twice)
+          and 1 in [n for label, n in twice.findings() if "leave open what is in force" in label])
+    check("...and the issue names the rules it leaves open",
+          "`AON 12-2026` (effect-unclear) about 999-001-0040" in issue_body(twice))
     check("the coverage-gap rule number reaches the body", "999-002-0020" in body)
     check("a body that dropped the coverage-gap rules is caught",
           any(f.rule == "a-coverage-gap-reaches-the-report" and f.site == "999-002-0020"
@@ -1437,6 +1455,13 @@ def _proof_the_four_cases(check, tmp) -> None:
     check("named and never watched is its own outcome, not `still`",
           d.not_watched == ["888-001-0010"]
           and "888-001-0010" not in d.filed_not_moved)
+    # A FILING THAT LEAVES OPEN WHAT IS IN FORCE HAS NO ROW, AND IS AN ANNOUNCEMENT. Its rule
+    # moving is not a change nobody announced.
+    part = _report_of(_fixture_worklist(("999-001-0020", "amend", "held"), unread=[
+        {"filing": "AON 8-2026", "reason": "effect-unclear", "rules": ["999-001-0010"]}]), obs)
+    check("a rule a filing leaves open is one the Bulletin named",
+          (part.disagreement.agreement, part.disagreement.unannounced)
+          == (["999-001-0010"], ["999-001-0030"]))
     body = issue_body(_report_of(_fixture_worklist(*[(n, "amend", "held") for n in
                                                      sorted(named)]), obs))
     check("the loud case is reported FIRST -- before the without-alarm section",

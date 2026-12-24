@@ -5,11 +5,16 @@
 #   does not hold the rule. A COVERAGE GAP, not a boundary.
 # corpus_state: chapter_not_mirrored          — the chapter is outside this corpus's
 #   selection. Not a fault.
+# 2026-12-24: 21 rows were taken out and APD 18-2026 listed by a script, because the site could
+# not be read again with the repaired reader (CHANGELOG). Reading this bulletin again replaces it.
 bulletin: August 2026 (bulltnRsn=1761)
 bulletin_url: https://secure.sos.state.or.us/oard/displayBulletin.action?bulltnRsn=1761
 retrieved: '2026-08-31'
 filings: 159
-unread_filings: []
+unread_filings:
+- filing: "APD 18-2026"
+  reason: effect-unclear
+  rules: [411-057-0100, 411-057-0110, 411-057-0140, 411-057-0160, 411-057-0165, 411-057-0170]
 rules:
 - number: 123-061-0010
   action: amend
@@ -53,9 +58,6 @@ rules:
 - number: 170-002-0147
   action: adopt
   corpus_state: held
-- number: 170-002-0147
-  action: repeal
-  corpus_state: held
 - number: 170-150-0005
   action: adopt
   corpus_state: held
@@ -73,9 +75,6 @@ rules:
   corpus_state: held
 - number: 250-020-0161
   action: amend
-  corpus_state: held
-- number: 250-020-0161
-  action: suspend
   corpus_state: held
 - number: 257-015-0080
   action: amend
@@ -131,14 +130,8 @@ rules:
 - number: 291-082-0105
   action: amend
   corpus_state: held
-- number: 291-082-0105
-  action: repeal
-  corpus_state: held
 - number: 291-082-0110
   action: amend
-  corpus_state: held
-- number: 291-082-0110
-  action: repeal
   corpus_state: held
 - number: 291-082-0115
   action: amend
@@ -167,17 +160,11 @@ rules:
 - number: 291-104-0111
   action: amend
   corpus_state: held
-- number: 291-104-0111
-  action: repeal
-  corpus_state: held
 - number: 291-104-0116
   action: amend
   corpus_state: held
 - number: 291-104-0125
   action: amend
-  corpus_state: held
-- number: 291-104-0125
-  action: repeal
   corpus_state: held
 - number: 291-104-0135
   action: amend
@@ -190,9 +177,6 @@ rules:
   corpus_state: held
 - number: 309-035-0158
   action: amend
-  corpus_state: held
-- number: 309-035-0158
-  action: suspend
   corpus_state: held
 - number: 309-037-0200
   action: adopt
@@ -536,9 +520,6 @@ rules:
 - number: 410-141-3830
   action: amend
   corpus_state: held
-- number: 410-141-3830
-  action: repeal
-  corpus_state: held
 - number: 410-172-0705
   action: amend
   corpus_state: held
@@ -598,24 +579,6 @@ rules:
   corpus_state: held
 - number: 411-052-0035
   action: amend
-  corpus_state: held
-- number: 411-057-0100
-  action: suspend
-  corpus_state: held
-- number: 411-057-0110
-  action: suspend
-  corpus_state: held
-- number: 411-057-0140
-  action: suspend
-  corpus_state: held
-- number: 411-057-0160
-  action: suspend
-  corpus_state: held
-- number: 411-057-0165
-  action: suspend
-  corpus_state: held
-- number: 411-057-0170
-  action: suspend
   corpus_state: held
 - number: 411-318-0005
   action: amend
@@ -767,17 +730,11 @@ rules:
 - number: 461-145-0455
   action: amend
   corpus_state: held
-- number: 461-145-0455
-  action: repeal
-  corpus_state: held
 - number: 461-160-0620
   action: amend
   corpus_state: held
 - number: 461-170-0011
   action: amend
-  corpus_state: held
-- number: 461-170-0011
-  action: repeal
   corpus_state: held
 - number: 462-001-0008
   action: amend
@@ -851,23 +808,14 @@ rules:
 - number: 635-004-0275
   action: amend
   corpus_state: held
-- number: 635-004-0275
-  action: suspend
-  corpus_state: held
 - number: 635-004-0585
   action: amend
-  corpus_state: held
-- number: 635-004-0585
-  action: suspend
   corpus_state: held
 - number: 635-011-0100
   action: amend
   corpus_state: held
 - number: 635-016-0500
   action: amend
-  corpus_state: held
-- number: 635-016-0500
-  action: suspend
   corpus_state: held
 - number: 635-023-0130
   action: amend
@@ -880,9 +828,6 @@ rules:
   corpus_state: held
 - number: 635-041-0076
   action: amend
-  corpus_state: held
-- number: 635-041-0076
-  action: suspend
   corpus_state: held
 - number: 635-042-0010
   action: amend
@@ -1516,9 +1461,6 @@ rules:
   corpus_state: held
 - number: 875-010-0031
   action: amend
-  corpus_state: held
-- number: 875-010-0031
-  action: repeal
   corpus_state: held
 - number: 918-098-1028
   action: amend

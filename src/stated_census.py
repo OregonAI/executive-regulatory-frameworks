@@ -374,7 +374,7 @@ def _legal_status_docs_measurement() -> dict:
     committed rule document (CONTEXT.md's *Legal status*), the temporary-suspension
     History count (CONTEXT.md's *Filed force action*), and the Bulletin-filed force-action
     tally over the committed OAR catalog (CONTEXT.md's *Legal status* and *Filed force
-    action* -- "66 repeals and 34 suspensions", added by #307 code review: `legal_status.py
+    action* -- the filed repeals and suspensions, added by #307 code review: `legal_status.py
     --check` already printed this `Counter` every run, and it sat as an `observed:` mark
     only because nothing exposed it by name). All THREE count something different --
     document status VALUES, History TEXT, and catalog-row ACTIONS -- unlike

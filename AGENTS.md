@@ -470,12 +470,14 @@ Single-context — `CONTEXT.md` and `docs/adr/` at the repo root. See
   document that stopped agreeing with the catalog row it was stamped from. `--selftest` proves
   every one of those can fail, the two mutations included.
   A REPEALED OR SUSPENDED RULE IS MARKED, NEVER DELETED (#229, ADR 0006). The August 2026
-  bulletin filed **66 repeals and 34 suspensions** against rules this corpus holds, and every
+  bulletin filed **58 repeals and 25 suspensions** against rules this corpus holds, and every
   one was served `current`. `python3 src/legal_status.py --mark` derives them from
   `_meta/bulletin-worklist.yml` onto the catalog row — `legal_status`, `legal_status_action`
   and `legal_status_notice`, none of which may appear without the others — and
   `python3 src/enrich_oar.py` stamps the documents from there, so the catalog writes and the
-  document reads. **Nothing is deleted**: path, ingest status and file are untouched, because
+  document reads. `--mark` also takes back a mark that this same bulletin does not file,
+  unless a filing on the worklist's unread list may be the one that files it.
+  **Nothing is deleted**: path, ingest status and file are untouched, because
   this corpus mirrors ORS sections that cite administrative rules and a deleted rule breaks
   every citation pointing at it. **A SUSPENSION IS NOT A REPEAL** — the shared schema enum has
   one word for a loss of force and it means a permanent one, so a suspension is stamped
@@ -483,7 +485,7 @@ Single-context — `CONTEXT.md` and `docs/adr/` at the repo root. See
   the part it cannot — the gap in the shared enum is filed as corpus-toolkit#159 rather
   than papered over. `--check` also reads the worklist and fails if a filed repeal or
   suspension is not recorded, which is the only rule here that deleting information cannot
-  satisfy. The 100 rules are listed in REVIEW.md, because a claim about legal force reaches a
+  satisfy. The 83 rules are listed in REVIEW.md, because a claim about legal force reaches a
   person rather than being applied silently.
   A RULE'S OWN HISTORY CAN ALSO SAY IT SUNSET OR IS SUSPENDED (#441, operator decision
   2026-10-07). `legal_status.history_force()` reads two things from the History text, and
@@ -564,8 +566,8 @@ Single-context — `CONTEXT.md` and `docs/adr/` at the repo root. See
   fetch a new bulletin, and `months_unread()` counts the ones published since and puts the
   count at the top of the issue — without it the September run rebuilds August's report,
   matches August's issue title and exits 0 having filed nothing.
-  ONE ISSUE PER RUN, NEVER ONE PER RULE: 549 rule
-  actions against a 25-issue cap makes per-rule filing a way of reporting 25 of them
+  ONE ISSUE PER RUN, NEVER ONE PER RULE: a month files hundreds of rule
+  actions, and against a 25-issue cap per-rule filing is a way of reporting 25 of them
   (corpus-toolkit#67). A RUN WITH NOTHING TO REPORT FILES NO ISSUE, and `--check` fires that
   rule in BOTH directions — a `should_file` that always says no satisfies the criterion by
   reporting nothing ever. HASHING IS NOT REPLACED: ADR 0006 keeps it for the one job it

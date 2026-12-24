@@ -306,7 +306,7 @@ The document prints a different date than its listing of record (known site typo
 - `rules/165/020/oar-165-020-0125-v25321.md` — rule has zero relationship edges — link_graph.py found no authority citation (or naming pair) to resolve; add/verify one manually
 - `rules/166/ (93 rules)` — correct non-links — 79 cite only chapter-level authority (no section to link to); 14 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/167/ (20 rules)` — correct non-links — 3 cite only chapter-level authority (no section to link to); 17 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
-- `rules/170/ (18 rules)` — correct non-links — 18 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
+- `rules/170/ (17 rules)` — correct non-links — 17 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/171/ (3 rules)` — correct non-links — 3 cite only chapter-level authority (no section to link to); per-rule detail in each file's legal_authority
 - `rules/173/ (23 rules)` — correct non-links — 23 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/177/ (35 rules)` — correct non-links — 35 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
@@ -321,7 +321,7 @@ The document prints a different date than its listing of record (known site typo
 - `rules/259/ (4 rules)` — correct non-links — 4 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/265/ (2 rules)` — correct non-links — 2 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/274/ (54 rules)` — correct non-links — 16 cite only chapter-level authority (no section to link to); 38 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
-- `rules/291/ (25 rules)` — correct non-links — 25 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
+- `rules/291/ (23 rules)` — correct non-links — 23 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/309/ (54 rules)` — correct non-links — 54 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/325/ (77 rules)` — correct non-links — 77 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/330/ (228 rules)` — correct non-links — 82 cite only chapter-level authority (no section to link to); 146 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
@@ -342,7 +342,7 @@ The document prints a different date than its listing of record (known site typo
 - `rules/407/ (14 rules)` — correct non-links — 14 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/409/ (27 rules)` — correct non-links — 27 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/409/015/oar-409-015-0022.md` — rule has zero relationship edges — link_graph.py found no authority citation (or naming pair) to resolve; add/verify one manually
-- `rules/410/ (99 rules)` — correct non-links — 99 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
+- `rules/410/ (98 rules)` — correct non-links — 98 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/411/ (6 rules)` — correct non-links — 6 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/411/340/oar-411-340-0135.md` — rule has zero relationship edges — link_graph.py found no authority citation (or naming pair) to resolve; add/verify one manually
 - `rules/413/ (54 rules)` — correct non-links — 54 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
@@ -359,7 +359,7 @@ The document prints a different date than its listing of record (known site typo
 - `rules/440/ (7 rules)` — correct non-links — 1 cite only chapter-level authority (no section to link to); 6 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/441/ (62 rules)` — correct non-links — 1 cite only chapter-level authority (no section to link to); 61 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/459/ (41 rules)` — correct non-links — 3 cite only chapter-level authority (no section to link to); 38 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
-- `rules/461/ (37 rules)` — correct non-links — 37 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
+- `rules/461/ (35 rules)` — correct non-links — 35 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/462/ (4 rules)` — correct non-links — 1 cite only chapter-level authority (no section to link to); 3 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/471/ (9 rules)` — correct non-links — 2 cite only chapter-level authority (no section to link to); 7 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/543/ (5 rules)` — correct non-links — 4 cite only chapter-level authority (no section to link to); 1 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
@@ -461,7 +461,7 @@ The document prints a different date than its listing of record (known site typo
 - `rules/859/400/oar-859-400-0025.md` — rule has zero relationship edges — link_graph.py found no authority citation (or naming pair) to resolve; add/verify one manually
 - `rules/860/ (51 rules)` — correct non-links — 11 cite only chapter-level authority (no section to link to); 40 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/863/ (48 rules)` — correct non-links — 1 cite only chapter-level authority (no section to link to); 47 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
-- `rules/875/ (7 rules)` — correct non-links — 7 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
+- `rules/875/ (6 rules)` — correct non-links — 6 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/877/ (3 rules)` — correct non-links — 1 cite only chapter-level authority (no section to link to); 2 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/918/ (35 rules)` — correct non-links — 35 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/943/ (26 rules)` — correct non-links — 26 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
@@ -492,18 +492,11 @@ ORS catalog entries whose section text couldn't be found in the chapter HTML (li
 - `ORS 569.150` — no section in force and no repealed-section stub is printed under this number: no paragraph of the c
 - `ORS 701.900` — the chapter page prints this number only as the bracket stub of a repealed or renumbered section; no
 
-## Rules the Oregon Bulletin took out of force — verify each (104)
+## Rules the Oregon Bulletin took out of force — verify each (83)
 
 The Bulletin is the official monthly digest of rule filings, and these are the rules it repealed or suspended that this corpus holds. Per ADR 0006 the document is MARKED and KEPT: every citation pointing at it still resolves, and its `status` frontmatter now says it is not current text. An amendment is a text refresh that re-ingests on its own; a claim about legal FORCE is not applied silently, which is why these are listed here. A SUSPENSION IS NOT A REPEAL — every suspension Oregon files carries an end date, so check whether one has lapsed before treating the rule as gone. Derived from `_meta/catalog/oar.yml` (`legal_status`), written by `python3 src/legal_status.py --mark`; verify each against the bulletin named beside it and record the review in the file.
 
 - `OAR 165-002-0010` — suspend — the document is stamped `status: superseded` and stays retrievable; filed in August 2026 (bulltnRsn=1761)
-- `OAR 170-002-0147` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in August 2026 (bulltnRsn=1761)
-- `OAR 250-020-0161` — suspend — the document is stamped `status: superseded` and stays retrievable; filed in August 2026 (bulltnRsn=1761)
-- `OAR 291-082-0105` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in August 2026 (bulltnRsn=1761)
-- `OAR 291-082-0110` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in August 2026 (bulltnRsn=1761)
-- `OAR 291-104-0111` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in August 2026 (bulltnRsn=1761)
-- `OAR 291-104-0125` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in August 2026 (bulltnRsn=1761)
-- `OAR 309-035-0158` — suspend — the document is stamped `status: superseded` and stays retrievable; filed in August 2026 (bulltnRsn=1761)
 - `OAR 350-011-0001` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in August 2026 (bulltnRsn=1761)
 - `OAR 350-011-0003` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in August 2026 (bulltnRsn=1761)
 - `OAR 350-011-0004` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in August 2026 (bulltnRsn=1761)
@@ -545,20 +538,7 @@ The Bulletin is the official monthly digest of rule filings, and these are the r
 - `OAR 350-016-0022` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in August 2026 (bulltnRsn=1761)
 - `OAR 350-016-0024` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in August 2026 (bulltnRsn=1761)
 - `OAR 350-016-0025` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in August 2026 (bulltnRsn=1761)
-- `OAR 410-141-3830` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in August 2026 (bulltnRsn=1761)
-- `OAR 411-057-0100` — suspend — the document is stamped `status: superseded` and stays retrievable; filed in August 2026 (bulltnRsn=1761)
-- `OAR 411-057-0110` — suspend — the document is stamped `status: superseded` and stays retrievable; filed in August 2026 (bulltnRsn=1761)
-- `OAR 411-057-0140` — suspend — the document is stamped `status: superseded` and stays retrievable; filed in August 2026 (bulltnRsn=1761)
-- `OAR 411-057-0160` — suspend — the document is stamped `status: superseded` and stays retrievable; filed in August 2026 (bulltnRsn=1761)
-- `OAR 411-057-0165` — suspend — the document is stamped `status: superseded` and stays retrievable; filed in August 2026 (bulltnRsn=1761)
-- `OAR 411-057-0170` — suspend — the document is stamped `status: superseded` and stays retrievable; filed in August 2026 (bulltnRsn=1761)
 - `OAR 461-135-0880` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in August 2026 (bulltnRsn=1761)
-- `OAR 461-145-0455` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in August 2026 (bulltnRsn=1761)
-- `OAR 461-170-0011` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in August 2026 (bulltnRsn=1761)
-- `OAR 635-004-0275` — suspend — the document is stamped `status: superseded` and stays retrievable; filed in August 2026 (bulltnRsn=1761)
-- `OAR 635-004-0585` — suspend — the document is stamped `status: superseded` and stays retrievable; filed in August 2026 (bulltnRsn=1761)
-- `OAR 635-016-0500` — suspend — the document is stamped `status: superseded` and stays retrievable; filed in August 2026 (bulltnRsn=1761)
-- `OAR 635-041-0076` — suspend — the document is stamped `status: superseded` and stays retrievable; filed in August 2026 (bulltnRsn=1761)
 - `OAR 695-046-0195` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in August 2026 (bulltnRsn=1761)
 - `OAR 813-001-0002` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in August 2026 (bulltnRsn=1761)
 - `OAR 813-001-0003` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in August 2026 (bulltnRsn=1761)
@@ -593,7 +573,6 @@ The Bulletin is the official monthly digest of rule filings, and these are the r
 - `OAR 813-060-0040` — suspend — the document is stamped `status: superseded` and stays retrievable; filed in August 2026 (bulltnRsn=1761)
 - `OAR 813-060-0044` — suspend — the document is stamped `status: superseded` and stays retrievable; filed in August 2026 (bulltnRsn=1761)
 - `OAR 813-060-0045` — suspend — the document is stamped `status: superseded` and stays retrievable; filed in August 2026 (bulltnRsn=1761)
-- `OAR 875-010-0031` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in August 2026 (bulltnRsn=1761)
 - `OAR 918-311-0060` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in August 2026 (bulltnRsn=1761)
 - `OAR 918-674-0025` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in August 2026 (bulltnRsn=1761)
 - `OAR 918-674-0033` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in August 2026 (bulltnRsn=1761)

@@ -100,6 +100,8 @@ turns out to be an executive order's, and the cost of the other direction is a s
 of Oregon law nobody knows about."""
 import argparse
 import ast
+import contextlib
+import io
 import re
 import sys
 import tempfile
@@ -337,10 +339,12 @@ def resolve(*, bulletin=None, history_repealed=None, existing=None,
 SUNSET_RE = re.compile(r"Sunset on (\d{1,2})[-/](\d{1,2})[-/](\d{4})")
 _DATE_RE = re.compile(r"\b(\d{1,2})[-/](\d{1,2})[-/](\d{4}|\d{2})\b")
 _ACTION_ID = r"[A-Z]{2,8} \d+-\d{4}"
-# "ELECT 14-2026, temporary suspend filed 07/01/2026, effective 07/01/2026 through 12/27/2026"
-# ("temporary suspends temporary X" too). The NEWEST action leads the History.
+# "ELECT 14-2026, temporary suspend filed 07/01/2026, effective 07/01/2026 through 12/27/2026".
+# The NEWEST action leads the History. "APD 18-2026, temporary suspends temporary APD 13-2026,
+# filed ..." names the version it ends, and `_suspension()` says what that comes to.
 SUSPEND_TEMP_RE = re.compile(
-    rf"^({_ACTION_ID}), temporary suspends?\b.*?filed \d{{2}}/\d{{2}}/\d{{4}}, "
+    rf"^({_ACTION_ID}), temporary suspends?(?: temporary ({_ACTION_ID}))?\b"
+    r".*?filed \d{2}/\d{2}/\d{4}, "
     r"effective (\d{2}/\d{2}/\d{4})(?: through (\d{2}/\d{2}/\d{4}))?")
 # older style: "Suspended by ID 12-2015, f. & cert. ef. 10-16-15" at the head of the History
 SUSPEND_LEADING_RE = re.compile(
@@ -463,9 +467,15 @@ def _suspension(history: str, today):
     h = history.strip()
     m = SUSPEND_TEMP_RE.match(h)
     if m:
+        # ONLY A TEMPORARY VERSION ENDED, so the permanent text applies again -- unless that
+        # version is what adopted the rule, and there is no other text.
+        version = m.group(2)
+        if version and f"{version}, temporary adopt filed" not in h:
+            return None
+
         def d(x):
             return datetime.strptime(x, "%m/%d/%Y").date() if x else None
-        susp = Suspension(m.group(1), d(m.group(2)), d(m.group(3)))
+        susp = Suspension(m.group(1), d(m.group(3)), d(m.group(4)))
     else:
         m = SUSPEND_LEADING_RE.match(h)
         if not m:
@@ -579,10 +589,20 @@ def filed_force_actions(worklist) -> dict:
     return filed
 
 
+def rules_left_open(worklist) -> dict:
+    """{rule number: the filing} for every rule a filing is about whose lines leave open what is
+    in force (`effect-unclear`; the worklist names it beside the filing, not as a row). What
+    the filing did is a person's to read. THAT it is about the rule is known: such a rule is
+    neither unannounced nor unwatched, and the filing says nothing about any other rule."""
+    return {str(number): str(entry.get("filing"))
+            for entry in worklist.get("unread_filings") or [] if isinstance(entry, dict)
+            for number in entry.get("rules") or []}
+
+
 def catalog_force_action_counts(catalog=None) -> dict:
     """How many committed OAR catalog rows carry each Bulletin-filed FORCE action
     (`legal_status_action`) -- CONTEXT.md's *Legal status* and *Filed force action*
-    entries' "66 repeals and 34 suspensions" (#307 code review: `cmd_check()` already
+    entries' counts of filed repeals and suspensions (#307 code review: `cmd_check()` already
     prints exactly this `Counter` every run, so those two figures sat as `observed:` marks
     only because nothing exposed the count it was already computing by name).
 
@@ -613,6 +633,14 @@ def mark(catalog, worklist) -> tuple:
     status: this corpus mirrors ORS sections that cite administrative rules, and a citation
     resolves through the catalog row and the file it names. What changes is three keys on
     a row that keeps everything else it had.
+
+    A MARK THIS WORKLIST'S OWN BULLETIN DOES NOT FILE IS TAKEN BACK, which is what a month
+    read again by a repaired reader comes to. Without it the row `the-notice-names-the-filing`
+    refuses could not be cleared by the command that finding names. Not where a filing could
+    not be read, which may hold the repeal that is missing: one that names the rules it leaves
+    open keeps the marks on those, any other keeps them all. A row citing any other bulletin is
+    left alone: this worklist cannot say anything about it. TAKING BACK REMOVES, IT DOES NOT
+    RESTORE: a mark of an earlier bulletin that this one had overwritten is gone.
 
     THE CATALOG WRITES AND THE DOCUMENT READS. This function stops at the catalog;
     `enrich_oar.py` stamps the document from `bulletin_status_by_rule()`, so a legal status
@@ -649,7 +677,32 @@ def mark(catalog, worklist) -> tuple:
         for key, value in zip(MARKED_KEYS, (status, action, notice)):
             row[key] = value
         changed += 1
+    for number, row in rows.items():
+        if (notice and row.get(NOTICE_KEY) == notice and number not in filed
+                and not filings_that_may_file(number, worklist)):
+            for key in MARKED_KEYS:
+                row.pop(key, None)
+            changed += 1
     return changed, problems
+
+
+def filings_that_may_file(number, worklist) -> list:
+    """What may hold an action on this rule that the worklist has no row for, by name: a filing
+    that leaves open what is in force for this very rule, and every filing that names no rules.
+    A worklist without rows, or without a word on what was unread, may lack anything."""
+    unread = worklist.get("unread_filings")
+    if not worklist.get("rules") or not isinstance(unread, list):
+        return [f"{_label(WORKLIST)}, which does not say what was unread"]
+    return [str(u.get("filing") if isinstance(u, dict) else u) for u in unread
+            if not isinstance(u, dict) or not u.get("rules") or number in u["rules"]]
+
+
+def the_unread_may_hold_it(filings) -> str:
+    """What a finding says about a row whose filing may be among those: could not check, and
+    the two ways to check."""
+    return (f"What the worklist lists as unread may hold it ({', '.join(filings)}): open that "
+            "and enter the rule's action as a row, or read the bulletin again once it can be "
+            "opened -- run: python3 src/check_bulletin.py --rsn <n>")
 
 
 def catalog_rules(catalog=None):
@@ -1004,8 +1057,8 @@ def check_filings(catalog, worklist) -> list:
     """The rule that makes every other rule here unsatisfiable by doing nothing.
 
     Everything in `check_committed` checks a row that EXISTS. Strip the three keys off all
-    100 of them and every one of those rules passes on a corpus publishing 66 repealed
-    rules as `current` -- a gate a blank field satisfies, which is the shape #226 and #228
+    of them and every one of those rules passes on a corpus publishing every repealed
+    rule as `current` -- a gate a blank field satisfies, which is the shape #226 and #228
     both had to close. This one reads the NOTICE and asks what is missing from the catalog,
     so the only way to satisfy it is to have done the work.
 
@@ -1033,7 +1086,7 @@ def check_filings(catalog, worklist) -> list:
             "filed are different things -- run: python3 src/check_bulletin.py")]
     rows = {r["number"]: r for r in catalog_rules(catalog) if r.get("number")}
     notice = worklist.get("bulletin")
-    filed = filed_force_actions(worklist)
+    filed, left_open = filed_force_actions(worklist), rules_left_open(worklist)
     failures = []
     for number, (status, action) in sorted(filed.items()):
         row = rows.get(number)
@@ -1052,13 +1105,46 @@ def check_filings(catalog, worklist) -> list:
                 f"served as though nothing had happened -- run: {REGENERATE}"))
     for number, row in sorted(rows.items()):
         if row.get(NOTICE_KEY) == notice and number not in filed:
+            unread = filings_that_may_file(number, worklist)
             failures.append(Failure(
                 "the-notice-names-the-filing", f"{number}",
-                f"cites {notice!r} for a {row.get(ACTION_KEY)!r} that bulletin filed "
-                "against no rule this corpus holds. A claim about Oregon law whose "
-                "citation does not support it is worse than one with no citation, because "
-                "it looks checked"))
+                f"cites {notice!r} for a {row.get(ACTION_KEY)!r} the worklist has no row for. A "
+                "claim about Oregon law whose citation does not support it is worse than one "
+                "with no citation, because it looks checked. "
+                + (f"Read {left_open[number]}, whose lines leave open what is in force. Out of "
+                   "force: move the rule from `unread_filings` to a row with its action in "
+                   f"{_label(WORKLIST)}. In force: take {', '.join(MARKED_KEYS)} off its "
+                   f"catalog row and run: python3 src/enrich_oar.py oar-{number}"
+                   if number in left_open else
+                   the_unread_may_hold_it(unread) if unread else f"Run: {REGENERATE}")))
     return failures
+
+
+def marks_not_filed(before, catalog, worklist) -> list:
+    """The lines `--mark` prints about marks this bulletin files nothing for: the ones it took
+    back (`before` is `bulletin_status_by_rule()` from before the write) and the ones it had to
+    leave because the month was not read whole. [] where there is neither.
+
+    A CLAIM ABOUT FORCE IS NOT WITHDRAWN SILENTLY, and not left standing silently either."""
+    taken_back = sorted(set(before) - set(bulletin_status_by_rule(catalog)))
+    left = sorted(f.site for f in check_filings(catalog, worklist)
+                  if f.rule == "the-notice-names-the-filing")
+    lines = []
+    if taken_back:
+        lines += [f"taken back: {len(taken_back)} rule(s) the bulletin does not file a repeal or "
+                  "suspension of"]
+        lines += [f"  OAR {number} (was {before[number]!r})" for number in taken_back]
+        lines += ["a marked rule is not re-ingested, so their text may be old -- run: python3 "
+                  "src/reingest_oar.py --run"]
+    if left:
+        left_open = rules_left_open(worklist)
+        unread = dict.fromkeys(filing for number in left
+                               for filing in filings_that_may_file(number, worklist))
+        lines += [f"left marked: {len(left)} rule(s) the worklist has no repeal or suspension "
+                  f"of. What is on its unread list may be one -- open: {', '.join(unread)}"]
+        lines += [f"  OAR {number}" + (f" -- {left_open[number]}" if number in left_open else "")
+                  for number in left]
+    return lines
 
 
 # The `status:` line of a rule document, read off the text. The whole frontmatter is not
@@ -1449,8 +1535,8 @@ def cmd_check() -> int:
     n_rules = sum(1 for _ in catalog_rules(catalog))
     # THE CENSUS LINE, printed on every clean run, because a rule that can only be watched
     # NOT firing is one nobody can tell from a rule that stopped running. The Bulletin-set
-    # count was zero until #229 recorded the August 2026 bulletin's 66 repeals and 34
-    # suspensions; it is on screen so a run that silently went back to zero is visible.
+    # count was zero until #229 recorded the August 2026 bulletin; it is on screen so a run
+    # that silently went back to zero is visible.
     print(f"{len(sites)} legal-status write(s) across "
           f"{len({s.path for s in sites})} module(s), every one marked: "
           + ", ".join(f"{p.lower()} {sum(1 for s in sites if s.purpose == p)}"
@@ -1466,7 +1552,7 @@ def cmd_check() -> int:
           f"Bulletin-set `{CATALOG_KEY}`, every one STILL SERVED by a document that "
           f"could be read and agrees with it; {crossed} hold the other field's vocabulary")
     # BY ACTION, because that is the distinction the schema enum cannot make. A single
-    # count of "rules out of force" would let 34 suspensions become 34 repeals with the
+    # count of "rules out of force" would let every suspension become a repeal with the
     # total unchanged, which is exactly the collapse #229 forbids. `catalog_force_action_
     # counts()` is also the reader `stated_census.py` resolves a `census:legal_status_docs.
     # filed_*` tag against (#307 code review), so this printed line and CONTEXT.md's prose
@@ -1504,6 +1590,7 @@ def cmd_mark() -> int:
                   if f.rule == "the-notice-is-readable"]
     if report(unreadable):
         return 1
+    before = bulletin_status_by_rule(catalog)
     changed, problems = mark(catalog, worklist)
     if report(problems):
         print(f"\n{len(problems)} rule(s) the Bulletin named and the catalog cannot reach",
@@ -1516,6 +1603,9 @@ def cmd_mark() -> int:
         print(f"\n{action}: {len(rules)} rule(s) -> status {force_status(action)!r}")
         for number, _, _ in rules:
             print(f"  OAR {number}")
+    not_filed = marks_not_filed(before, catalog, worklist)
+    if not_filed:
+        print("\n" + "\n".join(not_filed))
     print(f"\n{worklist.get('bulletin')}: {worklist.get('bulletin_url')}")
     print(f"{changed} catalog row(s) rewritten, {len(marked)} marked in all. THE CATALOG "
           "WRITES AND THE DOCUMENT READS -- stamp the documents with: "
@@ -1916,6 +2006,18 @@ def _proof_history_force(check) -> None:
                         "08/08/2018, effective 08/08/2018 through 01/25/2019 OSMB 12-2018, "
                         "temporary amend filed 08/03/2018, effective 08/03/2018 through "
                         "01/25/2019 ", today).suspension is None)
+    # OAR 411-057-0100 as the state prints it. APD 18-2026 ended the temporary version, the
+    # permanent text of 2020 applied again, and the state's page carries no "not currently in
+    # effect", as it does for every rule that is itself suspended.
+    ended = ("APD 18-2026, temporary suspends temporary APD 13-2026, filed 07/01/2026, "
+             "effective 07/01/2026 through 12/27/2026 APD 13-2026, temporary {} filed "
+             "06/23/2026, effective 07/01/2026 through 12/27/2026 ")
+    check("the suspension of a TEMPORARY VERSION is not a suspension of the rule",
+          history_force(ended.format("amend") + "APD 24-2020, amend filed 06/20/2020, "
+                        "effective 06/24/2020 ", today).suspension is None)
+    check("...unless that version is all there was (oar-411-057-0165, July 2026)",
+          history_force(ended.format("adopt"), today).suspension
+          == Suspension("APD 18-2026", date(2026, 7, 1), date(2026, 12, 27)))
     check("the through date itself is still inside the suspension (oar-735-063-0265)",
           history_force("DMV 10-2026, temporary suspend filed 03/13/2026, effective "
                         "04/11/2026 through 10/07/2026 ", today).suspension is not None)
@@ -2142,7 +2244,7 @@ def _proof_force_status(check) -> None:
 def _fixture_worklist(*actions, bulletin=FIXTURE_NOTICE) -> dict:
     """A bulletin worklist in the committed file's shape. `actions` are (number, action,
     corpus_state) triples."""
-    return {"bulletin": bulletin, "rules": [
+    return {"bulletin": bulletin, "unread_filings": [], "rules": [
         {"number": n, "action": a, "corpus_state": st} for n, a, st in actions]}
 
 
@@ -2206,6 +2308,107 @@ def _proof_marking(check) -> None:
                                       ("101-015-0056", "suspend", "held")))
     check("...whichever order the rows arrive in",
           list(catalog_rules(reversed_))[0][CATALOG_KEY] == "repealed")
+
+
+def _mark_over(catalog, worklist) -> tuple:
+    """`--mark` over a catalog and a worklist in a scratch folder: (exit code, the catalog it
+    wrote, what it printed). Nothing committed is in reach."""
+    global CATALOG, load_worklist
+    real, told = (CATALOG, load_worklist), io.StringIO()
+    with tempfile.TemporaryDirectory() as d:
+        CATALOG, load_worklist = Path(d) / "oar.yml", lambda: worklist
+        try:
+            CATALOG.write_text(yaml.safe_dump(catalog))
+            with contextlib.redirect_stdout(told):
+                code = cmd_mark()
+            return code, yaml.safe_load(CATALOG.read_text()), told.getvalue()
+        finally:
+            CATALOG, load_worklist = real
+
+
+def _proof_a_mark_its_own_notice_does_not_file_is_taken_back(check) -> None:
+    """THE OTHER HALF OF RE-READING A MONTH. `the-notice-names-the-filing` refuses a row that
+    cites this bulletin for a filing the bulletin does not contain, and tells its reader to run
+    `--mark`; that only ever added marks, so the finding could not be cleared by the command it
+    named. Twenty-one rules of August 2026 stood repealed or suspended on a misread line."""
+    def row(cat):
+        return list(catalog_rules(cat))[0]
+    held = dict(number="101-015-0056", status="ingested", path="x.md")
+    cat = _fixture_catalog(**held)
+    mark(cat, _fixture_worklist(("101-015-0056", "amend", "held"),
+                                ("101-015-0056", "repeal", "held")))
+    reread = _fixture_worklist(("101-015-0056", "amend", "held"))
+    before = bulletin_status_by_rule(cat)
+    check("the finding for such a row names the command that clears it",
+          [REGENERATE in str(f) for f in check_filings(cat, reread)
+           if f.rule == "the-notice-names-the-filing"] == [True])
+    # COULD NOT CHECK IS NOT IS NOT THERE: a repeal missing from a month that was not read whole
+    # may stand in the part nobody read.
+    for name, partly in (("a filing nobody could read", dict(reread, unread_filings=[
+                              {"filing": "AON 9-2026", "reason": "filing-unreadable"}])),
+                         ("no word on unread filings", {k: v for k, v in reread.items()
+                                                        if k != "unread_filings"}),
+                         ("no actions at all", dict(reread, rules=[]))):
+        check(f"a month read with {name} takes no mark back",
+              mark(cat, partly)[0] == 0 and row(cat).get(CATALOG_KEY) == "repealed")
+    said = "\n".join(marks_not_filed(before, cat, dict(reread, unread_filings=[
+        {"filing": "AON 9-2026", "reason": "filing-unreadable"}])))
+    check("...and `--mark` says which marks it left, and which filings to open",
+          "101-015-0056" in said and "AON 9-2026" in said)
+    check("...and the finding names that filing, not a command that leaves the mark",
+          ["AON 9-2026" in str(f) and REGENERATE not in str(f)
+           for f in check_filings(cat, dict(reread, unread_filings=[
+               {"filing": "AON 9-2026", "reason": "filing-unreadable"}]))
+           if f.rule == "the-notice-names-the-filing"] == [True])
+    # A FILING THAT NAMES THE RULES IT LEAVES OPEN SAYS NOTHING ABOUT ANY OTHER RULE.
+    def left_open(*numbers):
+        return dict(reread, unread_filings=[
+            {"filing": f"AON {i}-2026", "reason": "effect-unclear", "rules": [number]}
+            for i, number in enumerate(numbers, 7)])
+    ours, other = "101-015-0056", "101-015-0099"
+    check("a filing that leaves this very rule open takes no mark back",
+          mark(cat, left_open(other, ours))[0] == 0 and row(cat).get(CATALOG_KEY) == "repealed")
+    said = "\n".join(marks_not_filed(before, cat, left_open(other, ours)))
+    check("...and `--mark` names the filing about it, and no other",
+          "AON 8-2026" in said and "AON 7-2026" not in said)
+    found = [str(f) for f in check_filings(cat, left_open(other, ours))
+             if f.rule == "the-notice-names-the-filing"]
+    check("...and the finding sends its reader to that filing, not to a command that leaves it",
+          ["AON 8-2026" in f and REGENERATE not in f for f in found] == [True])
+    check("...and names what stamps the document once the mark is off the row",
+          "python3 src/enrich_oar.py oar-101-015-0056" in found[0])
+    elsewhere = _fixture_catalog(**row(cat))
+    check("a filing that leaves only another rule open does not keep a mark",
+          mark(elsewhere, left_open(other))[0] == 1 and row(elsewhere) == held)
+    changed, problems = mark(cat, reread)
+    check("a mark its own notice does not file is taken back",
+          changed == 1 and not problems and not check_filings(cat, reread))
+    # THE COMMAND ITSELF: what it writes, and what it tells the person who ran it.
+    code, written, told = _mark_over(_fixture_catalog(**dict(held, **dict(zip(
+        MARKED_KEYS, ("repealed", "repeal", FIXTURE_NOTICE))))), reread)
+    check("...by `--mark`, which says so", code == 0 and row(written) == held
+          and "taken back: 1 rule(s)" in told and "OAR 101-015-0056 (was 'repealed')" in told)
+    check("...all three keys of it, and nothing else on the row", row(cat) == held)
+    check("...once", mark(cat, reread)[0] == 0)
+    said = "\n".join(marks_not_filed(before, cat, reread))
+    check("...and `--mark` names it, with the status it had",
+          "101-015-0056" in said and "'repealed'" in said)
+    check("a month that files everything it is cited for prints nothing here",
+          marks_not_filed({}, cat, reread) == [])
+    # ANOTHER MONTH'S MARK IS NOT THIS NOTICE'S TO TAKE BACK: this corpus holds one worklist
+    # at a time, so a row citing an earlier bulletin has nothing here to be read against.
+    earlier = _fixture_catalog(**held)
+    mark(earlier, _fixture_worklist(("101-015-0056", "repeal", "held")))
+    mark(earlier, _fixture_worklist(("101-015-0056", "amend", "held"),
+                                    bulletin="September 2026 (bulltnRsn=1781)"))
+    check("a mark from an earlier bulletin stays",
+          (row(earlier)[CATALOG_KEY], row(earlier)[NOTICE_KEY]) == ("repealed", FIXTURE_NOTICE))
+    # A WORKLIST THAT DOES NOT SAY WHICH BULLETIN IT IS cites nothing, and an unmarked row
+    # cites nothing either: that is not agreement.
+    unnamed = _fixture_catalog(**held)
+    check("a worklist with no bulletin line takes nothing back",
+          mark(unnamed, _fixture_worklist(("101-015-0056", "amend", "held"),
+                                          bulletin=None))[0] == 0)
 
 
 def _proof_a_marked_row_says_where_it_came_from(check) -> None:
@@ -2272,8 +2475,8 @@ def _proof_a_marked_row_says_where_it_came_from(check) -> None:
 def _proof_every_filed_force_action_is_recorded(check) -> None:
     """THE RULE THAT MAKES THE OTHERS UNSATISFIABLE BY DOING NOTHING.
 
-    Every rule above checks a row that EXISTS. Delete the three keys from all 100 of them
-    and every one of those rules passes on a corpus that publishes 66 repealed rules as
+    Every rule above checks a row that EXISTS. Delete the three keys from every one of them
+    and every one of those rules passes on a corpus that publishes repealed rules as
     current -- a criterion a blank file satisfies. This is the rule that reads the notice
     and asks what is missing, and it is the one that had to be written last because it is
     the only one that cannot be satisfied by deleting information."""
@@ -2319,7 +2522,7 @@ def _proof_every_filed_force_action_is_recorded(check) -> None:
 
 def _proof_catalog_force_action_counts(check) -> None:
     """`catalog_force_action_counts()`: CONTEXT.md's *Legal status* and *Filed force
-    action* entries' "66 repeals and 34 suspensions" (#307 code review) -- these sat as
+    action* entries' counts of repeals and suspensions (#307 code review) -- these sat as
     `observed:` marks though `cmd_check()` already computed and printed exactly this
     `Counter` every run. Proven against a synthetic multi-rule catalog, not the committed
     one, so the mutation below is controlled rather than a coincidence of whatever the
@@ -2514,6 +2717,7 @@ def selftest() -> int:
     _proof_history_force(check)
     _proof_history_force_fields_are_recorded(check)
     _proof_marking(check)
+    _proof_a_mark_its_own_notice_does_not_file_is_taken_back(check)
     sources = _fixture_sources()
     for name, rule in _SOURCE_CASES:
         failures = check_sites(scan_source(f"<{name}>", sources[name]))

@@ -39,6 +39,7 @@ from pathlib import Path
 import yaml
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+from legal_status import rules_left_open  # noqa: E402
 from repo_lib import REPO_ROOT  # noqa: E402
 from oar_ids import rule_number  # noqa: E402
 
@@ -64,7 +65,7 @@ def measure(manifest: dict, worklist: dict, mirrored_chapters: set) -> dict:
     """Everything this gate decides from, taken once."""
     watched = {rule_number(s["id"]) for s in manifest["sources"]}
     by_chapter = collections.Counter(n.split("-")[0] for n in watched)
-    named = {r["number"] for r in worklist.get("rules", [])}
+    named = {r["number"] for r in worklist.get("rules", [])} | set(rules_left_open(worklist))
     return {
         "watched": len(watched),
         "watched_chapters": set(by_chapter),
@@ -145,6 +146,13 @@ def cmd_selftest() -> int:
     m = measure(mani, work, {"125", "411", "333"})
     if m["overlap"] != 0:
         fails.append(f"FAIL the-fixture-is-disjoint-as-the-real-data-is: {m['overlap']}")
+
+    # A rule a filing leaves open is named by the bulletin, though it has no row.
+    left_open = dict(work, unread_filings=[
+        {"filing": "AON 8-2026", "reason": "effect-unclear", "rules": ["125-001-0000"]}])
+    got = measure(mani, left_open, {"125", "411", "333"})
+    if (got["named"], got["overlap"], "125" in got["named_chapters"]) != (3, 1, True):
+        fails.append(f"FAIL a-rule-a-filing-leaves-open-counts-as-named: {got}")
 
     good = (f"484 individual rule pages … {100.0 * m['watched'] / max(m['mirrored_rules'],1):.1f}% "
             f"… the intersection is zero …")

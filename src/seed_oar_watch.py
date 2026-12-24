@@ -38,6 +38,7 @@ import yaml
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from repo_lib import REPO_ROOT, SNAPSHOT_DIR, content_hash  # noqa: E402
 from check_updates import check_schema  # noqa: E402  (#199: the shared group-schema gate)
+import legal_status  # noqa: E402  (the rules a filing is about without a row of their own)
 import ingest_status  # noqa: E402  (#336: the held/not-held partition, read not restated)
 import oar_current_version  # noqa: E402  (#440: pinned documents are watched at their record)
 from oar_ids import rule_number  # noqa: E402  (#439: the one reader of a rule number off an id)
@@ -83,9 +84,10 @@ def held_rules(catalog: dict) -> list:
 
 
 def named_by(worklist: dict) -> set:
-    """The rules this bulletin named that the corpus holds."""
-    return {r["number"] for r in worklist.get("rules") or []
-            if r.get("corpus_state") == HELD}
+    """The rules this bulletin named, by a row this corpus holds or by a filing that leaves open
+    what is in force. Every caller keeps the ones this corpus holds."""
+    return ({r["number"] for r in worklist.get("rules") or [] if r.get("corpus_state") == HELD}
+            | set(legal_status.rules_left_open(worklist)))
 
 
 def rotate(pool: list, cursor: int, size: int) -> tuple:
@@ -305,6 +307,12 @@ def cmd_selftest() -> int:
         {"number": "999-001-0000", "action": "amend", "corpus_state": HELD},
         {"number": "999-001-0001", "action": "amend", "corpus_state": HELD},
         {"number": "888-001-0000", "action": "amend", "corpus_state": "chapter_not_mirrored"}]}
+    # A filing that leaves open what is in force names its rule beside the filing, not as a row.
+    left_open = dict(wl, unread_filings=[{"filing": "AON 8-2026", "reason": "effect-unclear",
+                                          "rules": ["999-001-0002", "888-001-0001"]}])
+    got = watched_set(cat, left_open, 0, size=2)[0]
+    if got != ["999-001-0000", "999-001-0001", "999-001-0002"]:
+        fails.append(f"FAIL a-rule-a-filing-leaves-open-is-watched-as-named: {got}")
 
     pin = {"999-001-0003": (None, "77")}
     if not watch_url("999-001-0003", pin).endswith("viewSingleRule.action?ruleVrsnRsn=77"):

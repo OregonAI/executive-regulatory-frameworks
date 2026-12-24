@@ -185,6 +185,11 @@ RULE_NO_RE = re.compile(r"\b(\d{3}-\d{3}-\d{4})\b")
 # all. One line can carry several pairs, and a chain (`A to B, B to C`) makes B both.
 RENUMBER_PAIR_RE = re.compile(
     r"\b(\d{3}-\d{3}-\d{4})\s+to\s+(\d{3}-\d{3}-\d{4})\b", re.I)
+# `REPEAL: Temporary 839-025-0200 from BLI 7-2026` ends the TEMPORARY VERSION of the rule
+# that filing BLI 7-2026 made. What happened to the RULE is on the filing's other line for
+# it (`AMEND: 839-025-0200`). Measured on 293 of the 387 filings of the September to
+# December 2026 bulletins: 351 such lines, none without another line for the rule.
+TEMPORARY_LINE_RE = re.compile(r"^Temporary\b", re.I)
 # What a renumber records when the filing line does not say where the text went. NOT a
 # member of ACTIONS and deliberately not spellable as one: it is the value of the target
 # field, so no consumer branching on `action` can arrive at it, and no row can read as a
@@ -193,13 +198,14 @@ UNKNOWN_TARGET = "unknown"
 # THE WAYS A FILING CAN LOSE ITS RULES, WRITTEN ONCE. Each is a filing whose rules are
 # therefore absent from the worklist for a reason that is not "nothing happened to them",
 # and the criterion is that a filing which cannot be fetched OR PARSED leaves them
-# explicitly unknown — so all three reach the FILE, not only stderr. A notice on stderr is
+# explicitly unknown — so all of them reach the FILE, not only stderr. A notice on stderr is
 # the one corpus-toolkit#67 exists because nobody read. Each entry of `unread_filings`
 # names which of them it was, because the repairs differ: a filing the records app would
 # not serve is re-fetched, a table row with no link is looked up by hand, an action line
-# that ran off its own end is read by eye.
+# that ran off its own end is read by eye, and so are a filing whose lines leave open what is
+# in force and one with no action line at all (a PDF with no text layer yields none).
 INCOMPLETE_RULES = ("filing-unreadable", "filing-row-unreadable",
-                    "action-line-truncated")
+                    "action-line-truncated", "effect-unclear", "filing-no-actions")
 
 # The share of a month's filings that may be unreadable before the run is called a
 # failure rather than noise. Individual filings fail (a records-app hiccup, a PDF with
@@ -469,6 +475,16 @@ def actions_in(text: str, subject: str = "filing") -> Parse:
     thing the Secretary of State said. `unknown` is the honest answer, and it is a state
     of its own precisely so that the silence can be seen rather than filled.
 
+    A LINE ABOUT A TEMPORARY VERSION IS NOT ABOUT THE RULE. `REPEAL: Temporary X from F`
+    ends the version of X that filing F made for a while; what happened to the rule is on
+    the filing's other line for X, and that line is the action.
+
+    WHERE THE LINES LEAVE OPEN WHAT IS IN FORCE, THE RULE GETS NO ROW, and the filing is
+    RECORDED with the rule's number. Four ways: only a temporary version is named; the rule
+    and its temporary version are both suspended (the permanent text applies again, if there
+    is one); one filing both changes the rule and takes it out of force; or a repeal or
+    suspension says more than the rule's number, in words this reader does not know.
+
     `to` is read as a move ONLY on a line that renumbers. On any other verb it is prose,
     and a pair rule applied there would silently swallow the second number of a range.
 
@@ -478,9 +494,16 @@ def actions_in(text: str, subject: str = "filing") -> Parse:
     reason indistinguishable from "nothing happened to them". A wrapped line is followed
     while it keeps promising more; when the promise cannot be kept, that is RECORDED and
     not tolerated silently."""
-    actions, problems = [], []
+    actions, problems, temporary, unknown = [], [], set(), set()
     for verbs, rest in _action_lines(text, subject, problems):
+        if TEMPORARY_LINE_RE.match(rest):
+            temporary.update(RULE_NO_RE.findall(rest))
+            continue
         verb_list = [v.lower() for v in re.split(r"\s*&\s*", verbs)]
+        if ({"repeal", "suspend"} & set(verb_list)
+                and re.search(r"\w", RULE_NO_RE.sub("", rest))):
+            unknown.update(RULE_NO_RE.findall(rest))
+            continue
         pairs = RENUMBER_PAIR_RE.findall(rest) if "renumber" in verb_list else []
         target_of = dict(pairs)
         # A number that is a destination AND a source on the same line is a chain
@@ -495,7 +518,37 @@ def actions_in(text: str, subject: str = "filing") -> Parse:
                 actions.append(Action(
                     num, verb,
                     target_of.get(num, UNKNOWN_TARGET) if verb == "renumber" else None))
+    verbs_on = {number: set() for number in temporary | unknown}
+    for a in actions:
+        verbs_on.setdefault(a.number, set()).add(a.verb)
+    unclear = sorted(
+        number for number, verbs in verbs_on.items()
+        if not verbs or number in unknown or ("suspend" in verbs and number in temporary)
+        or (verbs & {"adopt", "amend"} and verbs & {"repeal", "suspend"}))
+    if unclear:
+        actions = [a for a in actions if a.number not in unclear]
+        problems.append(Problem(
+            "effect-unclear", subject,
+            f"leaves open what is in force for {', '.join(unclear)}: its lines name only a "
+            "temporary version, or suspend the rule and its temporary version, or both "
+            "change the rule and take it out of force, or say more about ending it than this "
+            "reader knows. It is absent from this worklist for a reason that is not 'nothing "
+            "happened to it' — read the filing by hand"))
     return Parse(actions, problems)
+
+
+def filings_lost(entries) -> int:
+    """How many filings have rules nobody knows, from the (name, reason) pairs of an unread
+    list. ONE COUNT for the writer, the check and the monthly report. A filing listed for two
+    reasons is one filing; a table row no filing could be made of has no name to go by, so
+    every such row counts."""
+    names, rows = set(), 0
+    for name, reason in entries:
+        if reason == "filing-row-unreadable":
+            rows += 1
+        else:
+            names.add(name)
+    return len(names) + rows
 
 
 def read_bulletin(table, read_filing, coverage, progress=None) -> Reading:
@@ -506,23 +559,22 @@ def read_bulletin(table, read_filing, coverage, progress=None) -> Reading:
     proof that starts fetching the day someone forgets an argument.
 
     A FILING THAT COULD NOT BE READ IS RECORDED, NEVER DROPPED (ADR 0006). It is also
-    not the same event as a filing that read fine and named no rules — the first is this
+    not the same event as a filing that was fetched and named no rules — the first is this
     module failing, the second is a filing a human has to look at — so they are two
-    rules and not one count."""
+    rules. Both leave rules unknown, so both are on the file's list and in its count."""
     # THE TABLE'S OWN LOSSES COUNT AS THIS MONTH'S LOSSES. A `<tr>` that could not be
     # made into a filing is a filing never attempted, so it belongs in the numerator and
     # the denominator alike — counting only the fetch failures would let a layout change
     # that mangled a third of the rows read as a healthy month.
     rows = table.rows
     problems = list(table.problems)
-    seen, out, unreadable = {}, [], len(table.problems)
+    seen, out = {}, []
     total = len(rows) + len(table.problems)
     for i, filing in enumerate(rows, 1):
         subject = filing.aon or f"ptId={filing.pt_id}"
         try:
             text = read_filing(filing.pt_id)
         except Exception as e:  # noqa: BLE001 — recorded as a rule that fired
-            unreadable += 1
             problems.append(Problem(
                 "filing-unreadable", subject,
                 f"could not be fetched or parsed ({e}) — the rules it acts on are "
@@ -530,7 +582,9 @@ def read_bulletin(table, read_filing, coverage, progress=None) -> Reading:
                 f"happened': {VIEWER.format(filing.pt_id)}"))
             continue
         parse = actions_in(text, subject)
-        problems.extend(parse.problems)
+        # The page to open, which `actions_in` does not know.
+        problems.extend(p._replace(detail=f"{p.detail}: {VIEWER.format(filing.pt_id)}")
+                        for p in parse.problems)
         parsed = parse.actions
         for act in parsed:
             row = seen.get((act.number, act.verb))
@@ -561,7 +615,7 @@ def read_bulletin(table, read_filing, coverage, progress=None) -> Reading:
             out.append(row)
         # `parsed`, not seen-set growth: a filing whose every action duplicates an
         # earlier filing's (same rule corrected twice in a month) parsed fine.
-        if not parsed:
+        if not parsed and not parse.problems:
             problems.append(Problem(
                 "filing-no-actions", subject,
                 f"({filing.kind}, ch. {filing.chapter}) no action-anchored rule "
@@ -569,9 +623,10 @@ def read_bulletin(table, read_filing, coverage, progress=None) -> Reading:
                 f"{VIEWER.format(filing.pt_id)}"))
         if progress:
             progress(i, len(rows))
-    if total and unreadable / total > SYSTEMIC_SHARE:
+    lost = filings_lost((p.subject, p.rule) for p in problems if p.rule in INCOMPLETE_RULES)
+    if total and lost / total > SYSTEMIC_SHARE:
         problems.append(Problem(
-            "filing-systemic", f"{unreadable}/{total} filings",
+            "filing-systemic", f"{lost}/{total} filings",
             "more than a fifth of the month's filings could not be read — an outage or "
             "a format change, not noise; the worklist this run would write is missing "
             "an unknown share of the month"))
@@ -626,6 +681,8 @@ def render_worklist(month, year, rsn, url, retrieved, rows, filings, unread) -> 
             link = _UNREAD_PTID_RE.search(problem.detail)
             lines.append(f"- filing: {_quoted(problem.subject)}")
             lines.append(f"  reason: {problem.rule}")
+            if problem.rule == "effect-unclear":
+                lines.append(f"  rules: [{', '.join(RULE_NO_RE.findall(problem.detail))}]")
             # Only when there IS one. A row dropped for carrying no filing link has no
             # page to point at — that absence is the defect — and an empty string in its
             # place would be a citation that leads nowhere wearing the shape of one that
@@ -787,17 +844,27 @@ def audit(doc, coverage, catalogued, last_checked) -> list:
                     f"this reader loses a filing's rules ({', '.join(INCOMPLETE_RULES)}). "
                     "The repairs differ, so an unknown that does not say which it is "
                     "sends a human to look without saying what for"))
+            elif (entry["reason"] == "effect-unclear" or "rules" in entry) and not (
+                    isinstance(entry.get("rules"), list) and entry["rules"]
+                    and all(RULE_NO_RE.fullmatch(str(n)) for n in entry["rules"])):
+                problems.append(Problem(
+                    "worklist-completeness", f"unread_filings[{i}]",
+                    f"names the rules it leaves open as {entry.get('rules')!r}, not as a list "
+                    "of rule numbers, so no reader of this file finds them. An entry that has "
+                    "none left to name is removed whole"))
         if isinstance(filings, int) and not isinstance(filings, bool):
-            if len(unread) > filings:
+            lost = filings_lost((str(e.get("filing")), e.get("reason")) if isinstance(e, dict)
+                                else (i, None) for i, e in enumerate(unread))
+            if lost > filings:
                 problems.append(Problem(
                     "worklist-completeness", "unread_filings",
-                    f"names {len(unread)} unread filing(s) out of {filings} the file "
+                    f"names {lost} unread filing(s) out of {filings} the file "
                     "says the month had — one fact written twice, and the two spellings "
                     "cannot both be true"))
-            elif filings and len(unread) / filings > SYSTEMIC_SHARE:
+            elif filings and lost / filings > SYSTEMIC_SHARE:
                 problems.append(Problem(
                     "worklist-completeness", "unread_filings",
-                    f"names {len(unread)} of {filings} filings unread, more than the "
+                    f"names {lost} of {filings} filings unread, more than the "
                     f"{SYSTEMIC_SHARE:.0%} past which this reader refuses to write at "
                     "all. A committed worklist in this state was not written by this "
                     "module, and its rows are an unknown fraction of the month being "
@@ -1309,6 +1376,24 @@ def _case_unread_filing_that_does_not_say_why_its_rules_are_unknown(f):
     return _audit(f)
 
 
+def _case_a_rule_left_open_that_is_not_in_a_list(f):
+    """The number typed by hand as plain text. Every reader of `rules` walks it, one character
+    at a time, and no rule is left open any more."""
+    f["doc"]["unread_filings"] = [{"filing": "AON 9-2026", "reason": "effect-unclear",
+                                   "rules": "999-001-0010"}]
+    f["doc"]["filings"] = 8
+    return _audit(f)
+
+
+def _case_an_entry_that_leaves_no_rule_open(f):
+    """The last rule moved to a row of its own and the empty entry left standing. It names no
+    rules, which is how a filing nobody could read looks: it would hold back every mark."""
+    f["doc"]["unread_filings"] = [{"filing": "AON 9-2026", "reason": "effect-unclear",
+                                   "rules": []}]
+    f["doc"]["filings"] = 8
+    return _audit(f)
+
+
 def _case_worklist_that_was_written_from_a_fraction_of_a_month(f):
     """A committed worklist declaring more of the month unread than the writer will
     write over — the writer refuses past a fifth (`month_is_whole`), so a committed file
@@ -1544,10 +1629,21 @@ def _case_action_line_that_runs_off_the_end_of_itself(f):
                          _COVERAGE).problems
 
 
+def _case_a_filing_that_leaves_open_what_is_in_force(f):
+    """A filing that suspends a rule and, on a second line, its temporary version. Both such
+    filings read so far end a temporary change (DMAP 43-2026, which says that the permanent
+    text is back, and DFW 113-2026); a rule that never had a permanent text would be out of
+    force. The lines do not say which."""
+    return read_bulletin(filing_rows(_bulletin_page(("100",))),
+                         lambda pt_id: "SUSPEND: 999-001-0010\n"
+                                       "SUSPEND: Temporary 999-001-0010 from AON 3-2026\n",
+                         _COVERAGE).problems
+
+
 def _case_filing_naming_no_rules(f):
-    """A filing that read fine and named no rules. NOT the same event as one that could
+    """A filing that was fetched and named no rules. NOT the same event as one that could
     not be read — this one is a human's to look at, that one is this module failing —
-    so they are two rules and not one count."""
+    so they are two rules."""
     return read_bulletin(filing_rows(_bulletin_page(("100",))),
                          lambda pt_id: "NOTICE OF PROPOSED RULEMAKING HEARING\n",
                          _COVERAGE).problems
@@ -1581,6 +1677,10 @@ _CASES = [
      "worklist-completeness"),
     ("unread-filing-that-does-not-say-why-its-rules-are-unknown",
      _case_unread_filing_that_does_not_say_why_its_rules_are_unknown,
+     "worklist-completeness"),
+    ("a-rule-left-open-that-is-not-in-a-list", _case_a_rule_left_open_that_is_not_in_a_list,
+     "worklist-completeness"),
+    ("an-entry-that-leaves-no-rule-open", _case_an_entry_that_leaves_no_rule_open,
      "worklist-completeness"),
     ("worklist-that-was-written-from-a-fraction-of-a-month",
      _case_worklist_that_was_written_from_a_fraction_of_a_month,
@@ -1628,6 +1728,8 @@ _CASES = [
      _case_one_rule_renumbered_to_two_different_places, "renumber-destination-conflict"),
     ("action-line-that-runs-off-the-end-of-itself",
      _case_action_line_that_runs_off_the_end_of_itself, "action-line-truncated"),
+    ("a-filing-that-leaves-open-what-is-in-force",
+     _case_a_filing_that_leaves_open_what_is_in_force, "effect-unclear"),
     ("filing-naming-no-rules", _case_filing_naming_no_rules, "filing-no-actions"),
 ]
 
@@ -1744,6 +1846,31 @@ def _proof_a_tolerated_filing_failure_is_not_a_systemic_one() -> int:
         bad += 1
     if not any(p.rule == "filing-systemic" for p in outage.problems):
         print(f"FAIL an-outage-is-a-systemic-failure: {outage.problems}",
+              file=sys.stderr)
+        bad += 1
+    # One filing of eight, listed for two reasons, is one filing of eight to the check too.
+    f = _fixture()
+    f["doc"]["filings"] = 8
+    f["doc"]["unread_filings"] = [
+        {"filing": "AON 9-2026", "reason": "action-line-truncated"},
+        {"filing": "AON 9-2026", "reason": "effect-unclear", "rules": ["999-001-0010"]}]
+    if _audit(f):
+        print(f"FAIL a-filing-listed-twice-is-one-filing: {_audit(f)}", file=sys.stderr)
+        bad += 1
+    # A ROW NOBODY COULD MAKE A FILING OF HAS NO NAME TO GO BY, so three of them are three
+    # filings, whatever the cell where the name used to stand says. Three of eleven is past the
+    # fifth, to the writer and to the check.
+    page = _bulletin_page(("100", "101", "102", "100", "101", "102", "100", "101")).replace(
+        "</table>", "<tr><td>999</td><td>B</td><td>Minor Correction</td></tr>" * 3 + "</table>")
+    mangled = read_bulletin(filing_rows(page), _read_filing, _COVERAGE)
+    if month_is_whole(mangled):
+        print("FAIL every-unreadable-row-is-a-lost-filing: three rows of eleven could not be "
+              "read and the month was written", file=sys.stderr)
+        bad += 1
+    f["doc"].update(filings=11, unread_filings=[
+        {"filing": "Minor Correction", "reason": "filing-row-unreadable"}] * 3)
+    if [p.rule for p in _audit(f)] != ["worklist-completeness"]:
+        print(f"FAIL every-unreadable-row-is-a-lost-filing: the check says {_audit(f)}",
               file=sys.stderr)
         bad += 1
     return bad
@@ -1889,8 +2016,81 @@ def _proof_an_action_line_is_read_past_its_own_end() -> int:
     return bad
 
 
+def _proof_a_line_about_a_temporary_version_is_not_about_the_rule() -> int:
+    """`REPEAL: Temporary 839-025-0200 from BLI 7-2026` ends the temporary version that
+    filing BLI 7-2026 made. Read as a repeal of the rule itself, lines like it left nine
+    rules marked repealed and six suspended from the August 2026 Bulletin, all in force.
+
+    The lines are the publisher's own, from the September 2026 Bulletin."""
+    cases = {
+        # a permanent rule takes over from its temporary version (OAR 839-025-0200, BLI 8-2026)
+        "amended": ("AMEND: 839-025-0200\n"
+                    "REPEAL: Temporary 839-025-0200 from BLI 7-2026\n",
+                    [("839-025-0200", "amend")]),
+        # one temporary version replaces another (OAR 123-670-0011, OBDD 15-2026)
+        "adopted": ("ADOPT: 123-670-0011\n"
+                    "SUSPEND: Temporary 123-670-0011 from OBDD 9-2026\n",
+                    [("123-670-0011", "adopt")]),
+        # the rule goes, and its temporary version with it (OAR 735-063-0265): one repeal
+        "repealed": ("REPEAL: 735-063-0265\n"
+                     "REPEAL: Temporary 735-063-0265 from DMV 10-2026\n",
+                     [("735-063-0265", "repeal")]),
+    }
+    bad = 0
+    for name, (text, want) in cases.items():
+        parse = actions_in(text)
+        got = [(a.number, a.verb) for a in parse.actions]
+        if got != want or parse.problems:
+            print(f"FAIL a-line-about-a-temporary-version-is-not-about-the-rule: {name} -> "
+                  f"{got!r} {parse.problems!r}", file=sys.stderr)
+            bad += 1
+    return bad
+
+
+def _proof_a_rule_whose_force_the_filing_leaves_open_gets_no_row() -> int:
+    """WHERE A FILING'S LINES DO NOT SAY WHAT IS IN FORCE, THE RULE GETS NO ROW AND ITS NUMBER
+    IS WRITTEN DOWN. Six rules of August 2026 stood suspended for a filing that ended a
+    temporary version (APD 18-2026; its own lines could not be read again). All six were in
+    force; the sixth, of which that version had been all there was, through a later filing."""
+    cases = {
+        # the publisher's own lines, November 2026 Bulletin, DMAP 43-2026: "reverting to the
+        # permanent rule language previously in place"
+        "both suspended": ("SUSPEND: 410-141-3545\n\n"
+                           "SUSPEND: Temporary 410-141-3545 from DMAP 26-2026\n",
+                           [], ["410-141-3545"]),
+        # not seen so far: 351 of the 351 lines on a temporary version stood beside another
+        "only the temporary version": ("AMEND: 999-001-0010\n"
+                                       "REPEAL: Temporary 999-001-0010, 999-001-0020 from "
+                                       "AON 3-2026\n",
+                                       [("999-001-0010", "amend")], ["999-001-0020"]),
+        # not seen so far: one filing both changes a rule and takes it out of force
+        "amended and repealed": ("AMEND: 999-001-0010\nADOPT: 999-001-0020\n"
+                                 "REPEAL: 999-001-0010\n",
+                                 [("999-001-0020", "adopt")], ["999-001-0010"]),
+        "adopted and suspended": ("ADOPT: 999-001-0010\nSUSPEND: 999-001-0010\n",
+                                  [], ["999-001-0010"]),
+        # not seen so far: a spelling this reader does not know must not file a repeal
+        "a repeal that says more than the rule": (
+            "AMEND: 999-001-0030\nREPEAL: 999-001-0010, 999-001-0020\n"
+            "REPEAL: Temp. 999-001-0030, 999-001-0040 from AON 3-2026\n",
+            [("999-001-0010", "repeal"), ("999-001-0020", "repeal")],
+            ["999-001-0030", "999-001-0040"]),
+    }
+    bad = 0
+    for name, (text, want, unclear) in cases.items():
+        parse = actions_in(text)
+        got = [(a.number, a.verb) for a in parse.actions]
+        named = [RULE_NO_RE.findall(p.detail) for p in parse.problems
+                 if p.rule == "effect-unclear"]
+        if got != want or named != [unclear] or len(parse.problems) != 1:
+            print(f"FAIL a-rule-whose-force-the-filing-leaves-open-gets-no-row: {name} -> "
+                  f"{got!r} {parse.problems!r}", file=sys.stderr)
+            bad += 1
+    return bad
+
+
 def _proof_every_way_of_losing_rules_reaches_the_file() -> int:
-    """A filing can lose its rules three ways, and ALL THREE have to reach the worklist
+    """A filing can lose its rules in several ways, and ALL OF THEM have to reach the worklist
     — the criterion is that a filing which cannot be fetched OR PARSED leaves its rules
     explicitly unknown, and a loss reported only on stderr is the notice nobody read that
     corpus-toolkit#67 exists because of. The row that could not be made into a filing and
@@ -1903,6 +2103,12 @@ def _proof_every_way_of_losing_rules_reaches_the_file() -> int:
         "action-line-truncated": read_bulletin(
             filing_rows(_bulletin_page(("100",))),
             lambda pt_id: "AMEND: 999-001-0010,\n\nprose.\n", _COVERAGE),
+        "effect-unclear": read_bulletin(
+            filing_rows(_bulletin_page(("100",))),
+            lambda pt_id: "SUSPEND: Temporary 999-001-0010 from AON 3-2026\n", _COVERAGE),
+        # a PDF with no text layer
+        "filing-no-actions": read_bulletin(
+            filing_rows(_bulletin_page(("100",))), lambda pt_id: "\f", _COVERAGE),
     }
     bad = 0
     for rule, reading in losses.items():
@@ -1918,6 +2124,22 @@ def _proof_every_way_of_losing_rules_reaches_the_file() -> int:
         if rule not in reasons:
             print(f"FAIL every-way-of-losing-rules-reaches-the-file: {rule} is reported "
                   f"and the worklist does not carry it: {doc['unread_filings']!r}",
+                  file=sys.stderr)
+            bad += 1
+        elif len(reasons) != 1 or not doc["unread_filings"][0].get("url"):
+            print(f"FAIL an-unread-filing-is-one-entry-with-its-page: {rule} -> "
+                  f"{doc['unread_filings']!r}", file=sys.stderr)
+            bad += 1
+        if rule == "effect-unclear" and doc["unread_filings"][0].get("rules") != [
+                "999-001-0010"]:
+            print("FAIL an-unread-filing-names-the-rules-it-leaves-open: "
+                  f"{doc['unread_filings']!r}", file=sys.stderr)
+            bad += 1
+        # ONE COUNT. The writer refuses past a fifth of the month and the check refuses the
+        # same file: counted apart, the writer writes what the check then rejects.
+        if month_is_whole(reading):
+            print(f"FAIL a-lost-filing-counts-towards-the-limit: {rule} took one of "
+                  f"{2 if rule == 'filing-unreadable' else 1} and the month was written",
                   file=sys.stderr)
             bad += 1
     # `filing-row-unreadable` is the third, and it is raised by the table rather than by
@@ -1987,6 +2209,8 @@ _PROOFS = [
     _proof_a_compound_renumber_amends_the_source_alone,
     _proof_a_renumber_with_no_destination_is_not_a_repeal,
     _proof_an_action_line_is_read_past_its_own_end,
+    _proof_a_line_about_a_temporary_version_is_not_about_the_rule,
+    _proof_a_rule_whose_force_the_filing_leaves_open_gets_no_row,
     _proof_a_parse_failure_and_a_quiet_month_are_not_the_same_worklist,
     _proof_every_way_of_losing_rules_reaches_the_file,
     _proof_a_tolerated_filing_failure_is_not_a_systemic_one,
@@ -2070,7 +2294,8 @@ def read_a_bulletin(args) -> int:
     _report(reading.problems)
     n_in = sum(1 for r in reading.rows if r["corpus_state"] == "held")
     unread = [p for p in reading.problems if p.rule in INCOMPLETE_RULES]
-    unreadable, filings = len(unread), len(table.rows) + len(table.problems)
+    unreadable = filings_lost((p.subject, p.rule) for p in unread)
+    filings = len(table.rows) + len(table.problems)
     # A SYSTEMIC FAILURE MAY NOT OVERWRITE THE LAST WORKLIST THAT WAS WHOLE. The rows
     # this run holds are missing an unknown share of the month, and a short worklist is
     # indistinguishable from a quiet one — writing it would leave `--check` auditing the
@@ -2087,7 +2312,8 @@ def read_a_bulletin(args) -> int:
                                         filings, unread))
     print(f"\nwrote {WORKLIST.relative_to(REPO_ROOT)}: {len(reading.rows)} rule "
           f"action(s) from {filings - unreadable} filing(s); {n_in} affect rules held "
-          f"in this corpus; {unreadable} filing fetch/parse failure(s).")
+          f"in this corpus; {unreadable} filing(s) whose rules are unknown "
+          f"(`unread_filings`).")
     return 0
 
 

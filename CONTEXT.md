@@ -187,9 +187,9 @@ is a claim about Oregon law. `superseded` has two meanings, both "not the operat
 now": a rule the Bulletin filed a suspension against (the `filed_suspend` ones below), and,
 since #439, an OLDER OARD record of a rule whose newer record the plain id holds
 (`oar-<number>-v<rsn>`, carried by `legal_status.resolve(older_record=True)`; 581-023-0006's
-older record is the one such record today, and it is counted in the `superseded` figure below). Measured over the committed corpus: 40,751
-<!--census:legal_status_docs.status_current--> rules read `current`, 2,115
-<!--census:legal_status_docs.status_repealed--> `repealed` and 38
+older record is the one such record today, and it is counted in the `superseded` figure below). Measured over the committed corpus: 40,772
+<!--census:legal_status_docs.status_current--> rules read `current`, 2,106
+<!--census:legal_status_docs.status_repealed--> `repealed` and 26
 <!--census:legal_status_docs.status_superseded--> `superseded`, computed by
 `legal_status.document_status_counts()` and printed on every `legal_status.py --check` run
 — a DIFFERENT MEASUREMENT from that module's own `census()`, which counts WRITE SITES in
@@ -206,7 +206,7 @@ assert only where nothing better is known. A Bulletin-set status is carried on t
 row in `legal_status` and stamped onto the document from there, so the catalog writes and the
 document reads. `legal_status.py --check` fails if a second writer appears and `--selftest`
 proves it, a re-ingest overwriting a Bulletin-set status included. Since #229 the August 2026
-bulletin's 67 <!--census:legal_status_docs.filed_repeal--> repeals and 37
+bulletin's 58 <!--census:legal_status_docs.filed_repeal--> repeals and 25
 <!--census:legal_status_docs.filed_suspend--> suspensions
 against rules held here are recorded, and the rules
 are MARKED AND KEPT — path, ingest status and document untouched, because deleting a repealed
@@ -233,8 +233,8 @@ separately (and can diverge; `--selftest` proves it) precisely so that agreement
 visible as a measurement rather than an assumption. So a
 suspension is stamped `superseded`, the strongest thing the shared enum can
 truthfully say (this is not the operative text right now), and the action is what says the
-loss is temporary (the gap in the shared enum is corpus-toolkit#159). Without it, 37
-<!--census:legal_status_docs.filed_suspend--> suspended rules and 67
+loss is temporary (the gap in the shared enum is corpus-toolkit#159). Without it, 25
+<!--census:legal_status_docs.filed_suspend--> suspended rules and 58
 <!--census:legal_status_docs.filed_repeal--> repealed ones
 would be one undifferentiated set, which is the collapse #229 exists to prevent.
 _Avoid_: Bulletin action, filing type — a filing also adopts, amends and renumbers, and those
@@ -249,12 +249,13 @@ read by nothing, a verb in both is re-ingested and reviewed with the re-ingest r
 first, and `reingest_oar.py --check` fails on all three. The table is DECLARED rather than
 derived as "everything that is not a force action", because a complement makes a verb
 nobody has classified re-ingest unattended the day it appears upstream. A rule the same
-bulletin ALSO took out of force is refused by rule and not by row: August 2026 amended
-12 <!--observed:2026-08-28--> rules it repealed or suspended, and re-ingesting them would
+bulletin ALSO took out of force is refused by rule and not by row, because re-ingesting it would
 leave the whole safety property resting on `legal_status.resolve()` being handed the right
 argument one line later. Measured on the August 2026 bulletin: 318 <!--observed:2026-08-28-->
 amendments against rules this corpus holds, 306 <!--observed:2026-08-28--> re-ingested and
-12 <!--observed:2026-08-28--> refused by name.
+12 <!--observed:2026-08-28--> refused by name — wrongly: a line that ended only their TEMPORARY
+version (`REPEAL: Temporary 839-025-0200 from BLI 7-2026`) had been read as a repeal or
+suspension of the rule. Such a line is no action on the rule.
 _Avoid_: Amendment, text change — an adoption and a renumber are neither, and a renumber
 that changes a rule's number does not change the text under it
 
@@ -268,7 +269,10 @@ row that carries a Bulletin-set `legal_status`: a rule out of force is MARKED AN
 (ADR 0006) and an unattended write to one is how a repealed rule comes back as current
 under provenance. `reingest_oar.py --check` reads the committed worklist and demands the
 record for every text action filed against a held rule, so the gate cannot be satisfied by
-a corpus that re-ingested nothing.
+a corpus that re-ingested nothing. The row may say instead why there was no refresh, in
+`reingest_refused` and `reingest_refused_notice`: a word of *Ingest status*, or `not_fetched`,
+entered by hand for a rule that was wrongly marked out of force when its text was amended
+(15 <!--observed:2026-12-24--> rules of August 2026, the one bulletin it is accepted for).
 _Avoid_: Status, unqualified — the OAR catalog row already spells two different fields that
 way and this is a third fact about the same rule
 

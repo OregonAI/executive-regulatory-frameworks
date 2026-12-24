@@ -17132,9 +17132,8 @@ chapters:
     - number: 170-002-0147
       status: ingested
       path: rules/170/002/oar-170-002-0147.md
-      legal_status: repealed
-      legal_status_action: repeal
-      legal_status_notice: August 2026 (bulltnRsn=1761)
+      reingest_refused: not_fetched
+      reingest_refused_notice: August 2026 (bulltnRsn=1761)
     - number: 170-002-0150
       status: ingested
       path: rules/170/002/oar-170-002-0150.md
@@ -21109,9 +21108,8 @@ chapters:
     - number: 250-020-0161
       status: ingested
       path: rules/250/020/oar-250-020-0161.md
-      legal_status: superseded
-      legal_status_action: suspend
-      legal_status_notice: August 2026 (bulltnRsn=1761)
+      reingest_refused: not_fetched
+      reingest_refused_notice: August 2026 (bulltnRsn=1761)
     - number: 250-020-0171
       status: ingested
       path: rules/250/020/oar-250-020-0171.md
@@ -25672,15 +25670,13 @@ chapters:
     - number: 291-082-0105
       status: ingested
       path: rules/291/082/oar-291-082-0105.md
-      legal_status: repealed
-      legal_status_action: repeal
-      legal_status_notice: August 2026 (bulltnRsn=1761)
+      reingest_refused: not_fetched
+      reingest_refused_notice: August 2026 (bulltnRsn=1761)
     - number: 291-082-0110
       status: ingested
       path: rules/291/082/oar-291-082-0110.md
-      legal_status: repealed
-      legal_status_action: repeal
-      legal_status_notice: August 2026 (bulltnRsn=1761)
+      reingest_refused: not_fetched
+      reingest_refused_notice: August 2026 (bulltnRsn=1761)
     - number: 291-082-0115
       status: ingested
       path: rules/291/082/oar-291-082-0115.md
@@ -25946,9 +25942,8 @@ chapters:
     - number: 291-104-0111
       status: ingested
       path: rules/291/104/oar-291-104-0111.md
-      legal_status: repealed
-      legal_status_action: repeal
-      legal_status_notice: August 2026 (bulltnRsn=1761)
+      reingest_refused: not_fetched
+      reingest_refused_notice: August 2026 (bulltnRsn=1761)
     - number: 291-104-0116
       status: ingested
       path: rules/291/104/oar-291-104-0116.md
@@ -25957,9 +25952,8 @@ chapters:
     - number: 291-104-0125
       status: ingested
       path: rules/291/104/oar-291-104-0125.md
-      legal_status: repealed
-      legal_status_action: repeal
-      legal_status_notice: August 2026 (bulltnRsn=1761)
+      reingest_refused: not_fetched
+      reingest_refused_notice: August 2026 (bulltnRsn=1761)
     - number: 291-104-0135
       status: ingested
       path: rules/291/104/oar-291-104-0135.md
@@ -28583,9 +28577,8 @@ chapters:
     - number: 309-035-0158
       status: ingested
       path: rules/309/035/oar-309-035-0158.md
-      legal_status: superseded
-      legal_status_action: suspend
-      legal_status_notice: August 2026 (bulltnRsn=1761)
+      reingest_refused: not_fetched
+      reingest_refused_notice: August 2026 (bulltnRsn=1761)
     - number: 309-035-0163
       status: ingested
       path: rules/309/035/oar-309-035-0163.md
@@ -55396,9 +55389,8 @@ chapters:
     - number: 410-141-3830
       status: ingested
       path: rules/410/141/oar-410-141-3830.md
-      legal_status: repealed
-      legal_status_action: repeal
-      legal_status_notice: August 2026 (bulltnRsn=1761)
+      reingest_refused: not_fetched
+      reingest_refused_notice: August 2026 (bulltnRsn=1761)
     - number: 410-141-3835
       status: ingested
       path: rules/410/141/oar-410-141-3835.md
@@ -58100,15 +58092,9 @@ chapters:
     - number: 411-057-0100
       status: ingested
       path: rules/411/057/oar-411-057-0100.md
-      legal_status: superseded
-      legal_status_action: suspend
-      legal_status_notice: August 2026 (bulltnRsn=1761)
     - number: 411-057-0110
       status: ingested
       path: rules/411/057/oar-411-057-0110.md
-      legal_status: superseded
-      legal_status_action: suspend
-      legal_status_notice: August 2026 (bulltnRsn=1761)
     - number: 411-057-0120
       status: ingested
       path: rules/411/057/oar-411-057-0120.md
@@ -58118,9 +58104,6 @@ chapters:
     - number: 411-057-0140
       status: ingested
       path: rules/411/057/oar-411-057-0140.md
-      legal_status: superseded
-      legal_status_action: suspend
-      legal_status_notice: August 2026 (bulltnRsn=1761)
     - number: 411-057-0150
       status: ingested
       path: rules/411/057/oar-411-057-0150.md
@@ -58130,21 +58113,12 @@ chapters:
     - number: 411-057-0160
       status: ingested
       path: rules/411/057/oar-411-057-0160.md
-      legal_status: superseded
-      legal_status_action: suspend
-      legal_status_notice: August 2026 (bulltnRsn=1761)
     - number: 411-057-0165
       status: ingested
       path: rules/411/057/oar-411-057-0165.md
-      legal_status: superseded
-      legal_status_action: suspend
-      legal_status_notice: August 2026 (bulltnRsn=1761)
     - number: 411-057-0170
       status: ingested
       path: rules/411/057/oar-411-057-0170.md
-      legal_status: superseded
-      legal_status_action: suspend
-      legal_status_notice: August 2026 (bulltnRsn=1761)
     - number: 411-057-0180
       status: ingested
       path: rules/411/057/oar-411-057-0180.md
@@ -76337,9 +76311,8 @@ chapters:
     - number: 461-145-0455
       status: ingested
       path: rules/461/145/oar-461-145-0455.md
-      legal_status: repealed
-      legal_status_action: repeal
-      legal_status_notice: August 2026 (bulltnRsn=1761)
+      reingest_refused: not_fetched
+      reingest_refused_notice: August 2026 (bulltnRsn=1761)
     - number: 461-145-0460
       status: ingested
       path: rules/461/145/oar-461-145-0460.md
@@ -76778,9 +76751,8 @@ chapters:
     - number: 461-170-0011
       status: ingested
       path: rules/461/170/oar-461-170-0011.md
-      legal_status: repealed
-      legal_status_action: repeal
-      legal_status_notice: August 2026 (bulltnRsn=1761)
+      reingest_refused: not_fetched
+      reingest_refused_notice: August 2026 (bulltnRsn=1761)
     - number: 461-170-0101
       status: ingested
       path: rules/461/170/oar-461-170-0101.md
@@ -94351,9 +94323,8 @@ chapters:
     - number: 635-004-0275
       status: ingested
       path: rules/635/004/oar-635-004-0275.md
-      legal_status: superseded
-      legal_status_action: suspend
-      legal_status_notice: August 2026 (bulltnRsn=1761)
+      reingest_refused: not_fetched
+      reingest_refused_notice: August 2026 (bulltnRsn=1761)
     - number: 635-004-0280
       status: ingested
       path: rules/635/004/oar-635-004-0280.md
@@ -94538,9 +94509,8 @@ chapters:
     - number: 635-004-0585
       status: ingested
       path: rules/635/004/oar-635-004-0585.md
-      legal_status: superseded
-      legal_status_action: suspend
-      legal_status_notice: August 2026 (bulltnRsn=1761)
+      reingest_refused: not_fetched
+      reingest_refused_notice: August 2026 (bulltnRsn=1761)
     - number: 635-004-0590
       status: ingested
       path: rules/635/004/oar-635-004-0590.md
@@ -95961,9 +95931,8 @@ chapters:
     - number: 635-016-0500
       status: ingested
       path: rules/635/016/oar-635-016-0500.md
-      legal_status: superseded
-      legal_status_action: suspend
-      legal_status_notice: August 2026 (bulltnRsn=1761)
+      reingest_refused: not_fetched
+      reingest_refused_notice: August 2026 (bulltnRsn=1761)
     - number: 635-016-0510
       status: ingested
       path: rules/635/016/oar-635-016-0510.md
@@ -96241,9 +96210,8 @@ chapters:
     - number: 635-041-0076
       status: ingested
       path: rules/635/041/oar-635-041-0076.md
-      legal_status: superseded
-      legal_status_action: suspend
-      legal_status_notice: August 2026 (bulltnRsn=1761)
+      reingest_refused: not_fetched
+      reingest_refused_notice: August 2026 (bulltnRsn=1761)
     - number: 635-041-0500
       status: ingested
       path: rules/635/041/oar-635-041-0500.md
@@ -143175,9 +143143,8 @@ chapters:
     - number: 875-010-0031
       status: ingested
       path: rules/875/010/oar-875-010-0031.md
-      legal_status: repealed
-      legal_status_action: repeal
-      legal_status_notice: August 2026 (bulltnRsn=1761)
+      reingest_refused: not_fetched
+      reingest_refused_notice: August 2026 (bulltnRsn=1761)
     - number: 875-010-0045
       status: ingested
       path: rules/875/010/oar-875-010-0045.md
