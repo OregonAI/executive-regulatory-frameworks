@@ -64,8 +64,17 @@ jobs:
       # BY URL, AND ONLY FOR LINKS NOTHING HERE CAN FIX. Each was checked by hand before
       # being listed; a host that merely failed once is NOT here, because excluding a
       # working link is how a link check stops being one.
+      #
+      # THE STATE'S RULES SITE is not dead, its links are checked in another way. DRIFT.md lists
+      # hundreds of rules and lychee opened them all within a minute. The job below looks every rule
+      # link a document carries up in the site's chapter listings (one request a chapter), and opens
+      # five a week of the 2,600 that are on no listing. The drift job reads every rule in DRIFT.md.
+      # Of the links lychee read itself, one is then checked by nothing: a compilation PDF in
+      # repo-design.md.
+      # `python3 src/check_source_urls.py --check` fails if the line for this site goes.
       exclude-urls: |
         ^http://deq05/
+        ^https://secure.sos.state.or.us/oard/
       # ADR 0007. The dhsoha exclusion is GONE, not muted differently: `_meta/tls-chain/`
       # supplies the intermediate that host omits, so its links can be checked strictly
       # rather than skipped. Whether lychee reads SSL_CERT_FILE depends on its TLS backend
@@ -81,11 +90,13 @@ jobs:
       max-retries: 5
       retry-wait-time: 10
 
-  # OUR OWN LINKS, which the lychee scope above no longer reads inside verbatim documents:
-  # every document's frontmatter `source_url` that is not a drift-manifest URL (36,586 of
-  # 44,638 distinct, 2026-10-06 -- 36,008 of them per-rule OAR pages). Bounded: small hosts
-  # in full every run, the OAR pages in a rotating window (full cycle 34 weeks), a 40-minute
-  # fetch deadline that reports what it did not reach as a warning (exit 0) then. See src/check_source_urls.py.
+  # OUR OWN LINKS, which the lychee scope above no longer reads inside verbatim documents: the
+  # `source_url` in every document's frontmatter, unless only the drift job reads it. The rule links
+  # (42,904, of which the drift job hashes 6,898 too) are looked up in the state's chapter
+  # listings, a quarter of the chapters each week: about 60 requests, one at a time, and none after
+  # the first page that is not the site's own. The 578 other links are opened every week, with a
+  # 40-minute deadline that reports what it did not reach as a warning (exit 0).
+  # See src/check_source_urls.py and src/rules_site.py.
   source-urls:
     runs-on: ubuntu-latest
     timeout-minutes: 75
@@ -99,6 +110,9 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install pyyaml
+      # src/rules_site.py reads the rules site through the toolkit's fetcher. The same pin as every
+      # other job here: the one line of requirements.txt.
+      - run: pip install "$(grep -E '^corpus-toolkit' requirements.txt)"
       # ESCALATION (#462): a URL "could not check" in two scheduled runs in a row fails. The record
       # of last week's inconclusive URLs travels as a workflow ARTIFACT (default retention 90 days;
       # a cache would be evicted after 7 days without access, and a weekly job sits right at that
@@ -110,7 +124,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: bash src/fetch_previous_record.sh "$RUNNER_TEMP/source-urls-previous"
-      - name: Fetch the source_urls nothing else checks
+      - name: Open the pages and look the rule links up in the chapter listings
         run: >-
           python3 src/check_source_urls.py
           --previous-record "$RUNNER_TEMP/source-urls-previous/record.json"

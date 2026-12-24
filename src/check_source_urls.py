@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Fetch the `source_url`s this corpus publishes that nothing else checks (#435).
+"""Check the `source_url`s this corpus publishes (#435).
 
   python3 src/check_source_urls.py              # weekly job: network, bounded
   python3 src/check_source_urls.py --check      # PR gate, OFFLINE: coverage arithmetic + wiring
@@ -11,36 +11,36 @@ are copies of third-party text, and a dead URL in a faithful copy is accurate). 
 in those documents is their frontmatter `source_url` -- the link we tell a reader to cite.
 Something has to keep checking those.
 
-WHAT ALREADY CHECKS SOME OF THEM, MEASURED 2026-10-06 (`--check` prints the live figures):
-44,638 distinct `source_url`s across 81,997 documents. 8,052 of them are in
-`_meta/sources/*.yml` (8,181 manifest URLs in all), which the drift job fetches and hashes -- statutes (ORS chapter pages),
-the Constitution, policy listings. 36,586 are NOT: 36,008 are per-rule OAR pages
-(`secure.sos.state.or.us/oard/view.action?ruleNumber=...`, one per rule document), 526 are
-executive-order PDFs on oregon.gov, 52 are DEQ records. Those are this script's population.
-The same claim -- "drift checks every document's source_url" -- was the false comment that
-federal-reference's own `src/check_source_urls.py` was written to retire; this is its
-counterpart here.
+WHO CHECKS WHICH (`--check` prints the live figures). The drift job fetches and hashes the
+`source_url`s in `_meta/sources/*.yml`. This script answers for all the others, and for every rule
+link, those that the drift job hashes included:
 
-BOUNDED, NOT TRUNCATED. 36k fetches of one state host every Monday is neither polite nor
-necessary, and it would not finish inside a job limit. So:
+  * RULE LINKS, the address a rule document carries as its `source_url` (42,904 on 2026-12-24),
+    are answered from the state's CHAPTER LISTINGS, which `rules_site.py` reads: one request says
+    which rules of a chapter the state lists. Every chapter is due once in LISTING_WEEKS weekly
+    runs, its number modulo LISTING_WEEKS; one that a run could not read comes first in the next.
+    Until 2026-12-21 this job opened about 1,060 rules every Monday, three requests each and four
+    at a time, a 34th of the links.
+    OK MEANS LISTED, NOT OPENED. A listing cannot tell whether the address opens the rule. The site
+    sends a number that several of its records share to its search page (#439; the 39 known ones
+    are linked by version number). The old check came across such links and this one does not: they
+    show when the Bulletin next names the rule, because `reingest_oar.py` refuses the search page,
+    or when the drift job, which hashes 6,898 of these links too, finds the page changed.
+    ABOUT 2,600 LINKS ARE ON NO LISTING: repealed and renumbered rules, older versions, temporary
+    rules that have run out, and chapter 624, which the site has no listing for. The site keeps a
+    page for most of them but not for all: on 2026-11-05 nineteen links to temporary rules that had
+    run out ended on its search page. OPENED_PER_WEEK of these links are opened each week, others
+    each time.
+    That is a SAMPLE, enough to notice when the site stops keeping such pages; one round through
+    all of them takes years, and until its turn comes such a link gets no answer here. It is small
+    because the state's firewall refuses some single rule pages at present.
+  * EVERYTHING ELSE (executive orders, DEQ records) is opened every week. A wall-clock
+    `--deadline-minutes` stops that part and lists what it did NOT reach as NOT CHECKED: a run
+    that ran out of time says so, it does not report the rest as fine.
 
-  * every host with at most SMALL_HOST distinct URLs is checked IN FULL every run;
-  * a bulk host (the OAR pages) is checked in a deterministic ROTATING WINDOW of
-    ~`--max-urls` per run: a URL's slot is `int(sha1(url), 16) % CYCLE_WEEKS` and the run
-    visits slot `week % CYCLE_WEEKS`, so every URL is visited exactly once per CYCLE_WEEKS
-    weeks and a URL's slot depends on the URL alone -- adding or removing documents never moves
-    another URL and never skips a slot. `--check` fails when the largest slot plus the
-    small hosts outgrows `--max-urls`: that is the signal to raise CYCLE_WEEKS;
-  * the run prints its window ("window 7 of 15") and the cycle length, so "checked this
-    week" is never confused with "checked";
-  * a wall-clock `--deadline-minutes` stops fetching and lists what it did NOT reach as
-    NOT CHECKED -- a run that ran out of time says so, it does not report the rest as fine.
-
-STATUS MEANINGS. 2xx/3xx-followed: ok, EXCEPT a final URL on a SOFT_404 host that is that
-host's "no such record" page (OARD answers an unknown rule number with a 302 to a search page
-that returns 200): FAIL. Only the FINAL url counts: every OARD rule is first redirected to that
-search page, so a fault on that hop is COULD NOT CHECK like any other. A redirect that cannot be followed (loop, no Location): FAIL.
-404/410 FAIL at once; DNS and TLS failures FAIL after RETRY_WAITS retries with backoff (exit 1).
+STATUS MEANINGS, for the pages opened outside the rules site. A page that ends in a 2xx is ok.
+404/410 and a redirect that cannot be followed (loop, no Location) FAIL at once; DNS and TLS
+failures FAIL after RETRY_WAITS retries with backoff (exit 1).
 COULD NOT CHECK (owner decision 2026-11-18): when the upstream fetch cannot be completed -- a
 timeout, a refused or reset connection or a 5xx on the last attempt (after the retries), a 429 from a host not in
 KNOWN_BLOCKED ("throttled"), a host recorded in KNOWN_BLOCKED ("blocked"), a URL the deadline did
@@ -52,10 +52,19 @@ because a 403 cannot be told from a withdrawn page. KNOWN_BLOCKED is the federal
 mechanism: a host that refuses our runners with a recorded status is reported unverifiable,
 and only while it keeps answering that exact status.
 
+AT THE RULES SITE a refusal (a 403 too), a site that does not answer and our own limits end the
+sitting, and nothing they left unread is a dead link. The site has one entry of its own: COULD NOT
+CHECK when a listing that was due was not read, with the number of links not looked up. A rule link
+that ends on the search page is a FAIL, and so is a listing address that opens another chapter. An
+error page or a 404 is asked for once more; twice is a FAIL too, or COULD NOT CHECK if the sitting
+ends before the site has given another page as it should. A sample page at which the sitting ends is
+NOT CHECKED.
+
 ESCALATION (#462). `--previous-record FILE` / `--record-out FILE` carry a small JSON record of the
 URLs that were "could not check" (throttled) between weekly runs; a URL in both this run's record
 and the previous one fails the job (exit 1), naming both dates. A missing or unreadable record is
 "no previous run" with a `::notice`. See `evaluate_escalation` for exactly which verdicts count.
+The record also names the chapters whose listings the run left unread.
 The scheduled `source-urls` job passes them (artifact `source-urls-record`; `--check` fails if it stops).
 
 Network-dependent, so it runs in the weekly `check-links` workflow, never as a per-PR gate.
@@ -66,7 +75,6 @@ import argparse
 import concurrent.futures as cf
 import datetime as dt
 import errno
-import hashlib
 import json
 import http.server
 import math
@@ -84,37 +92,44 @@ from pathlib import Path
 
 import yaml
 
+from oar_ids import PINNED_ADDRESS, PLAIN_ADDRESS
+from rules_site import BASE as RULES_SITE, CAP, RulesSite, SittingOver, WrongPage
+
 ROOT = Path(__file__).resolve().parent.parent
 UA = ("OregonAI-corpus-bot/0.1 (+https://github.com/OregonAI/executive-regulatory-frameworks; "
       "civic corpus link check)")
 
-SMALL_HOST = 1000      # a host with at most this many distinct URLs is checked in full each run
-DEFAULT_MAX_URLS = 2500  # per-run budget: small hosts first, the bulk-host window gets the rest
-CYCLE_WEEKS = 34       # the bulk host is split into this many hash slots; one slot per weekly run
+LISTING_WEEKS = 4      # every chapter listing is due once in this many weekly runs
+LISTINGS_PER_RUN = 80  # a quarter is up to 49 chapters; the rest is room for those left from last week
+OPENED_PER_WEEK = 5    # rule links no listing vouches for that are opened each week, others each time
+# Chapters the site's own chapter menu does not offer, so there is no listing to read.
+NO_LISTING = {"624"}
 TIMEOUT = 30
 PAUSE = 0.25           # seconds each worker waits after a request
 WORKERS = 4
 DEADLINE_MINUTES = 40
 
-# TRANSIENT FAULTS (#437). secure.sos.state.or.us refuses some connections when a GitHub runner
-# sends it a burst ([Errno 111] Connection refused, 72 of 2,313 URLs on 2026-10-07); every one of
-# 20 re-fetched from elsewhere was fine. A refused/reset connection, a timeout or a 5xx is retried
-# with growing waits (3 attempts in all); if the LAST attempt is still one of those, the URL is
-# "could not check" (a warning), not dead. A REFUSAL or RESET (only
+# TRANSIENT FAULTS (#437), at the hosts opened here (`rules_site.py` has its own, slower manners).
+# A host may refuse some connections, time out or answer 5xx for a while: www.oregon.gov gave 18
+# HTTP 503s on 2026-10-26, and every page was there the week after. A refused/reset connection, a
+# timeout or a 5xx is retried with growing waits (3 attempts in all); if the LAST attempt is still
+# one of those, the URL is "could not check" (a warning), not dead. A REFUSAL or RESET (only
 # those) also puts the HOST on a shared cool-down, so every worker pauses instead of keeping the
 # burst going; a timeout or 5xx only makes the retrying worker sleep before its own retry.
-# 404/410/403/429, a soft-404, a redirect loop are answers, not faults: never retried.
+# 404/410/403/429 and a redirect loop are answers, not faults: never retried.
 RETRY_WAITS = (2, 6)   # seconds before attempt 2 and attempt 3
-# BUDGET. Measured 2026-10-07 (run 37571625562): 2,313 URLs took ~39.5 min on 4 workers, i.e.
-# 4.1 s per URL per worker slot, pause included -- already the whole 40-minute deadline, so any
-# retry on top of that window turns URLs into not-checked. `--check` therefore requires
-#   largest_run * SECONDS_PER_URL / workers + RETRY_ALLOWANCE_S <= deadline.
+# BUDGET. `--check` requires
+#   URLs opened every week * SECONDS_PER_URL / workers + RETRY_ALLOWANCE_S <= deadline.
+# Both figures were measured on 2026-10-07 (run 37571625562), when this part opened the rules too:
+# 2,313 URLs took ~39.5 min on 4 workers, i.e. 4.1 s per URL per worker slot, pause included, and
+# 72 connections were refused. They are an upper bound for the hosts that are left.
 # RETRY_ALLOWANCE_S: the host-wide cool-down stops ALL workers, so its waits are serial wall clock,
-# not divided by workers: the 72 refusals seen, each costing 2 + 6 s, is 72 x 8 = 576 s (an upper
-# bound: overlapping cool-downs merge, they do not add). WORST CASE, stated: every sleep is bounded by the deadline check before each
-# URL, so a host that refuses everything cannot run past the deadline by more than the URL in
-# flight, 3 attempts x TIMEOUT + 8 s of waits = 98 s (41.6 min of a 75-minute job); the rest of the
-# window is then reported not-checked (a warning, never ok).
+# not divided by workers: 72 refusals, each costing 2 + 6 s, is 72 x 8 = 576 s (an upper bound:
+# overlapping cool-downs merge, they do not add). WORST CASE, stated: every sleep is bounded by the
+# deadline check before each URL, so a host that refuses everything cannot run past the deadline by
+# more than the URL in flight, 3 attempts x TIMEOUT + 8 s of waits = 98 s. The rest of the window is
+# then reported not-checked (a warning, never ok). With the sitting at the rules site after it (up to
+# 20 minutes and one answer) that is about 63 min of a 75-minute job.
 SECONDS_PER_URL = 4.1
 EXPECTED_REFUSALS = 72   # refusals seen in run 37571625562
 RETRY_ALLOWANCE_S = EXPECTED_REFUSALS * sum(RETRY_WAITS)
@@ -122,16 +137,6 @@ RETRY_ALLOWANCE_S = EXPECTED_REFUSALS * sum(RETRY_WAITS)
 # host -> {"status", "since", "evidence"}. Empty today: nothing is recorded as refusing our
 # runners. An entry is a fact about OUR ACCESS, never about upstream; see the module docstring.
 KNOWN_BLOCKED: dict[str, dict] = {}
-
-# host -> substring of the FINAL url (after redirects) that means "no such record" although the
-# status is 200. secure.sos.state.or.us/oard answers an unknown or repealed ruleNumber with a 302
-# to ruleSearchResults.action;JSESSIONID=... (200); a real rule lands on viewSingleRule.action.
-# EVERY rule, live or dead, takes that first hop (measured 2026-12-02: 150-311-0710, 812-030-0300
-# and 836-071-0148 each go view.action -> ruleSearchResults.action -> viewSingleRule.action, 200;
-# 999-999-9999 stops on ruleSearchResults.action, 200). So only the FINAL url says "no such
-# record". A hop to the search page that then times out, is refused or answers 5xx says nothing
-# about the rule: it is retried like any transient fault and ends "could not check".
-SOFT_404 = {"secure.sos.state.or.us": "ruleSearchResults.action"}
 
 FM = re.compile(r"\A---\r?\n(.*?)\r?\n---", re.S)
 SRC = re.compile(r"^source_url:[ \t]*(.*?)[ \t]*$", re.M)
@@ -176,26 +181,124 @@ def manifest_urls(root: Path = ROOT) -> set[str]:
     return out
 
 
-def _h(u: str) -> str:
-    return hashlib.sha1(u.encode()).hexdigest()
+RULE_LINK = re.compile(f"{PLAIN_ADDRESS}|{PINNED_ADDRESS}")
 
 
-def plan(urls, week: int, max_urls: int = DEFAULT_MAX_URLS, cycle: int = CYCLE_WEEKS):
-    """Return (this_run, info). `urls` is the population (already deduped, not manifest)."""
-    by_host: dict[str, list[str]] = defaultdict(list)
-    for u in set(urls):
-        by_host[urllib.parse.urlsplit(u).hostname or ""].append(u)
-    full = sorted(u for h, us in by_host.items() if len(us) <= SMALL_HOST for u in us)
-    bulk = sorted(u for h, us in by_host.items() if len(us) > SMALL_HOST for u in us)
-    slots: dict[int, list[str]] = defaultdict(list)
-    for u in bulk:
-        slots[int(_h(u), 16) % cycle].append(u)
-    k = week % cycle
-    chunk = slots.get(k, [])
-    largest = max((len(v) for v in slots.values()), default=0)
-    return full + chunk, {"full": len(full), "bulk": len(bulk), "cycle": cycle, "k": k,
-                          "largest": largest, "budget": max_urls,
-                          "this_run": len(full) + len(chunk)}
+def rule_links(docs) -> dict[str, dict[str, str]]:
+    """{chapter: {url: what the chapter's listing names when the link is good}}: the rule number of
+    a plain address, the version number of one pinned to a version."""
+    links: dict[str, dict[str, str]] = defaultdict(dict)
+    for url, paths in docs.items():
+        m = RULE_LINK.fullmatch(url)
+        if m:
+            chapter = m.group(1)[:3] if m.group(1) else paths[0].split("/")[1]
+            links[chapter][url] = m.group(1) or m.group(2)
+    return links
+
+
+def listing_addresses(root: Path = ROOT) -> dict[str, str]:
+    """{chapter: the address of its listing}, from the catalog."""
+    catalog = yaml.load((root / "_meta/catalog/oar.yml").read_text(),
+                        Loader=getattr(yaml, "CSafeLoader", yaml.SafeLoader))
+    return {c["chapter"]: c["url"] for c in catalog["chapters"]
+            if "displayChapterRules.action" in (c.get("url") or "")}
+
+
+def chapters_due(links, week: int, left=()) -> list[str]:
+    """The chapters of this week, after those the last run `left` unread. A chapter's week depends
+    on its number alone, so a new chapter never moves another one."""
+    turn = sorted(c for c in links if int(c) % LISTING_WEEKS == week % LISTING_WEEKS)
+    return [c for c in dict.fromkeys([*left, *turn]) if c in links]
+
+
+def chapters_left(previous) -> list[str]:
+    """The chapters the last run left unread, from its record; a record of any other shape names none."""
+    left = previous.get("chapters_left") if isinstance(previous, dict) else None
+    return [str(c) for c in left] if isinstance(left, list) else []
+
+
+def check_rule_links(links, addresses, due, week: int, site: RulesSite):
+    """-> ({url: (verdict, detail)}, the chapters left for the next run), for the rule links of the
+    chapters `due`. One entry, RULES_SITE, is about the site itself: could it be read? It goes by
+    the listings alone. The pages opened as a sample are a few of the many a firewall may guard."""
+    results: dict[str, tuple[str, str]] = {}
+    have = [c for c in due if c in addresses]
+    now, left, unlisted = have[:LISTINGS_PER_RUN], [], []
+    read = listed = opened = 0
+    doubtful, over, ended = [], False, ""
+    for chapter in due:
+        if chapter not in addresses:
+            unlisted += sorted(links[chapter])
+    for i, chapter in enumerate(now):
+        try:
+            listing = site.chapter_listing(chapter, addresses[chapter])
+        except WrongPage as e:
+            results[addresses[chapter]] = ("fail", f"{e}; if the address moved, `src/catalog_oar.py --discover` renews "
+                                                   "it, and if the chapter has ended, name it in NO_LISTING")
+            doubtful += [] if e.certain else [addresses[chapter]]
+            left.append(chapter)
+            continue
+        except SittingOver as e:
+            # The chapter that ended the sitting goes last, or one bad chapter would hide the others for good.
+            over, ended = True, str(e)
+            left += have[i + 1:] + [chapter]
+            break
+        read += 1
+        doubtful.clear()   # the site answers as it should, so the wrong page before was the address's fault
+        vouched = {n for n, versions in listing.items() if len(versions) == 1}.union(*listing.values())
+        for url, name in sorted(links[chapter].items()):
+            if name in vouched:
+                results[url] = ("ok", f"on the listing of chapter {chapter}")
+                listed += 1
+            else:
+                unlisted.append(url)
+    else:
+        left += have[LISTINGS_PER_RUN:]
+    turn = week // LISTING_WEEKS * OPENED_PER_WEEK
+    for i in range(0 if over else min(OPENED_PER_WEEK, len(unlisted))):
+        url = unlisted[(turn + i) % len(unlisted)]
+        try:
+            site.rule_page(url)
+            results[url] = ("ok", "opened")
+            doubtful.clear()
+        except WrongPage as e:
+            results[url] = ("fail", str(e))
+            doubtful += [] if e.certain else [url]
+        except SittingOver as e:
+            ended = str(e)
+            results[url] = ("not-checked", ended)
+            break
+        opened += 1
+    if ended:   # a site in trouble sends error pages too, so those it ended on prove no dead link
+        results.update({u: ("throttled", results[u][1]) for u in doubtful})
+    said = [ended] if ended else [f"one sign of trouble forgiven ({site.trouble})"] if site.trouble else []
+    said.append(f"{read} of {len(now)} chapter listing(s) read with {site.requests} request(s): {listed} link(s) listed, "
+                f"{len(unlisted)} not, {opened} of these opened")
+    if len(have) < len(due):
+        said.append(f"no listing exists for chapter(s) {' '.join(c for c in due if c not in addresses)}")
+    if left:
+        said.append(f"{sum(len(links[c]) for c in left)} link(s) not looked up, first in turn next week: "
+                    f"chapter(s) {' '.join(left)}")
+    results[RULES_SITE] = ("throttled" if over else "ok", "; ".join(said))
+    return results, left
+
+
+def rule_link_problems(links, addresses, pages) -> list[str]:
+    """Pure: why the weekly run could not answer for the rule links as this module says it does."""
+    bad = []
+    busiest = max((sum(c in addresses for c in chapters_due(links, w)) for w in range(LISTING_WEEKS)), default=0)
+    if busiest > LISTINGS_PER_RUN:
+        bad.append(f"{busiest} chapter listings are due in one week and a run reads {LISTINGS_PER_RUN}; "
+                   f"raise LISTING_WEEKS (now {LISTING_WEEKS})")
+    lost = sorted(set(links) - set(addresses) - NO_LISTING)
+    if lost:
+        bad.append(f"_meta/catalog/oar.yml holds no listing address for {len(lost)} chapter(s) with rule documents "
+                   f"({' '.join(lost[:20])}); nothing would look their links up")
+    stray = [u for u in pages if u.startswith(RULES_SITE)]
+    if stray:
+        bad.append(f"{len(stray)} address(es) at the rules site are not rule links and would be opened four at a "
+                   f"time, e.g. {stray[0]}; teach `rule_links` that shape")
+    return bad
 
 
 def classify(status: int, host: str) -> str:
@@ -281,10 +384,6 @@ def fetch(url: str, waits=RETRY_WAITS) -> tuple[str, str]:
         try:
             with urllib.request.build_opener(chain).open(req, timeout=TIMEOUT) as r:
                 r.read(1)  # the body starts; the headers alone prove less
-                final = r.geturl()
-                marker = SOFT_404.get(host)
-                if marker and marker in final:
-                    return "fail", f"soft-404: redirected to {final}"
                 return classify(r.status, host), f"HTTP {r.status}"
         except urllib.error.HTTPError as e:
             if 300 <= e.code < 400:
@@ -327,10 +426,11 @@ def run_fetches(urls, workers: int = WORKERS, deadline: float | None = None, fet
 
 
 def coverage(root: Path = ROOT):
+    """(every document's url, the drift job's urls, the urls to open here every week)"""
     docs = document_urls(root)
     man = manifest_urls(root)
-    uncovered = sorted(u for u in docs if u not in man)
-    return docs, man, uncovered
+    pages = sorted(u for u in docs if u not in man and not RULE_LINK.fullmatch(u))
+    return docs, man, pages
 
 
 def _week(today: dt.date | None = None) -> int:
@@ -344,6 +444,14 @@ def lychee_wiring_problems(wf: dict) -> list[str]:
     if int(lychee.get("max-retries", 0)) < 3 or float(lychee.get("retry-wait-time", 0)) < 2:
         bad.append("check-links.yml gives lychee no retries (max-retries >= 3, retry-wait-time >= 2); "
                    "a refused connection on one curated link would turn the run red (#437)")
+    # DRIFT.md lists hundreds of rule links and lychee opened them all within half a minute.
+    skipped = str(lychee.get("exclude-urls", "")).split()
+    opened = [a for a in ("view.action?ruleNumber=101-001-0005", "viewSingleRule.action?ruleVrsnRsn=328381",
+                          "displayChapterRules.action?selectedChapter=36")
+              if not any(re.search(p, RULES_SITE + a) for p in skipped)]
+    if opened:
+        bad.append(f"check-links.yml lets lychee open pages of the rules site ({opened[0]}); exclude the whole site "
+                   "(exclude-urls), src/check_source_urls.py answers for the rule links from the chapter listings")
     if "accept-codes" in lychee:
         bad.append("check-links.yml sets accept-codes; widening it hides real failures (#437)")
     return bad
@@ -428,38 +536,25 @@ def record_wiring_problems(wf: dict, script_text: str | None = None) -> list[str
 
 def check() -> int:
     """Offline. The arithmetic the weekly job's claim rests on, and its wiring."""
-    docs, man, uncovered = coverage()
-    in_man = len(docs) - len(uncovered)
-    n_docs = sum(len(v) for v in docs.values())
-    this_run, info = plan(uncovered, 0)
-    print(f"  {len(docs)} distinct source_url(s) across {n_docs} document(s)")
-    print(f"  {in_man} are manifest URLs (drift job); {len(uncovered)} are checked here "
-          f"({sum(len(docs[u]) for u in uncovered)} document(s))")
-    print(f"  per run: {info['full']} small-host URL(s) in full + one of {info['cycle']} hash slots "
-          f"of {info['bulk']} bulk-host URL(s) (largest slot {info['largest']}); "
-          f"full cycle = {info['cycle']} week(s); budget {info['budget']} fetches/run")
-    print(f"  worst-case time of the largest run: "
-          f"{(info['full'] + info['largest']) * SECONDS_PER_URL / WORKERS / 60:.1f} min + "
+    docs, man, pages = coverage()
+    links, addresses = rule_links(docs), listing_addresses()
+    n_links, in_drift = sum(map(len, links.values())), sum(u in man for urls in links.values() for u in urls)
+    busiest = max((len(chapters_due(links, w)) for w in range(LISTING_WEEKS)), default=0)
+    print(f"  {len(docs)} distinct source_url(s) across {sum(len(v) for v in docs.values())} document(s)")
+    print(f"  {n_links} are rule links in {len(links)} chapter(s), {in_drift} of them hashed by the drift job as well: "
+          f"every chapter's listing is due once in {LISTING_WEEKS} weeks, up to {busiest + 3 * OPENED_PER_WEEK} "
+          f"request(s) to the rules site in a normal week and more after one that left chapters unread "
+          f"(our own limit is {CAP}); no listing for chapter(s) "
+          f"{', '.join(sorted(set(links) - set(addresses))) or 'none'}")
+    print(f"  {len(docs) - n_links - len(pages)} more are manifest URLs (drift job); {len(pages)} are opened here "
+          f"every week: worst case {len(pages) * SECONDS_PER_URL / WORKERS / 60:.1f} min + "
           f"{RETRY_ALLOWANCE_S / 60:.1f} min retry allowance, deadline {DEADLINE_MINUTES} min")
-    bad = []
-    if info["full"] + info["largest"] > info["budget"]:
-        bad.append(f"the largest weekly slot ({info['full']} + {info['largest']} URLs) exceeds the "
-                   f"{info['budget']}-URL budget; raise CYCLE_WEEKS (now {info['cycle']})")
-    over = budget_problem(info["full"] + info["largest"])
+    bad = rule_link_problems(links, addresses, pages)
+    over = budget_problem(len(pages))
     if over:
-        bad.append(f"the largest weekly run does not fit the deadline with retries: {over}; raise CYCLE_WEEKS "
-                   f"(now {info['cycle']})")
-    seen: set[str] = set()
-    for w in range(info["cycle"]):
-        run, _ = plan(uncovered, w)
-        seen.update(run)
-    if seen != set(uncovered):
-        bad.append(f"rotation does not cover every uncovered source_url over {info['cycle']} week(s): "
-                   f"{len(set(uncovered) - seen)} never visited")
-    # Every document source_url is either a manifest URL or in the population -- by construction
-    # of `coverage`, but the NUMBERS ARE THE POINT: a zero-document population would be a green
-    # run that checked nothing.
-    if not docs or not uncovered:
+        bad.append(f"the weekly run does not fit the deadline with retries: {over}")
+    # THE NUMBERS ARE THE POINT: a zero-document population would be a green run that checked nothing.
+    if not links or not pages:
         bad.append("no source_url population found; refusing to call that covered")
     wf = yaml.safe_load((ROOT / ".github/workflows/check-links.yml").read_text())
     steps = [s for j in wf["jobs"].values() for s in j.get("steps", [])]
@@ -482,38 +577,10 @@ class _H(http.server.BaseHTTPRequestHandler):
             self.send_header("Location", "/loop")
             self.end_headers()
             return
-        if self.path == "/oard/view.action":
+        if self.path in ("/to503", "/todead"):  # a redirect whose target then fails
             self.send_response(302)
-            self.send_header("Location", "/oard/ruleSearchResults.action;JSESSIONID=abc?ruleNumber=1")
+            self.send_header("Location", "/boom" if self.path == "/to503" else f"http://127.0.0.1:{_H.dead_port}/x")
             self.end_headers()
-            return
-        if self.path == "/oard/viewlive":  # a live rule: search page first, then the record
-            self.send_response(302)
-            self.send_header("Location", "/oard/ruleSearchResults.action?live=1")
-            self.end_headers()
-            return
-        if self.path == "/oard/ruleSearchResults.action?live=1":
-            self.send_response(302)
-            self.send_header("Location", "/oard/viewSingleRule.action")
-            self.end_headers()
-            return
-        if self.path in ("/oard/view503", "/oard/viewdead"):  # any rule whose search hop then fails
-            self.send_response(302)
-            self.send_header("Location", "/oard/ruleSearchResults.action?boom=1" if self.path.endswith("503")
-                             else f"http://127.0.0.1:{_H.dead_port}/oard/ruleSearchResults.action")
-            self.end_headers()
-            return
-        if self.path.startswith("/oard/ruleSearchResults.action") and "boom=1" in self.path:
-            self.send_response(503)
-            self.send_header("Content-Length", "2")
-            self.end_headers()
-            self.wfile.write(b"no")
-            return
-        if self.path == "/oard/viewSingleRule.action" or self.path.startswith("/oard/ruleSearchResults.action"):
-            self.send_response(200)
-            self.send_header("Content-Length", "2")
-            self.end_headers()
-            self.wfile.write(b"ok")
             return
         m = re.fullmatch(r"/(reset|boom)(\d)", self.path)
         if m:  # misbehave on the first N hits of this path, then answer 200
@@ -554,7 +621,7 @@ class _H(http.server.BaseHTTPRequestHandler):
 
 def _selftest_retries(eq, base: str) -> None:
     """#437: a transient transport fault is retried with backoff and only then a FAIL; the
-    semantics of 404/403/429, soft-404 and redirect loops are untouched (not retried)."""
+    semantics of 404/403/429 and redirect loops are untouched (not retried)."""
     fast = (0.01, 0.01)
     # server resets (closes with no response) the first 2 connections, then serves 200
     _H.hits.clear()
@@ -668,9 +735,13 @@ def _selftest_retries(eq, base: str) -> None:
     eq("run_fetches verdicts after retry", sorted(v[0] for v in res.values()), ["ok", "ok"])
     eq("retried count reported", len(RETRIED), 1)
     # the workflow wiring rules can fail
-    good = {"jobs": {"l": {"uses": "./.github/workflows/check-links.yml", "with": {"max-retries": 3, "retry-wait-time": 2}}}}
+    good = {"jobs": {"l": {"uses": "./.github/workflows/check-links.yml", "with": {"max-retries": 3, "retry-wait-time": 2,
+        "exclude-urls": f"^http://other/\n^{RULES_SITE}\n"}}}}
     eq("good lychee wiring has no problems", lychee_wiring_problems(good), [])
-    eq("no retries is a problem", len(lychee_wiring_problems({"jobs": {"l": {"uses": "x/check-links.yml", "with": {}}}})), 1)
+    for key, word in (("max-retries", "no retries"), ("exclude-urls", "lets lychee open")):
+        less = {k: v for k, v in good["jobs"]["l"]["with"].items() if k != key}
+        found = lychee_wiring_problems({"jobs": {"l": {"uses": "x/check-links.yml", "with": less}}})
+        eq(f"lychee without {key} is a problem", (found != [], all(word in m for m in found)), (True, True))
     good["jobs"]["l"]["with"]["accept-codes"] = "200..=599"
     eq("accept-codes is a problem", len(lychee_wiring_problems(good)), 1)
     # the deadline arithmetic the budget rests on
@@ -822,6 +893,196 @@ def _selftest_escalation(eq) -> None:
     eq("no escalation, no fail exits 0", _exit_code({"throttled": [1]}, []), 0)
 
 
+def _selftest_rule_links(eq) -> None:
+    """Rule links are answered from the chapter listings: a pretend rules site, no network."""
+    import httpx
+    from rules_site_selftest import MAINTENANCE, REFUSAL, SITE_ERROR, Pretend, listing, page
+    view, version = RULES_SITE + "view.action?ruleNumber=", RULES_SITE + "viewSingleRule.action?ruleVrsnRsn="
+
+    def doc(number, suffix=""):
+        return [f"rules/{number[:3]}/{number[4:7]}/oar-{number}{suffix}.md"]
+    docs = {view + "100-001-0005": doc("100-001-0005"),            # listed
+            version + "10": doc("100-001-0015"),                   # pinned to the version in force
+            version + "9": doc("100-001-0015", "-v9"),             # an older version of it
+            view + "100-001-0999": doc("100-001-0999"),            # repealed: on no listing
+            view + "104-001-0001": doc("104-001-0001"),            # the next chapter due the same week
+            view + "624-010-0000": doc("624-010-0000"),            # a chapter without a listing
+            view + "101-001-0005": doc("101-001-0005"),            # due another week
+            "https://agency.example/policy.pdf": ["agencies/a/policies/p.md"]}
+    links = rule_links(docs)
+    addresses = {c: f"{RULES_SITE}displayChapterRules.action?selectedChapter={c}0" for c in ("100", "101", "104")}
+    eq("only rule documents' addresses are rule links", sorted(links), ["100", "101", "104", "624"])
+    week = 4 * 25
+    eq("a chapter is due in one week of four",
+       [chapters_due(links, week + i) for i in range(LISTING_WEEKS)], [["100", "104", "624"], ["101"], [], []])
+    eq("...whatever other chapters there are", chapters_due({**links, "102": {}}, week), ["100", "104", "624"])
+    eq("the chapters the last run left come first, once each, and only while they hold a link",
+       chapters_due(links, week, ["104", "101", "999"]), ["104", "101", "100", "624"])
+
+    pages = {"selectedChapter=1000": listing("100", ("100-001-0005", 5), ("100-001-0015", 10)),
+             "selectedChapter=1040": listing("104", ("104-001-0001", 7))}
+    bad_address = "displayChapterRules.action?selectedChapter=1000"
+
+    def run(due=("100", "104", "624"), **changed):
+        """({address: (verdict, detail)}, the chapters left, the addresses asked for)"""
+        def answer(url):
+            hit = [a for part, a in [*changed.items(), *pages.items()] if part in url]
+            return hit[0] if hit else page("<p><strong>100-001-0999</strong> A Rule</p>")
+        site = Pretend(answer)
+        res, left = check_rule_links(links, addresses, list(due), week, site.site)
+        return {u.replace(RULES_SITE, ""): v for u, v in res.items()}, left, [str(r.url) for r in site.seen]
+
+    res, left, asked = run()
+    eq("a listed rule's link is ok without opening it",
+       (res["view.action?ruleNumber=100-001-0005"][0], any("100-001-0005" in u for u in asked)), ("ok", False))
+    eq("a link pinned to the version in force is ok the same way",
+       (res["viewSingleRule.action?ruleVrsnRsn=10"][0], any("Rsn=10" in u for u in asked)), ("ok", False))
+    eq("links no listing vouches for are opened: an older version, a repealed rule, a chapter without a listing",
+       sorted(u.split("=")[1] for u in asked if "selectedChapter" not in u), ["100-001-0999", "624-010-0000", "9"])
+    eq("...and are ok when a rule opens", {res[u][0] for u in res if u.endswith(("0999", "=9", "0000"))}, {"ok"})
+    eq("nothing is left for the next run", left, [])
+    pages["selectedChapter=1000"] = listing("100", ("100-001-0005", 5), ("100-001-0005", 6), ("100-001-0015", 10))
+    _, _, asked = run()
+    eq("a number listed with two versions is shared, so the listing does not vouch for its plain address (#439)",
+       any("100-001-0005" in u for u in asked), True)
+    pages["selectedChapter=1000"] = listing("100", ("100-001-0005", 5), ("100-001-0015", 10))
+    eq("the site itself is ok, and the counts leave out the chapter without a listing",
+       (res[""][0], "2 of 2 chapter listing(s)" in res[""][1], "5 request(s)" in res[""][1], "624" in res[""][1]),
+       ("ok", True, True, True))
+
+    many = {"100": {view + f"100-002-{i:04d}": f"100-002-{i:04d}" for i in range(3 * OPENED_PER_WEEK)}}
+    opened = []
+    for turn in range(3):
+        site = Pretend(lambda url: pages["selectedChapter=1000"] if "selectedChapter" in url
+                       else page("<p><strong>100-002-0001</strong>"))
+        check_rule_links(many, addresses, ["100"], week + turn * LISTING_WEEKS, site.site)
+        opened.append({str(r.url) for r in site.seen if "selectedChapter" not in str(r.url)})
+    eq("the unlisted links are opened a few at a time, others each time",
+       ([len(o) for o in opened], len(set().union(*opened))), ([OPENED_PER_WEEK] * 3, 3 * OPENED_PER_WEEK))
+    crowd = {f"{i}": {view + f"{i}-001-0001": f"{i}-001-0001"} for i in range(100, 100 + LISTINGS_PER_RUN + 3)}
+    site = Pretend(lambda url: listing(url[-3:], (f"{url[-3:]}-001-0001", 1)))
+    res, left = check_rule_links(crowd, {c: f"{RULES_SITE}displayChapterRules.action?selectedChapter={c}" for c in crowd},
+                                 sorted(crowd), week, site.site)
+    eq("more chapters than one sitting has room for wait for the next run, and that is no fault of the site's",
+       (len(site.seen), left, res[RULES_SITE][0]), (LISTINGS_PER_RUN, sorted(crowd)[-3:], "ok"))
+
+    # a link opened as a sample
+    unlisted = "view.action?ruleNumber=100-001-0999"
+    search = httpx.Response(302, headers={"Location": "/oard/ruleSearchResults.action;JSESSIONID_OARD=x!-1"})
+    not_found = page("Rule with number 100-001-0015 not found.")
+    res, _, asked = run(**{"Rsn=9": search, "ruleSearchResults": not_found, "ruleNumber=624": REFUSAL})
+    dead = res["viewSingleRule.action?ruleVrsnRsn=9"]
+    eq("an unlisted link that ends on the search page is a dead link, also when a refusal comes after it",
+       (dead[0], "search page" in dead[1], "624" in asked[-1]), ("fail", True, True))
+    for name, wrong in (("the site's error page", SITE_ERROR), ("HTTP 404", 404)):
+        res, _, asked = run(**{"ruleNumber=100-001-0999": wrong})
+        eq(f"...and so is one that opens {name} twice",
+           (res[unlisted][0], sum("0999" in u for u in asked)), ("fail", 2))
+    order = [u for u in asked if "selectedChapter" not in u]
+    first, last = (u.split("?")[1] for u in (order[0], order[-1]))
+    res, _, _ = run(**{first: SITE_ERROR, last: REFUSAL})
+    eq("...also when a refusal ends the sitting later, once another page has come as it should",
+       sorted(v for u, (v, _) in res.items() if first in u or last in u), ["fail", "not-checked"])
+    for name, wrong in (("refused", REFUSAL), ("not answered", 503)):
+        res, left, _ = run(**{"ruleNumber": wrong, "Rsn=9": wrong})
+        eq(f"when only the opened links are {name}, one of them is not checked and the site is still ok",
+           (sorted(v for v, _ in res.values() if v != "ok"), res[""][0], left), (["not-checked"], "ok", []))
+
+    # a listing that does not come
+    res, left, _ = run(**{"selectedChapter=1000": listing("661", ("661-001-0005", 1)), "ruleNumber": REFUSAL})
+    eq("a listing address that opens another chapter fails and names the remedy, also when a refusal follows",
+       (res[bad_address][0], "661" in res[bad_address][1], "catalog_oar.py --discover" in res[bad_address][1]), ("fail", True, True))
+    eq("...it says nothing about that chapter's links, and its turn comes again next week",
+       ("view.action?ruleNumber=100-001-0005" in res, left), (False, ["100"]))
+    eq("...while the next chapter is still answered", res["view.action?ruleNumber=104-001-0001"][0], "ok")
+    res, _, _ = run(**{"selectedChapter=1000": listing("661", ("661-001-0005", 1)), "selectedChapter=1040": REFUSAL})
+    eq("...and it stays a failure when the very next page is a refusal: the page itself named the other chapter",
+       (res[bad_address][0], res[""][0]), ("fail", "throttled"))
+    res, left, _ = run(**{"selectedChapter=1000": SITE_ERROR})
+    eq("so does one that opens the site's error page twice", (res[bad_address][0], res[""][0], left), ("fail", "ok", ["100"]))
+    eq("...and names what to do when the chapter has ended", "NO_LISTING" in res[bad_address][1], True)
+    res, left, _ = run(**{"selectedChapter=1000": SITE_ERROR, "ruleNumber": REFUSAL, "Rsn=9": REFUSAL})
+    eq("...also when the opened links are refused: the listing after it came, so the site was well",
+       (res[bad_address][0], res[""][0], left), ("fail", "ok", ["100"]))
+    res, left, _ = run(**{"selectedChapter=": SITE_ERROR})
+    eq("...but when the next one does too, the site is in trouble and nothing is called dead",
+       ({u: v for u, (v, _) in res.items()}, left), ({"": "throttled", bad_address: "throttled"}, ["100", "104"]))
+
+    for name, wrong in (("a refusal", REFUSAL), ("the maintenance page", MAINTENANCE)):
+        res, left, asked = run(**{"selectedChapter=1040": wrong})
+        eq(f"{name} is could-not-check, never a dead link", (res[""][0], len(asked)), ("throttled", 2))
+        eq(f"...after {name} what was read before still counts, and the rest is left for the next run",
+           (res["view.action?ruleNumber=100-001-0005"][0], "view.action?ruleNumber=104-001-0001" in res, left),
+           ("ok", False, ["104"]))
+        first, _, rec = evaluate_escalation(None, {RULES_SITE: res[""]}, "2026-12-28")
+        again, _, _ = evaluate_escalation(rec, {RULES_SITE: res[""]}, "2027-01-04")
+        eq(f"{name} in two weekly runs in a row fails the job", (len(first), len(again)), (0, 1))
+    _, left, asked = run(**{"selectedChapter=1000": REFUSAL})
+    eq("the chapter that ended the sitting comes last of those left, so it cannot hide the others for good",
+       (left, len(asked)), (["104", "100"], 1))
+    site = Pretend(lambda url: REFUSAL if url.endswith("=101") else listing(url[-3:], (f"{url[-3:]}-001-0001", 1)))
+    _, left = check_rule_links(crowd, {c: f"{RULES_SITE}displayChapterRules.action?selectedChapter={c}" for c in crowd},
+                               sorted(crowd), week, site.site)
+    eq("...also when more chapters are due than one sitting has room for", left, [*sorted(crowd)[2:], "101"])
+    for previous, want in (({"chapters_left": ["104"]}, ["104"]), (None, []), ([], []), ({"chapters_left": "104"}, [])):
+        eq(f"the chapters the last run left are read from its record: {previous}", chapters_left(previous), want)
+
+    # what --check refuses
+    eq("good rule links have no problems", rule_link_problems(links, addresses, ["https://a/b"]), [])
+    many = {f"{i}": {} for i in range(100, 100 + LISTING_WEEKS * (LISTINGS_PER_RUN + 1), LISTING_WEEKS)}
+    for name, args, word in (
+            ("a week with more listings than one run reads", (many, many, []), "raise LISTING_WEEKS"),
+            ("a chapter without a listing address", (links, {"100": "", "101": ""}, []), "104"),
+            ("another address at the rules site", (links, addresses, [RULES_SITE + "home.action"]), "home.action")):
+        found = rule_link_problems(*args)
+        eq(f"{name} is a problem", (len(found), word in " ".join(found)), (1, True))
+    eq("a full run fits one sitting, with room for second tries",
+       LISTINGS_PER_RUN + 3 * OPENED_PER_WEEK <= CAP - 5, True)
+    mondays = [dt.date(2026, 12, 28) + dt.timedelta(weeks=i) for i in range(LISTING_WEEKS)]
+    eq("four Mondays in a row have four different turns", len({_week(d) % LISTING_WEEKS for d in mondays}), LISTING_WEEKS)
+
+
+def _selftest_weekly_run(eq, base: str) -> None:
+    """The weekly job from end to end: a loopback page, a pretend rules site, a record carried over."""
+    import contextlib
+    import io
+    import tempfile
+    from rules_site_selftest import REFUSAL, Pretend, listing, page
+    rule = RULES_SITE + "view.action?ruleNumber="
+    docs = {rule + f"{c}-001-0001": [f"rules/{c}/001/oar-{c}-001-0001.md"] for c in ("100", "104", "101")}
+    docs[base + "/ok"] = ["agencies/a/policies/p.md"]
+    addresses = {c: f"{RULES_SITE}displayChapterRules.action?selectedChapter={c}" for c in ("100", "101", "104")}
+    good = {c: listing(c, (f"{c}-001-0001", 1)) for c in addresses}
+    with tempfile.TemporaryDirectory() as td:
+        record = Path(td, "record.json")
+
+        def monday(week, site=None, **changed):
+            """(exit code, the chapters asked for, the record written, what was printed)"""
+            pretend = Pretend(lambda url: {**good, **changed}[url[-3:]] if "selectedChapter" in url else page("no rule"))
+            out = io.StringIO()
+            with contextlib.redirect_stdout(out), contextlib.redirect_stderr(out):
+                code = weekly_run(docs, [base + "/ok"], addresses, week, site=site or (lambda: pretend.site),
+                                  previous_record=record, record_out=record)
+            return code, [str(r.url)[-3:] for r in pretend.seen], json.loads(record.read_text()), out.getvalue()
+        code, asked, kept, out = monday(100)
+        eq("a good week: exit 0, the week's listings read, nothing left", (code, asked, kept["chapters_left"], kept["urls"]),
+           (0, ["100", "104"], [], {}))
+        eq("...and the log says what the rules site gave", "2 of 2 chapter listing(s) read" in out, True)
+        code, asked, kept, out = monday(100, **{"100": REFUSAL})
+        eq("a refusal: exit 0 with a warning, nothing more asked, the chapters kept for next week",
+           (code, asked, kept["chapters_left"], list(kept["urls"]), "::warning" in out), (0, ["100"], ["104", "100"], [RULES_SITE], True))
+        code, asked, kept, _ = monday(101)
+        eq("next week: those chapters first, then the week's own", (code, asked, kept["chapters_left"]), (0, ["104", "100", "101"], []))
+        monday(100, **{"100": REFUSAL})
+        eq("a second refusal in a row fails", monday(101, **{"104": REFUSAL})[0], 1)
+
+        def broken():
+            raise KeyError("a fault of our own")
+        code, _, kept, out = monday(100, site=broken)
+        eq("a fault of our own fails at once, but the pages' results and every chapter due are kept",
+           (code, "a fault of our own" in out, "ok=1" in out, kept["chapters_left"]), (1, True, True, ["100", "101", "104"]))
+
+
 def selftest() -> int:
     fails = []
 
@@ -834,36 +1095,6 @@ def selftest() -> int:
     eq("quoted", _source_url("---\nsource_url: 'https://a'\n---\n"), "https://a")
     eq("absent is None, not ''", _source_url("---\nid: x\n---\nsource_url: https://in-body\n"), None)
     eq("no frontmatter", _source_url("source_url: https://a"), None)
-
-    # plan: small hosts in full, bulk host rotates by hash slot, every URL visited exactly once per cycle
-    small = [f"https://small.example/{i}" for i in range(40)]
-    bulk = [f"https://bulk.example/{i}" for i in range(SMALL_HOST + 700)]
-    pop = small + bulk
-    cyc = 5
-    run0, info = plan(pop, 0, cycle=cyc)
-    eq("cycle is the constant", info["cycle"], cyc)
-    eq("default cycle is CYCLE_WEEKS", plan(pop, 0)[1]["cycle"], CYCLE_WEEKS)
-    visits = defaultdict(int)
-    for w in range(cyc):
-        r, _ = plan(pop, w, cycle=cyc)
-        eq("small host fully in every run", set(small) <= set(r), True)
-        for u in r:
-            if u.startswith("https://bulk"):
-                visits[u] += 1
-    eq("each bulk URL visited exactly once per cycle", set(visits.values()), {1})
-    eq("cycle visits all bulk URLs", len(visits), len(bulk))
-    eq("week wraps around the cycle", plan(pop, cyc, cycle=cyc)[0], plan(pop, 0, cycle=cyc)[0])
-    eq("dedupes", len(plan(pop + pop, 0, cycle=1)[0]), len(pop))
-    # membership is stable when the population grows: slot depends on the URL alone, so adding
-    # documents -- even enough to cross a multiple of the old window -- moves no other URL
-    grown = pop + [f"https://bulk.example/new{i}" for i in range(900)]
-    for w in range(cyc):
-        r0, _ = plan(pop, w, cycle=cyc)
-        r1, _ = plan(grown, w, cycle=cyc)
-        eq(f"week {w}: every URL of the old slot stays in it after growth", set(r0) <= set(r1), True)
-        eq(f"week {w}: growth only adds URLs", set(r1) - set(r0) <= set(grown) - set(pop), True)
-    eq("a populated slot is never empty after growth",
-       all(plan(grown, w, cycle=cyc)[0] for w in range(cyc)), True)
 
     # classification
     eq("2xx ok", classify(200, "h"), "ok")
@@ -886,35 +1117,21 @@ def selftest() -> int:
                            ("/forbidden", "fail"), ("/throttle", "throttled")):
             eq(f"fetch {path}", fetch(base + path)[0], want)
         eq("redirect loop fails, not ok", fetch(base + "/loop")[0], "fail")
-        host = urllib.parse.urlsplit(base).hostname
-        eq("soft-404 passes when the host is not in SOFT_404", fetch(base + "/oard/view.action")[0], "ok")
-        SOFT_404[host] = "ruleSearchResults.action"
+        # a fault behind a redirect says nothing about the page either
+        fast2 = (0.01, 0.01)
+        v = fetch(base + "/to503", waits=fast2)
+        eq("a redirect whose target 503s is could-not-check, and the detail names the hop",
+           (v[0], "after redirect to" in v[1]), ("throttled", True))
+        dead = socket.socket()
+        dead.bind(("127.0.0.1", 0))
+        _H.dead_port = dead.getsockname()[1]
         try:
-            v = fetch(base + "/oard/view.action")
-            eq("soft-404 redirect to the search page fails", v[0], "fail")
-            eq("soft-404 detail names the final url", "ruleSearchResults.action" in v[1], True)
-            eq("a real record on a SOFT_404 host is ok", fetch(base + "/oard/viewSingleRule.action")[0], "ok")
-            # a LIVE rule also hops through the search page before it lands on the record
-            eq("a live rule that hops through the search page is ok", fetch(base + "/oard/viewlive")[0], "ok")
-            # the search hop then 503s or refuses: every rule takes that hop, so nothing is known
-            # about this one. Could not check, never a dead link.
-            fast2 = (0.01, 0.01)
-            v = fetch(base + "/oard/view503", waits=fast2)
-            eq("search hop that 503s is could-not-check, not a fail", v[0], "throttled")
-            eq("...detail names the hop", "ruleSearchResults.action" in v[1], True)
-            eq("...detail does not call it a soft-404", "soft-404" in v[1], False)
-            dead = socket.socket()
-            dead.bind(("127.0.0.1", 0))
-            _H.dead_port = dead.getsockname()[1]
-            try:
-                v = fetch(base + "/oard/viewdead", waits=fast2)
-                eq("search hop that is refused is could-not-check, not a fail", v[0], "throttled")
-                eq("...detail says could not check", "could not check" in v[1], True)
-            finally:
-                dead.close()
-                _H.dead_port = 9
+            v = fetch(base + "/todead", waits=fast2)
+            eq("a redirect whose target is refused is could-not-check too",
+               (v[0], "could not check" in v[1]), ("throttled", True))
         finally:
-            del SOFT_404[host]
+            dead.close()
+            _H.dead_port = 9
         eq("honest user agent sent", set(a for a in _H.agents if a), {UA})
         eq("unreachable (refusing) host is throttled, never ok", fetch("http://127.0.0.1:9/x", waits=(0.01, 0.01))[0], "throttled")
         _selftest_retries(eq, base)
@@ -939,6 +1156,8 @@ def selftest() -> int:
         eq("no warnings when nothing is uncheckable", _warning_lines({"ok": [1], "fail": [("u", "d")]}), [])
         eq("verdicts -> exit: fail beats could-not-check", _exit_code({"fail": [1], "not-checked": [1]}), 1)
         _selftest_escalation(eq)
+        _selftest_rule_links(eq)
+        _selftest_weekly_run(eq, base)
         _selftest_record_wiring(eq)
         _selftest_fetch_script(eq)
     finally:
@@ -948,7 +1167,7 @@ def selftest() -> int:
         print("FAIL", m, file=sys.stderr)
     if fails:
         return 1
-    print("selftest ok: extraction, rotation, classification, fetch, soft-404, redirects, deadline, exit codes")
+    print("selftest ok: extraction, rule links, classification, fetch, redirects, deadline, exit codes, the weekly run")
     return 0
 
 
@@ -958,8 +1177,7 @@ def main() -> int:
     g.add_argument("--check", action="store_true")
     g.add_argument("--selftest", action="store_true")
     ap.add_argument("--dry-run", action="store_true")
-    ap.add_argument("--max-urls", type=int, default=DEFAULT_MAX_URLS)
-    ap.add_argument("--week", type=int, default=None, help="rotation index (default: ISO-ordinal week of today)")
+    ap.add_argument("--week", type=int, default=None, help="which chapters are due (default: ISO-ordinal week of today)")
     ap.add_argument("--workers", type=int, default=WORKERS)
     ap.add_argument("--deadline-minutes", type=float, default=DEADLINE_MINUTES)
     ap.add_argument("--previous-record", default=None, help="JSON record of the last run's could-not-check URLs (#462)")
@@ -970,24 +1188,37 @@ def main() -> int:
     if a.selftest:
         return selftest()
 
-    docs, man, uncovered = coverage()
+    docs, _, pages = coverage()
     week = _week() if a.week is None else a.week
-    todo, info = plan(uncovered, week, a.max_urls)
-    print(f"  {len(docs)} distinct source_url(s); {len(docs) - len(uncovered)} are manifest URLs "
-          f"(fetched by the drift job); {len(uncovered)} checked here")
-    print(f"  this run: window {info['k'] + 1} of {info['cycle']} (a URL in the bulk set is visited "
-          f"once per {info['cycle']} week(s)); {info['full']} small-host URL(s) in full + "
-          f"{info['this_run'] - info['full']} of {info['bulk']} bulk-host URL(s)")
     if a.dry_run:
+        due = chapters_due(rule_links(docs), week, chapters_left(load_record(a.previous_record)[0]))
+        print(f"  {len(pages)} page(s) to open; chapter listings to read: {' '.join(due)}")
         return 0
-    deadline = time.monotonic() + a.deadline_minutes * 60
-    res = run_fetches(todo, a.workers, deadline)
+    return weekly_run(docs, pages, listing_addresses(), week, workers=a.workers, deadline_minutes=a.deadline_minutes,
+                      previous_record=a.previous_record, record_out=a.record_out)
+
+
+def weekly_run(docs, pages, addresses, week: int, *, site=RulesSite, workers: int = WORKERS,
+               deadline_minutes: float = DEADLINE_MINUTES, previous_record=None, record_out=None) -> int:
+    """The weekly job after its arguments: open the pages, answer for the rule links, report."""
+    links = rule_links(docs)
+    due = chapters_due(links, week, chapters_left(load_record(previous_record)[0]))
+    print(f"  {len(docs)} distinct source_url(s); {len(pages)} opened here every week; rule links: "
+          f"{sum(len(links[c]) for c in due)} of {sum(map(len, links.values()))} due this week, "
+          f"in {len(due)} of {len(links)} chapter(s)")
+    res = run_fetches(pages, workers, time.monotonic() + deadline_minutes * 60)
+    try:
+        answers, left = check_rule_links(links, addresses, due, week, site())
+    except Exception as e:  # noqa: BLE001 -- a fault of ours: red, but the pages' results and the record are kept
+        answers, left = {RULES_SITE: ("fail", f"our own reader failed: {type(e).__name__}: {e}")}, due
+    res.update(answers)
+    print(f"  rules site: {answers[RULES_SITE][1]}")
     tally = defaultdict(list)
     for u, (v, d) in sorted(res.items()):
         tally[v].append((u, d))
     for v in ("fail", "blocked", "throttled", "not-checked"):
         for u, d in tally[v][:50]:
-            print(f"  {v.upper():11} {u}  {d}  ({len(docs[u])} document(s), e.g. {docs[u][0]})")
+            print(f"  {v.upper():11} {u}  {d}" + (f"  ({len(docs[u])} document(s), e.g. {docs[u][0]})" if u in docs else ""))
         if len(tally[v]) > 50:
             print(f"  {v.upper():11} ... {len(tally[v]) - 50} more")
     print()
@@ -997,19 +1228,19 @@ def main() -> int:
     print(f"  {len(retried)} URL(s) needed a retry (transient fault): "
           + ", ".join(f"{ends[v]} ended {v}" for v in ("ok", "fail", "throttled", "blocked") if ends[v]))
     if tally["not-checked"]:
-        print(f"{len(tally['not-checked'])} URL(s) were NOT CHECKED: the deadline ran out first.")
+        print(f"{len(tally['not-checked'])} URL(s) were NOT CHECKED: the time ran out or the rules site ended the sitting.")
     if tally["blocked"] or tally["throttled"]:
         print(f"{len(tally['blocked']) + len(tally['throttled'])} URL(s) could not be verified "
               f"(blocked/throttled); not confirmed reachable (warning, not a failure).")
     escalated: list[str] = []
-    if a.previous_record or a.record_out:
-        escalated = _escalate(a.previous_record, a.record_out, res, dt.date.today().isoformat())
-    return _emit_outcome(tally, escalated)
+    if previous_record or record_out:
+        escalated = _escalate(previous_record, record_out, res, dt.date.today().isoformat(), left)
+    return _emit_outcome(tally, escalated, answers[RULES_SITE][1])
 
 
-def _escalate(previous_path, record_out, res, today: str) -> list[str]:
-    """The escalation step of main(): read the carried record, print the ::notice / ::error lines,
-    write this run's record (when asked), and return the failures."""
+def _escalate(previous_path, record_out, res, today: str, left=()) -> list[str]:
+    """The escalation step of the weekly run: read the carried record, print the ::notice / ::error
+    lines, write this run's record (when asked) with the chapters it `left` unread, and return the failures."""
     previous, notice = load_record(previous_path)
     if notice:
         print(f"::notice title=source-urls escalation::{_one_line(notice)}")
@@ -1019,7 +1250,7 @@ def _escalate(previous_path, record_out, res, today: str) -> list[str]:
     for m in escalated:
         print(f"::error title=source-urls could not check twice::{_one_line(m)}")
     if record_out:
-        write_record(record_out, record)
+        write_record(record_out, {**record, "chapters_left": list(left)})
     return escalated
 
 
@@ -1168,8 +1399,8 @@ def _selftest_fetch_script(eq) -> None:
 
 
 def _exit_code(tally, escalated=()) -> int:
-    """1 = a source_url is really unreachable, or one was "could not check" two runs in a row
-    (`escalated`); 0 otherwise. A single could-not-check result (blocked, throttled, not-checked)
+    """1 = an address failed (a dead link, a wrong listing address, a fault of our own), or one was
+    "could not check" two runs in a row (`escalated`); 0 otherwise. A single could-not-check result (blocked, throttled, not-checked)
     is warned about (_warning_lines), never a failure."""
     return 1 if tally.get("fail") or escalated else 0
 
@@ -1183,12 +1414,13 @@ def _exit_code(tally, escalated=()) -> int:
 # WHICH VERDICTS COUNT. Only "throttled": a timeout, refusal/reset, 5xx or 429 on the last attempt,
 # i.e. the host did not answer us. "blocked" is KNOWN_BLOCKED's own rule (a recorded host,
 # reported unverifiable and warned about while it keeps answering that status) and does not
-# escalate; "not-checked" is the deadline running out, which says nothing about the host. Neither
+# escalate; "not-checked" is the deadline running out, which says nothing about the host, or a sample
+# page at which the sitting at the rules site ended. Neither
 # is recorded, so neither can be the first half of a pair. A URL missing from this run's results
-# (removed from the corpus, or outside this week's rotating window) is dropped from the record:
-# "two runs in a row" means checked in both. NOTE the bulk OARD host is visited once per
-# CYCLE_WEEKS, so its URLs are never checked in two consecutive runs; this escalates only URLs
-# the plan visits every run (the small hosts).
+# (removed from the corpus, or a rule link opened as a sample) is dropped from the record: "two runs
+# in a row" means checked in both. The rules site is one entry of its own, checked in every run, so
+# two weeks in a row in which a listing that was due could not be read fail, although the chapters
+# differ. A refusal of the sample alone does not count: the listings said what this job asks.
 RECORD_VERSION = 1
 ESCALATING = ("throttled",)
 
@@ -1262,26 +1494,29 @@ def _warning_lines(tally) -> list[str]:
     return lines
 
 
-def _emit_outcome(tally, escalated=()) -> int:
+def _emit_outcome(tally, escalated=(), rules_site: str = "") -> int:
     """Step summary, one warning annotation per could-not-check URL, and the exit code."""
-    _step_summary(tally, escalated)
+    _step_summary(tally, escalated, rules_site)
     for line in _warning_lines(tally):
         print(line)
     code = _exit_code(tally, escalated)
     if tally.get("fail"):
-        print(f"{len(tally['fail'])} of our own source_url(s) are unreachable", file=sys.stderr)
+        print(f"{len(tally['fail'])} address(es) failed; see the FAIL lines above", file=sys.stderr)
     if escalated:
-        print(f"{len(escalated)} source_url(s) could not be checked two runs in a row", file=sys.stderr)
+        print(f"{len(escalated)} address(es) could not be checked two runs in a row (the rules site counts as one)",
+              file=sys.stderr)
     return code
 
 
-def _step_summary(tally, escalated=()) -> None:
+def _step_summary(tally, escalated=(), rules_site: str = "") -> None:
     path = os.environ.get("GITHUB_STEP_SUMMARY")
     if not path:
         return
     lines = ["## Could not check", "", "| verdict | URLs |", "|---|---|"]
     for v in ("ok", "fail", "blocked", "throttled", "not-checked"):
         lines.append(f"| {v} | {len(tally.get(v, []))} |")
+    if rules_site:
+        lines += ["", f"Rules site: {_one_line(rules_site)}"]
     if escalated:
         lines += ["", f"### Could not check two runs in a row ({len(escalated)})", ""] + [f"- {m}" for m in escalated]
     try:

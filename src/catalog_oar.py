@@ -45,8 +45,9 @@ OARD's dropdown entirely) never held a `selectedChapter` url to refresh and keep
 pointing at `ruleSearch.action`'s own chapter picker instead, where a human resolves the
 chapter for themselves. THE FIELD'S SHELF LIFE IS THIS CATALOG'S OWN `retrieved` DATE, not
 the moment a reader clicks it — nothing runs `--discover` continuously, so an id OARD
-renumbers between one run and the next is wrong for exactly that window, undetected until
-the next run resolves it fresh. That window is real and stated rather than hidden; it is
+renumbers between one run and the next is wrong for exactly that window, until the next run
+resolves it fresh. The weekly link check reads the listings at these addresses once in four
+weeks and fails when one is another chapter's. That window is real and stated rather than hidden; it is
 the same tradeoff the id map itself already accepts by resolving fresh per run instead of
 per click, extended to the field a reader actually follows.
 
@@ -54,13 +55,12 @@ WEIGHED AGAINST THE TICKET'S OTHER HONEST OPTION -- store the chapter NUMBER onl
 resolve `url` at read time -- and rejected for now, not on principle: that option closes
 the window this one leaves open, at the cost of a live network fetch (a full re-walk of
 `ruleSearch.action`'s dropdown, the same request this module already makes once per
-`--discover` run) at every point of use instead of once per run. No in-repo consumer reads
-this field today (module docstring, above) — `--discover`'s own summary print is the only
-reader that exists — so there is no call site yet to carry that cost, and building one to
-close a window nothing has walked into would be solving a problem this repo does not have
-one of. Should a consumer appear that clicks this field between `--discover` runs, this is
-the tradeoff to revisit, not re-litigate: the two options were never a question of which
-is more correct, only of where the volatility is cheapest to carry today.
+`--discover` run) at every point of use instead of once per run. Two readers follow this field
+between `--discover` runs: `oar_current_version.py` and the weekly `check_source_urls.py`
+(through `rules_site.py`). Both make sure that the page lists the chapter they asked for, so an
+id that moved is reported and never read as another chapter, and the extra request would tell
+them nothing more. The two options were never a question of which is more correct, only of where
+the volatility is cheapest to carry today.
 
 MERGE, NEVER REPLACE: OARD's chapter listing is a CURRENT rules view, so a
 rule already in this catalog and absent from it is history (a renumber or a
@@ -149,7 +149,8 @@ INITIAL_NOTE = (
     "OARD's dropdown) points at `ruleSearch.action`'s own chapter picker instead. The "
     "field's shelf life is this catalog's own `retrieved` date, not the moment a reader "
     "clicks it: an id OARD renumbers between one --discover run and the next is wrong for "
-    "exactly that window, undetected until the next run resolves it fresh.")
+    "exactly that window, until the next run resolves it fresh. The weekly link check reads "
+    "the listings at these addresses once in four weeks and fails when one is another chapter's.")
 
 
 def save_catalog(cat, discovered_note=True, stamp_retrieved=True):
