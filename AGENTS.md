@@ -515,13 +515,12 @@ Single-context — `CONTEXT.md` and `docs/adr/` at the repo root. See
   go stale: field/status agreement and that a passed operative sunset is recorded.
   A DOCUMENT PINNED TO A `ruleVrsnRsn` RESOLVES ITS CURRENT VERSION THROUGH OARD'S CHAPTER
   LISTING (#440). OARD issues a new `ruleVrsnRsn` when it amends a rule, so a pin never
-  changes. `src/oar_current_version.py` reads `displayChapterRules.action` (the catalog holds
-  each chapter's id), maps every rule number to the record the listing links, and is used by
-  `reingest_oar.py` (the Bulletin refresh fetches, and re-sources the document from, the
-  listing's record), `seed_oar_watch.py` and `--sync-manifest` (which moves the drift
-  manifest's `url`, leaving `sha256`, so drift sees the amendment). A number the listing no
-  longer carries keeps its pinned last-in-force record (`current_version_listed: false`); an
-  unreadable listing is refused, never read as a repeal. Every pinned document says so
+  changes. `src/oar_current_version.py` (`--resolve`, `--mark`) reads the versions in the weekly
+  watch's record (below), never the site. A number the listing no longer carries keeps its pinned
+  last-in-force record (`current_version_listed: false`); a chapter with no reading of the last 40
+  days is unreadable, never read as a repeal. `reingest_oar.py` takes from the page of the rule's
+  division the pinned version where it is still printed, otherwise the only rule printed under the
+  number, and re-sources a pinned document to that address. Every pinned document says so
   (`current_version_via: "chapter-listing"`), gated by `oar_current_version.py --check`.
   A NUMBER OARD GIVES TO MORE THAN ONE RECORD HAS A VERSIONED ID (#439, owner decision
   2026-12-11). `oar-<number>` is the cited id and never moves where a rule holds it (ADR 0006);
@@ -551,39 +550,53 @@ Single-context — `CONTEXT.md` and `docs/adr/` at the repo root. See
   and never overwrites a document; `--share-number NUMBER` retires a plain-id document that is a
   search-results page and refuses a real rule or an id another document names. A versioned
   document is not resolved through the chapter listing (`oar_current_version.pinned_documents`
-  skips it, `sync_manifest` never moves its manifest entry): its record IS its identity, and a
+  skips it): its record IS its identity, and a
   later amendment of that rule is a new record.
-  THE MONTHLY REPORT FILES ONE ISSUE, AND IT RUNS BESIDE HASHING (#231, ADR 0006).
-  `python3 src/bulletin_report.py` reads the committed worklist and the drift run's
-  `changed-sources.tsv` and prints ONE issue's worth of finding — counts by action and by
+  THE RULES ARE WATCHED BY VERSION NUMBER, NOT HASHED (ADR 0006, amended 2026-12-24).
+  `python3 src/oar_watch.py --read` runs every Sunday (`rules-watch.yml`), reads 48 of the 180
+  chapter listings and lands `_meta/oar-watch.tsv` on `main` by a pull request that merges itself.
+  That file is what the state lists, and nothing else writes it. Which version the text here came
+  from stands in `_meta/oar-texts.tsv`, written by `oar_watch.texts_taken`: `reingest_oar.py --run`
+  (also when the text turned out the same), `ingest_oar.py --ingest` and `--ingest-version` call it.
+  `--ingest-record` does not: the note is about the text at the plain id. `python3 src/oar_watch.py`
+  compares the two; CI runs `--check`. WHEN IT PRINTS CHANGED RULES, run
+  `python3 src/reingest_oar.py --run`. It and `ingest_oar.py --ingest` read whole divisions, one
+  request each; when a sitting ends early, what was read is kept and the next run goes on, on a later
+  day from another division. A filing at the head of a History that is not in force yet moves no text,
+  and a History that would change a rule's status is refused by name: a person decides.
+  ASK THE RECORD, NOT THE SITE: anything that wants to know what the state lists reads
+  `_meta/oar-watch.tsv`. ONLY `src/rules_site.py` ASKS THE STATE'S RULES SITE AND RECORDS SERVER
+  (`ingest_lib.fetch` refuses both): one request at a time, and nothing more after a refusal. Never
+  retry a refusal, and never ask again under another name or from another address.
+  THE MONTHLY REPORT FILES ONE ISSUE, AND IT RUNS BESIDE THE WATCH (#231, ADR 0006).
+  `python3 src/bulletin_report.py` reads the committed worklist and the watch's two files
+  and prints ONE issue's worth of finding — counts by action and by
   corpus state, every filing the reader could not open, every renumber with no stated
-  destination, all 121 rules missing from a chapter this corpus mirrors BY NUMBER, and the
-  disagreement between the two signals. `.github/workflows/bulletin-report.yml` runs it on
+  destination, every rule missing from a chapter this corpus mirrors BY NUMBER, the
+  disagreement between the two signals, the rules served here as in force that no list names, and
+  the listed rules with no document here. `.github/workflows/bulletin-report.yml` runs it on
   the 6th of each month — the Bulletin's first BUSINESS day is as late as the 4th (the 1st
-  a Saturday, the 2nd a Sunday, the 3rd a Monday holiday) — and produces its own hash
-  observation in a step before the report. A MONTH NOBODY HAS RE-READ IS ITS LOUDEST
+  a Saturday, the 2nd a Sunday, the 3rd a Monday holiday) — and fetches nothing. A MONTH NOBODY
+  HAS RE-READ IS ITS LOUDEST
   FINDING: the module reads the COMMITTED worklist and holds `contents: read`, so it cannot
   fetch a new bulletin, and `months_unread()` counts the ones published since and puts the
-  count at the top of the issue — without it the September run rebuilds August's report,
-  matches August's issue title and exits 0 having filed nothing.
+  count at the top of the issue, so that an unread month never passes for a quiet one. The issue's
+  title names the bulletin and the month of the run: each month files its own.
   ONE ISSUE PER RUN, NEVER ONE PER RULE: a month files hundreds of rule
   actions, and against a 25-issue cap per-rule filing is a way of reporting 25 of them
   (corpus-toolkit#67). A RUN WITH NOTHING TO REPORT FILES NO ISSUE, and `--check` fires that
   rule in BOTH directions — a `should_file` that always says no satisfies the criterion by
-  reporting nothing ever. HASHING IS NOT REPLACED: ADR 0006 keeps it for the one job it
-  alone can do, so `hash-drift-still-runs` fails if `scheduled.yml` stops hashing the `oar`
-  group. THE LOUD CASE IS GUARDED. `moved with no filing` is the finding this series exists
-  for and it is exactly what a stale baseline manufactures in bulk — #244 is doing it now —
-  so when more than a fifth of a group's compared sources move together the run reports ONE
-  GROUP-WIDE MOVE, says how many rules it declined to name, and emits no per-rule claim
-  (corpus-toolkit's ADR 0010, one level up). And THE TWO SIGNALS DID NOT OVERLAP AT #247's
-  WRITING: the manifest then watched 484 rule pages in four chapters while the August 2026
-  bulletin named 534 rules in 35 other chapters, overlap ZERO, so every rule that bulletin
-  named was reported as NOT CHECKED rather than as one whose hash held still (#247). The
-  manifest has since grown (#306 fixed CONTEXT.md's own copy of this figure after finding
-  it stale the same way) — the CURRENT watched/named/overlap counts are gated against the
-  measurement, not restated by hand here a second time to go stale again, and live in
-  CONTEXT.md's *Hash observation* entry. This module ACTS
+  reporting nothing ever. THE WATCH IS NOT REPLACED: a Bulletin alone cannot tell "nobody filed"
+  from "nobody looked", so `the-watch-still-runs` fails if `rules-watch.yml` stops reading.
+  THE LOUD CASE IS GUARDED. `Another version listed at the state, and not in this Bulletin` is the
+  finding this series exists for, and one event at the site can manufacture it in bulk (#244 did,
+  for hashes). So in a chapter where more than half of the watched rules moved, no rule is named:
+  the report gives the chapter with both numbers (corpus-toolkit's ADR 0010, one level up). A list
+  of the watch's with more than 2,000 names, or too long for the issue, is given by chapter too.
+  A RULE WHOSE TEXT HAS NO NOTED VERSION IS NEVER CALLED UNCHANGED: while its listing has not moved,
+  and the first record does not mark the text as another version, it is "could not check" (#247's
+  lesson: the first hash watch looked at 484 rules in chapters the bulletin never named, and nobody
+  noticed). This module ACTS
   OUTWARD and nothing else in the series does: it holds `contents: read`, writes no file,
   pushes no commit, files at most one issue, is idempotent by title, and files nothing at
   all unless `--file-issue` is passed — every command typed by hand is a dry run.
@@ -771,8 +784,7 @@ Single-context — `CONTEXT.md` and `docs/adr/` at the repo root. See
   only, and `--selftest` proves every one of those rules can fail. `--check` also validates
   every group in `_meta/sources/` against `source-group.schema.json` (#199), prints the
   count checked, and FAILS — rather than passing on a silent `0 of 19` — if `jsonschema` is
-  not importable; `seed_oar_watch.py` calls the same function rather than running a second
-  copy. A group declaring a cadence nobody declared is reported against the group — by
+  not importable. A group declaring a cadence nobody declared is reported against the group — by
   `--check`, and by `--due` as `UNKNOWN CADENCE`, which is neither DUE nor ok.
   `even_year_general_election` (765 days) is the ballot-measure cycle and is deliberately
   NOT `biennial`, which is the odd-year legislative session two years out of phase with it

@@ -106,20 +106,6 @@
           }
         }
       }
-    },
-    "sample_cursor": {
-      "type": [
-        "integer",
-        "null"
-      ],
-      "description": "Where the rolling sample of un-named rules resumes next seeding run (#256). Advances by the sample size and wraps, so coverage accumulates instead of resampling the same rules every month."
-    },
-    "seeded_from": {
-      "type": [
-        "string",
-        "null"
-      ],
-      "description": "The Bulletin whose worklist this group's population was derived from (#256), so a manifest and the notice it is compared against can be checked for agreement."
     }
   }
 }

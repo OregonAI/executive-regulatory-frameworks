@@ -1,37 +1,29 @@
 #!/usr/bin/env python3
-"""Resolve a pinned OAR document's CURRENT ruleVrsnRsn from OARD's chapter listing (#440).
+"""Whether the version a document is pinned to is still the one the state lists (#440).
 
   python3 src/oar_current_version.py --resolve        # report: is each pinned rsn still current?
   python3 src/oar_current_version.py --mark           # record the mechanism on each pinned document
-  python3 src/oar_current_version.py --sync-manifest  # point _meta/sources/oar.yml at the current rsn
   python3 src/oar_current_version.py --check          # CI (offline): every pinned document says so
-  python3 src/oar_current_version.py --selftest       # CI: a new rsn in a listing changes what is fetched
+  python3 src/oar_current_version.py --selftest       # CI: what a listing says of a pinned version
 
-WHY. #442 re-pointed 37 documents -- OARD search-result pages -- at pinned
-`viewSingleRule.action?ruleVrsnRsn=<n>` pages, because the bare `view.action?ruleNumber=` URL is
-a soft 404 for those numbers. OARD issues a NEW `ruleVrsnRsn` when a rule is amended, so a
-pinned page never changes and drift, which hashes the page, reports the amendment as "unchanged"
-forever. The chapter listing of record (`displayChapterRules.action?selectedChapter=<id>`) names
-the CURRENT record for every number it carries (the href of each rule row), so:
+WHY. #442 re-pointed documents at pinned `viewSingleRule.action?ruleVrsnRsn=<n>` pages, because the bare
+`view.action?ruleNumber=` URL is a soft 404 for those numbers. The state issues a NEW `ruleVrsnRsn` when a
+rule is amended, so a pinned page never changes, and reading it again reports an amended rule as
+"unchanged" forever. The chapter listing names the version of every number it carries, so:
 
-  * a number the listing links to an rsn other than the pinned one has been AMENDED: the listing's
-    rsn is the page to fetch (the Bulletin refresh, `reingest_oar.py`) and to hash (drift, through
-    `--sync-manifest`, which moves the manifest `url` and leaves its `sha256`, so the next drift
-    run sees the new record as changed);
-  * a number the listing no longer carries is not current: OARD has dropped it (repealed). The
-    pinned LAST-IN-FORCE record is kept, and the document says so (`current_version_listed:
-    false`) -- it is never refetched as if it were live and never silently treated as current;
-  * a listing that cannot be read (an error page, a chapter the catalog has no id for) is
-    REFUSED (`ListingUnreadable`), never read as "the number was repealed". "Could not check" is
-    not "is not there".
+  * a number listed with another rsn than the pinned one has been AMENDED: that is the page to fetch;
+  * a number the listing no longer carries is not current. The pinned LAST-IN-FORCE record is kept, and the
+    document says so (`current_version_listed: false`);
+  * a chapter without a reading is UNREADABLE, never read as "the number was repealed". "Could not check"
+    is not "is not there".
 
-`current_version_listed: true` says ONLY that the listing links a record for the number. It says
-nothing about force: OARD still lists some sunset rules (titled "Migrated from Repeals and
-Renumbers file") and those are `status: repealed` beside `listed: true`.
+`current_version_listed: true` says ONLY that the listing links a record for the number. It says nothing
+about force: the state still lists some sunset rules and those are `status: repealed` beside `listed: true`.
 
-The chapter id is the catalog's (`_meta/catalog/oar.yml`, refreshed by `catalog_oar.py`). Listings
-are fetched politely through `ingest_lib.fetch_page` (honest user agent, one host, spaced)."""
+The listings are the weekly watch's record (`oar_watch.py`): no command here asks the state for anything,
+and a reading too old for the watch is none."""
 import argparse
+import datetime as dt
 import re
 import sys
 from collections import namedtuple
@@ -41,11 +33,9 @@ sys.path.insert(0, str(Path(__file__).parent))
 
 import yaml
 
-from oar_ids import is_version_id, pinned_rsn, rule_number, split_id  # noqa: F401 (pinned_rsn re-exported: one regex, #439)
-from repo_lib import REPO_ROOT, Checks, content_files, parse_frontmatter
+from oar_ids import is_version_id, pinned_rsn, rule_number  # noqa: F401 (pinned_rsn re-exported: one regex, #439)
+from repo_lib import Checks, content_files
 
-CATALOG = REPO_ROOT / "_meta/catalog/oar.yml"
-MANIFEST = REPO_ROOT / "_meta/sources/oar.yml"
 OARD = "https://secure.sos.state.or.us/oard"
 VERSION_URL = OARD + "/viewSingleRule.action?ruleVrsnRsn={rsn}"
 
@@ -60,10 +50,6 @@ Resolution = namedtuple("Resolution", "number pinned rsn state")
 VIA_KEY, LISTED_KEY, VIA_VALUE = "current_version_via", "current_version_listed", "chapter-listing"
 VIA_LINE_RE = re.compile(r"^current_version_via: .*\n", re.M)
 LISTED_LINE_RE = re.compile(r"^current_version_listed: .*\n", re.M)
-
-
-class ListingUnreadable(Exception):
-    """A chapter listing that cannot be trusted to say a number is gone."""
 
 
 def parse_listing(html: str) -> dict:
@@ -88,40 +74,6 @@ def resolve_number(number: str, pinned: str, listing: dict) -> Resolution:
     return Resolution(number, pinned, pinned, AMBIGUOUS)
 
 
-class ChapterListings:
-    """Chapter listings fetched on demand, ONCE per chapter. `fetch(url) -> str` is the network,
-    injected so nothing here needs a live site to be exercised."""
-
-    def __init__(self, catalog=None, fetch=None):
-        catalog = catalog if catalog is not None else yaml.safe_load(CATALOG.read_text())
-        self._urls = {c["chapter"]: c.get("url") for c in catalog.get("chapters", [])}
-        self._fetch = fetch or _default_fetch
-        self._cache = {}
-
-    def listing(self, number: str) -> dict:
-        chapter = number.split("-")[0]
-        if chapter not in self._cache:
-            url = self._urls.get(chapter)
-            if not url:
-                raise ListingUnreadable(f"chapter {chapter}: the catalog holds no listing url")
-            parsed = parse_listing(self._fetch(url))
-            if not any(n.startswith(chapter + "-") for n in parsed):
-                raise ListingUnreadable(
-                    f"chapter {chapter}: {url} carried no rule of that chapter -- an error page "
-                    "is not evidence that a rule was repealed")
-            self._cache[chapter] = parsed
-        return self._cache[chapter]
-
-
-def resolve(listings: ChapterListings, number: str, pinned: str) -> Resolution:
-    return resolve_number(number, pinned, listings.listing(number))
-
-
-def _default_fetch(url: str) -> str:
-    from ingest_lib import fetch_page
-    return fetch_page(url).body.decode("utf-8", errors="replace")
-
-
 def version_url(rsn: str) -> str:
     return VERSION_URL.format(rsn=rsn)
 
@@ -138,15 +90,6 @@ def pinned_documents(paths=None) -> dict:
     return out
 
 
-def refresh_url(number: str, pinned: str, listings) -> str:
-    """The page a refresh of `number` must fetch: the listing's current record where it names a
-    new one, the pinned record otherwise (current, not listed, ambiguous). `listings=None`
-    means no resolver was supplied and the pinned record is all there is."""
-    if listings is None:
-        return version_url(pinned)
-    return version_url(resolve(listings, number, pinned).rsn)
-
-
 def mark_text(text: str, listed: bool) -> str:
     """The document with its resolution record set: where the current version comes from, and
     whether the listing of record still carries the number."""
@@ -157,37 +100,26 @@ def mark_text(text: str, listed: bool) -> str:
     return new if n else text
 
 
-def sync_manifest(manifest: dict, resolutions: dict) -> list:
-    """Point every manifest entry of a pinned document at its CURRENT record. `resolutions` is
-    {rule number: Resolution}. The entry's `sha256` is left alone: it is the hash of the page it
-    last saw, so drift sees the new record as a change. Returns the ids moved."""
-    moved = []
-    for s in manifest.get("sources") or []:
-        parts = split_id(s["id"])
-        # a versioned entry IS its record (#439): it is never moved to the rule's current one
-        r = resolutions.get(parts[0]) if parts and parts[1] is None else None
-        if r is not None and r.state == AMENDED and "viewSingleRule" in s["url"]:
-            s["url"] = version_url(r.rsn)
-            moved.append(s["id"])
-    return moved
-
-
 # ----------------------------------------------------------------------------- commands
 
 
-def _resolve_all(listings=None):
-    listings = listings or ChapterListings()
-    out, unreadable = {}, []
-    for number, (_, rsn) in sorted(pinned_documents().items()):
-        try:
-            out[number] = resolve(listings, number, rsn)
-        except ListingUnreadable as e:
-            unreadable.append(f"{number}: {e}")
-    return out, unreadable
+def _resolve_all(watch, paths, day):
+    """(pinned documents, {number: Resolution}, what could not be read), by the weekly watch's record."""
+    from oar_watch import Watch    # here, not above: oar_watch reads rules_site, which reads this module
+    watch = watch or Watch.load()
+    day = day or dt.datetime.now(dt.timezone.utc).date().isoformat()
+    pinned, out, unreadable = pinned_documents(paths), {}, []
+    for number, (_, rsn) in sorted(pinned.items()):
+        listing = watch.listing(number[:3], day)
+        if listing is None:
+            unreadable.append(f"{number}: the weekly record has no recent reading of chapter {number[:3]}")
+        else:
+            out[number] = resolve_number(number, rsn, listing)
+    return pinned, out, unreadable
 
 
-def cmd_resolve() -> int:
-    res, unreadable = _resolve_all()
+def cmd_resolve(watch=None, paths=None, day: str = "") -> int:
+    _, res, unreadable = _resolve_all(watch, paths, day)
     for r in res.values():
         print(f"{r.state:10} oar-{r.number} pinned {r.pinned} -> {r.rsn}")
     for u in unreadable:
@@ -198,9 +130,8 @@ def cmd_resolve() -> int:
     return 1 if unreadable else 0
 
 
-def cmd_mark() -> int:
-    res, unreadable = _resolve_all()
-    pinned = pinned_documents()
+def cmd_mark(watch=None, paths=None, day: str = "") -> int:
+    pinned, res, unreadable = _resolve_all(watch, paths, day)
     changed = 0
     for number, r in res.items():
         path, _ = pinned[number]
@@ -215,23 +146,10 @@ def cmd_mark() -> int:
     return 1 if unreadable else 0
 
 
-def cmd_sync_manifest() -> int:
-    res, unreadable = _resolve_all()
-    manifest = yaml.safe_load(MANIFEST.read_text())
-    moved = sync_manifest(manifest, res)
-    if moved:
-        MANIFEST.write_text(yaml.safe_dump(manifest, sort_keys=False, allow_unicode=True, width=110))
-    for u in unreadable:
-        print(f"UNREADABLE {u}")
-    print(f"{len(moved)} manifest entr(ies) moved to a new record: {', '.join(moved) or 'none'}")
-    return 1 if unreadable else 0
-
-
-def check_documents(docs: dict, manifest_urls: dict) -> list:
+def check_documents(docs: dict) -> list:
     """Offline. `docs` is {number: text}. Every document pinned to a record must say its current
     version is resolved through the chapter listing, and say whether the listing still carries
-    it; nothing else may claim it. A manifest entry for a pinned document must itself be a
-    viewSingleRule page (the bare-number URL is a soft 404 for these numbers)."""
+    it; nothing else may claim it."""
     out = []
     for number, text in sorted(docs.items()):
         block = re.match(r"\A---\n(.*?)\n---\n", text, re.S)
@@ -243,22 +161,17 @@ def check_documents(docs: dict, manifest_urls: dict) -> list:
                        "python3 src/oar_current_version.py --mark")
         if not pinned and (VIA_KEY in fm or LISTED_KEY in fm):
             out.append(f"oar-{number} claims chapter-listing resolution but is not pinned")
-        url = manifest_urls.get(f"oar-{number}")
-        if pinned and url and "viewSingleRule.action?ruleVrsnRsn=" not in url:
-            out.append(f"oar-{number} is pinned but its manifest entry watches {url}, a soft 404")
     return out
 
 
 def cmd_check() -> int:
-    manifest = yaml.safe_load(MANIFEST.read_text())
-    urls = {s["id"]: s["url"] for s in manifest.get("sources") or []}
     docs = {}
     for p in content_files():
         if p.stem.startswith("oar-") and not is_version_id(p.stem):
             text = p.read_text(encoding="utf-8")
             if pinned_rsn(text) or VIA_KEY in text[:4000]:
                 docs[rule_number(p.stem)] = text
-    problems = check_documents(docs, urls)
+    problems = check_documents(docs)
     for p in problems:
         print("FAIL", p)
     if problems:
@@ -309,41 +222,13 @@ def _proof_resolve(check) -> None:
           r.state == AMBIGUOUS and r.rsn == "3")
 
 
-def _proof_listings(check) -> None:
-    calls = []
-
-    def fetch(url):
-        calls.append(url)
-        if url.endswith("=144"):
-            return _listing(("813-005-0025", "335877"))
-        return "<html><body><div class='errors'>Error retrieving chapter</div></body></html>"
-    cat = {"chapters": [{"chapter": "813", "url": "https://x/displayChapterRules.action?selectedChapter=144"},
-                        {"chapter": "999", "url": "https://x/displayChapterRules.action?selectedChapter=1"}]}
-    ls = ChapterListings(cat, fetch)
-    a = resolve(ls, "813-005-0025", "335876")
-    b = resolve(ls, "813-005-0030", "1")
-    check("one chapter is fetched once however many of its rules are resolved", len(calls) == 1)
-    check("...and the amendment is found through it", a.state == AMENDED and a.rsn == "335877")
-    check("a rule absent from a readable listing is NOT_LISTED", b.state == NOT_LISTED)
-    try:
-        resolve(ls, "999-001-0001", "7")
-        check("an unreadable listing is refused, not read as 'repealed'", False)
-    except ListingUnreadable:
-        check("an unreadable listing is refused, not read as 'repealed'", True)
-    try:
-        resolve(ls, "555-001-0001", "7")
-        check("a chapter the catalog does not know is refused", False)
-    except ListingUnreadable:
-        check("a chapter the catalog does not know is refused", True)
-
-
 def _pinned_doc(rsn="335876", extra="") -> str:
     return ('---\nid: oar-813-005-0025\nsource_url: "https://secure.sos.state.or.us/oard/'
             f'viewSingleRule.action?ruleVrsnRsn={rsn}"\nsource_sha256: "{"0" * 64}"\n'
             f'upstream_tracking: manifest\n{extra}---\n\nbody\n')
 
 
-def _proof_documents_and_manifest(check) -> None:
+def _proof_documents(check) -> None:
     check("a pinned document's rsn is read from its source_url", pinned_rsn(_pinned_doc()) == "335876")
     check("an unpinned document has none", pinned_rsn(
         '---\nsource_url: "https://secure.sos.state.or.us/oard/view.action?ruleNumber=1-1-1"\n---\n') is None)
@@ -355,47 +240,64 @@ def _proof_documents_and_manifest(check) -> None:
           "current_version_listed: false" in mark_text(marked, False)
           and mark_text(marked, False).count("current_version_via") == 1)
     check("an unmarked pinned document is refused by the offline check",
-          check_documents({"813-005-0025": _pinned_doc()}, {}) != [])
-    check("...a marked one passes", not check_documents({"813-005-0025": marked}, {}))
+          check_documents({"813-005-0025": _pinned_doc()}) != [])
+    check("...a marked one passes", not check_documents({"813-005-0025": marked}))
     check("...a claim on an unpinned document is refused", check_documents(
-        {"1-1-1": "---\nid: oar-1-1-1\ncurrent_version_via: chapter-listing\n---\n"}, {}) != [])
-    check("...a pinned document watched at the soft-404 url is refused", check_documents(
-        {"813-005-0025": marked}, {"oar-813-005-0025": OARD + "/view.action?ruleNumber=813-005-0025"}) != [])
-    man = {"sources": [{"id": "oar-813-005-0025", "url": version_url("335876"), "sha256": "a" * 64},
-                       {"id": "oar-813-005-0030", "url": version_url("196419"), "sha256": "b" * 64}]}
-    res = {"813-005-0025": Resolution("813-005-0025", "335876", "335877", AMENDED),
-           "813-005-0030": Resolution("813-005-0030", "196419", "196419", CURRENT)}
-    moved = sync_manifest(man, res)
-    check("the manifest entry of an amended document moves to the new record, sha untouched",
-          moved == ["oar-813-005-0025"] and man["sources"][0]["url"].endswith("=335877")
-          and man["sources"][0]["sha256"] == "a" * 64)
-    check("...and one whose record is still current does not move",
-          man["sources"][1]["url"].endswith("=196419"))
-    listings = ChapterListings(
-        {"chapters": [{"chapter": "813", "url": "https://x/c?selectedChapter=144"}]},
-        lambda u: _listing(("813-005-0025", "335877"), ("813-005-0030", "196419")))
-    check("THE FETCH CHANGES WITH THE LISTING: a new rsn is the page refreshed",
-          refresh_url("813-005-0025", "335876", listings).endswith("ruleVrsnRsn=335877"))
-    check("...and a number the listing still names at the pinned rsn fetches the pinned page",
-          refresh_url("813-005-0030", "196419", listings).endswith("ruleVrsnRsn=196419"))
-    check("...and a number it does not carry fetches the pinned last-in-force record",
-          refresh_url("813-005-0020", "333874", listings).endswith("ruleVrsnRsn=333874"))
-    check("...and with no resolver at all, the pinned record",
-          refresh_url("813-005-0025", "335876", None).endswith("ruleVrsnRsn=335876"))
+        {"1-1-1": "---\nid: oar-1-1-1\ncurrent_version_via: chapter-listing\n---\n"}) != [])
+
+
+def _proof_record(check) -> None:
+    """--resolve and --mark from a made-up weekly record."""
+    import contextlib
+    import io
+    import tempfile
+    from oar_watch import Rule, Watch
+
+    watch = Watch()
+    watch.read = {"813": "2027-01-03", "999": ""}
+    watch.rules = {"813-005-0025": Rule("335877", "-", "335877"), "813-005-0030": Rule("196419", "-", "196419")}
+
+    def run(command, paths, day):
+        out = io.StringIO()
+        with contextlib.redirect_stdout(out):
+            code = command(watch, paths, day)
+        return code, out.getvalue()
+
+    with tempfile.TemporaryDirectory() as d:
+        paths = []
+        for number, rsn in (("813-005-0020", "333874"), ("813-005-0025", "335876"),
+                            ("813-005-0030", "196419"), ("999-001-0001", "7")):
+            paths.append(Path(d) / f"oar-{number}.md")
+            paths[-1].write_text(_pinned_doc(rsn))
+        code, said = run(cmd_resolve, paths, "2027-01-05")
+        check("the weekly record says which pinned version is amended, current or no longer listed",
+              "amended    oar-813-005-0025 pinned 335876 -> 335877" in said
+              and "current    oar-813-005-0030" in said and "not_listed oar-813-005-0020" in said)
+        check("...and a chapter it has not read is unreadable, so the run fails",
+              code == 1 and "UNREADABLE 999-001-0001" in said)
+        code, said = run(cmd_mark, paths, "2027-01-05")
+        check("--mark records what the record says, and marks nothing it cannot read", code == 1
+              and ["current_version_listed: false" in p.read_text() for p in paths[:3]] == [True, False, False]
+              and "current_version_listed: true" in paths[1].read_text() and paths[3].read_text() == _pinned_doc("7"))
+        before = [p.read_text() for p in paths]
+        watch.rules.clear()
+        code, said = run(cmd_mark, paths, "2027-03-01")
+        check("a reading of more than 40 days ago says nothing: no document is marked for it",
+              code == 1 and said.count("UNREADABLE") == 4 and [p.read_text() for p in paths] == before)
 
 
 def selftest() -> int:
     check = Checks()
     _proof_parse_listing(check)
     _proof_resolve(check)
-    _proof_listings(check)
-    _proof_documents_and_manifest(check)
+    _proof_documents(check)
+    _proof_record(check)
     return check.report()
 
 
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
-    for f in ("resolve", "mark", "sync-manifest", "check", "selftest"):
+    for f in ("resolve", "mark", "check", "selftest"):
         ap.add_argument("--" + f, action="store_true")
     a = ap.parse_args()
     if a.selftest:
@@ -404,8 +306,6 @@ def main() -> int:
         return cmd_check()
     if a.mark:
         return cmd_mark()
-    if a.sync_manifest:
-        return cmd_sync_manifest()
     return cmd_resolve()
 
 

@@ -40,8 +40,8 @@ note: 'Discovery map of ALL OAR chapters (Gate #1 input for the mass import): ev
   page. Chapter 624 (absent from OARD''s dropdown) has no `selectedChapter` id to refresh and points at
   `ruleSearch.action`''s own chapter picker instead. The field''s shelf life is this catalog''s own `retrieved`
   date, not the moment a reader clicks it: an id OARD renumbers between one --discover run and the next
-  is wrong for exactly that window, until the next run resolves it fresh. The weekly link check reads
-  the listings at these addresses once in four weeks and fails when one is another chapter''s.'
+  is wrong for exactly that window, until the next run resolves it fresh. The weekly watch reads the listings
+  at these addresses once in four weeks and fails when one is another chapter''s.'
 chapters:
 - chapter: '101'
   title: Oregon Health Authority, Public Employees' Benefit Board

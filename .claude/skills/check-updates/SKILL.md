@@ -1,6 +1,6 @@
 ---
 name: check-updates
-description: Check Oregon upstream sources for changes and refresh affected documents, scoped per update group (policies, OAM, rules, statutes, standards — each has its own cadence). Use when asked to check for policy updates, refresh a knowledge body, or see what's due.
+description: Check Oregon upstream sources for changes and refresh affected documents, scoped per update group (policies, OAM, statutes, standards — each has its own cadence); rules are watched by version number, about a quarter of the chapters every Sunday. Use when asked to check for policy updates, refresh a knowledge body, or see what's due.
 ---
 
 # Check upstream updates (Stage 3, on demand — no cron)
@@ -26,16 +26,23 @@ changes.
        python3 src/check_updates.py --due
 
    Each group prints its cadence and staleness. Cadences reflect real upstream rhythms:
-   OAR moves with the monthly Oregon Bulletin; the DAS-policies and OAM SharePoint
+   the DAS-policies and OAM SharePoint
    listings can change any time (monthly checks); ORS changes biennially (odd-year
    sessions); standards move on their printed review dates.
 
-2. **Check a due group** (network, scoped). For the `oar` group first move the manifest
-   entries of documents pinned to a `ruleVrsnRsn` onto the record OARD's chapter listing
-   names today (#440) -- a pinned page never changes when a rule is amended, so drift would
-   otherwise report an amended rule as unchanged:
+2. **Check a due group** (network, scoped). The `oar` group has nothing to check here: rules are
+   watched by version number (`rules-watch.yml`, about a quarter of the chapters every Sunday, so
+   each rule once in four weeks), and the record answers offline which rules have changed:
 
-       python3 src/oar_current_version.py --sync-manifest   # then commit the url moves
+       python3 src/oar_watch.py      # the rules whose text here is another version than the state's
+
+   Refresh the ones it calls changed with the command below, never by hand from the state's rules
+   site. It asks once for a whole division and stops when the site refuses: run it again another day for the
+   rest. A rule that it refuses by name because its status would change is for a person to decide:
+
+       python3 src/reingest_oar.py --run
+
+   For every other group:
 
        python3 src/check_updates.py --group <name>
 

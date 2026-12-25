@@ -110,18 +110,11 @@ def _readers(check) -> None:
 
 def _more_readers(check) -> None:
     """The readers #439's first pass left slicing `[4:]` / `replace("oar-", "")` (review S4): a
-    manifest entry or a file named `oar-<number>-v<rsn>` is a record OF the number, never a
-    number itself, and one regex reads the pinned record."""
+    file named `oar-<number>-v<rsn>` is a record OF the number, never a number itself, and one
+    regex reads the pinned record."""
     import oar_current_version
-    import oar_watch_coverage
+    import oar_watch
     import results_page_documents
-    import seed_oar_watch
-    man = {"sources": [{"id": "oar-165-020-0125-v25304"}, {"id": "oar-165-020-0125-v25305"},
-                       {"id": "oar-581-023-0006"}]}
-    check("seed_oar_watch reads the watched NUMBERS off the manifest's ids",
-          seed_oar_watch.watched_numbers(man) == {"165-020-0125", "581-023-0006"})
-    check("oar_watch_coverage counts a number once however many records of it are watched",
-          oar_watch_coverage.measure(man, {"rules": []}, set())["watched"] == 2)
     import tempfile
     with tempfile.TemporaryDirectory() as d:
         root = Path(d)
@@ -132,14 +125,12 @@ def _more_readers(check) -> None:
               got[0] == ["165-020-0125"])
         got = results_page_documents.survey(root, {"165-020-0125": results_page_documents.MARK + " x"})
         check("...and a note filed under the number records it", got[0] == [] and got[1] == 1)
-    man2 = {"sources": [{"id": "oar-581-023-0006", "url": "x/viewSingleRule.action?ruleVrsnRsn=1"},
-                        {"id": "oar-581-023-0006-v260963",
-                         "url": "x/viewSingleRule.action?ruleVrsnRsn=260963"}]}
-    res = {"581-023-0006": oar_current_version.Resolution("581-023-0006", "1", "9",
-                                                           oar_current_version.AMENDED)}
-    moved = oar_current_version.sync_manifest(man2, res)
-    check("sync_manifest moves a plain entry to its current record and never a versioned one",
-          moved == ["oar-581-023-0006"] and "260963" in man2["sources"][1]["url"])
+        records = [root / f"oar-165-020-0125-v{rsn}.md" for rsn in ("25305", "9304")]
+        for p in records:
+            p.write_text(f'---\nsource_url: "{oar_watch.RULES_SITE}viewSingleRule.action?'
+                         f'ruleVrsnRsn={p.stem.rpartition("-v")[2]}"\n---\n')
+        check("the watch follows a NUMBER once, with the version of every record held under it",
+              oar_watch.documents(records) == {"165-020-0125": ("9304,25305", False)})
     import oar_ids
     check("oar_current_version reads the pinned record through oar_ids, one regex",
           oar_current_version.pinned_rsn is oar_ids.pinned_rsn

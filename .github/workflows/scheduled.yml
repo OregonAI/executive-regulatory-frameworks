@@ -21,7 +21,6 @@ name: scheduled
 #                           department-of-environmental-quality-policies      (52)
 #                           department-of-human-services-policies             (17)
 #                           oam                                              (173)
-#                           oar                                              (484)
 #                           oregon-health-authority-irb-policies              (11)
 #                           oregon-health-authority-ispo-policies             (26)
 #                           oregon-health-authority-osh-policies             (152)
@@ -34,6 +33,10 @@ name: scheduled
 #                         immutable; the real signal is ADDED rows on a SharePoint
 #                         listing, which corpus-detect-changes cannot query — that
 #                         check stays on-demand via the /check-updates skill).
+#                         `oar` is absent the same way: its `sources:` list is empty, because
+#                         the rules are watched through the state's chapter listings, about a
+#                         quarter of the chapters every Sunday, so each rule once in four weeks
+#                         (`rules-watch.yml`, `src/oar_watch.py`). Listing it here would hash nothing.
 #   recheck: quarterly       -> covered by `full-sweep` (secretary-of-state-retention-
 #                               schedules, 76 sources).
 #   recheck: biennial        -> ors (545 chapter-HTML sources). The quarterly sweep
@@ -87,7 +90,6 @@ jobs:
         department-of-environmental-quality-policies
         department-of-human-services-policies
         oam
-        oar
         oregon-health-authority-irb-policies
         oregon-health-authority-ispo-policies
         oregon-health-authority-osh-policies

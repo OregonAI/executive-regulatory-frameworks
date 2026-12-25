@@ -10,6 +10,8 @@ changing when knowledge bodies or agencies are added. Output is deliberately ter
                         cycle is anchored to land rather than raw days since last_checked
   --group NAME ...      check specific group(s)
   --all                 check every group
+                        A group with no source and no listing is never due, and a check writes
+                        nothing for it. While its signal still begins with TODO it stays due.
   --refresh             with a check: re-fetch changed docs and regenerate their
                         '## Full text' (ingest_lib.refresh_document); rebuild changed
                         listing snapshots. Never auto-ingests listing ADDED rows
@@ -194,10 +196,25 @@ def due_state(g, cadences=None):
             f"next due {due_on.isoformat()}")
 
 
+def _say_if_nothing_to_check(g) -> bool:
+    """Say so for a group with no source and no listing to compare (`oar`: the weekly watch looks at
+    the rules, ADR 0006). Such a group is never due, and no date may claim that it was looked at.
+    One whose signal is still `new_agency.py`'s TODO is not that: it stays due until it is filled in."""
+    if g["sources"] or g["kind"] == "sp-listing":
+        return False
+    if str(g["upstream_signal"]).startswith("TODO"):
+        print(f"{g['group']}: DUE (not filled in yet; 0 source(s); signal: {g['upstream_signal']})")
+    else:
+        print(f"{g['group']}: nothing to check here (signal: {g['upstream_signal']})")
+    return True
+
+
 def report_due() -> int:
     """Print every group's due-state; return how many could not be read at all."""
     unreadable = 0
     for gpath, g in source_groups():
+        if _say_if_nothing_to_check(g):
+            continue
         state, detail = due_state(g)
         unreadable += state in UNREADABLE
         print(f"{g['group']}: {state} ({detail}; "
@@ -242,8 +259,11 @@ def doc_paths_by_id(dirs=None):
 
 
 def check_group(gpath, g, refresh, today):
+    """What changed, or None for a group with nothing to check."""
     from ingest_lib import fetch
     changed = []
+    if _say_if_nothing_to_check(g):
+        return None
     # 1) listing diff for sp-listing groups
     if g["kind"] == "sp-listing":
         from sp_listing import check_sp_listing
@@ -459,7 +479,7 @@ def check_schema(groups=None):
     these 19 files, and every one already passes it. What it adds: a fast, local, printed-
     count companion in the shape this repo already gives every other domain rule
     (`--check`/`--selftest` beside a corpus-toolkit config check), and a single
-    implementation `seed_oar_watch.py` now calls instead of running its own copy.
+    implementation for any caller, so that nobody runs a copy of their own.
     Returning the count alongside the failures, rather than failures alone, is deliberate:
     a run that validated zero groups because `jsonschema` was not importable must be able
     to say so — printed as `0 of 19`, not silently indistinguishable from `19 of 19`
@@ -472,9 +492,9 @@ def check_schema(groups=None):
     identity this function should have to trust to report on it.
 
     A schema that fails to parse, or is not itself a valid schema, is reported as ONE
-    `group-schema` failure with `checked=0` rather than raised. `seed_oar_watch.findings()`
-    calls this function with no try/except of its own (#199) — a traceback here would
-    surface exactly where that ticket's brief says a malformed input must not."""
+    `group-schema` failure with `checked=0` rather than raised (#199): a caller has no
+    try/except of its own, and a traceback here would surface exactly where that ticket's
+    brief says a malformed input must not."""
     try:
         import jsonschema
     except ImportError:
@@ -890,9 +910,8 @@ def _proof_a_well_formed_phase_validates_against_the_committed_schema():
 
 
 def _proof_check_schema_reports_a_malformed_schema_rather_than_raising():
-    """`seed_oar_watch.findings()` calls `check_schema()` with no try/except of its own
-    (#199) -- the narrowing that made that safe to do is IN `check_schema`, not at the call
-    site, so it is proved here rather than there. Before this rule, a schema file that
+    """A caller of `check_schema()` has no try/except of its own (#199) -- the narrowing that
+    makes that safe is IN `check_schema`, not at the call site, so it is proved here. Before this rule, a schema file that
     failed to parse, or that was not itself a valid schema, propagated as a traceback: the
     old call site's `except Exception: append a Failure` caught anything, and deduplicating
     the two validators narrowed that to `jsonschema.exceptions.ValidationError` only --
@@ -1596,6 +1615,79 @@ def _proof_the_baseline_check_group_writes_uses_the_sources_declared_format():
     return bad
 
 
+def _proof_a_group_with_nothing_to_check_is_never_due_and_never_dated():
+    """The `oar` group has no sources and no listing (ADR 0006: the watch looks at the rules). A
+    date written into it would claim a check that nobody made."""
+    import contextlib
+    import io
+    import tempfile
+    global source_groups
+    _, g = _group_fixture(group="oar", recheck="monthly", last_checked="2001-01-01",
+                          upstream_signal="watched elsewhere")
+    want = "oar: nothing to check here (signal: watched elsewhere)\n"
+    before, real, argv, bad = dict(g), source_groups, sys.argv, 0
+
+    def command(*args):
+        sys.argv = ["check_updates.py", *args]
+        main()
+    with tempfile.TemporaryDirectory() as d:
+        gpath = Path(d) / "oar.yml"
+        gpath.write_text("as it was\n")
+        source_groups = lambda: [(gpath, g)]
+        try:
+            done = "done: 0 change(s) across 1 group(s)\n"
+            for args, then in ((["--due"], ""), (["--group", "oar", "--refresh"], done), (["--all"], done)):
+                out = io.StringIO()
+                with contextlib.redirect_stdout(out), contextlib.suppress(SystemExit):
+                    command(*args)
+                if out.getvalue() != want + then:
+                    print(f"FAIL {args[0]} on a group with nothing to check says only that: {out.getvalue()!r}",
+                          file=sys.stderr)
+                    bad += 1
+        finally:
+            source_groups, sys.argv = real, argv
+        out = io.StringIO()
+        with contextlib.redirect_stdout(out):     # `executive-orders` has no sources either, but a listing
+            skipped = _say_if_nothing_to_check({**g, "kind": "sp-listing"})
+        if skipped or out.getvalue():
+            print("FAIL a listing without sources is still checked", file=sys.stderr)
+            bad += 1
+        if gpath.read_text() != "as it was\n" or g != before:
+            print("FAIL checking a group with nothing to check writes no date and no file", file=sys.stderr)
+            bad += 1
+    return bad
+
+
+def _proof_a_group_nobody_has_filled_in_stays_due():
+    """`new_agency.py` writes a group with no source and a `TODO` for its signal. It is work to be
+    done, so it may not pass for a group with nothing to check."""
+    import contextlib
+    import io
+    import tempfile
+    global source_groups
+    _, g = _group_fixture(group="new-policies", recheck="monthly", last_checked=date.today().isoformat(),
+                          upstream_signal="TODO: find the listing of record")
+    want = "new-policies: DUE (not filled in yet; 0 source(s); signal: TODO: find the listing of record)\n"
+    real, argv, bad = source_groups, sys.argv, 0
+    with tempfile.TemporaryDirectory() as d:
+        gpath = Path(d) / "new-policies.yml"
+        gpath.write_text("as it was\n")
+        source_groups = lambda: [(gpath, g)]
+        try:
+            for args, then in ((["--due"], ""), (["--all"], "done: 0 change(s) across 1 group(s)\n"),
+                               (["--due"], "")):
+                out, sys.argv = io.StringIO(), ["check_updates.py", *args]
+                with contextlib.redirect_stdout(out), contextlib.suppress(SystemExit):
+                    main()
+                if out.getvalue() != want + then or gpath.read_text() != "as it was\n":
+                    print(f"FAIL a group nobody has filled in stays due, also after {args[0]}: {out.getvalue()!r}",
+                          file=sys.stderr)
+                    bad += 1
+        finally:
+            source_groups, sys.argv = real, argv
+    return bad
+
+
 # TWO KINDS OF PROOF, kept apart because they demonstrate different things. `_PROOFS`
 # each break one rule of `check_cadences` and assert THAT rule fires. `_MEASURED` are the
 # behaviours no --check rule can state: what a report does with data it cannot read, what
@@ -1618,7 +1710,9 @@ _MEASURED = [_proof_due_reports_an_undeclared_cadence_rather_than_raising,
              _proof_ors_empty_chapter_ids_reads_the_catalogs_own_accounting,
              _proof_chapter_html_accounting_reports_an_unreadable_content_dir_rather_than_raising,
              _proof_chapter_html_scope_falls_back_to_the_whole_corpus_when_unproven,
-             _proof_the_baseline_check_group_writes_uses_the_sources_declared_format]
+             _proof_the_baseline_check_group_writes_uses_the_sources_declared_format,
+             _proof_a_group_with_nothing_to_check_is_never_due_and_never_dated,
+             _proof_a_group_nobody_has_filled_in_stays_due]
 
 _PROOFS = [
     ("a cadence declared in the checker and not the schema",
@@ -1698,6 +1792,8 @@ def main():
             sys.exit(2)
         gpath, g = names[t]
         changed = check_group(gpath, g, args.refresh, today)
+        if changed is None:
+            continue
         total_changed += len(changed)
         if not changed:
             print(f"{t}: no changes ({len(g['sources'])} source(s) checked)")

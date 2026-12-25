@@ -66,8 +66,11 @@ can be added without schema changes.
   (corpus-toolkit ADR-0015). (The original cron was retired 2026-07-18 because one dead
   fetch failed the whole run; corpus-toolkit v1.22.0's partial-failure tolerance and
   `--group` filter made an unattended schedule viable.) Dispatching `scheduled.yml` by hand
-  runs the full sweep on demand; per-rule honesty about what is NOT covered lives in each
-  OAR rule's `upstream_tracking` field.
+  runs the full sweep on demand. Oregon's administrative rules are watched apart from that, by
+  the version numbers in the state's chapter listings: about a quarter of the chapters every
+  Sunday, so each rule once in four weeks (`rules-watch.yml`, `src/oar_watch.py`).
+  `_meta/oar-watch.tsv` says which version of each rule the state lists, and
+  `python3 src/oar_watch.py` prints the rules whose text here is another version than the one listed.
 - All changes go through PR review with CODEOWNERS. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## License

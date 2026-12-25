@@ -259,7 +259,7 @@ def _restated_in(tree, label: str, values: frozenset,
 def restated_vocabulary_sites(sources: dict = None) -> list:
     """(label, lineno, words) for every restatement of `INGEST_STATUS_VALUES` OUTSIDE this
     module -- the AST scan #336 ran BY HAND to find three such restatements
-    (`seed_oar_watch.held_rules()`, `review_queue.py`'s catalog scan,
+    (`seed_oar_watch.held_rules()`, gone since; `review_queue.py`'s catalog scan,
     `reingest_oar.REFUSAL_REASONS`), turned into code that runs on every PR (#394) rather
     than a technique nobody re-runs.
 
@@ -464,8 +464,8 @@ def _proof_a_restatement_is_caught(check) -> None:
     check("...but a single-word literal is not a restatement and is not caught",
           not check_restatements(restated_vocabulary_sites({"synthetic": one_word})))
     # A restatement inside a fixture reachable only from `selftest` is a TEST proving some
-    # OTHER reader notices a widened partition (seed_oar_watch.py, review_queue.py both do
-    # this today) -- not a restatement itself. Reused from `write_site_scan.walk_production`
+    # OTHER reader notices a widened partition (review_queue.py does this today) -- not a
+    # restatement itself. Reused from `write_site_scan.walk_production`
     # (#339) rather than a second AST walker, so this exclusion is the same one #339 already
     # proved, not a new guess.
     test_only = ('def selftest():\n'

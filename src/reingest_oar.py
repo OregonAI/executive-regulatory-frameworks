@@ -75,6 +75,7 @@ import tempfile
 from collections import Counter, namedtuple
 from datetime import date
 from pathlib import Path
+from types import SimpleNamespace
 
 sys.path.insert(0, str(Path(__file__).parent))
 
@@ -84,6 +85,8 @@ import check_bulletin
 import ingest_status
 import legal_status
 import oar_current_version
+from oar_watch import CHANGED, Document, Watch, documents, load_texts, texts_taken
+from rules_site import Page, RulesSite, SittingOver, WrongPage
 # The one writer of a legal status, and the helpers this module would otherwise keep a
 # second copy of. `report` says so in its own docstring -- "One printer, because both
 # commands print the same shape and a second copy is where the two spellings drift
@@ -91,14 +94,16 @@ import oar_current_version
 # `check_bulletin.py` alone writes) and `_label` (one spelling of a path in a message).
 from legal_status import (CATALOG_KEY, FORCE_ACTIONS, _label, catalog_rules,
                           load_worklist, report)
+from enrich_oar import ACTION_ID_RE, parse_history
 from enrich_oar import apply as enrich_apply
 from enrich_oar import derive as enrich_derive
 from enrich_oar import load_registry_by_chapter
 from html_to_text import html_to_text
-from ingest_lib import fetch_page as fetch_with_url, flow_to_lines
-from ingest_oar import is_rules_site_page, is_search_results_page, served_rule_number
+from ingest_lib import flow_to_lines
+from ingest_oar import from_todays_place, prints_no_text
 from repo_lib import (REPO_ROOT, SNAPSHOT_DIR, Checks, content_hash, hash_snapshot,
-                      normalize_volatile, snapshot_slice, ws_only, snapshot_text)
+                      normalize_volatile, rule_title_from_html, snapshot_slice, ws_only,
+                      snapshot_text)
 
 CATALOG = REPO_ROOT / "_meta/catalog/oar.yml"
 # Read through `legal_status.load_worklist()`; named here only for the message
@@ -156,14 +161,14 @@ REINGEST_KEYS = (ACTION_KEY, NOTICE_KEY)
 # both the moment it is declared.
 #
 # READ AT THE USE SITE (`check_recorded()` below), NOT BOUND TO A MODULE-LEVEL ALIAS
-# (2026-09 review response): `seed_oar_watch.held_rules()` and `review_queue.oar_review_items()`
-# both read `ingest_status.X` fresh on every call, which is what lets their own selftests
+# (2026-09 review response): `review_queue.oar_review_items()` reads `ingest_status.X`
+# fresh on every call, which is what lets its own selftest
 # WIDEN the shared partition and watch the answer change -- a hardcoded tuple could not, no
 # matter what `ingest_status` declares. A module-level `REFUSAL_REASONS = ingest_status.
 # INGEST_REFUSAL_REASONS` binds the TUPLE OBJECT once, at import time; widening
 # `ingest_status.INGEST_REFUSAL_REASONS` afterward rebinds THAT module's attribute and
 # leaves this one pointing at the old tuple, so a test proving "this reads the partition,
-# not a copy of it" the same way the other two readers do could not be written against an
+# not a copy of it" the same way the other reader does could not be written against an
 # alias -- it would need `is` identity instead (`legal_status.py`'s own precedent for a
 # vocabulary it does NOT re-read per call). Reading `ingest_status.INGEST_REFUSAL_REASONS`
 # directly is the one of those two shapes this reader's own selftest already uses.
@@ -402,6 +407,33 @@ def _held_as(row) -> str:
     return row.get("served_as") or row["number"]
 
 
+def in_force(worklist, catalog) -> dict:
+    """{the number a document is filed under: its Candidate, with no action} for every rule whose
+    text this path may touch: NEVER ONE THAT IS OUT OF FORCE, marked on its row or filed as such
+    in this worklist and not marked yet."""
+    rows = rows_by_rule_number(catalog)
+    out_of_force = {id(rows[n]) for n in legal_status.filed_force_actions(worklist) if n in rows}
+    return {n: Candidate(n, None, row, REPO_ROOT / row["path"]) for n, row in rows.items()
+            if row.get("path") and n == _held_as(row) and row.get(CATALOG_KEY) is None and id(row) not in out_of_force}
+
+
+def outstanding(worklist, catalog, picked, changed) -> list:
+    """The rules whose text is to be read, as Candidates: the ones this bulletin filed against and
+    nobody has read since, the ones that wait or were left open (`waiting()`), and `changed`, the
+    ones of which the weekly watch says that the state lists another version than ours."""
+    todo = [c for c in picked
+            if tuple(c.row.get(k) for k in REINGEST_KEYS) != (c.action, worklist.get("bulletin"))]
+    todo += waiting(worklist, catalog, picked)
+    named = {c.number for c in todo}
+    return todo + [c for n, c in sorted(in_force(worklist, catalog).items()) if n in changed and n not in named]
+
+
+def the_watch() -> tuple:
+    """The weekly watch's record, and the numbers of the rules it found changed."""
+    watch = Watch.load()
+    return watch, {n for n, state in watch.states(documents(), load_texts()).items() if state == CHANGED}
+
+
 def record(candidate, notice) -> None:
     """What a refreshed rule's row says. A rule that re-ingests is not refused, whatever an
     earlier month recorded; and it is recorded for `notice` only where that bulletin filed
@@ -411,8 +443,6 @@ def record(candidate, notice) -> None:
     if candidate.action is not None:
         for key, value in zip(REINGEST_KEYS, (candidate.action, notice)):
             candidate.row[key] = value
-
-
 
 
 # ------------------------------------------------------- the refresh, and what it leaves
@@ -454,9 +484,8 @@ def refresh(text: str, full_text: str, sha: str, retrieved: str, source_url: str
                          edges into these documents. Regenerating from the ingest template
                          would satisfy "the rule was re-ingested" by deleting them.
       `## At a glance`   curator-authored under this repository's content policy.
-      upstream tracking, `mark_upstream_tracking.py` and the enricher own these fields; a
-      the derived        second writer of any of them is the failure this whole area is
-      frontmatter        built around.
+      the derived        the enricher owns these fields; a second writer of any of them is
+      frontmatter        the failure this whole area is built around.
 
     A DOCUMENT IT CANNOT PARSE COMES BACK None RATHER THAN UNCHANGED. Returning the input
     would make a refresh that found nothing to change indistinguishable from one whose
@@ -805,12 +834,12 @@ def cmd_report() -> int:
     if report(problems):
         return 1
     _census(catalog, worklist, picked, refused)
-    todo = [c for c in picked
-            if tuple(c.row.get(k) for k in REINGEST_KEYS)
-            != (c.action, worklist.get("bulletin"))]
-    todo += [c for c in waiting(worklist, catalog, picked)
-             if c.row.get(REFUSED_KEY) == NOT_FETCHED]
-    print(f"{len(todo)} rule(s) outstanding — run: {REGENERATE}")
+    _, changed = the_watch()
+    todo = [c for c in outstanding(worklist, catalog, picked, changed)
+            if c.action is not None or c.row.get(REFUSED_KEY) == NOT_FETCHED or c.number in changed]
+    print(f"{len(changed)} rule(s) are listed by the state with another version than the text held here")
+    print(f"{len(todo)} rule(s) outstanding in {len({c.number[:7] for c in todo})} division(s), "
+          f"one request for each division — run: {REGENERATE}")
     return 0
 
 
@@ -827,133 +856,108 @@ def _record_refusal(candidate, reason, notice) -> None:
     candidate.row[REFUSED_NOTICE_KEY] = notice
 
 
-def _refresh_url(candidate, listings=None) -> str:
-    """Where to read a rule's current text (#439, #440). A document that mirrors one OARD
-    record carries `viewSingleRule.action?ruleVrsnRsn=` as its `source_url`; the bare-number
-    URL is a results page for exactly those numbers, so it is fetched from that record
-    instead -- the one the chapter listing of record NOW names for the number
-    (`oar_current_version`), because OARD issues a new ruleVrsnRsn when it amends a rule and a
-    pin would see the old page forever. A number the listing no longer carries keeps its
-    pinned last-in-force record. Raises `ListingUnreadable` where the listing cannot say."""
-    try:
-        text = candidate.path.read_text(encoding="utf-8")
-    except OSError:
-        text = ""
-    rsn = oar_current_version.pinned_rsn(text)
-    if rsn:
-        return oar_current_version.refresh_url(candidate.number, rsn, listings)
-    return f"https://secure.sos.state.or.us/oard/view.action?ruleNumber={candidate.number}"
+# HOW THE STATE LINKS A RULE'S ATTACHMENT: one way on the rule's own page, another on the page of
+# its division. It is the only difference between the two (63 of 63 rules compared, December 2026),
+# and it is no change of the rule.
+ATTACHMENT_LINK_RE = re.compile(r"click here (?:for PDF copy|to view rule)\.")
+# What a document says its text was cut from, and what it says once that is the page of a division.
+CUT_FROM = ('^(conversion_notes: "[^"\n]*) from the OARD page \\(', r"\1 from the OARD page of its division (")
 
 
-def reingest_one(candidate, registry_by_chapter, today, fetch_page=None,
-                 notice=None, listings=None) -> tuple:
-    """Refresh ONE rule from OARD. (True if the document changed, Failures).
+def _words(full_text: str) -> str:
+    return ws_only(ATTACHMENT_LINK_RE.sub("", full_text))
 
-    `fetch_page` is the network, injected so nothing here has to be reached through a
-    live site to be exercised.
+
+def _in_force(full_text: str, day: str) -> str:
+    """The text without the filings at the head of its History that are not in force on `day`. The state
+    prints a filing there from the day it is made; the text above it is still the one from before."""
+    head, line, history = full_text.partition("\nHistory: ")
+    while (parse_history(history)[1] or "") > day and len(ids := list(ACTION_ID_RE.finditer(history))) > 1:
+        history = history[ids[1].start():]
+    return head + line + history
+
+
+def _page_of(pages: list, pinned):
+    """Which of the pages printed under a number is this document's: the version it is pinned to
+    where the state still lists it (#439, #440), otherwise the only one there is."""
+    return (next((p for p in pages if p.url == oar_current_version.version_url(pinned)), None)
+            or (pages[0] if len(pages) == 1 else None))
+
+
+def reingest_one(candidate, pages, registry_by_chapter, today, notice=None, taken=None) -> tuple:
+    """Refresh ONE rule from `pages`, what the page of its division prints under its number
+    (`rules_site.RulesSite.division`). (True if the document changed, Failures).
+
+    `taken` gets the address of the version the document's text now comes from, for the watch
+    (`oar_watch.texts_taken`), also when the text turned out the same.
 
     EVERY REFUSAL BELOW IS A CLAIM ABOUT FORCE WEARING A TEXT ACTION'S CLOTHES. The
-    bulletin said this rule's TEXT changed; if OARD now serves no rule number, or serves a
-    DIFFERENT one, or serves a page with no rule body in it, then what happened upstream is
-    not the amendment that was filed -- it is a repeal, a renumber or an outage, and none of
+    bulletin said this rule's TEXT changed; if its division does not print it any more, or
+    prints two rules of that number, or prints it without a body, then what happened upstream
+    is not the amendment that was filed -- it is a repeal, a renumber or a fault, and none of
     the three is something this path may apply without asking. So each stops at this rule
     and is reported, rather than being written into a document under provenance.
 
-    A REFUSAL THAT DOES NOT CLEAR IS WRITTEN ON THE ROW (#245), with the bulletin that asked
-    (`notice`; without one nothing is written), so that `--check` can tell REFUSED, AND HERE IS
-    WHY from NOBODY RAN IT. The transient ones are not: OARD out of reach, or its block page,
-    says nothing about the rule and goes away on a later run."""
+    A REFUSAL IS WRITTEN ON THE ROW (#245), with the bulletin that asked (`notice`; without one
+    nothing is written), so that `--check` can tell REFUSED, AND HERE IS WHY from NOBODY RAN IT.
+    A site that cannot be read never gets this far: it says nothing about the rule."""
     number, doc_id = candidate.number, f"oar-{candidate.number}"
-    try:
-        url = _refresh_url(candidate, listings)
-    except oar_current_version.ListingUnreadable as e:
-        return False, [Failure(
-            "a-filed-text-action-is-re-ingested", f"{number}",
-            f"its current ruleVrsnRsn could not be resolved from OARD's chapter listing ({e}). "
-            "Refreshing the pinned page would report an amended rule as unchanged -- re-run "
-            "when the listing is readable")]
-    # only a document pinned to a record follows the record its listing names
-    pinned_to_record = "viewSingleRule.action?ruleVrsnRsn=" in url
-    fetch_page = fetch_page or fetch_with_url
-    final_url = ""
-    try:
-        got = fetch_page(url)
-        # the network returns the toolkit's `Fetched` (body + FINAL url); an injected stub
-        # may return bare bytes. Only the former can say where OARD actually landed.
-        raw = normalize_volatile(getattr(got, "body", got))
-        final_url = getattr(got, "url", "") or ""
-    except Exception as e:                                    # noqa: BLE001 -- see below
-        # ONE RULE'S OUTAGE IS NOT THE MONTH'S. A raised exception here would stop the run
-        # part-way through 306 rules with the catalog half-written; the rule is recorded as
-        # not re-ingested instead, and `a-filed-text-action-is-re-ingested` keeps demanding
-        # it until it is.
-        return False, [Failure(
-            "a-filed-text-action-is-re-ingested", f"{number}",
-            f"could not be fetched from OARD ({e}), so the text held here may be old -- "
-            "re-run when the source is reachable")]
-    text = snapshot_text(raw)
-    if not is_rules_site_page(ws_only(text)):
-        return False, [Failure(
-            "a-filed-text-action-is-re-ingested", f"{number}",
-            "what answered is not a page of the rules site (it blocks a reader it takes for a "
-            "robot, with HTTP 200), so it says nothing about this rule and nothing is "
-            "recorded -- re-run when the source is reachable")]
-    served = served_rule_number(ws_only(text))
-    if served and re.search(re.escape(served) + r"\s+not found", ws_only(text)):
-        served = None
-    if served is None:
-        _record_refusal(candidate, 'not_served', notice)
-        return False, [Failure(
-            "a-filed-text-action-is-re-ingested", f"{number}",
-            "OARD serves no rule number for it: the page that came back is not a rule -- most "
-            "likely the rule is gone, which is a claim about FORCE and reaches a person (ADR "
-            "0006), not an automatic write")]
-    if served != number:
-        _record_refusal(candidate, 'renumbered', notice)
-        return False, [Failure(
-            "a-filed-text-action-is-re-ingested", f"{number}",
-            f"OARD serves {served} for this number. A re-ingest that wrote that page into "
-            f"this document would publish one rule's text under another's citation -- the "
-            "125-800 -> 128-030 lesson. Renumbering is recorded by the catalog, not here")]
-    if is_search_results_page(ws_only(text), final_url):
-        _record_refusal(candidate, 'not_sliceable', notice)
-        return False, [Failure(
-            "a-filed-text-action-is-re-ingested", f"{number}",
-            "OARD serves a search-results list for this number rather than a rule -- more "
-            "than one rule shares it. Refreshing from it would publish the titles of the "
-            "rules that matched, plus the site footer, as this rule's text (#251)")]
-    body = snapshot_slice(doc_id, doc_id, text)
-    if len(body) < 100:
-        _record_refusal(candidate, 'not_sliceable', notice)
-        return False, [Failure(
-            "a-filed-text-action-is-re-ingested", f"{number}",
-            "the OARD page carries no rule body this can slice. An empty refresh would "
-            "replace the served text with nothing and call the rule re-ingested")]
+    taken = {} if taken is None else taken
     old = candidate.path.read_text()
-    # #290: the same four-step pipeline the length gate just partially ran (snapshot_text
-    # and snapshot_slice, above) is re-derived here through the ONE call site every other
-    # "what would a re-fetch compute" question in this file also goes through, rather than
-    # a second hand-assembly that could silently drift from the first.
+    pinned = oar_current_version.pinned_rsn(old)
+
+    def refused(reason, why):
+        _record_refusal(candidate, reason, notice)
+        return False, [Failure("a-filed-text-action-is-re-ingested", f"{number}", why)]
+
+    if not pages:
+        return refused("not_served", (
+            "the state's page of its division does not print it: most likely the rule is gone, "
+            "which is a claim about FORCE and reaches a person (ADR 0006), not an automatic write"))
+    page = _page_of(pages, pinned)
+    if page is None:
+        return refused("not_sliceable", (
+            f"the state prints {len(pages)} rules under this number"
+            + (f", none of them version {pinned}, which this document is pinned to" if pinned else "")
+            + ". Refreshing from one of them would publish a rule nobody chose (#251)"))
+    raw = normalize_volatile(page.html.encode("utf-8"))
+    text = snapshot_text(raw)
+    body = snapshot_slice(doc_id, doc_id, text)
+    if len(body) < 100 or prints_no_text(body, rule_title_from_html(page.html, number) or number):
+        return refused("not_sliceable", (
+            "the page carries no rule body this can slice. An empty refresh would "
+            "replace the served text with nothing and call the rule re-ingested"))
+    # #290: through the ONE call site every other "what would a re-fetch compute" question in
+    # this file also goes through, rather than a second hand-assembly that could drift from it.
     full_text, sha = _as_reingest_one_would_compute(raw, doc_id)
-    # THE SOURCE HAS NOT MOVED, SO NEITHER DOES THE DOCUMENT. `retrieved` is the date THESE
-    # BYTES were taken, not the date somebody last looked -- that fact lives in
-    # `_meta/sources/oar.yml`'s `last_checked`, which `check_updates.py` owns. Stamping
-    # today over an unchanged copy would claim a new observation of the same page and make
-    # RE-RUNNING THIS COMMAND REWRITE ALL 306 DOCUMENTS ON ANY LATER DAY -- the acceptance
-    # criterion is byte-identical output from a re-run, not from a re-run that happens
-    # before midnight. Compared as a FIXED POINT rather than on the hash alone: an
-    # unchanged page whose document had drifted from it is a document that still needs
-    # rewriting, and the hash on its own cannot tell the two apart.
-    new_source = url if pinned_to_record else None
-    if refresh(old, full_text, sha, _retrieved(old), new_source) == old:
+    # THE TEXT HAS NOT MOVED, SO NEITHER DOES THE DOCUMENT. `retrieved` is the date THESE BYTES
+    # were taken, not the date somebody last looked -- what the site lists today is the watch's to
+    # say (`_meta/oar-watch.tsv`). Stamping today over an unchanged copy would claim a new
+    # observation of the same text and make RE-RUNNING THIS COMMAND REWRITE EVERY DOCUMENT IT
+    # MEETS. Compared by the rule's own words and not by the page's hash: a division's page
+    # hashes differently from the rule's own page although the rule is the same.
+    held = SECTIONS_RE.match(old)
+    same_source = not pinned or page.url == oar_current_version.version_url(pinned)
+    if held and same_source and _words(_in_force(held.group("body"), today)) == _words(_in_force(full_text, today)):
+        taken[number] = page.url
         return False, []
-    new = refresh(old, full_text, sha, today, new_source)
+    status = _doc_status(old)
+    derived = enrich_derive(full_text, doc_id, registry_by_chapter, candidate.row.get(CATALOG_KEY), status)
+    if derived["status"] != status:     # not recorded on the row: no word of the ingest vocabulary says this
+        return False, [Failure("a-filed-text-action-is-re-ingested", number, (
+            f"its History as the state prints it would turn `{status}` into `{derived['status']}`, a claim "
+            "about FORCE that reaches a person (ADR 0006). Nothing was written. Read the Bulletin that filed it "
+            "(`src/check_bulletin.py`), then run `src/legal_status.py --mark`"))]
+    # only a document pinned to a version follows the version listed; the others keep the
+    # rule's own address, which always opens the rule in force
+    new = refresh(old, full_text, sha, today, page.url if pinned else None)
     if new is None:
         return False, [Failure(
             "the-re-ingest-reproduces-its-document", f"{number}",
             f"{_label(candidate.path)} is not in a shape the refresh can parse, so this "
             "rule's text cannot be replaced without rewriting the parts of the document "
             "other tools own")]
+    new = re.sub(*CUT_FROM, new, count=1, flags=re.M)
     (SNAPSHOT_DIR / f"{doc_id}.html").write_bytes(raw)
     (SNAPSHOT_DIR / f"{doc_id}.txt").write_text(text, encoding="utf-8")
     candidate.path.write_text(new)
@@ -973,6 +977,7 @@ def reingest_one(candidate, registry_by_chapter, today, fetch_page=None,
             "a-re-ingested-rule-matches-its-snapshot", f"{number}",
             f"was written publishing {sha!r} and the snapshot committed beside it hashes "
             f"to {committed!r}")]
+    taken[number] = page.url
     return candidate.path.read_text() != old, []
 
 
@@ -988,31 +993,21 @@ def _doc_status(text: str):
     return m.group(1) if m else None
 
 
-def _repoint_manifest(moved: dict) -> None:
-    """A pinned document that was refreshed from a NEWER record is now watched at that record
-    (#440): the manifest entry's url and baseline hash follow the document, or the next drift
-    run would fetch the superseded page and report the amendment this run just applied."""
-    group = yaml.safe_load(oar_current_version.MANIFEST.read_text())
-    for s in group.get("sources") or []:
-        path = moved.get(s["id"])
-        if path is None:
-            continue
-        text = path.read_text(encoding="utf-8")
-        s["url"] = oar_current_version.version_url(oar_current_version.pinned_rsn(text))
-        s["sha256"] = FM_SHA_RE.search(text).group(0).split('"')[1]
-    oar_current_version.MANIFEST.write_text(
-        yaml.safe_dump(group, sort_keys=False, allow_unicode=True, width=110))
-
-
 def cmd_run() -> int:
-    """Re-ingest every rule this month's bulletin changed the TEXT of, and the ones still
-    waiting for an earlier month's text or left open by a filing (`waiting()`). No approval
-    asked.
+    """Refresh every rule whose text may be old (`outstanding()`) from the page of its division.
+    No approval asked.
 
-    A RULE MARKED OR FILED OUT OF FORCE NEVER REACHES THIS FUNCTION -- `select()` and
-    `waiting()` leave it out, and `legal_status.py --mark` puts it in front of a person. What
-    this writes is a text refresh whose provenance chain verifies, which is the whole of what
-    ADR 0006 says may happen unattended."""
+    ONE REQUEST FOR A DIVISION, HOWEVER MANY OF ITS RULES MOVED. Its page prints the neighbours
+    too, and each is compared with the text held here. So a division that was read is right as a
+    whole, and the watch learns which version every text in it is.
+
+    ONE SITTING AT A TIME. When it ends before the work does (`rules_site.SittingOver`), what was
+    read is kept, and the next run goes on with the rest: what has been read is not outstanding.
+
+    A RULE MARKED OR FILED OUT OF FORCE NEVER REACHES THIS FUNCTION -- `select()`,
+    `waiting()` and `in_force()` leave it out, and `legal_status.py --mark` puts it in front of a
+    person. What this writes is a text refresh whose provenance chain verifies, which is the whole
+    of what ADR 0006 says may happen unattended."""
     catalog = yaml.safe_load(CATALOG.read_text())
     worklist = load_worklist()
     picked, refused, problems = select(worklist, catalog)
@@ -1020,40 +1015,58 @@ def cmd_run() -> int:
         print(f"\n{len(problems)} rule(s) the bulletin named and this path cannot reach",
               file=sys.stderr)
         return 1
-    registry = load_registry_by_chapter()
-    notice, changed, failures = worklist.get("bulletin"), 0, []
-    # #440: the chapter listings that say which record of a pinned rule is current, fetched
-    # on demand and once per chapter. Rules that are not pinned never touch the network here.
-    listings = oar_current_version.ChapterListings(catalog)
-    moved = {}
-    todo = picked + waiting(worklist, catalog, picked)
-    for i, c in enumerate(todo, 1):
-        before = oar_current_version.pinned_rsn(c.path.read_text(encoding="utf-8"))
-        wrote, problems = reingest_one(
-            c, registry, TODAY, listings=listings,
-            # a refusal is recorded only where this bulletin asked: a rule still waiting that
-            # the site does not find goes on waiting, and every run says so
-            notice=notice if c.action is not None else None)
-        after = oar_current_version.pinned_rsn(c.path.read_text(encoding="utf-8"))
-        if before and after and before != after:
-            moved[f"oar-{c.number}"] = c.path
-        failures += problems
-        if problems:
-            continue
-        changed += bool(wrote)
-        record(c, notice)
-        if i % 25 == 0:
-            print(f"...{i}/{len(todo)} re-ingested, {changed} document(s) rewritten")
-    CATALOG.write_text(yaml.safe_dump(catalog, sort_keys=False, allow_unicode=True,
-                                      width=100))
-    if moved:
-        _repoint_manifest(moved)
+    registry, notice = load_registry_by_chapter(), worklist.get("bulletin")
+    watch, changed = the_watch()
+    todo, held = {}, {}
+    for c in in_force(worklist, catalog).values():
+        held.setdefault(c.number[:7], {})[c.number] = c
+    for c in outstanding(worklist, catalog, picked, changed):
+        todo.setdefault(c.number[:7], {})[c.number] = c
+    site, taken, failures, rewritten = RulesSite(), {}, [], 0
+    divisions, unread, why = from_todays_place(sorted(todo), TODAY), [], ""
+    try:
+        for i, division in enumerate(divisions):
+            address = watch.division(division)
+            try:
+                if not address:
+                    raise WrongPage("the weekly reading has met no page of it")
+                pages = site.division(division, address)
+            except SittingOver as e:
+                unread, why = divisions[i:], e
+                break
+            except WrongPage as e:
+                failures.append(Failure(
+                    "a-filed-text-action-is-re-ingested", division,
+                    f"the page of this division could not be read ({e}), so nothing is recorded for "
+                    f"{', '.join(sorted(todo[division]))}. The weekly reading renews its address"))
+                continue
+            # of the neighbours, those that have a page: nobody asked about the others, so nothing is said
+            neighbours = {n: c for n, c in held.get(division, {}).items()
+                          if n in pages and _page_of(pages[n], oar_current_version.pinned_rsn(c.path.read_text()))}
+            for number, c in sorted({**neighbours, **todo[division]}.items()):
+                wrote, problems = reingest_one(
+                    c, pages.get(number, []), registry, TODAY, taken=taken,
+                    # a refusal is recorded only where this bulletin asked: a rule still waiting that
+                    # the state does not print goes on waiting, and every run says so
+                    notice=notice if c.action is not None else None)
+                if number in taken:     # at once: a killed run must leave no text of an unknown version
+                    texts_taken({number: taken[number]})
+                failures += problems
+                rewritten += bool(wrote)
+                if not problems:
+                    record(c, notice)
+            print(f"  {division}: {len(pages)} rule(s) printed; {rewritten} document(s) rewritten so far", flush=True)
+    finally:    # also when the run is broken off: what was read is recorded
+        CATALOG.write_text(yaml.safe_dump(catalog, sort_keys=False, allow_unicode=True, width=100))
     report(failures)
     _census(catalog, worklist, picked, refused)
-    print(f"{len(todo) - len(failures)} rule(s) re-ingested, {changed} document(s) "
+    print(f"{len(taken)} rule(s) read with {site.requests} request(s), {rewritten} document(s) "
           f"rewritten, {len(failures)} refused mid-run")
+    if unread:
+        print(f"{sum(len(todo[d]) for d in unread)} rule(s) in {len(unread)} division(s) were not read: {why}. "
+              "Run this again tomorrow: each day starts at another division")
     print(f"{worklist.get('bulletin_url')}")
-    return 1 if failures else 0
+    return 1 if failures or unread else 0
 
 
 # ------------------------------------------------------------------------------ selftest
@@ -1216,6 +1229,7 @@ source_url: "https://example.invalid/999-001-0010"
 retrieved: "2026-01-02"
 source_sha256: "%s"
 status: repealed
+conversion_notes: "rule text sliced from the OARD page (site chrome excluded); whitespace-collapsed with breaks at subsection markers"
 relationships:
   implements:
     - ors-1.100
@@ -1495,111 +1509,84 @@ def _proof_documents(check) -> None:
 
 
 
+def _fixture_in_force() -> str:
+    """`_fixture_doc()` as a rule that the commands may read: in force."""
+    return _fixture_doc().replace("status: repealed", "status: current")
+
+
 def _page(number, body="(1) Some rule text that is comfortably longer than the hundred "
                        "characters the slicer insists on before it will believe a page "
-                       "carries a rule at all.",
-          head="<head><title>Oregon Secretary of State Administrative Rules</title></head>"
-          ) -> bytes:
-    """An OARD rule page, in the shape `snapshot_slice` and `served_rule_number` read."""
-    return (f"<html>{head}<body><h1>{number}</h1><div>{number} A Rule</div>"
-            f"<div>{body}</div></body></html>").encode()
+                       "carries a rule at all.", version=1) -> Page:
+    """One rule as `RulesSite.division` gives it."""
+    return Page(oar_current_version.version_url(str(version)),
+                "<html><head><title>Oregon Secretary of State Administrative Rules</title></head>"
+                f"<body><h1>{number}</h1><div>{number} A Rule</div><div>{body}</div></body></html>")
+
+
+@contextlib.contextmanager
+def _standing_in(**names):
+    """This module's globals replaced for the length of one run, so that a command runs WHOLE on
+    fixtures: no network, and nothing committed in reach (#252)."""
+    real = {name: globals()[name] for name in names}
+    globals().update(names)
+    try:
+        yield
+    finally:
+        globals().update(real)
+
+
+@contextlib.contextmanager
+def _a_document(source="https://example.invalid/999-001-0010", text=None):
+    """(the candidate of one made-up rule, where its snapshots go), everything in a folder that
+    is gone afterwards, so that nothing committed is in reach (#252)."""
+    with tempfile.TemporaryDirectory() as d:
+        path, snapshots = Path(d) / "oar-999-001-0010.md", Path(d) / "snapshots"
+        snapshots.mkdir()
+        path.write_text((text or _fixture_in_force()).replace("https://example.invalid/999-001-0010", source))
+        real = hash_snapshot
+        with _standing_in(SNAPSHOT_DIR=snapshots, hash_snapshot=lambda doc, fmt: real(doc, fmt, snapshots)):
+            yield Candidate("999-001-0010", "amend", {}, path), snapshots
+
+
+FIXTURE_REGISTRY = {"999": {"slug": "test-agency", "oar_name": "Test Agency"}}
 
 
 def _proof_the_run_refuses_what_is_not_an_amendment(check) -> None:
-    """WHAT COMES BACK FROM OARD IS NOT ALWAYS THE FILING THE BULLETIN NAMED.
+    """WHAT THE STATE PRINTS IS NOT ALWAYS THE FILING THE BULLETIN NAMED.
 
-    The bulletin said this rule's TEXT changed. Every case here is a page that says
-    something else happened -- the rule is gone, it moved, the site is down, the body is
-    empty -- and each is a claim about FORCE or about identity that this path may not apply
-    unattended. They are refusals rather than exceptions because one rule's outage must not
-    stop the other 305 with the catalog half-written.
+    The bulletin said this rule's TEXT changed. In every case here the page of its division says
+    something else: the rule is not on it, it is on it twice, it has no body. Each is a claim
+    about FORCE or about identity that this path may not apply unattended. They are refusals
+    rather than exceptions because one rule must not stop the others with the catalog half-written.
+    (A page that is not the state's, or another division's, never gets here: `rules_site.py`.)
 
-    NOTHING HERE WRITES: every case returns before the first write, and the last check
-    reads the document back to say so."""
-    catalog = yaml.safe_load(CATALOG.read_text())
-    picked, _, _ = select(load_worklist(), catalog)
-    one = picked[0]
-    before = one.path.read_text()
-    registry = load_registry_by_chapter()
+    EVERY DOCUMENT HERE IS A MADE-UP ONE in a folder of its own (#252): a broken refusal writes,
+    and may not write into the corpus."""
+    number, notice = "999-001-0010", "August 2026 (bulltnRsn=1761)"
+    for name, pages, reason in (
+            ("its division does not print it", [], "not_served"),
+            ("its division prints two rules of that number", [_page(number), _page(number, version=2)], "not_sliceable"),
+            ("the page carries no sliceable rule body", [_page(number, "short")], "not_sliceable")):
+        with _a_document() as (one, snapshots):
+            before = one.path.read_text()
+            wrote, problems = reingest_one(one, pages, FIXTURE_REGISTRY, "2026-08-23", notice=notice)
+            check(f"a re-ingest is refused when {name}", not wrote and
+                  [f.rule for f in problems] == ["a-filed-text-action-is-re-ingested"])
+            check("...and nothing is written", one.path.read_text() == before and not list(snapshots.iterdir()))
+            check("...but the refusal is recorded on the row (#245), in the ingest vocabulary, for the bulletin that "
+                  "asked, and is NOT spellable as a re-ingest", one.row == {REFUSED_KEY: reason, REFUSED_NOTICE_KEY: notice})
 
-    def run(page):
-        return reingest_one(one, registry, "2026-08-23", fetch_page=page)
-
-    def boom(_):
-        raise OSError("connection reset")
-
-    for name, page in (
-            ("OARD cannot be reached", boom),
-            ("the page names no rule number", lambda _: _page("").replace(b"<h1></h1>", b"")),
-            ("the page says the rule was not found",
-             lambda _: _page(one.number, f"{one.number} not found. " + "x" * 200)),
-            ("the page serves a DIFFERENT rule number",
-             lambda _: _page("999-999-9999")),
-            ("the page carries no sliceable rule body",
-             lambda _: _page(one.number, "short")),
-            ("the page is a search-results list rather than a rule (#251)",
-             lambda _: _page(one.number,
-                             f"{one.number} returned 2 results. New Search | Modify "
-                             f"Search Rows per page: 25 50 75 100 " + "x" * 200)),
-    ):
-        wrote, problems = run(page)
-        check(f"a re-ingest is refused when {name}",
-              problems and not wrote
-              and all(f.rule in ("a-filed-text-action-is-re-ingested",
-                                 "the-re-ingest-reproduces-its-document")
-                      for f in problems))
-    check("...and not one of those refusals wrote to the document",
-          one.path.read_text() == before)
-
-    # #439: the final URL is the soft-404 signal when the wording is unfamiliar
-    class _Landed:
-        url = "https://secure.sos.state.or.us/oard/ruleSearchResults.action?ruleNumber=x"
-        body = _page(one.number, "(1) " + "Unfamiliar wording of a list page. " * 8)
-    wrote, problems = run(lambda _: _Landed)
-    check("a re-ingest is refused when the page ended on ruleSearchResults.action, "
-          "whatever its wording (#439)",
-          problems and not wrote and one.path.read_text() == before)
-    pinned = Candidate("999-001-0010", "amend", {}, Path(tempfile.gettempdir()) / "none.md")
-    check("a document with no viewSingleRule source_url is fetched by number",
-          _refresh_url(pinned).endswith("view.action?ruleNumber=999-001-0010"))
-    with tempfile.TemporaryDirectory() as d:
-        pp = Path(d) / "oar-999-001-0010.md"
-        pp.write_text('---\nsource_url: "https://secure.sos.state.or.us/oard/'
-                      'viewSingleRule.action?ruleVrsnRsn=42"\n---\n')
-        check("...and one pinned to a record is fetched from that record",
-              _refresh_url(Candidate("999-001-0010", "amend", {}, pp)).endswith("ruleVrsnRsn=42"))
-
-    # #245 -- A REFUSAL THE ROW CARRIES, watched being recorded and watched clearing the
-    # gate that could not otherwise be cleared. Run against a COPY of the row so nothing
-    # here reaches the committed catalog (#252).
-    row = dict(one.row)
-    probe = Candidate(one.number, one.action, row, one.path)
-    notice = "August 2026 (bulltnRsn=1761)"
-    wrote, problems = reingest_one(
-        probe, registry, "2026-08-23", notice=notice,
-        fetch_page=lambda _: _page("999-999-9999"))
-    check("a permanent refusal is recorded on the row, in the ingest vocabulary",
-          not wrote and row.get(REFUSED_KEY) == "renumbered"
-          and row.get(REFUSED_NOTICE_KEY) == notice)
-    check("...and it is NOT spellable as a re-ingest",
-          row.get(ACTION_KEY) == one.row.get(ACTION_KEY)
-          and row.get(NOTICE_KEY) == one.row.get(NOTICE_KEY))
-    check("...and nothing was written to the committed row or the document",
-          one.row.get(REFUSED_KEY) is None and one.path.read_text() == before)
-
-    # COULD NOT CHECK IS NOT IS NOT THERE. The page the Secretary of State's site answered with
-    # on 2026-12-23, HTTP 200, support ID left out. It names no rule number, and neither does
-    # it say anything about the rule.
-    block = (b"<html><head><title>Oregon Secretary of State Captcha/Support ID</title></head>"
-             b"<body><p>Our cyber-security service, which provides protection for our customers "
-             b"and systems, has identified a problem that prevents us from completing your "
-             b"request.</p></body></html>")
-    row = dict(one.row, **{REFUSED_KEY: NOT_FETCHED, REFUSED_NOTICE_KEY: notice})
-    kept = dict(row)
-    wrote, problems = reingest_one(Candidate(one.number, one.action, row, one.path), registry,
-                                   "2026-08-23", notice=notice, fetch_page=lambda _: block)
-    check("a block page is a source that could not be read: reported, and nothing recorded",
-          problems and not wrote and row == kept and one.path.read_text() == before)
+    # A REPEALED RULE IS PRINTED SO: number, title, and the lines that alone are longer than any lower bound
+    lines = ("<p><b>Statutory/Other Authority:</b> ORS 1.002</p><p><b>History:</b><br>TST 2-2025, amend filed "
+             "01/02/2025, effective 02/01/2025<br>TST 1-2024, adopt filed 07/26/2024</p>")
+    bare = _page(number)._replace(html="<html><body><p><strong>999-001-0010</strong><br><strong>A Rule</strong></p>"
+                                       f"{lines}</body></html>")
+    with _a_document() as (one, snapshots):
+        before = one.path.read_text()
+        wrote, problems = reingest_one(one, [bare], FIXTURE_REGISTRY, "2026-08-23", notice=notice)
+        check("a rule printed with its title and no text does not replace the text held here",
+              not wrote and bool(problems) and one.path.read_text() == before and not list(snapshots.iterdir())
+              and one.row.get(REFUSED_KEY) == "not_sliceable")
 
     # THE GATE IT CLEARS, on this module's own fixtures rather than a hand-rolled catalog.
     # A row with neither the re-ingest keys nor a refusal is red; the same row carrying the
@@ -1631,10 +1618,10 @@ def _proof_the_run_refuses_what_is_not_an_amendment(check) -> None:
           not _found(_row("999-001-0010", **{REFUSED_KEY: "needs_registry",
                                              REFUSED_NOTICE_KEY: FIXTURE_NOTICE})))
 
-    # THE STRONGER PROOF #336's OWN TWO OTHER READERS ALREADY CARRY (2026-09 review
-    # response): `seed_oar_watch.held_rules()` and `review_queue.oar_review_items()` read
-    # `ingest_status.X` FRESH on every call, so widening the shared partition changes their
-    # answer without their own code changing at all -- proof this reader imports rather than
+    # THE STRONGER PROOF #336's OTHER READER ALREADY CARRIES (2026-09 review
+    # response): `review_queue.oar_review_items()` reads
+    # `ingest_status.X` FRESH on every call, so widening the shared partition changes its
+    # answer without its own code changing at all -- proof this reader imports rather than
     # restates, not merely that today's four words happen to agree with a literal someone
     # could still have hardcoded here. `check_recorded()` reads
     # `ingest_status.INGEST_REFUSAL_REASONS` the same way (not the old module-level
@@ -1658,40 +1645,37 @@ def _proof_the_run_refuses_what_is_not_an_amendment(check) -> None:
           narrowed_finds_it)
 
 
-@contextlib.contextmanager
-def _standing_in(**names):
-    """This module's globals replaced for the length of one run, so that a command runs WHOLE on
-    fixtures: no network, and nothing committed in reach (#252)."""
-    real = {name: globals()[name] for name in names}
-    globals().update(names)
-    try:
-        yield
-    finally:
-        globals().update(real)
-
-
 def _proof_the_commands_over_a_month(check) -> None:
     """`--run` AND THE REPORT THEMSELVES, over a September that holds every kind of rule they
-    meet. The other proofs call the functions the commands are made of; which rule is fetched,
-    and what its row says afterwards, is decided by the commands."""
+    meet. The other proofs call the functions the commands are made of; which page is read,
+    and what a row says afterwards, is decided by the commands. The site is a pretend one."""
+    from rules_site_selftest import REFUSAL, Pretend, division
     september = "September 2026 (bulltnRsn=1781)"
     waits = {REFUSED_KEY: NOT_FETCHED, REFUSED_NOTICE_KEY: NOT_FETCHED_NOTICE}
-    amended, again, waiting_for, repealed, marked, left_open, quiet = (
+    amended, again, waiting_for, repealed, marked, left_open, beside = (
         f"999-001-00{i}0" for i in range(1, 8))
+    moved, quiet = "999-002-0010", "999-003-0010"
+    numbers = (amended, again, waiting_for, repealed, marked, left_open, beside, moved, quiet)
     rows = {r["number"]: r for r in (
         _row(amended), _row(again, **waits), _row(waiting_for, **waits), _row(repealed, **waits),
         _row(marked, legal_status="repealed", legal_status_action="repeal",
              legal_status_notice=FIXTURE_NOTICE, **waits),
-        _row(left_open), _row(quiet))}
+        _row(left_open), _row(beside), _row(moved), _row(quiet))}
     worklist = dict(_fixture_worklist((amended, "amend", HELD), (again, "amend", HELD),
                                       (repealed, "repeal", HELD), bulletin=september),
                     unread_filings=[{"filing": "AON 8-2026", "reason": "effect-unclear",
                                      "rules": [left_open]}])
+    body = "(1) What the state prints today, in more than the hundred characters that the slicer wants to see. "
 
-    def month(page):
-        """The report, the run and the report again, every address answered by `page(number)`:
-        (exit code of the run, what each printed, numbers fetched, rows, numbers whose text
-        was replaced)."""
+    def the_site(url, leave_out=(), twice=""):
+        name = f"999-00{url[-1]}"
+        printed = [(n, 7) for n in numbers if n[:7] == name and n not in leave_out]
+        printed += [(n, 8) for n, _ in printed if n == twice]
+        return division(name, *((n, version, "A Rule", body * 2) for n, version in printed))
+
+    def month(*commands, answers=(the_site,), noted=None, day="2026-12-28", addresses=("1", "2", "3")):
+        """(exit codes, what each command printed, the divisions asked for, rows, the numbers whose text
+        was replaced, the versions the watch was told of)."""
         with tempfile.TemporaryDirectory() as d:
             root = Path(d)
             snapshots, catalog = root / "snapshots", root / "oar.yml"
@@ -1700,43 +1684,61 @@ def _proof_the_commands_over_a_month(check) -> None:
             documents = {n: root / row["path"] for n, row in rows.items()}
             for number, path in documents.items():
                 path.parent.mkdir(parents=True, exist_ok=True)
-                path.write_text(_fixture_doc().replace("999-001-0010", number))
-            fetched, said, codes = [], [], []
+                path.write_text(_fixture_in_force().replace("999-001-0010", number))
+            documents[beside].write_text(documents[beside].read_text().replace(
+                "The old text.", f"{body * 2}Statutory/Other Authority: ORS 1.002 History: TST 1-2024, adopt filed 07/26/2024"
+            ).replace(f"{beside} A Rule. ", f"{beside} A Rule ").replace(
+                " retrieved 2026-01-02 sha256 `" + "0" * 64 + "`\n- Source: <https://example.invalid/spoof> · "
+                "retrieved 2026-01-02 · sha256 `" + "0" * 64 + "`", "", 1))
+            watch, asked, said, codes = Watch(), [], [], []
+            noted = {} if noted is None else noted
+            watch.follow(["999"])
+            watch.see("999", {n: ("6",) for n in numbers}, "2026-09-01")
+            watch.see("999", {n: ("7",) if n == moved else ("6",) for n in numbers}, "2026-10-01",
+                      {f"999-00{i}": i for i in addresses})
 
-            def fetch(url):
-                fetched.append(url.rpartition("=")[2])
-                return page(fetched[-1])
+            def load_texts():
+                return {n: (address.rpartition("=")[2], "2026-10-02") for n, address in noted.items()}
+
+            def a_sitting():
+                p = Pretend(*answers)
+                asked.append(p.seen)
+                return p.site
 
             real_hash = hash_snapshot
             with _standing_in(
-                    REPO_ROOT=root, CATALOG=catalog, SNAPSHOT_DIR=snapshots,
+                    REPO_ROOT=root, CATALOG=catalog, SNAPSHOT_DIR=snapshots, TODAY=day,
                     hash_snapshot=lambda doc, fmt: real_hash(doc, fmt, snapshots),
-                    load_worklist=lambda: worklist, fetch_with_url=fetch,
-                    load_registry_by_chapter=lambda: {
-                        "999": {"slug": "test-agency", "oar_name": "Test Agency"}}):
-                for command in (cmd_report, cmd_run, cmd_report):
+                    load_worklist=lambda: worklist, texts_taken=noted.update, RulesSite=a_sitting,
+                    Watch=SimpleNamespace(load=lambda: watch), load_texts=load_texts,
+                    documents=lambda: dict.fromkeys(numbers, Document()),
+                    load_registry_by_chapter=lambda: FIXTURE_REGISTRY):
+                for command in commands or (cmd_report, cmd_run, cmd_report):
                     out = io.StringIO()
                     with contextlib.redirect_stdout(out), contextlib.redirect_stderr(out):
-                        codes.append(command())
+                        try:
+                            codes.append(command())
+                        except KeyboardInterrupt:
+                            codes.append("broken off")
                     said.append(out.getvalue())
             after = {r["number"]: r for r in catalog_rules(yaml.safe_load(catalog.read_text()))}
-            replaced = {n for n, p in documents.items() if "The old text." not in p.read_text()}
-        return codes[1], said, sorted(fetched), after, replaced
+            replaced = {n for n, p in documents.items() if "What the state prints today" in p.read_text()} - {beside}
+        return codes, said, [str(r.url)[-1] for s in asked for r in s], after, replaced, noted
 
-    code, said, fetched, after, replaced = month(_page)
-    check("--run reads the rules this bulletin amends, the one still waiting for an earlier "
-          "month's text and the one a filing leaves open, once each",
-          fetched == [amended, again, waiting_for, left_open]
-          and replaced == set(fetched) and code == 0)
+    codes, said, asked, after, replaced, noted = month()
+    read = {amended, again, waiting_for, left_open, moved}
+    check("--run reads the rules this bulletin amends, the one still waiting for an earlier month's text, the one a "
+          "filing leaves open and the one the watch found changed, with one request for each of their two divisions",
+          (asked, replaced, codes) == (["1", "2"], read, [0, 0, 0]))
     check("...and never a rule that is out of force, marked or filed as such this month",
-          not {repealed, marked} & (set(fetched) | replaced)
-          and all(after[n] == rows[n] for n in (repealed, marked)))
-    check("...records the amended rules for this bulletin, nothing for the other two, and "
-          "none of them waits any longer",
+          not {repealed, marked} & set(noted) and all(after[n] == rows[n] for n in (repealed, marked)))
+    check("...records the amended rules for this bulletin, nothing for the others, and none of them waits any longer",
           all(after[n] == _marked(n, notice=september) for n in (amended, again))
-          and all(after[n] == _row(n) for n in (waiting_for, left_open)))
-    check("the report counts what is still to be read, before the run and after it",
-          "0 of 2 rule(s) re-ingested" in said[0] and "3 rule(s) outstanding" in said[0]
+          and all(after[n] == _row(n) for n in (waiting_for, left_open, moved, beside, quiet)))
+    check("...and the watch is told the version of every text it read, also of the neighbour that had not moved",
+          noted == {n: oar_current_version.version_url("7") for n in read | {beside}})
+    check("the report counts what is still to be read and where, before the run and after it",
+          "0 of 2 rule(s) re-ingested" in said[0] and "4 rule(s) outstanding in 2 division(s)" in said[0]
           and "2 of 2 rule(s) re-ingested" in said[2] and "0 rule(s) outstanding" in said[2])
     check("...and every command names the rules it will not read, and the filing to open",
           all(f"NOT FETCHED OAR {n} — out of force" in text for text in said
@@ -1747,245 +1749,180 @@ def _proof_the_commands_over_a_month(check) -> None:
           [f"NOT FETCHED OAR {n} — filed against in" in text for text in said
            for n in (again, waiting_for)] == [True, True, False, False, False, False])
 
-    code, said, _, after, replaced = month(lambda n: _page(n, f"{n} not found. " + "x" * 200))
-    check("a rule the site does not find is recorded as refused where this bulletin asked for it",
-          code == 1 and not replaced and all(after[n] == _row(
+    codes, said, asked, after, replaced, noted = month(cmd_run, answers=(
+        lambda url: the_site(url, leave_out=(amended, again, waiting_for, left_open, beside)),))
+    check("a rule its division does not print is recorded as refused where this bulletin asked for it",
+          codes == [1] and replaced == {moved} == set(noted) and all(after[n] == _row(
               n, reingest_refused="not_served", reingest_refused_notice=september)
               for n in (amended, again)))
     check("...and one still waiting goes on waiting, so that every later run names it",
           after[waiting_for] == rows[waiting_for] and after[left_open] == rows[left_open])
     check("...and one a filing leaves open is not said to have been amended",
-          ["filed a text action" in line for line in said[1].splitlines()
+          ["filed a text action" in line for line in said[0].splitlines()
            if "FAIL" in line and left_open in line] == [False])
+    check("...and a neighbour nobody asked about is not reported at all", beside not in said[0])
 
-    code, _, fetched, after, replaced = month(lambda _: b"<html><head><title>Oregon Secretary "
-                                              b"of State Captcha/Support ID</title></head></html>")
-    check("a site that turns this reader away leaves every row and every document as it was",
-          code == 1 and fetched and not replaced and after == rows)
+    codes, said, asked, after, replaced, noted = month(cmd_run, answers=(REFUSAL,))
+    check("a site that turns this reader away leaves every row and every document as it was, and is asked once",
+          codes == [1] and asked == ["1"] and not replaced and not noted and after == rows)
+    _, _, asked, _, _, _ = month(cmd_run, answers=(REFUSAL,), day="2026-12-29")
+    check("...and the next day starts at another division, so that one that ends the sitting blocks no other for good",
+          asked == ["2"])
+    turned_away = [the_site, REFUSAL]
+    codes, said, asked, after, replaced, noted = month(cmd_run, cmd_report, answers=turned_away)
+    check("a sitting that ends early keeps what it read, fails, and says how much is left",
+          codes == [1, 0] and asked == ["1", "2"] and replaced == read - {moved} and "1 rule(s) in 1 division(s) were not read" in said[0]
+          and "1 rule(s) outstanding in 1 division(s)" in said[1])
+    noted, when_killed = {}, {}
 
-
-def _proof_a_source_that_has_not_moved_is_left_alone_on_a_later_day(check) -> None:
-    """THE FIXED POINT `reingest_one` IS BUILT AROUND, watched actually holding (#269).
-
-    `refresh(old, full_text, sha, _retrieved(old)) == old` is the guard that stops a
-    re-ingest from rewriting `retrieved` over a document whose source did not move -- the
-    guard #252 found writing to a COMMITTED rule anyway, because the proof that exercised
-    it fed a real candidate's committed path straight to `reingest_one` and asserted
-    `not wrote` only AFTER the write it was testing for could already have happened.
-    Before this docstring existed to say so, `grep -c "2099"` over this file returned 0:
-    that proof (and the sentinel date it watched for) was removed in #261 as collateral,
-    and nothing replaced it -- `the-re-ingest-reproduces-its-document` covers `refresh()`
-    over all 306 re-ingested documents, but it never calls `reingest_one`, so it says
-    nothing about date handling on the WRITE PATH, and the two calls to `reingest_one`
-    still in this selftest (`_proof_the_run_refuses_what_is_not_an_amendment`) both feed
-    REFUSAL pages, never a valid page fed back on a later date.
-
-    BUILT ENTIRELY FROM SYNTHETIC FIXTURES so this can never touch a committed file even
-    under the mutation it exists to catch (the lesson of #252, this time by construction
-    rather than by care): the source page is `_page()`, the document it is fed back into
-    is `_fixture_doc()` refreshed once so it already holds what that page computes, and
-    the candidate's path is a file in a TEMPORARY directory that stops existing when this
-    function returns -- `candidate.path.write_text()` can reach only that. `999-001-0010`
-    is the number every OTHER fixture in this file already uses for exactly this reason:
-    no committed snapshot carries it, so the unconditional `SNAPSHOT_DIR` writes on the
-    write path clobber nothing already committed even when reached -- under the mutation
-    below, or by the moved-text case further down, which reaches that path on every green
-    run and for that reason redirects `SNAPSHOT_DIR` itself rather than leaning on the
-    fixture number's inertness alone (untracked files beside the real ones are still real
-    files; "nothing real" overstated what inertness alone bought).
-
-    THE INGEST ACTUALLY RUNS on the case immediately below, rather than the proof passing
-    because nothing was asked to run at all: `fetch_page` is a counting stub, so this is
-    `reingest_one` itself fetching, slicing, hashing and comparing and finding no change --
-    not `select()` declining to re-select an already-recorded row. And THE CLOCK ACTUALLY
-    MOVES -- `today` is 2026-08-23 and the fixture's own `retrieved` is 2026-01-02, seven
-    and a half months earlier, not a rerun inside the same second -- which is the specific
-    shape of #252's failure: a re-run on a LATER DAY stamping today over bytes nobody
-    re-fetched a change in.
-
-    WHAT THIS DOES NOT PIN: the fixed-point compare's own reason for existing, over a
-    hash-only check (`if sha in old:` in place of `refresh(...) == old`). Both fixtures
-    below are built so the document already holds exactly what its own page computes, so
-    a hash-only guard would pass this proof too -- the drifted-document case the fixed
-    point exists for (an unchanged page whose document had drifted from it, per the
-    comment at the guard's own call site) is unreachable here by construction, not
-    covered by a second fixture. Known boundary, not a claim this proof does not make
-    elsewhere.
-
-    WATCHED FAILING, both directions, both reverted before commit. With the fixed-point
-    guard at the top of `reingest_one` disabled, the not-moved case below writes
-    `retrieved: "2026-08-23"` over the in-memory fixture. There is no `CHECK_RULES` entry
-    for it: `reingest_one` raises no `Failure` of its own when the fixed point holds, so
-    this proof is the only place in the module a regression here has anywhere to fail.
-    And with `reingest_one` short-circuited to `return False, []` before it ever reads,
-    hashes or compares -- the trap #269's own triage comment named, because `not wrote`
-    alone is trivially satisfied by a path that never writes at all -- the not-moved case
-    stays green (it still expects `not wrote`) but the moved-text case below goes red:
-    `wrote` comes back `False` where the fixture demands `True`."""
-    number = "999-001-0010"
-    doc_id = f"oar-{number}"
-    today = "2026-08-23"
-    raw = _page(number, "(1) Text a re-fetch of an unmoved source would serve again, "
-                        "comfortably past the hundred characters the slicer insists on "
-                        "before it will believe a page carries a rule at all.")
-    # #290: through the one call site `reingest_one` itself now uses, so this fixture's
-    # fidelity to the function under test is structural rather than a hand-kept copy.
-    full_text, sha = _as_reingest_one_would_compute(raw, doc_id)
-    # THE DOCUMENT ALREADY HOLDS WHAT A RE-FETCH OF THE SAME PAGE WOULD COMPUTE -- built by
-    # calling `refresh()` itself rather than hand-assembling frontmatter, so this fixture
-    # cannot drift from what the function under test actually writes.
-    old = refresh(_fixture_doc(), full_text, sha, "2026-01-02")
-    check("the fixture document is buildable and dated before `today` -- the gap itself, "
-          "not just two literals that happen to differ",
-          old is not None and _retrieved(old) == "2026-01-02" and _retrieved(old) < today)
-    # A REGISTRY THAT RESOLVES `999`, so that a REGRESSION reaching the write branch fails
-    # THIS proof's own assertions rather than crashing on an unrelated missing chapter --
-    # the fixed point is never exercised on the path this proof expects to take, but a
-    # broken guard must still land somewhere this can see, not in a SystemExit from
-    # `enrich_oar.derive()` three lines further in.
-    fake_registry = {"999": {"slug": "test-agency", "oar_name": "Test Agency"}}
-
-    calls = []
-
-    def fetch_page(url):
-        calls.append(url)
-        return raw
-
-    with tempfile.TemporaryDirectory() as d:
-        # A FILE IN A TEMP DIRECTORY, NEVER A COMMITTED ONE (#252). Whatever this function
-        # writes is invisible to the working tree whether or not the assertions below are
-        # right.
-        path = Path(d) / f"{doc_id}.md"
-        path.write_text(old)
-        candidate = Candidate(number, "amend", {}, path)
-        wrote, problems = reingest_one(
-            candidate, fake_registry, today, fetch_page=fetch_page)
-        check("the fetch actually ran -- this is not a re-ingest skipped as "
-              "already-present", len(calls) == 1)
-        check("a source that has not moved, re-ingested on a LATER day, writes nothing "
-              "and reports no problem", not wrote and not problems)
-        check("...and the document on disk is byte-for-byte what it was before the run",
-              path.read_text() == old)
-        check("...specifically: the retrieved date the re-ingest almost overwrote",
-              _retrieved(path.read_text()) == "2026-01-02")
-
-    # THE OTHER DIRECTION, IN THE SAME PROOF (#269's own triage comment): a guard that
-    # never writes at all satisfies every check above, so a page whose text HAS moved is
-    # fed back too -- the same fixture document, a page whose body differs from what it
-    # already holds. This is the one case in this proof that reaches the real write
-    # path, so `SNAPSHOT_DIR` and `hash_snapshot` are redirected to a scratch directory
-    # for the one call that needs them, both restored in `finally` whether or not the
-    # call raises: reassigning `hash_snapshot` itself rather than its bound default,
-    # because that default is baked into `__defaults__` at `repo_lib` import time, so
-    # reassigning `repo_lib.SNAPSHOT_DIR` afterward would not move it.
-    moved_raw = _page(number, "(1) Text a re-fetch would now serve, because the source "
-                              "moved between visits and this line replaced the one the "
-                              "document above was built from.")
-    moved_calls = []
-
-    def moved_fetch_page(url):
-        moved_calls.append(url)
-        return moved_raw
-
-    with tempfile.TemporaryDirectory() as d:
-        path = Path(d) / f"{doc_id}.md"
-        path.write_text(old)
-        candidate = Candidate(number, "amend", {}, path)
-        scratch = Path(d) / "snapshots"
-        scratch.mkdir()
-        global SNAPSHOT_DIR, hash_snapshot
-        real_snapshot_dir, real_hash_snapshot = SNAPSHOT_DIR, hash_snapshot
-        SNAPSHOT_DIR = scratch
-        hash_snapshot = lambda doc_id, fmt: real_hash_snapshot(doc_id, fmt, scratch)
-        try:
-            wrote, problems = reingest_one(
-                candidate, fake_registry, today, fetch_page=moved_fetch_page)
-        finally:
-            SNAPSHOT_DIR, hash_snapshot = real_snapshot_dir, real_hash_snapshot
-        check("the fetch ran for the moved-text case too", len(moved_calls) == 1)
-        check("a source that HAS moved, re-ingested on a later day, writes and reports "
-              "no problem -- the assertion `not wrote` alone could never make, the trap "
-              "#269's triage comment named", wrote and not problems)
-        check("...and the retrieved date becomes the day of THIS run, not the day the "
-              "document already carried", _retrieved(path.read_text()) == today)
-        check("...and the SNAPSHOT_DIR writes this call made landed in the redirected "
-              "scratch directory, never the real one",
-              (scratch / f"{doc_id}.html").exists()
-              and not (real_snapshot_dir / f"{doc_id}.html").exists())
+    def killed(url):
+        when_killed.update(noted)
+        raise KeyboardInterrupt
+    codes, said, asked, after, replaced, noted = month(cmd_run, answers=(the_site, killed), noted=noted)
+    check("a run that is broken off has already noted the version of every text it read",
+          codes == ["broken off"] and set(when_killed) == read - {moved} | {beside})
+    check("...and saves what it says of them in the catalog",
+          all(after[n] == _marked(n, notice=september) for n in (amended, again))
+          and after[waiting_for] == _row(waiting_for))
+    codes, said, asked, after, replaced, noted = month(cmd_run, answers=(
+        lambda url: the_site(url[:-1] + "3") if url[-1] == "1" else the_site(url),))
+    check("a division whose address opens another division is reported, nothing is recorded for it, and the next one is read",
+          codes == [1] and asked == ["1", "2"] and replaced == {moved} and after == rows and "999-001" in said[0])
 
 
-def _proof_a_new_rsn_in_the_listing_changes_what_is_fetched(check) -> None:
-    """#440: A DOCUMENT PINNED TO A ruleVrsnRsn IS REFRESHED FROM THE LISTING'S CURRENT RECORD.
+    twice = lambda url: the_site(url, twice=beside)
+    codes, said, asked, after, replaced, noted = month(cmd_run, answers=(twice,))
+    check("a neighbour printed twice, of which nobody can say which is its page, is left alone without failing the run",
+          codes == [0] and replaced == read and beside not in said[0] and beside not in noted)
+    codes, said, asked, after, replaced, noted = month(cmd_run, addresses=("2", "3"))
+    check("a division that the weekly reading has no address for is reported and not asked for, and the next is read",
+          codes == [1] and asked == ["2"] and replaced == {moved} and "999-001" in said[0])
 
-    The pin never changes when OARD amends a rule (a new ruleVrsnRsn is issued instead), so a
-    refresh that fetched the pin would see the old page forever. Built wholly from synthetic
-    fixtures in a temporary directory with SNAPSHOT_DIR redirected, as the neighbouring proof
-    is (#252): nothing committed can be reached."""
-    import oar_current_version as ocv
-    number, doc_id, today = "999-001-0010", "oar-999-001-0010", "2026-10-07"
-    old_url, new_url = ocv.version_url("10"), ocv.version_url("11")
-    raw = _page(number, "(1) The amended text OARD serves at the new record, comfortably past "
-                        "the hundred characters the slicer insists on before it believes a "
-                        "page carries a rule at all.")
-    fake_registry = {"999": {"slug": "test-agency", "oar_name": "Test Agency"}}
-    cat = {"chapters": [{"chapter": "999", "url": "https://x/displayChapterRules.action?selectedChapter=9"}]}
 
-    def listing(rsn):
-        return ocv.ChapterListings(cat, lambda u: (
-            f"<p><strong><a href='/oard/viewSingleRule.action;JSESSIONID_OARD=a?ruleVrsnRsn={rsn}'>"
-            f"{number}</a></strong>&nbsp;&nbsp;A Rule</p>"))
+def _proof_a_rule_is_read_under_the_number_it_is_filed_under(check) -> None:
+    """A renumbered rule's row names the document of another number: the text is that number's."""
+    old, new = "999-001-0010", "999-001-0020"
+    found = in_force({}, _fixture_catalog(_row(old, served_as=new), _row(new)))
+    check("a row whose document is filed under another number is not read under its own", set(found) == {new})
 
-    global SNAPSHOT_DIR, hash_snapshot
-    for label, rsn_in_listing, fetched_rsn in (("a NEW rsn in the listing", "11", "11"),
-                                               ("a listing that still names the pin", "10", "10")):
-        with tempfile.TemporaryDirectory() as d:
-            path = Path(d) / f"{doc_id}.md"
-            path.write_text(_fixture_doc().replace("https://example.invalid/999-001-0010", old_url))
-            scratch = Path(d) / "snapshots"
-            scratch.mkdir()
-            calls = []
 
-            def fetch_page(url):
-                calls.append(url)
-                return raw
-            real_dir, real_hash = SNAPSHOT_DIR, hash_snapshot
-            SNAPSHOT_DIR = scratch
-            hash_snapshot = lambda doc, fmt: real_hash(doc, fmt, scratch)
-            try:
-                wrote, problems = reingest_one(
-                    Candidate(number, "amend", {}, path), fake_registry, today,
-                    fetch_page=fetch_page, listings=listing(rsn_in_listing))
-            finally:
-                SNAPSHOT_DIR, hash_snapshot = real_dir, real_hash
-            text = path.read_text()
-            check(f"{label}: the page fetched is the listing's current record",
-                  calls == [ocv.version_url(fetched_rsn)])
-            check(f"{label}: the refresh wrote and reported no problem", wrote and not problems)
-            want = ocv.version_url(fetched_rsn)
-            check(f"{label}: source_url, the banner and the provenance line all name the record "
-                  "the text came from",
-                  f'source_url: "{want}"' in text and f"> <{want}>" in text
-                  and f"- Source: <{want}>" in text
-                  and (fetched_rsn == "10" or old_url not in text.split("## Full text")[0]))
-    with tempfile.TemporaryDirectory() as d:
-        path = Path(d) / f"{doc_id}.md"
-        path.write_text(_fixture_doc().replace("https://example.invalid/999-001-0010", old_url))
-        calls = []
-        empty = ocv.ChapterListings(cat, lambda u: (
-            "<a href='/oard/viewSingleRule.action?ruleVrsnRsn=5'>999-001-0020</a>"))
-        reingest_one(Candidate(number, "amend", {}, path), fake_registry, today,
-                     fetch_page=lambda u: (calls.append(u), b"<html></html>")[1], listings=empty)
-        check("a number the listing no longer carries is fetched at the pinned last-in-force "
-              "record, and refused as a non-rule page rather than treated as live",
-              calls == [old_url])
+def _proof_only_a_text_that_moved_is_replaced(check) -> None:
+    """THE RULE'S OWN TEXT DECIDES, on whatever page it stands (#269).
+
+    A re-run on a later day must not stamp today over a text that did not move, and a division's
+    page brings dozens of those along. So the comparison is between the words the state prints
+    and the words held here, not between two pages: the page of a division hashes differently
+    from the rule's own page although the rule is the same. The moved text goes through the same
+    call, because a guard that never writes at all would satisfy the first half."""
+    number, today = "999-001-0010", "2027-01-05"
+    note = ("(1) Text long enough for the slicer to believe that the page carries a rule at all, which takes "
+            "a hundred characters. [ED. NOTE: To view attachments referenced in rule text, click here %s]")
+    own_page = _page(number, note % "for PDF copy.")
+    held = refresh(_fixture_in_force(), *_as_reingest_one_would_compute(own_page.html.encode(), f"oar-{number}"),
+                   "2026-01-02")
+
+    def division_page(body, version=1):
+        page = _page(number, body, version)
+        return page._replace(html=page.html.replace("<body>", "<body><h3>Division 1</h3>"))
+
+    for name, body in (("the same text on the page of its division", note % "for PDF copy."),
+                       ("a text that differs only in how the state links its attachment there", note % "to view rule.")):
+        with _a_document(text=held) as (candidate, snapshots):
+            taken = {}
+            wrote, problems = reingest_one(candidate, [division_page(body)], FIXTURE_REGISTRY, today, taken=taken)
+            check(f"{name} changes nothing here", not wrote and not problems
+                  and candidate.path.read_text() == held and not list(snapshots.iterdir()))
+            check("...and is noted as the text of the version just read",
+                  taken == {number: oar_current_version.version_url("1")})
+    with _a_document(text=held) as (candidate, snapshots):
+        taken, page = {}, division_page(note.replace("(1) Text", "(1) A new text") % "to view rule.", version=2)
+        wrote, problems = reingest_one(candidate, [page], FIXTURE_REGISTRY, today, taken=taken)
+        now = candidate.path.read_text()
+        check("a text that moved is replaced, and the day is the day it was read",
+              wrote and not problems and "(1) A new text" in now and _retrieved(now) == today)
+        check("...the page it came from is kept beside it", (snapshots / f"oar-{number}.html").read_text() == page.html)
+        check("...its version is noted", taken == {number: oar_current_version.version_url("2")})
+        check("...the address a reader opens stays the rule's own", 'source_url: "https://example.invalid/999-001-0010"' in now)
+        check("...the document says that the text was cut from the page of its division",
+              "from the OARD page of its division (" in now)
+        again, _ = reingest_one(candidate, [page], FIXTURE_REGISTRY, "2027-02-01")
+        check("...and reading it once more changes nothing", not again and candidate.path.read_text() == now)
+
+
+def _proof_a_filing_not_yet_in_force_moves_nothing(check) -> None:
+    """The state prints a filing at the head of a rule's History from the day it is made, above a text
+    that is still the old one: its dates and its verb may not reach the document before it is in force."""
+    number, today = "999-001-0010", "2026-12-24"
+    old_line = "TST 1-2024, adopt filed 07/26/2024, effective 08/01/2024"
+
+    def printed(body, *lines, version=1):
+        history = "<br>".join((*lines, old_line))
+        return _page(number, f"{body}</div><div><b>History:</b><br>{history}", version)
+
+    body = "(1) Text long enough for the slicer to believe that the page carries a rule at all, a hundred characters. "
+    ahead = "TST 2-2026, {} filed 12/01/2026, effective 01/19/2027"
+    before = printed(body)
+    held = refresh(_fixture_in_force(), *_as_reingest_one_would_compute(before.html.encode(), f"oar-{number}"),
+                   "2026-01-02")
+    amended = printed(body, ahead.format("amend"))
+    since = refresh(_fixture_in_force(), *_as_reingest_one_would_compute(amended.html.encode(), f"oar-{number}"),
+                    "2026-12-02")
+    for name, was, page in (("a filed amend that is not in force yet", held, amended),
+                            ("a filed repeal that is not in force yet", held, printed(body, ahead.format("repeal"))),
+                            ("one that was printed already when the text was taken", since, amended)):
+        with _a_document(text=was) as (candidate, snapshots):
+            taken = {}
+            wrote, problems = reingest_one(candidate, [page], FIXTURE_REGISTRY, today, taken=taken)
+            check(f"{name} changes nothing, and the version read is noted",
+                  not wrote and not problems and candidate.path.read_text() == was
+                  and taken == {number: oar_current_version.version_url("1")})
+    for name, page in (("a repeal ahead of a text that moved", printed(f"{body}(2) More.", ahead.format("repeal"))),
+                       ("a repeal in force",
+                        printed(body, "TST 2-2026, repeal filed 12/01/2026, effective 12/02/2026"))):
+        with _a_document(text=held) as (candidate, snapshots):
+            taken = {}
+            wrote, problems = reingest_one(candidate, [page], FIXTURE_REGISTRY, today, notice=FIXTURE_NOTICE,
+                                           taken=taken)
+            check(f"{name} would change the rule's status: it is refused by name and nothing is written",
+                  not wrote and [f.rule for f in problems] == ["a-filed-text-action-is-re-ingested"]
+                  and number in str(problems[0])
+                  and candidate.path.read_text() == held and not list(snapshots.iterdir()) and not taken)
+
+
+def _proof_a_pinned_document_follows_the_version_listed(check) -> None:
+    """#440: A DOCUMENT PINNED TO A VERSION IS REFRESHED FROM THE VERSION THE STATE LISTS NOW.
+
+    The pin never changes when a rule is amended (a new version number is given instead), so a
+    refresh that read the pinned page would see the old text forever. Where the state lists
+    several versions of the number, the pinned one is this document's."""
+    number, url = "999-001-0010", oar_current_version.version_url
+    text = "(1) The %s text, comfortably past the hundred characters the slicer insists on before it believes a page carries a rule."
+    ten, eleven = _page(number, text % "pinned", 10), _page(number, text % "amended", 11)
+    held = refresh(_fixture_in_force(), *_as_reingest_one_would_compute(ten.html.encode(), f"oar-{number}"),
+                   "2026-01-02")
+    for name, pages, version in (("one new version", [eleven], "11"), ("the pinned version", [ten], "10"),
+                                 ("the pinned version and another", [eleven, ten], "10"),
+                                 ("the same text as a new version", [_page(number, text % "pinned", 12)], "12")):
+        with _a_document(url("10"), held) as (candidate, _):
+            taken = {}
+            wrote, problems = reingest_one(candidate, pages, FIXTURE_REGISTRY, "2026-10-07", taken=taken)
+            now = candidate.path.read_text()
+            check(f"where the state lists {name}, the document names version {version} in all three places",
+                  not problems and wrote == (version != "10") and f'source_url: "{url(version)}"' in now
+                  and f"> <{url(version)}>" in now and f"- Source: <{url(version)}>" in now)
+            check("...and that version is noted", taken == {number: url(version)})
+    with _a_document(url("10"), held) as (candidate, _):
+        wrote, problems = reingest_one(candidate, [eleven, _page(number, text % "other", 12)], FIXTURE_REGISTRY, "2026-10-07")
+        check("two versions that are both not the pinned one are refused: nobody can say which is this document's",
+              bool(problems) and not wrote and candidate.path.read_text() == held.replace(
+                  "https://example.invalid/999-001-0010", url("10")))
 
 
 def _proof_the_extracted_helper_reproduces_the_pipeline(check) -> None:
     """#290: `_as_reingest_one_would_compute()` is the ONE place `snapshot_text ->
     snapshot_slice -> flow_to_lines -> content_hash` runs, in that order, on freshly
     fetched bytes -- the exact chain that used to be hand-assembled in full in TWO
-    separate places (`reingest_one` itself, and this file's own
-    `_proof_a_source_that_has_not_moved_is_left_alone_on_a_later_day`), plus a third,
+    separate places (`reingest_one` itself, and a proof of this file), plus a third,
     partial copy (`check_document`'s slice/flow half, which still goes through
     `_slice_and_flow` rather than this helper, since it starts from an already-committed
     snapshot with no raw bytes to re-derive `snapshot_text` from). Proved here two ways:
@@ -1996,16 +1933,16 @@ def _proof_the_extracted_helper_reproduces_the_pipeline(check) -> None:
     below, because the first comparison alone is still a same-file copy of the helper's
     three lines and would stay green if both copies picked up an identical, wrong, extra
     step -- the golden literal is the one thing here that cannot silently move with the
-    code it is checking. (`_proof_a_source_that_has_not_moved_is_left_alone_on_a_later_day`
-    now calls this same helper on both sides of its own comparison, so it no longer
-    independently exercises the pipeline's output -- this proof, via the golden hash, is
-    the one place a wrong `_as_reingest_one_would_compute` has anywhere left to fail.)"""
+    code it is checking. (The other proofs build the held document with this same helper, so
+    this one, via the golden hash, is the one place a wrong `_as_reingest_one_would_compute`
+    has anywhere left to fail.)"""
     number = "999-002-0020"
     doc_id = f"oar-{number}"
-    raw = _page(number, "(1) A paragraph long enough to clear the hundred-character "
-                        "floor the slicer enforces, and distinctive enough that a "
-                        "wrong slice or a dropped normalization step would show up in "
-                        "the text rather than hiding behind a shared fixture.", head="")
+    raw = (f"<html><body><h1>{number}</h1><div>{number} A Rule</div><div>"
+           "(1) A paragraph long enough to clear the hundred-character "
+           "floor the slicer enforces, and distinctive enough that a "
+           "wrong slice or a dropped normalization step would show up in "
+           "the text rather than hiding behind a shared fixture.</div></body></html>").encode()
     text = snapshot_text(raw)
     body = snapshot_slice(doc_id, doc_id, text)
     want_full_text = flow_to_lines(body)
@@ -2072,8 +2009,10 @@ def selftest() -> int:
     _proof_documents(check)
     _proof_the_run_refuses_what_is_not_an_amendment(check)
     _proof_the_commands_over_a_month(check)
-    _proof_a_source_that_has_not_moved_is_left_alone_on_a_later_day(check)
-    _proof_a_new_rsn_in_the_listing_changes_what_is_fetched(check)
+    _proof_a_rule_is_read_under_the_number_it_is_filed_under(check)
+    _proof_only_a_text_that_moved_is_replaced(check)
+    _proof_a_filing_not_yet_in_force_moves_nothing(check)
+    _proof_a_pinned_document_follows_the_version_listed(check)
     _proof_the_extracted_helper_reproduces_the_pipeline(check)
     _proof_the_status_survives_the_call_this_path_makes(check)
     check("every rule this module can report is declared",

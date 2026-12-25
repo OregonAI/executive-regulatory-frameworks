@@ -407,7 +407,7 @@ by action and by corpus state, every filing `check_bulletin.py` could not open, 
 renumber whose destination the filing did not state, all 121 <!--observed:2026-08-28-->
 rules missing from a chapter this corpus mirrors BY NUMBER rather than as a total, and the
 disagreement between the
-Bulletin and hashing. It is written by `src/bulletin_report.py`, runs from
+Bulletin and the *Rules watch*. It is written by `src/bulletin_report.py`, runs from
 `.github/workflows/bulletin-report.yml` on the 6th of each month — the Bulletin's first
 BUSINESS day is as late as the 4th — writes nothing in the repository, and files NO issue at
 all from a run holding no finding. Every command typed by hand is a dry run; only
@@ -418,10 +418,10 @@ bulletins published since the committed one and the issue leads with the count. 
 the September run rebuilds August's report, matches August's issue title and exits
 0 <!--observed:2026-08-28--> having filed nothing — a green run for a month nobody read,
 indistinguishable from a month with
-nothing in it. The module itself fetches nothing; the hash observation is produced by a
-separate step of that workflow.
-_Avoid_: Drift report, worklist — the first is `corpus-detect-changes`'s per-source ticket
-and this reports the DISAGREEMENT with it, and the second is the file this reads
+nothing in it. The module fetches nothing: what it reads of the watch is the committed
+`_meta/oar-watch.tsv` and `_meta/oar-texts.tsv`.
+_Avoid_: Drift report, worklist — the first is `corpus-detect-changes`'s report on the hashed
+sources, which hold no rules, and the second is the file this reads
 
 
 **Part of**:
@@ -610,34 +610,38 @@ _Avoid_: Enriched, inferred, backfilled
 **Upstream drift**:
 A change in what a source URL serves since it was last mirrored. Drift is a claim about
 bytes, not about meaning — a re-render, a template change, or a broken fetch all produce it
-without any document changing.
+without any document changing. Rules are not hashed: whether one has moved is the *Rules watch*'s
+to say.
 _Avoid_: Update, change, staleness
 
 **Hash observation**:
 What one `corpus-detect-changes` run saw: the sources whose fetched bytes differed from a
-RECORDED baseline, written to `changed-sources.tsv`. It is the second of ADR 0006's two
-signals and it is OBSERVATION of what is served, where the Bulletin is AUTHORITY about what
-was filed — neither arbitrates the other, and the disagreement is the finding. Its universe
-is the manifest, not the corpus: `_meta/sources/oar.yml` now watches
-6,952 <!--census:oar_watch.watched--> rule numbers (a record of #439 watches its own pinned page and
-counts under its number) across
-146 <!--census:oar_watch.watched_chapters--> chapters — grown from the
-484 <!--observed:2026-08-28--> pages in four chapters #247 found the manifest holding, which
-is what made THE OVERLAP ZERO true when it was written and false now, gated rather than
-restated by hand so the next growth is caught here too. The August 2026 bulletin named
-534 <!--census:oar_watch.named--> rules in 35 <!--census:oar_watch.named_chapters--> chapters,
-of which 534 <!--census:oar_watch.overlap--> are now ALSO watched — so ADR 0006's *filed but
-not yet served* and *agreement* cases, empty at #247's writing, are live for that many rules,
-and for the remaining named rules there is still no observation at all. A rule's absence
-from the drift file is therefore never read as "the
-hash did not move"; `bulletin_report.py` claims *filed but not yet served* only for a rule
-the manifest watches AND that carries a recorded baseline to differ from, and everything
-else is reported as not checked. The file lists only what CHANGED, so a source whose fetch
-failed is absent from it exactly as an unchanged one is and the without-alarm section says
-so (corpus-toolkit#160).
-An absent `changed-sources.tsv` is a distinct answer again — nobody hashed anything — and is
+RECORDED baseline, written to `changed-sources.tsv`. Its universe is the manifests in
+`_meta/sources/`, not the corpus: policies, statutes, standards, and since 2026-12-24 no longer
+the administrative rules, which the *Rules watch* observes. The file lists only what CHANGED, so
+a source whose fetch failed is absent from it exactly as an unchanged one is, and a source's
+absence is never read as "the hash did not move" (corpus-toolkit#160). An absent
+`changed-sources.tsv` is a distinct answer again — nobody hashed anything — and is
 byte-identical to the file a corpus with no drift produces.
 _Avoid_: Change detection, hash check — both suggest a verdict where this is a reading
+
+**Rules watch**:
+What the state's chapter listings name, read once in four weeks for every chapter and kept in
+`_meta/oar-watch.tsv`: the version the state lists for each rule, and the address of the page that
+prints each division whole. It is the second of ADR 0006's two signals. It is OBSERVATION of what is in
+force at the site, where the Bulletin is AUTHORITY about what was filed — neither arbitrates the other, and the disagreement is the finding. A rule is
+*changed* when the state lists another version than the one the text here was taken from
+(`_meta/oar-texts.tsv`; where nobody noted that, than it listed when the watch began, or the first
+record marks our text as another version, `old`), *not confirmed* when nobody noted that version,
+nothing marks it and the listing has not moved since the watch began, *not listed* when no listing
+names it, and *not read yet* before its chapter's first reading. The hash watch it replaced on
+2026-12-24 last looked at 6,950 <!--observed:2026-12-24--> pages in 146 <!--observed:2026-12-24--> chapters, and at only
+484 <!--observed:2026-08-28--> when #247 found that none of the 534 <!--observed:2026-08-28-->
+rules the August 2026 bulletin named, in 35 <!--observed:2026-08-28--> chapters, was among them.
+This one watches every rule of a chapter that has a listing, which leaves out the
+15 <!--observed:2026-12-24--> rules of chapter 624. It does not see a text that changes under the
+same version number.
+_Avoid_: Hash watch, drift check, sync; and "unchanged" for a rule that is only *not confirmed*
 
 **Access failure**:
 A fetch that did not complete. It is a fact about OUR access and never about the source: a
@@ -655,18 +659,20 @@ _Avoid_: Unverifiable, unreachable, dead link, gone — the first writes our pro
 claim about the document, and the rest assert about upstream what we only know about ourselves
 
 **Group-wide move**:
-A drift run in which more than a fifth of a group's compared sources moved together. It is
-ONE event with one cause — a footer, a template, or a stale baseline — and not that many
-independent changes, so `bulletin_report.py` reports the group, says how many rules it
-declined to name and why, and emits no per-rule *changed with nobody announcing it* claim.
-The live instance is #244: the OARD page footer prints the app version inside the hashed
-text and `v2.1.7` became `v2.1.8`, so every recorded `source_sha256` is stale and every
-watched source reports as moved. Named per rule that is
+A chapter in which more than half of the watched rules are listed with another version than the
+text held here. It is taken for ONE event with one cause — a renumbering of the site's records, say —
+and not that many independent changes, so `bulletin_report.py` gives the chapter with both numbers
+and emits no per-rule *not in this Bulletin* claim about it. By chapter, because one event shows only
+in the chapters read since. Of the hashed sources, `corpus-detect-changes` reports a group whose
+every compared source changed as one finding.
+The instance it was built on is #244: the OARD page footer prints the app version inside the
+text then hashed, and `v2.1.7` became `v2.1.8`, so every
+watched source reported as moved. Named per rule that is
 ~484 <!--observed:2026-08-28--> confident claims about rule
 text nobody observed — the manufactured-absence failure inverted. This is
 corpus-toolkit's ADR 0010 one level up: a group drift finding reports correlation, not cause.
 _Avoid_: Systemic drift, mass change — the first is the toolkit's FETCH-FAILURE threshold
-and a group-wide move is a run where the fetches all succeeded
+and a group-wide move is a reading that succeeded
 
 
 ## Conflict analysis

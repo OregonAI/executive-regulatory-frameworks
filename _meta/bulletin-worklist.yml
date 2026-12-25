@@ -9,6 +9,7 @@
 # not be read again with the repaired reader (CHANGELOG). Reading this bulletin again replaces it.
 bulletin: August 2026 (bulltnRsn=1761)
 bulletin_url: https://secure.sos.state.or.us/oard/displayBulletin.action?bulltnRsn=1761
+after: July 2026 (bulltnRsn=1741)
 retrieved: '2026-08-31'
 filings: 159
 unread_filings:

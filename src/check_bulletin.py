@@ -47,9 +47,10 @@ the SoS pages themselves, not guessed):
                                                             AON, type, caption, and a
                                                             per-filing "View PDF")
   3. Each filing's "View PDF" (`viewReceiptTRIM.action?ptId=<id>`) 302-redirects to
-     `https://records.sos.state.or.us/ORSOSCMSearch/Search/RecordViewer.aspx?uri=<id>`
-     — a pdf.js viewer page with the filing's PDF EMBEDDED AS BASE64 (`JVBERi…`).
-     The `uri` equals the `ptId`, so this script requests the viewer directly.
+     `https://records.sos.state.or.us/ORSOSCMSearch/Search/RecordViewer.aspx?uri=<id>`,
+     a page with only a frame around the file (seen 2026-12-23). The file itself is at
+     `.../Search/DocumentStream.ashx?uri=<id>`. The `uri` equals the `ptId`, so this script
+     asks for the file directly. The worklist names the viewer, the page a person opens.
   4. Inside each filing PDF (pdftotext -layout), the operative lines are anchored at
      column 0: `AMEND: 407-007-0210`, `ADOPT: …`, `REPEAL: …`, also compounds like
      `AMEND & RENUMBER:` and `Temporary` prefixes. Rule numbers ALSO appear in prose
@@ -66,6 +67,12 @@ Usage:
   python3 src/check_bulletin.py --list        # list available bulletins and exit
   python3 src/check_bulletin.py --check       # CI: audit the committed worklist (offline)
   python3 src/check_bulletin.py --selftest    # CI: prove every rule here can fail
+
+A MONTH IS READ IN ONE SITTING, ONE REQUEST AT A TIME (`rules_site.py` keeps the manners), so
+200 filings take a quarter of an hour. The text of every filing read is kept in
+`_meta/.cache/filings/`. When a sitting ends early nothing is written, and the next run asks
+only for the filings it does not have. A filing the records server cannot make is listed in
+`unread_filings`, and the next run over the month asks for it again.
 
 Needs `pdftotext` (poppler-utils) on PATH for the fetching modes. Failures on
 individual filings are reported and tolerated (same philosophy as
@@ -84,50 +91,52 @@ starts passing for the wrong reason: catalog_agencies.Failure, link_enabling_aut
 NEITHER GATE TOUCHES THE NETWORK, which is the discipline every other gate in
 .github/workflows/validate-frontmatter.yml states for itself. Fetching stays behind
 the modes that already did it. `--check` reads the committed worklist, the committed
-OAR catalog, the committed source manifest and the mirrored rules, and nothing else;
+OAR catalog and the mirrored rules, and nothing else;
 `--selftest` reads none of them, because a proof that reads committed data is one that
 starts passing for whatever that data happens to say.
 
 WHAT `--check` CAN AND CANNOT SAY. The worklist is GENERATED, so this is a generated
 file asserted against committed data — the same shape as `review_queue.py --check`,
 and the same remedy line ("run: …"). It can say the worklist contradicts what this
-corpus holds, contradicts itself, or is older than the OAR group's own last look
-upstream. It cannot say the Bulletin was read correctly; only re-reading it can, and
+corpus holds, contradicts itself, or skips a month since the bulletin that was read
+before it. It cannot say the Bulletin was read correctly; only re-reading it can, and
 re-reading needs the network. So a clean `--check` means the committed worklist is
 consistent and attributable, never that the month was quiet.
 
 THE BULLETIN IS AUTHORITY ABOUT WHAT WAS FILED (ADR 0006), and this file does not
-arbitrate anything against `corpus-detect-changes`'s observation of what is served.
+arbitrate anything against what the weekly watch finds the state to list (`oar_watch.py`).
 Nothing here writes a legal status onto any document; the worklist stays what it has
 always been, a list of rule numbers and the action a filing took against them.
 """
 from __future__ import annotations
 
 import argparse
-import base64
 import collections
+import contextlib
 import html
+import io
 import re
+import shutil
 import subprocess
 import sys
 import tempfile
-import time
-import urllib.request
 from datetime import date
 from pathlib import Path
+from unittest import mock
 
 sys.path.insert(0, str(Path(__file__).parent))
 
 import yaml
 
 from repo_lib import REPO_ROOT
+from rules_site import RECORD_VIEWER as VIEWER, RecordsSite, RulesSite, SittingOver, WrongPage
 
 OARD = "https://secure.sos.state.or.us/oard"
-VIEWER = "https://records.sos.state.or.us/ORSOSCMSearch/Search/RecordViewer.aspx?uri={}"
-UA = {"User-Agent": "executive-regulatory-frameworks bulletin check (github.com/OregonAI)"}
 WORKLIST = REPO_ROOT / "_meta" / "bulletin-worklist.yml"
 CATALOG = REPO_ROOT / "_meta" / "catalog" / "oar.yml"
-SOURCE_GROUP = REPO_ROOT / "_meta" / "sources" / "oar.yml"
+# The text of every filing that was read. A filing is a record: it never changes, so nobody asks
+# for it twice. Not committed.
+KEPT_FILINGS = REPO_ROOT / "_meta" / ".cache" / "filings"
 RULES_DIR = REPO_ROOT / "rules"
 REGENERATE = "python3 src/check_bulletin.py"
 
@@ -139,7 +148,6 @@ FILING_TABLE_MARK = "Permanent, Temporary, and Statutory Minor"
 ROW_RE = re.compile(r"<tr[^>]*>(.*?)</tr>", re.S)
 CELL_RE = re.compile(r"<td[^>]*>(.*?)</td>", re.S)
 PTID_RE = re.compile(r"viewReceiptTRIM\.action[^?']*\?ptId=(\d+)")
-B64_PDF_RE = re.compile(r"(JVBERi[0-9A-Za-z+/=]{100,})")
 # THE ACTIONS A FILING CAN TAKE, WRITTEN ONCE. This is both the vocabulary a worklist
 # row may carry and the alternation the reader recognises at the head of a filing line,
 # and it used to be written twice — the verbs inside ACTION_LINE_RE and the list a
@@ -292,17 +300,29 @@ class Refusal(Exception):
         super().__init__(f"ERROR [{problem.rule}] {problem.subject}: {problem.detail}")
 
 
-def fetch(url: str, tries: int = 3) -> bytes:
-    last = None
-    for i in range(tries):
-        try:
-            with urllib.request.urlopen(
-                    urllib.request.Request(url, headers=UA), timeout=90) as r:
-                return r.read()
-        except Exception as e:  # noqa: BLE001 — reported, retried, then surfaced
-            last = e
-            time.sleep(2 * (i + 1))
-    raise RuntimeError(f"{url}: {last}")
+def pdf_text(pdf: bytes) -> str:
+    with tempfile.NamedTemporaryFile(suffix=".pdf") as f:
+        f.write(pdf)
+        f.flush()
+        return subprocess.run(["pdftotext", "-layout", f.name, "-"],
+                              capture_output=True, text=True, check=True).stdout
+
+
+def have_pdftotext() -> bool:
+    """Whether a filing can be read at all: without the program no request is worth sending."""
+    return shutil.which("pdftotext") is not None
+
+
+def filing_text(pt_id: str, records) -> str:
+    """The text of one filing: what was kept of it, or else what the records server sends."""
+    kept = KEPT_FILINGS / f"{pt_id}.txt"
+    if not kept.exists():
+        text = pdf_text(records.filing(pt_id))
+        kept.parent.mkdir(parents=True, exist_ok=True)
+        part = kept.with_suffix(".part")
+        part.write_text(text, encoding="utf-8")
+        part.replace(kept)      # whole or not at all: what is kept is never asked for again
+    return kept.read_text(encoding="utf-8")
 
 
 def parse_bulletin_index(page: str) -> list:
@@ -653,8 +673,18 @@ def _quoted(value: str) -> str:
     return '"' + str(value).replace("\\", "\\\\").replace('"', '\\"') + '"'
 
 
-def render_worklist(month, year, rsn, url, retrieved, rows, filings, unread) -> str:
+def read_before(stated: str, committed) -> str:
+    """The bulletin that was read before the one `stated`: the one the committed worklist is about
+    or, when that is being read again, the one it says came before it."""
+    committed = committed if isinstance(committed, dict) else {}
+    return str(committed.get("after" if committed.get("bulletin") == stated else "bulletin") or "unknown")
+
+
+def render_worklist(month, year, rsn, url, retrieved, rows, filings, unread, after) -> str:
     """The worklist file's bytes. One writer, so `--check` audits what this emits.
+
+    IT SAYS WHICH BULLETIN WAS READ BEFORE IT (`after`). It names one month, so without that a
+    month nobody read would leave no trace in it.
 
     IT SAYS HOW MUCH OF THE MONTH IT READ. Without that a filing that could not be
     fetched left its rules simply ABSENT, and absent is what a quiet month looks like
@@ -672,6 +702,7 @@ def render_worklist(month, year, rsn, url, retrieved, rows, filings, unread) -> 
         "#   selection. Not a fault.",
         f"bulletin: {month} {year} (bulltnRsn={rsn})",
         f"bulletin_url: {url}",
+        f"after: {after}",
         f"retrieved: '{retrieved}'",
         f"filings: {filings}",
     ]
@@ -709,35 +740,30 @@ def bulletin_date(stated: str):
 
     The Bulletin appears on the first BUSINESS day of the month it is named for, so the
     first of that month is the earliest it can exist. The earliest is the right end to
-    take: this date is compared against a last-looked-upstream date to decide whether
-    the reading is behind, and taking the later end would let a reading be called
-    current on days it demonstrably was not."""
+    take: this date is compared with a day to decide whether the reading is behind, and
+    taking the later end would let a reading be called current on days it demonstrably was
+    not."""
     m = BULLETIN_RE.match(str(stated).strip())
     if not m or m.group(1) not in MONTHS:
         return None
     return date(int(m.group(2)), MONTHS.index(m.group(1)) + 1, 1)
 
 
-def months_skipped(bulletin_month, last_checked) -> int:
-    """Whole months between the last look upstream and the bulletin this worklist read.
-
-    The Oregon Bulletin is MONTHLY (`_meta/sources/oar.yml`'s upstream_signal: "first
-    business day monthly"), so the month after a look upstream is the month that should
-    have been read next. Two apart means one bulletin was never opened — and a worklist
-    that skipped one is not stale by any measure the file itself carries: it names the
-    newest bulletin, its retrieved date is today's, and every row in it is correct."""
-    return max(0, (bulletin_month.year - last_checked.year) * 12
-               + bulletin_month.month - last_checked.month - 1)
+def months_skipped(bulletin_month, before) -> int:
+    """How many monthly bulletins lie between two of them. Two months apart means one was never
+    opened — and a worklist that skipped one is not stale by any other measure the file
+    carries: it names the newest bulletin, its retrieved date is today's, and every row in it
+    is correct."""
+    return max(0, (bulletin_month.year - before.year) * 12 + bulletin_month.month - before.month - 1)
 
 
-def audit(doc, coverage, catalogued, last_checked) -> list:
+def audit(doc, coverage, catalogued) -> list:
     """Every way the committed worklist is unattributable, stale, self-contradictory or
     at odds with what this corpus holds.
 
     Everything it reads is passed in. `coverage` is what `rules/` holds and which
     chapters it mirrors, `catalogued` is every number the OAR catalog names (including
-    the served-as numbers a renumbered row files under), and `last_checked` is the OAR
-    source group's own record of when it last looked upstream."""
+    the served-as numbers a renumbered row files under)."""
     problems = []
     if not isinstance(doc, dict):
         return [Problem("worklist-attribution", "_meta/bulletin-worklist.yml",
@@ -802,13 +828,20 @@ def audit(doc, coverage, catalogued, last_checked) -> list:
             f"{in_url.group(1)}) — one fact written twice, and the two spellings "
             f"disagree, so the worklist cannot say which bulletin produced it"))
 
-    if when is not None and last_checked is not None and when < last_checked:
+    # THE CHAIN OF READINGS. The anchor used to be the day the OAR source group was last hashed,
+    # and the rules are not hashed any more (ADR 0006, amended 2026-12-24).
+    before = bulletin_date(doc.get("after"))
+    if before is None:
+        problems.append(Problem(
+            "worklist-attribution", "after",
+            f"is {doc.get('after')!r}, not the bulletin that was read before this one, as "
+            "`<Month> <YYYY> (bulltnRsn=<n>)` — a month nobody read leaves no other trace here"))
+    elif when is not None and when <= before:
         problems.append(Problem(
             "worklist-stale", str(stated),
-            f"was published no later than {when.isoformat()} and the OAR source group "
-            f"last looked upstream on {last_checked.isoformat()} — filings made since "
-            f"this bulletin have not been read, so a repeal or suspension in them is "
-            f"served here as though nothing had happened; re-run: {REGENERATE}"))
+            f"is not newer than the bulletin read before it ({doc['after']}) — what that one "
+            f"filed has left the worklist again, so a repeal or suspension in it is "
+            f"served here as though nothing had happened; read the latest: {REGENERATE}"))
 
     # HOW MUCH OF THE MONTH THIS FILE IS. A short worklist is what a quiet month and a
     # month the reader could not read both produce, and nothing downstream could tell
@@ -871,23 +904,19 @@ def audit(doc, coverage, catalogued, last_checked) -> list:
                     "served as a census"))
 
     # A MISSED MONTH IS AN ERROR, NOT A QUIET ONE. `worklist-stale` above catches a
-    # worklist whose bulletin is OLDER than the last look upstream; this catches the gap
+    # worklist whose bulletin is older than the one read before it; this catches the gap
     # on the other side, where the worklist reads the newest bulletin and the months
-    # between it and the last look were never opened. Nothing else here can see that: the
-    # file names one bulletin, so a month it never read leaves no trace in it at all.
-    if when is not None and last_checked is not None:
-        skipped = months_skipped(when, last_checked)
+    # in between were never opened.
+    if when is not None and before is not None:
+        skipped = months_skipped(when, before)
         if skipped:
             problems.append(Problem(
                 "bulletin-month-skipped", str(stated),
-                f"is {skipped} month(s) past the OAR source group's last look upstream "
-                f"({last_checked.isoformat()}), and the Bulletin is published monthly — "
-                f"so {skipped} bulletin(s) between them were never read. Their filings "
-                "are absent from every worklist this corpus holds, which is indis"
-                "tinguishable from months in which nothing was filed. The anchor is the "
-                "OAR group's own record, whose cadence is monthly, so this fires either "
-                "because bulletins went unread or because that check itself slipped — "
-                f"read the missing months, oldest first: {REGENERATE} --rsn <n>"))
+                f"is {skipped + 1} months past the bulletin read before it ({doc['after']}), and "
+                f"the Bulletin is published monthly — so {skipped} bulletin(s) between them "
+                "were never read. Their filings are absent from every worklist this corpus "
+                "holds, which is indistinguishable from months in which nothing was filed. "
+                f"Read the missing months, oldest first: {REGENERATE} --rsn <n>"))
 
     rows = doc.get("rules")
     if isinstance(rows, list) and rows and filings == 0:
@@ -1054,17 +1083,6 @@ def catalogued_rules() -> set:
     return out
 
 
-def group_last_checked():
-    """When the OAR source group last looked upstream, or None if it does not say."""
-    group = yaml.safe_load(SOURCE_GROUP.read_text()) or {}
-    value = group.get("last_checked")
-    if isinstance(value, date):
-        return value
-    if isinstance(value, str) and RETRIEVED_RE.match(value):
-        return date.fromisoformat(value)
-    return None
-
-
 def _unreadable(error) -> Problem:
     """The worklist failing to parse at all, as a Problem like every other rule here —
     the one rule that fires before `audit()` sees anything, and therefore the one that
@@ -1085,8 +1103,7 @@ def check() -> int:
         doc = yaml.safe_load(WORKLIST.read_text()) if WORKLIST.exists() else None
     except yaml.YAMLError as e:
         doc, unreadable = None, [_unreadable(e)]
-    problems = unreadable or audit(doc, corpus_coverage(), catalogued_rules(),
-                                   group_last_checked())
+    problems = unreadable or audit(doc, corpus_coverage(), catalogued_rules())
     if problems:
         print("_meta/bulletin-worklist.yml does not hold up:", file=sys.stderr)
         _report(problems)
@@ -1112,8 +1129,7 @@ def check() -> int:
     print(f"  {gap} MISSING from chapters this corpus mirrors "
           f"({', '.join(f'{a}: {gap_actions[a]}' for a in ACTIONS if gap_actions[a])})"
           f"; {states['chapter_not_mirrored']} in chapters outside its selection")
-    print(f"  read {doc['retrieved']}; OAR group last looked upstream "
-          f"{group_last_checked()}")
+    print(f"  read {doc['retrieved']}; the bulletin read before it: {doc['after']}")
     return 0
 
 
@@ -1186,11 +1202,12 @@ _COVERAGE = Coverage(_HELD, _CHAPTERS)
 _CATALOGUED = _HELD | {"999-002-0010", "999-002-0020"}
 _RSN = 1741
 _URL = f"{OARD}/displayBulletin.action?bulltnRsn={_RSN}"
+_BEFORE = "June 2026 (bulltnRsn=1721)"
 
 
 def _read_filing(pt_id: str) -> str:
     if pt_id not in _FILINGS:
-        raise RuntimeError(f"RecordViewer uri={pt_id}: no embedded base64 PDF")
+        raise RuntimeError(f"RecordViewer uri={pt_id}: the answer is no PDF")
     return _FILINGS[pt_id]
 
 
@@ -1207,14 +1224,14 @@ def _fixture() -> dict:
     passing against a file the writer no longer produces — which is the one failure a
     generated-file check cannot afford."""
     text = render_worklist("July", 2026, _RSN, _URL, "2026-07-02", _reading().rows,
-                           8, [])
+                           8, [], _BEFORE)
     return {"doc": yaml.safe_load(text),
             "coverage": Coverage(set(_HELD), set(_CHAPTERS)),
-            "catalogued": set(_CATALOGUED), "last_checked": date(2026, 6, 15)}
+            "catalogued": set(_CATALOGUED)}
 
 
 def _audit(f) -> list:
-    return audit(f["doc"], f["coverage"], f["catalogued"], f["last_checked"])
+    return audit(f["doc"], f["coverage"], f["catalogued"])
 
 
 def _check_text(text) -> list:
@@ -1318,23 +1335,28 @@ def _case_bulletin_named_twice_and_disagreeing(f):
     return _audit(f)
 
 
-def _case_bulletin_older_than_the_last_look_upstream(f):
-    """The state the committed worklist was actually in when #226 was written: a July
-    bulletin recorded while the OAR group had already looked upstream on 18 July. Every
-    filing between the two dates is unread, and a repeal among them is served here as
-    though nothing had happened."""
-    f["last_checked"] = date(2026, 7, 18)
+def _case_bulletin_older_than_the_one_read_before_it(f):
+    """An older bulletin read over a newer one (`--rsn` with the wrong number): what the newer one
+    filed has left the worklist again, and a repeal among it is served here as though nothing
+    had happened."""
+    f["doc"]["after"] = "August 2026 (bulltnRsn=1761)"
     return _audit(f)
 
 
 def _case_a_month_that_was_never_read_at_all(f):
-    """The OAR group last looked upstream in April and the worklist reads July. MAY AND
+    """The bulletin read before this one was April's and the worklist reads July. MAY AND
     JUNE WERE NEVER READ, and nothing said so: the worklist is not stale — its bulletin
     is the newest one — and every rule the reader applies to it passes. The bulletins
-    are monthly and their identifiers monotonic, so a month with no reading behind it is
-    detectable, and a repeal filed in one of them is served here as though the filing had
-    never happened. Two months of filings, missing, behind a green check."""
-    f["last_checked"] = date(2026, 4, 20)
+    are monthly, so a month with no reading behind it is detectable, and a repeal filed in one
+    of them is served here as though the filing had never happened. Two months of filings,
+    missing, behind a green check."""
+    f["doc"]["after"] = "April 2026 (bulltnRsn=1681)"
+    return _audit(f)
+
+
+def _case_worklist_that_does_not_say_what_was_read_before(f):
+    """Without it a month nobody read leaves no trace in the file at all."""
+    del f["doc"]["after"]
     return _audit(f)
 
 
@@ -1663,8 +1685,10 @@ _CASES = [
     ("retrieved-missing", _case_retrieved_missing, "worklist-attribution"),
     ("bulletin-named-twice-and-disagreeing",
      _case_bulletin_named_twice_and_disagreeing, "bulletin-identity"),
-    ("bulletin-older-than-the-last-look-upstream",
-     _case_bulletin_older_than_the_last_look_upstream, "worklist-stale"),
+    ("bulletin-older-than-the-one-read-before-it",
+     _case_bulletin_older_than_the_one_read_before_it, "worklist-stale"),
+    ("worklist-that-does-not-say-what-was-read-before",
+     _case_worklist_that_does_not_say_what_was_read_before, "worklist-attribution"),
     ("a-month-that-was-never-read-at-all", _case_a_month_that_was_never_read_at_all,
      "bulletin-month-skipped"),
     ("worklist-that-does-not-say-how-much-of-the-month-it-read",
@@ -1965,7 +1989,7 @@ def _proof_a_renumber_with_no_destination_is_not_a_repeal() -> int:
     Asserted on the RENDERED worklist, because that is what a consumer reads."""
     rows = read_bulletin(filing_rows(_bulletin_page(("101",))), _read_filing,
                          _COVERAGE).rows
-    text = render_worklist("July", 2026, _RSN, _URL, "2026-07-02", rows, 8, [])
+    text = render_worklist("July", 2026, _RSN, _URL, "2026-07-02", rows, 8, [], _BEFORE)
     doc = yaml.safe_load(text)
     moved = [r for r in doc["rules"] if r["number"] == "999-001-0030"]
     bad = 0
@@ -2119,7 +2143,7 @@ def _proof_every_way_of_losing_rules_reaches_the_file() -> int:
             continue
         unread = [p for p in reading.problems if p.rule in INCOMPLETE_RULES]
         doc = yaml.safe_load(render_worklist("July", 2026, _RSN, _URL, "2026-07-02",
-                                             reading.rows, 8, unread))
+                                             reading.rows, 8, unread, _BEFORE))
         reasons = [u.get("reason") for u in doc["unread_filings"]]
         if rule not in reasons:
             print(f"FAIL every-way-of-losing-rules-reaches-the-file: {rule} is reported "
@@ -2171,11 +2195,11 @@ def _proof_a_parse_failure_and_a_quiet_month_are_not_the_same_worklist() -> int:
     difference the file records is the row count, the proof cannot hold."""
     rows = _reading().rows
     quiet = yaml.safe_load(render_worklist("July", 2026, _RSN, _URL, "2026-07-02",
-                                           rows, 8, []))
+                                           rows, 8, [], _BEFORE))
     lost = yaml.safe_load(render_worklist(
         "July", 2026, _RSN, _URL, "2026-07-02", rows, 8,
         [Problem("filing-unreadable", "AON 9-2026",
-                 f"could not be fetched or parsed: {VIEWER.format(909)}")]))
+                 f"could not be fetched or parsed: {VIEWER.format(909)}")], _BEFORE))
     bad = 0
     if quiet["rules"] != lost["rules"]:
         print("FAIL the-two-worklists-differ-only-in-what-they-say-they-read",
@@ -2197,7 +2221,122 @@ def _proof_a_parse_failure_and_a_quiet_month_are_not_the_same_worklist() -> int:
     return bad
 
 
+def _proof_months_are_counted_and_refusals_are_said() -> int:
+    """Across a new year, against itself, and a site that turns the reader away at the first page."""
+    from rules_site_selftest import REFUSAL, Pretend
+    failures = []
+    if months_skipped(date(2027, 2, 1), date(2026, 11, 1)) != 2:
+        failures.append("two months between November and February")
+    f = _fixture()
+    f["doc"]["after"] = f["doc"]["bulletin"]
+    if not any(p.rule == "worklist-stale" for p in _audit(f)):
+        failures.append("a bulletin is not one read after itself")
+    site, out = Pretend(REFUSAL), io.StringIO()
+    with mock.patch.dict(globals(), {"RulesSite": lambda: site.site, "have_pdftotext": lambda: True}), \
+         mock.patch.object(sys, "argv", ["check_bulletin.py"]), \
+         contextlib.redirect_stdout(out), contextlib.redirect_stderr(out):
+        try:
+            code = main()
+        except (SittingOver, WrongPage) as e:
+            code = e
+    if code != 1 or "NOT READ" not in out.getvalue():
+        failures.append(f"a refused index page is said, and the run fails: {code}")
+    for f in failures:
+        print(f"FAIL months-and-refusals: {f}", file=sys.stderr)
+    return len(failures)
+
+
+def _proof_a_month_is_read_politely_and_no_filing_twice() -> int:
+    """THE READING ITSELF, against pretend servers. The filings of a month are the most this corpus
+    ever asks of the state in one go, so a reading that ends early keeps what it has: the next one
+    asks only for the rest, and no part of a month is written as though it were the whole."""
+    from rules_site import PAUSE, RecordsSite
+    from rules_site_selftest import REFUSAL, Pretend, no_pdf, page, served
+    index = page("".join(f"<a href='displayBulletin.action;x?bulltnRsn={n}'>{m}&nbsp;&nbsp;2026</a>"
+                         for n, m in ((1721, "June"), (_RSN, "July"))))
+
+    def filed(pt_id):
+        return served(b"%PDF-1.4 " + pt_id.encode())
+    failures = []
+    with tempfile.TemporaryDirectory() as d:
+        root, out = Path(d), io.StringIO()
+        worklist, args = root / "worklist.yml", argparse.Namespace(rsn=None, list=False)
+        worklist.write_text(f"bulletin: {_BEFORE}\nafter: May 2026 (bulltnRsn=1701)\n")
+        before = worklist.read_text()
+
+        def reading(*filings, month=("100", "101", "102"), kept="kept", installed=True):
+            """(exit code, requests to the rules site, the filings asked for, how far apart they were)."""
+            rules, records = Pretend(index, page(_bulletin_page(month))), Pretend(*filings, site=RecordsSite)
+            stand_ins = {"RulesSite": lambda: rules.site, "RecordsSite": lambda: records.site, "WORKLIST": worklist,
+                         "REPO_ROOT": root, "KEPT_FILINGS": root / kept, "corpus_coverage": lambda: _COVERAGE,
+                         "have_pdftotext": lambda: installed,
+                         "pdf_text": lambda pdf: _FILINGS.get(pdf[9:12].decode(), "AMEND: 999-001-0010\n")}
+            with (mock.patch.dict(globals(), stand_ins), contextlib.redirect_stdout(out),
+                  contextlib.redirect_stderr(out)):
+                code = read_a_bulletin(args)
+            gaps = [b - a for a, b in zip(records.sent_at, records.sent_at[1:])]
+            return code, len(rules.seen), [str(r.url)[-3:] for r in records.seen], gaps
+
+        got = reading(filed("100"), REFUSAL)
+        if got[:3] != (1, 2, ["100", "101"]) or min(got[3]) < PAUSE or worklist.read_text() != before:
+            failures.append(f"a refusal ends the reading and leaves the worklist alone: {got}")
+        if "asks only for the rest" not in out.getvalue():
+            failures.append("...and it says what to do")
+        got = reading(filed("101"), filed("102"))
+        doc = yaml.safe_load(worklist.read_text())
+        if got[:3] != (0, 2, ["101", "102"]) or len(doc["rules"]) != 8 or doc["filings"] != 3:
+            failures.append(f"the next reading asks only for the filings it does not have: {got}, {doc}")
+        if doc["after"] != _BEFORE or audit(doc, _COVERAGE, _CATALOGUED | {"998-001-0010"}):
+            failures.append(f"the worklist says which bulletin was read before it: {doc['after']!r}")
+        got = reading(REFUSAL)
+        if got[:3] != (0, 2, []) or yaml.safe_load(worklist.read_text())["after"] != _BEFORE:
+            failures.append(f"reading the same bulletin again asks for no filing, and what came before it stays: {got}")
+
+        # A filing the records server cannot make stays so: the month is written without it.
+        for unmade, filings in ((("101",), 6), (("101", "105"), 12)):
+            month = tuple(str(100 + i) for i in range(filings))
+
+            def server(url, unmade=unmade):
+                return no_pdf(url) if url[-3:] in unmade else filed(url[-3:])(url)
+            got = reading(server, month=month, kept=f"kept-{filings}")
+            doc = yaml.safe_load(worklist.read_text())
+            unread = [(u["reason"], u.get("url")) for u in doc["unread_filings"]]
+            want = [("filing-unreadable", VIEWER.format(i)) for i in unmade]
+            if got[0] != 0 or got[2] != list(month) or doc["filings"] != filings or unread != want:
+                failures.append(f"{len(unmade)} unmade filing(s) do not stop the month: {got}, {unread}")
+            again = reading(server, month=month, kept=f"kept-{filings}")
+            if again[0] != 0 or again[2] != list(unmade):
+                failures.append(f"...and reading it again asks only for them: {again}")
+        # A month mostly unread does not replace the one that was whole.
+        whole = worklist.read_text()
+        got = reading(lambda url: no_pdf(url) if url[-3:] != "101" else filed("101")(url), kept="mostly")
+        if got[0] != 1 or worklist.read_text() != whole:
+            failures.append(f"a month of which most is unread is not written: {got}")
+
+        # A disk that fills in the middle of a text: half a filing must not be read as the whole one.
+        records, write = Pretend(filed("100"), site=RecordsSite), Path.write_text
+
+        def full_disk(path, text, **options):
+            write(path, text[:len(text) // 2], **options)
+            raise OSError("no space left on device")
+        with mock.patch.dict(globals(), {"KEPT_FILINGS": root / "full", "pdf_text": lambda pdf: _FILINGS["100"]}):
+            with mock.patch.object(Path, "write_text", full_disk), contextlib.suppress(OSError):
+                filing_text("100", records.site)
+            records = Pretend(filed("100"), site=RecordsSite)
+            if filing_text("100", records.site) != _FILINGS["100"] or len(records.seen) != 1:
+                failures.append("a filing that could not be written whole is asked for again")
+
+        got = reading(filed("100"), kept="none", installed=False)
+        if got[:3] != (1, 0, []):
+            failures.append(f"without the program that reads a PDF nothing is asked for: {got}")
+    for f in failures:
+        print(f"FAIL a-month-is-read-politely: {f}", file=sys.stderr)
+    return len(failures)
+
+
 _PROOFS = [
+    _proof_months_are_counted_and_refusals_are_said,
+    _proof_a_month_is_read_politely_and_no_filing_twice,
     _proof_a_clean_month_produces_no_finding,
     _proof_what_the_reader_writes_is_what_the_check_accepts,
     _proof_a_prose_citation_is_not_a_change,
@@ -2254,13 +2393,20 @@ def main() -> int:
     except Refusal as refusal:
         _report([refusal.problem])
         return 1
+    except (SittingOver, WrongPage) as e:
+        print(f"NOT READ: {e}. Nothing was written; try again later, not at once.", file=sys.stderr)
+        return 1
 
 
 def read_a_bulletin(args) -> int:
-    """The fetching mode, unchanged in what it does: read a bulletin and write the
-    worklist. Every refusal it can raise is turned into an exit code by its caller."""
-    bulletins = parse_bulletin_index(
-        fetch(f"{OARD}/displayBulletins.action").decode("utf-8", "replace"))
+    """The fetching mode: read a bulletin, keep the text of its filings and write the worklist. Every
+    refusal it can raise is turned into an exit code by its caller."""
+    if not args.list and not have_pdftotext():
+        print("NOT READ: `pdftotext` is not installed, so no filing could be read. Nothing was asked for.",
+              file=sys.stderr)
+        return 1
+    site, records = RulesSite(), RecordsSite()
+    bulletins = parse_bulletin_index(site.page(f"{OARD}/displayBulletins.action").html)
     if args.list:
         for year, mnum, month, rsn in bulletins:
             print(f"{year}-{mnum:02d}  {month} {year}  bulltnRsn={rsn}")
@@ -2269,28 +2415,19 @@ def read_a_bulletin(args) -> int:
     url = f"{OARD}/displayBulletin.action?bulltnRsn={rsn}"
     print(f"bulletin: {month} {year} (bulltnRsn={rsn})")
 
-    table = filing_rows(fetch(url).decode("utf-8", "replace"))
+    table = filing_rows(site.page(url).html)
     print(f"{len(table.rows)} operative filings "
           f"(permanent/temporary/minor-correction)")
-
-    def read_filing(pt_id: str) -> str:
-        page = fetch(VIEWER.format(pt_id)).decode("utf-8", "replace")
-        m = B64_PDF_RE.search(page)
-        if not m:
-            raise RuntimeError(f"RecordViewer uri={pt_id}: no embedded base64 PDF")
-        with tempfile.NamedTemporaryFile(suffix=".pdf") as f:
-            f.write(base64.b64decode(m.group(1)))
-            f.flush()
-            text = subprocess.run(["pdftotext", "-layout", f.name, "-"],
-                                  capture_output=True, text=True, check=True).stdout
-        time.sleep(0.2)
-        return text
 
     def progress(i, total):
         if i % 25 == 0:
             print(f"  …{i}/{total} filings")
 
-    reading = read_bulletin(table, read_filing, corpus_coverage(), progress)
+    reading = read_bulletin(table, lambda pt_id: filing_text(pt_id, records), corpus_coverage(), progress)
+    if records.over:
+        print(f"\nNOT WRITTEN: {records.over}. The filings read so far are kept: run this again "
+              "later, and it asks only for the rest.", file=sys.stderr)
+        return 1
     _report(reading.problems)
     n_in = sum(1 for r in reading.rows if r["corpus_state"] == "held")
     unread = [p for p in reading.problems if p.rule in INCOMPLETE_RULES]
@@ -2307,9 +2444,10 @@ def read_a_bulletin(args) -> int:
               f"action(s) are an unknown fraction of the month. The committed worklist "
               f"is left as it is; re-run when the source is healthy.", file=sys.stderr)
         return 1
-    WORKLIST.write_text(render_worklist(month, year, rsn, url,
-                                        date.today().isoformat(), reading.rows,
-                                        filings, unread))
+    committed = yaml.safe_load(WORKLIST.read_text()) if WORKLIST.exists() else None
+    WORKLIST.write_text(render_worklist(
+        month, year, rsn, url, date.today().isoformat(), reading.rows, filings, unread,
+        read_before(f"{month} {year} (bulltnRsn={rsn})", committed)))
     print(f"\nwrote {WORKLIST.relative_to(REPO_ROOT)}: {len(reading.rows)} rule "
           f"action(s) from {filings - unreadable} filing(s); {n_in} affect rules held "
           f"in this corpus; {unreadable} filing(s) whose rules are unknown "

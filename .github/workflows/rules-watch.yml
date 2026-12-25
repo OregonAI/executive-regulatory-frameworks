@@ -1,0 +1,141 @@
+name: rules-watch
+
+# WHICH OREGON RULES HAVE CHANGED, ASKED ONCE A WEEK (ADR 0006, amended 2026-12-24).
+#
+# One sitting at the state's rules site: the 48 chapter listings that were read longest ago, one
+# request each, so all 180 are read once in four weeks. A listing names the version in force of
+# every rule of its chapter, which is what 20,850 page requests a month used to ask about a sixth of
+# the rules. `src/oar_watch.py` reads the versions into `_meta/oar-watch.tsv`; `src/rules_site.py`
+# keeps the manners: one request at a time, a rest after each, and none after the first page
+# that is not the site's own.
+#
+# RED MEANS SOMEBODY HAS TO ACT: an address in the catalog opens another chapter; the catalog gives
+# no address at all; a chapter has not been read for more than 40 days (over five weeks, where each is due every
+# four), or never and the site was asked for it when the sitting ended; the last reading's pull request is still
+# open and this run could not merge it; a new one cannot be opened; or GitHub does not say which is
+# open. A refusal or an outage at a chapter read before is a warning, and the chapters not reached
+# come first the next week.
+#
+# MAIN ONLY: started by hand on another branch, the landing step would merge that branch.
+#
+# SUNDAY, because the state's offices are closed and nobody waits for the site. GitHub starts
+# this repository's scheduled runs up to half a day late, so nothing may rely on the hour.
+on:
+  schedule:
+    - cron: "20 13 * * 0"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+# Never two sittings at the rules site at once; `check-links.yml` holds the same group for its own.
+concurrency:
+  group: rules-site
+  cancel-in-progress: false
+
+jobs:
+  read:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          # The bot token when there is one, so the branch and its PR are the bot's and CI runs on
+          # the PR. The built-in token can push the branch but not open the PR.
+          token: ${{ secrets.DRIFT_BOT_TOKEN || github.token }}
+      # For the script that merges a bot's PR only after the PR's own checks are green.
+      - uses: actions/checkout@v4
+        with:
+          repository: OregonAI/corpus-toolkit
+          ref: v1
+          path: .toolkit
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pyyaml
+      # The same pin as every other job here: the one line of requirements.txt.
+      - run: pip install "$(grep -E '^corpus-toolkit' requirements.txt)"
+      # Or every week would start from the old record on main and ask for the same chapters again.
+      - name: Read on from the last reading when its PR is still open
+        shell: bash
+        env:
+          GITHUB_TOKEN: ${{ secrets.DRIFT_BOT_TOKEN || secrets.GITHUB_TOKEN }}
+          BRANCH: chore/rules-watch
+        run: |
+          # Not a fork's pull request from a branch of the same name: its branch is not here.
+          if ! open="$(gh pr list --head "$BRANCH" --state open --json number,isCrossRepository \
+              --jq 'map(select(.isCrossRepository | not))[0].number // empty')"; then
+            why="GitHub did not say whether a pull request of an earlier reading is open, so nothing was read."
+            why="${why} Start the run again."
+            echo "::error title=The watch over the state's rules::${why}"
+            exit 1
+          fi
+          if [ -n "$open" ]; then
+            git fetch --quiet --depth 1 origin "$BRANCH"
+            git checkout --quiet FETCH_HEAD -- _meta/oar-watch.tsv
+            git reset --quiet
+            echo "STILL_OPEN=$open" >> "$GITHUB_ENV"
+          fi
+      - name: Read the chapter listings that were read longest ago
+        shell: bash   # with pipefail: the reading's own exit code decides, not tee's
+        run: python3 src/oar_watch.py --read | tee -a "$GITHUB_STEP_SUMMARY"
+      # `if: always()`: a red reading has still read something, and it must not be lost. The rules
+      # are those of the toolkit's drift PR (detect-upstream-changes.yml): a PR that cannot be
+      # opened is a red step, a PR whose checks are not green stays open with a warning, and
+      # nothing is merged at another commit.
+      - name: Land the record on main once its PR's checks pass
+        if: always()
+        shell: bash
+        env:
+          GITHUB_TOKEN: ${{ secrets.DRIFT_BOT_TOKEN || secrets.GITHUB_TOKEN }}
+          HAVE_BOT_TOKEN: ${{ secrets.DRIFT_BOT_TOKEN != '' }}
+          BRANCH: chore/rules-watch
+        run: |
+          if git diff --quiet -- _meta/oar-watch.tsv; then
+            echo "The record is unchanged: nothing was read."
+            exit 0
+          fi
+          git config user.name "corpus-bot"
+          git config user.email "actions@github.com"
+          git add _meta/oar-watch.tsv
+          git commit -m "chore: the weekly reading of the state's chapter listings"
+          git push --force origin "HEAD:refs/heads/${BRANCH}"
+          if [ -z "$(gh pr list --head "$BRANCH" --state open --json number,isCrossRepository \
+              --jq 'map(select(.isCrossRepository | not))[0].number // empty')" ]; then
+            if ! gh pr create --head "$BRANCH" \
+              --title "chore: the weekly reading of the state's chapter listings" \
+              --body "Written by the rules-watch run: which version of every rule the state listed when each chapter was last read (\`_meta/oar-watch.tsv\`). It merges itself once its checks pass; the next reading starts from it."
+            then
+              why="No pull request could be opened. The reading is on the branch ${BRANCH}."
+              why="${why} Opening one needs the secret DRIFT_BOT_TOKEN (the org secret the drift run uses);"
+              why="${why} if the run has it, the log above says what GitHub answered."
+              echo "::error title=The watch over the state's rules::${why}"
+              exit 1
+            fi
+          fi
+          if [ "$HAVE_BOT_TOKEN" != "true" ]; then
+            echo "::warning::This PR was opened with the built-in token: it runs no CI and cannot merge itself, so it is left open. It needs DRIFT_BOT_TOKEN, the org secret the drift run uses."
+            exit 0
+          fi
+          python3 .toolkit/.github/scripts/merge_gated_pr.py \
+            --repo "$GITHUB_REPOSITORY" --branch "$BRANCH" --expect-sha "$(git rev-parse HEAD)" \
+            --subject "rules-watch PR" --token DRIFT_BOT_TOKEN --head-wait 30 \
+            --grant-hint "(on the token behind DRIFT_BOT_TOKEN for ${GITHUB_REPOSITORY}: the org secret, or a repo secret of the same name)"
+      # Last, so that the reading and the landing have happened.
+      - name: Fail while an earlier reading's PR was left open
+        if: always() && env.STILL_OPEN != ''
+        shell: bash
+        env:
+          GITHUB_TOKEN: ${{ secrets.DRIFT_BOT_TOKEN || secrets.GITHUB_TOKEN }}
+        run: |
+          # Only an answer that says so: when GitHub gives none, the run stays red.
+          if [ "$(gh pr view "$STILL_OPEN" --json state --jq .state || true)" = "MERGED" ]; then
+            echo "::notice::Pull request #${STILL_OPEN} of an earlier reading was still open; this run merged it."
+            exit 0
+          fi
+          why="Pull request #${STILL_OPEN} of an earlier reading was still open. This run read on from its record;"
+          why="${why} see why it did not merge, then merge or close it."
+          echo "::error title=The watch over the state's rules::${why}"
+          exit 1

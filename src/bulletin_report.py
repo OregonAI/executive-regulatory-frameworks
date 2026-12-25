@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""The monthly Oregon Bulletin report: one issue per run, beside hashing (#231).
+"""The monthly Oregon Bulletin report: one issue per run, beside the watch over the rules (#231).
 
   python3 src/bulletin_report.py             # print the report; files NOTHING
   python3 src/bulletin_report.py --file-issue  # file the ONE issue this run has to file
@@ -13,50 +13,46 @@ concluded `success`. So the reader runs on a cron and its findings arrive in the
 tracker -- ONE issue per run, because August 2026 filed 418 actions against rules this
 corpus holds and a 25-issue cap turns one-issue-per-rule into 393 findings nobody sees.
 
-IT RUNS BESIDE HASHING, NOT INSTEAD OF IT. ADR 0006 rejected replacement: a silent upstream
+IT RUNS BESIDE THE WATCH, NOT INSTEAD OF IT. ADR 0006 rejected replacement: a silent upstream
 correction files no notice, so under a Bulletin-only design "no filing this month" and
-"nothing changed" become the same observation. The four cases, and neither signal is the
-other's arbiter:
+"nothing changed" become the same observation. The watch (`oar_watch.py`) reads about a quarter of
+the state's chapter listings every week, so each rule once in four weeks, and records the version
+number listed; the text of a rule moved when the state lists another version than the one held here
+(not always a newer one: when a temporary change runs out an older one is back). The four cases,
+and neither signal is the other's arbiter:
 
-  | Bulletin | hash | meaning |
+  | Bulletin | version listed | meaning |
   |---|---|---|
-  | names a rule | unchanged | filed but not yet served -- recorded, no alarm |
-  | SILENT | MOVED | a change nobody announced -- THE LOUD ONE, reported first |
-  | names a rule | moved | agreement |
-  | silent | unchanged | quiet -- counted, not listed |
+  | names a rule | the one held here | filed; not in force when last read, or no change to the text -- no alarm |
+  | SILENT | ANOTHER ONE | not in this Bulletin -- THE LOUD ONE, reported first |
+  | names a rule | another one | agreement |
+  | silent | the one held here | quiet -- counted, not listed |
 
-THE FIFTH CASE, WHICH THE TABLE DOES NOT HAVE, AND WHICH IS THE WHOLE OF THIS MONTH.
-The table assumes both signals cover the same rules. They do not. `_meta/sources/oar.yml`
-watches 484 sources and every one of them is an individual RULE page in chapters 105, 122,
-125 and 128; the August 2026 bulletin named 534 rules, in 35 OTHER chapters. THE OVERLAP IS
-ZERO. So for every rule the Bulletin named there is NO HASH OBSERVATION AT ALL, and reading
-its absence from the drift file as "the hash did not move" would be the substitution this
-repository refuses everywhere: could not check reported as is not there. `NOT_WATCHED` is
-its own outcome, counted and named, and `filed but not yet served` is claimed ONLY for a
-rule the manifest actually watches and this run actually compared. The coverage gap itself
-is #247; this module reports around it rather than papering over it.
+THE LOUD ONE IS NOT YET "NOBODY ANNOUNCED IT". This report holds one month's Bulletin; a filing
+from an earlier month may have taken effect since, one of a Bulletin not read yet may have, or a
+temporary change may have run out. The rule's own History line tells them apart, so the report says "not in
+this Bulletin" and where to look.
 
-THE GUARD THAT KEEPS THE LOUD CASE HONEST. `changed`-with-no-filing is the finding this
-whole series is for, and it is exactly the finding a stale baseline manufactures in bulk.
-It is manufacturing one right now: #244 -- the OARD page footer prints the app version
-inside the hashed text and `v2.1.7` became `v2.1.8`, so every recorded baseline over an
-OARD page is stale: every such document's `source_sha256` and all 484 of this manifest's.
-Measured here on 2026-08-23, a full `corpus-detect-changes --group oar` run reported 484 of
-484 sources CHANGED. Named per rule, that is 484 confident "changed with nobody announcing
-it" claims of which zero are about a rule's text. So when the moved share of the compared sources exceeds
-`GROUP_WIDE_SHARE`, per-rule attribution is WITHHELD: the run reports ONE group-wide move,
-says how many rules it declined to name and why, and never emits the per-rule claim. That
-is corpus-toolkit's ADR 0010 one level up -- a group drift finding reports correlation, not
-cause -- and it is the manufactured-absence failure inverted, which is the thing #226-#231
-exist to prevent.
+THE FIFTH CASE, WHICH THE TABLE DOES NOT HAVE. Most texts taken before the watch began
+(December 2026) have no version number, so nobody can say whether one is the version listed. Such a rule
+is "could not check" -- never "did not move", and the report says how many there are.
+
+WHAT THE LISTS ALONE SHOW. A rule repealed, suspended or renumbered, or a temporary one that ran out,
+leaves its chapter's list; a new one is listed and has no document here. Both are named, as findings, whether
+or not this Bulletin names them.
+
+THE GUARD THAT KEEPS THE LOUD CASE HONEST. In a chapter where more than half of the watched rules
+moved, no rule is named: the report gives the chapter with both numbers. By chapter, because one
+event at the site shows only in the chapters read since. More than `NAMES_AT_MOST` names in one
+list of the watch's are given by chapter too, so those lists never make the issue too long.
+In August 2026 a new footer moved every
+hash (#244); a renumbering of the site's records would do it to every version. That is
+corpus-toolkit's ADR 0010 one level up -- a group finding reports correlation, not cause.
 
 WHAT THIS RUN NEVER DOES. It files at most ONE issue, and files none at all when there is
 nothing to report; it writes no file in the repository and pushes no commit; THIS MODULE
 touches the network in no mode -- the Bulletin reading is `check_bulletin.py`'s committed
-worklist and the hash reading is whatever `changed-sources.tsv` it finds in the working
-tree, so `--check`, `--report` and `--file-issue` all fetch nothing (the crawl that
-produces that file is a SEPARATE STEP of `bulletin-report.yml`, before this one, and
-`the-scheduled-run-fetches-the-group-this-reader-joins` is what holds the two together);
+worklist, and what the state lists and which version we hold are the watch's two committed files;
 and it files nothing unless `--file-issue` is passed, so the default of every command anybody types by hand is a dry run.
 
 WHAT `--check` READS, AND WHY IT IS NOT SATISFIABLE BY REPORTING LESS. Every rule about the
@@ -80,17 +76,13 @@ import yaml
 
 import check_bulletin
 import legal_status
+import oar_watch
 # The one reader of the one file `check_bulletin.py` writes, and one printer for the
 # failures -- a second copy of either is where the two spellings drift apart.
 from legal_status import load_worklist, report
 from repo_lib import REPO_ROOT, Checks
 
 WORKLIST = check_bulletin.WORKLIST
-# The manifest whose sources ARE the hash observation's universe: what hashing can even
-# see. Read for the join and for the denominator of the group-wide share; never written.
-MANIFEST = REPO_ROOT / "_meta/sources/oar.yml"
-DRIFT_GROUP = "oar"
-
 # THE WORKLIST STATE THIS REPORT LISTS AS A COVERAGE GAP -- `check_bulletin.py`'s
 # vocabulary, SPELLED A SECOND TIME HERE. A rename there would leave this filtering on a
 # value the notice no longer writes, which matches NOTHING and reads exactly like a month
@@ -99,29 +91,18 @@ DRIFT_GROUP = "oar"
 # it does this constant is not trusted. Same arrangement as `reingest_oar.HELD`.
 MISSING_STATE = "missing_from_mirrored_chapter"
 
-# WHERE THE HASH READING COMES FROM. `corpus-detect-changes` writes this file into the
-# corpus root on every run -- four tab-separated columns, `id url old new`, one row per
-# source that differed from its recorded baseline. It is the toolkit's PUBLIC surface for
-# corpus repos (its own docstring says so), and it is the reason this module re-fetches
-# nothing: the drift job already paid for the crawl.
-#
-# TWO SPELLINGS OF ONE FACT, GATED. The name is a literal there and a literal here, and a
-# rename upstream would leave this reading a file that is never written -- which produces
-# "no observation" on every run, indistinguishable from a corpus nobody is hashing.
-# `the-drift-observation-is-the-file-the-toolkit-writes` compares the two.
-DRIFT_FILE = "changed-sources.tsv"
+# THE WATCH'S RECORD: which version of every rule the state lists, and which one is held here.
+RECORD = oar_watch.RECORD
 
-# THE WORKFLOW THIS MODULE IS THE BODY OF, and the one that must keep hashing alive beside
+# THE WORKFLOW THIS MODULE IS THE BODY OF, and the one that must keep the watch alive beside
 # it. Both are read as TEXT by `--check`: a cadence that lives in a comment is a cadence
-# nobody is running, and ADR 0006's "runs beside hashing" is a claim about a file on disk.
+# nobody is running, and ADR 0006's "runs beside" is a claim about a file on disk.
 WORKFLOW = REPO_ROOT / ".github/workflows/bulletin-report.yml"
-DRIFT_WORKFLOW = REPO_ROOT / ".github/workflows/scheduled.yml"
+WATCH_WORKFLOW = REPO_ROOT / ".github/workflows/rules-watch.yml"
 
 # THE CADENCE, DECLARED HERE AND CHECKED THERE. The Oregon Bulletin appears on the FIRST
 # BUSINESS DAY of each month, so a monthly cron is the matching cadence and any day-of-month
-# below 2 can fire before the bulletin it is meant to read exists. The 6th, a day after
-# `scheduled.yml`'s monthly drift run on the 5th, because this report READS that run's
-# `changed-sources.tsv` and a report that ran first would have no hash reading at all.
+# below 2 can fire before the bulletin it is meant to read exists.
 CRON = "0 15 6 * *"
 # THE EARLIEST DAY A RUN CAN HONESTLY CLAIM TO HAVE READ THIS MONTH'S BULLETIN. The first
 # BUSINESS day is as late as the 4th: the 1st a Saturday, the 2nd a Sunday, the 3rd a
@@ -132,24 +113,15 @@ CRON = "0 15 6 * *"
 # the number has to be the latest the Bulletin can appear, not the earliest.
 EARLIEST_DAY = 4
 
-# THE SHARE OF COMPARED SOURCES ABOVE WHICH A MOVE IS THE GROUP'S AND NOT ANY RULE'S.
-# A genuinely unannounced rule change is rare -- 484 of them in a month is a template, a
-# footer, or a stale baseline (#244), and naming them one by one publishes 484 confident
-# false findings under provenance.
-#
-# NOT `check_bulletin.SYSTEMIC_SHARE`, WHICH HOLDS THE SAME NUMBER AND MEANS SOMETHING
-# ELSE, and deliberately not derived from it. That one is the share of a month's filings
-# that may be UNREADABLE before the run is called a failure -- a threshold on fetches that
-# did not succeed. This one is a threshold on fetches that all succeeded and all disagreed
-# with their baseline. Two facts that happen to have been set to the same value; gating
-# their agreement would make a future argument for moving one an argument for moving the
-# other, which is the collapse CONTEXT.md's *Group-wide move* entry warns about by name.
-GROUP_WIDE_SHARE = 0.20
+# THE MOST RULES ONE LIST OF THE WATCH'S NAMES (the Bulletin's own are never cut; `--check` fails).
+# thousands at once are one event at the site, and their names would not fit into an issue
+# (2,000 take 35,000 characters).
+NAMES_AT_MOST = 2000
 
 # The one issue a run files, and the strings that make a second run recognise the first.
-# TITLED BY BULLETIN, not by date: two runs in the same month must find each other, and a
-# run in the next month must not.
-ISSUE_TITLE = "Bulletin report — {bulletin}"
+# TITLED BY BULLETIN AND MONTH: two runs in the same month must find each other, and a run in
+# the next month must not, also when nobody has read a newer bulletin: the watch's lists are new.
+ISSUE_TITLE = "Bulletin report — {bulletin}, as of {month}"
 ISSUE_LABELS = ("source-change", "needs-triage")
 # How many issues the duplicate scan reads before it refuses to answer. Every issue the
 # repository has ever had, with room -- the scan compares titles EXACTLY rather than
@@ -169,17 +141,19 @@ REGENERATE = "python3 src/bulletin_report.py"
 # reworded in `issue_body` would leave both searching for a section that is not there --
 # and a search that finds nothing returns the same clean answer as one that finds
 # everything in order.
-LOUD_HEADING = "## Changed with nobody announcing it"
-# WHAT THE LOUD SECTION SAYS WHEN THERE WAS NOTHING TO OBSERVE, declared rather than left
+LOUD_HEADING = "## Another version listed at the state, and not in this Bulletin"
+# WHAT THE LOUD SECTION SAYS WHEN THERE WAS NO READING, declared rather than left
 # as prose. `no-observation-is-not-no-disagreement` reads it back, and a gate that matched
 # on a sentence would go quiet the first time somebody reworded the sentence -- which is
 # the failure mode of every check that greps for English.
 NOT_COMPUTED = "**Not computed.**"
-# A per-rule count of anything, in the section that must carry none when no source was
-# compared. Structural, so it survives a rewording that keeps the claim.
+# A per-rule count of anything, in the section that must carry none when no listing was
+# read. Structural, so it survives a rewording that keeps the claim.
 A_COUNT_OF_RULES_RE = re.compile(r"\b\d+ rule\(s\)")
+UNLISTED_HEADING = "## Served here as in force, and on no list of the state"
+MISSING_HEADING = "## Missing from a chapter this corpus mirrors"
 UNCHECKED_HEADING = "## Could not check"
-CALM_HEADING = "## Filed, no movement observed (no alarm)"
+CALM_HEADING = "## Filed, and the version held here was listed when last read (no alarm)"
 COUNTS_HEADING = "## Counts"
 
 _FIRED = set()
@@ -213,15 +187,12 @@ CHECK_RULES = (
     # ADR 0006's four cases, and the fifth the table does not have
     "an-unannounced-change-is-reported-first", "a-filing-with-no-movement-is-not-an-alarm",
     "an-unwatched-rule-is-not-an-unchanged-one", "no-observation-is-not-no-disagreement",
-    "the-observation-accounts-for-every-watched-source",
+    "the-watchs-record-is-readable",
     # the guard that keeps the loud case from being manufactured in bulk
-    "a-group-wide-move-is-not-per-rule-notice",
+    "a-chapter-wide-move-is-not-per-rule-notice", "every-moved-rule-is-named-or-counted",
     # the two facts that live in workflow files
-    "the-reader-runs-on-the-bulletins-cadence", "hash-drift-still-runs",
-    "the-scheduled-run-fetches-the-group-this-reader-joins",
-    "the-drift-observation-is-the-file-the-toolkit-writes",
+    "the-reader-runs-on-the-bulletins-cadence", "the-watch-still-runs",
     # a run that cannot finish must say so (#420)
-    "the-drift-step-cannot-exhaust-the-jobs-budget",
     "a-non-completing-run-still-files-its-report",
 )
 
@@ -343,146 +314,107 @@ def check_census(c: Census, actions, states) -> list:
     return failures
 
 
-# --------------------------------------------------------------- what the hashing observed
+# --------------------------------------------------------------- what the watch observed
 
 
-class Observation(namedtuple("Observation", "moved watched seeded unjoinable unseeded")):
-    """What one `corpus-detect-changes` run saw, joined to rule numbers.
+class Observation(namedtuple("Observation", "moved known watched days unconfirmed unread "
+                                            "unlisted without_document")):
+    """What the watch over the rules says, by rule number.
 
-    `moved` is rules whose fetched bytes differed from a RECORDED baseline. `seeded` is the
-    watched rules that HAD a baseline to differ from -- the denominator of the group-wide
-    share, and the only honest one: a source with no baseline reports CHANGED every run and
-    is not a changed source (ADR 0010, corpus-toolkit#145), so `unseeded` is held apart
-    rather than folded into `moved`, and a source that is watched but unseeded is not one
-    this run may say held still.
-
-    `unjoinable` is watched sources whose id names no rule number. They are carried rather
-    than dropped: a manifest that grew a chapter-level or index source would silently
-    shrink the universe this report believes it is watching."""
+    `moved`: the state lists another version than the text held here. `known`: the version the
+    text held here was taken from is known, so this report may say whether it moved. `watched`:
+    its chapter's list has been read and names it, or its text is newer than that reading; a rule on
+    no list cannot move, and would water down the share that moved. A rule that is watched and not known is
+    one this report may call neither moved nor still (`unconfirmed`).
+    `days`: {chapter: the day its listing was last read}; `unread`: how many have none yet."""
 
     __slots__ = ()
 
     @property
-    def compared(self) -> int:
-        """How many sources this run could have seen move. DERIVED from `seeded` rather
-        than carried beside it: a denominator stored separately is one that can disagree
-        with the set it is meant to count."""
-        return len(self.seeded)
-
-    @property
-    def share(self) -> float:
-        return len(self.moved) / self.compared if self.compared else 0.0
-
-    @property
-    def group_wide(self) -> bool:
-        """Whether this run's movement is the group's rather than any rule's."""
-        return self.compared > 0 and self.share > GROUP_WIDE_SHARE
+    def read(self) -> str:
+        days = sorted(self.days.values())
+        return f"between {days[0]} and {days[-1]}" + (f" ({self.unread} chapter(s) not yet)" if self.unread else "")
 
 
-SOURCE_ID_RE = re.compile(r"^oar-(\d{3}-\d{3}-\d{4})$")
+def read_watch(watch, docs, texts) -> Observation:
+    """What the watch says of the rules in `docs`, or None where no listing has been read at all.
 
-
-def watched_sources(manifest) -> tuple:
-    """(rule number -> source id for every watched rule, ids that name no rule).
-
-    The join runs off the MANIFEST, not off the drift file: the manifest is what this
-    corpus undertook to watch, and a drift file lists only what moved -- deriving the
-    watched set from it would make "watched" mean "changed"."""
-    by_rule, unjoinable = {}, []
-    for s in (manifest.get("sources") or []):
-        sid = str(s.get("id") or "")
-        m = SOURCE_ID_RE.match(sid)
-        if m:
-            by_rule.setdefault(m.group(1), sid)
-        else:
-            unjoinable.append(sid)
-    return by_rule, unjoinable
-
-
-def read_drift(path: Path, manifest) -> Observation:
-    """The drift run's reading, or None where there is no reading at all.
-
-    None IS A DISTINCT ANSWER and this module never lets it collapse into "nothing moved":
-    an absent `changed-sources.tsv` means nobody hashed anything, which is the observation
-    a broken fetcher and a quiet month both produce."""
-    by_rule, unjoinable = watched_sources(manifest)
-    ids = {sid: number for number, sid in by_rule.items()}
-    # THE DENOMINATOR MATCHES `moved`'s UNIVERSE, AND IT IS A SET RATHER THAN A COUNT. Only
-    # a source this join can reach AND that carries a recorded baseline could ever land in
-    # `moved`. As a count it made the group-wide share smaller than the fraction of things
-    # that actually moved -- a threshold quietly harder to cross, in the direction that
-    # lets the per-rule claim through -- and, worse, it could not say WHICH rules had a
-    # baseline, so a watched-but-unseeded rule the Bulletin named was reported as one whose
-    # hash held still. It never was compared to anything.
-    seeded = {ids[str(s.get("id"))] for s in (manifest.get("sources") or [])
-              if str(s.get("sha256") or "").strip() and str(s.get("id")) in ids}
-    try:
-        raw = path.read_text()
-    except OSError:
+    None IS A DISTINCT ANSWER and this module never lets it collapse into "nothing moved"."""
+    days = {c: day for c, day in watch.read.items() if day}
+    if not days:
         return None
-    moved, unseeded = set(), set()
-    for line in raw.splitlines():
-        cols = line.split("\t")
-        if len(cols) < 4 or cols[0] not in ids:
-            continue  # another group's source, or a row this join has no rule for
-        (moved if cols[2].strip() else unseeded).add(ids[cols[0]])
-    return Observation(moved=moved, watched=set(by_rule), seeded=seeded,
-                       unjoinable=unjoinable, unseeded=unseeded)
+    states = watch.states(docs, texts)
+
+    def rules(*wanted):
+        return {n for n, s in states.items() if s in wanted}
+    return Observation(moved=rules(oar_watch.CHANGED), known=rules(oar_watch.CHANGED, oar_watch.UP_TO_DATE),
+                       watched=set(states) - rules(oar_watch.NOT_READ, oar_watch.NOT_WATCHED, oar_watch.NOT_LISTED),
+                       days=days, unconfirmed=rules(oar_watch.NOT_CONFIRMED), unread=len(watch.read) - len(days),
+                       unlisted=watch.unlisted(docs, texts), without_document=watch.without_document(docs))
 
 
 # ----------------------------------------------------------------- where the two disagree
 
 
-class Disagreement(namedtuple("Disagreement", "unannounced withheld agreement "
+class Disagreement(namedtuple("Disagreement", "unannounced withheld sizes agreement "
                                               "filed_not_moved not_watched quiet "
-                                              "group_wide share compared")):
+                                              "watched read unconfirmed unread filed_read "
+                                              "unlisted without_document")):
     """ADR 0006's four cases over one month, plus the fifth the table does not have.
 
-    `unannounced` is the loud one and is EMPTY whenever `withheld` is not: a group-wide
-    move is one event, and splitting it into N per-rule findings states N times something
-    nobody observed N times."""
+    A moved rule the Bulletin does not name is in `unannounced`, by name, or counted in
+    `withheld`, {chapter: how many}: a move that took most of a chapter is one event, and
+    naming its rules states hundreds of times something nobody observed hundreds of times.
+    `sizes`, {chapter: (moved, watched)}, is for every chapter that may be given by number."""
 
     __slots__ = ()
 
-    def moved_total(self) -> list:
-        """Every rule this run observed move, announced or not. Computed from the three
-        buckets a moved rule can land in rather than kept as a fourth field: a total that
-        is stored separately is a total that can disagree with its own parts."""
-        return sorted(set(self.unannounced) | set(self.withheld) | set(self.agreement))
+    def unnamed(self) -> int:
+        """Moved rules the Bulletin does not name, by name or by number."""
+        return len(self.unannounced) + sum(self.withheld.values())
+
+    def moved_total(self) -> int:
+        return self.unnamed() + len(self.agreement)
+
+
+def _chapters(numbers) -> Counter:
+    return Counter(n[:3] for n in numbers)
+
+
+def _mostly_moved(observation: Observation) -> set:
+    """The chapters in which more than half of the watched rules moved."""
+    watched = _chapters(observation.watched)
+    return {c for c, n in _chapters(observation.moved).items() if 2 * n > watched[c]}
 
 
 def classify(named: set, observation: Observation) -> Disagreement:
     """Join the notice to the observation. Pure; every input passed in.
 
     THE ASYMMETRY IS DELIBERATE. `moved` is positive evidence, so `unannounced` and
-    `agreement` are claims this run can support. "Did not move" is not observed anywhere
-    -- it is an absence from the drift file -- so `filed_not_moved` is claimed ONLY for a
-    rule the manifest watches AND this run had a baseline for, and every other named rule
-    goes to `not_watched`, which says no hash reading exists rather than saying the hash
-    held still."""
+    `agreement` are claims this run can support. "Did not move" is claimed ONLY for a rule
+    whose text here has a known version; every other named rule goes to `not_watched`, which
+    says nobody can tell rather than saying it held still."""
     if observation is None:
         return None
-    watched, moved = observation.watched, observation.moved
-    # THE ONLY RULES THIS RUN MAY SAY HELD STILL. Watched is not enough: a source with no
-    # recorded baseline was compared to nothing, and one this run reported as unseeded was
-    # compared to nothing on this run either. Both are absent from `moved` for a reason
-    # that is not "the bytes are the same".
-    comparable = (watched & observation.seeded) - observation.unseeded
-    unannounced = sorted(moved - named)
-    group_wide = observation.group_wide
+    moved, still = observation.moved, observation.known - observation.moved
+    unnamed, mostly = sorted(moved - named), _mostly_moved(observation)
+    unannounced = [n for n in unnamed if n[:3] not in mostly]
+    if len(unannounced) > NAMES_AT_MOST:
+        unannounced = []
+    in_chapter, watched = _chapters(moved), _chapters(observation.watched)
     return Disagreement(
-        # WITHHELD, NOT DROPPED. The count and the reason are the finding; the names are
-        # the thing this run declines to assert.
-        unannounced=[] if group_wide else unannounced,
-        withheld=unannounced if group_wide else [],
+        unannounced=unannounced,
+        withheld=dict(sorted((_chapters(unnamed) - _chapters(unannounced)).items())),
+        sizes={c: (in_chapter[c], watched[c]) for c in sorted(in_chapter)},
         agreement=sorted(named & moved),
-        filed_not_moved=sorted((named & comparable) - moved),
-        # EVERY NAMED RULE THIS RUN HAS NO READING FOR -- not watched at all, or watched
-        # with nothing to compare against. Both are `could not check`, and the section that
-        # prints them says which.
-        not_watched=sorted(named - comparable - moved),
-        quiet=len(comparable - moved - named),
-        group_wide=group_wide, share=observation.share, compared=observation.compared,
+        filed_not_moved=sorted(named & still),
+        # EVERY NAMED RULE THIS RUN CANNOT SPEAK ABOUT: not held here, on no listing, its
+        # listing not read, or a text whose version nobody recorded. All are `could not check`.
+        not_watched=sorted(named - still - moved),
+        quiet=len(still - named), watched=len(observation.watched), read=observation.read,
+        unconfirmed=len(observation.unconfirmed - named), unread=observation.unread,
+        filed_read=sorted({observation.days[n[:3]] for n in named & still}),
+        unlisted=observation.unlisted, without_document=observation.without_document,
     )
 
 
@@ -495,19 +427,14 @@ def check_disagreement(named: set, observation: Observation, d: Disagreement) ->
     failures = []
     if d is None:
         return failures
-    comparable = (observation.watched & observation.seeded) - observation.unseeded
     for n in d.filed_not_moved:
-        if n not in comparable:
-            why = ("no source in the manifest watches it" if n not in observation.watched
-                   else "the source that watches it carries no recorded baseline"
-                   if n not in observation.seeded
-                   else "this run reported its source as having no baseline to compare")
+        if n not in observation.known:
             failures.append(Failure(
                 "an-unwatched-rule-is-not-an-unchanged-one", n,
-                f"was filed against by the Bulletin and {why}, so no hash was compared. "
-                "Reporting it as `filed, not yet served` reads its ABSENCE from the drift "
-                "file as an observation that it held still -- could not check, published "
-                "as is not there"))
+                "was filed against by the Bulletin and the watch does not know which version "
+                "the text held here is, so nothing was compared. Reporting it as `filed, not "
+                "yet in force` reads a missing reading as an observation that it held still -- "
+                "could not check, published as is not there"))
         if n in observation.moved:
             failures.append(Failure(
                 "a-filing-with-no-movement-is-not-an-alarm", n,
@@ -519,42 +446,36 @@ def check_disagreement(named: set, observation: Observation, d: Disagreement) ->
             failures.append(Failure(
                 "a-filing-with-no-movement-is-not-an-alarm", n,
                 "was named by the Bulletin, so its movement was announced. Reporting it "
-                "as a change nobody announced is the loud case fired on the quiet one, "
-                "and the loud case is only worth anything if it is rare"))
+                "among the ones this Bulletin does not name is the loud case fired on the "
+                "quiet one, and the loud case is only worth anything if it is rare"))
         if n not in observation.moved:
             failures.append(Failure(
                 "an-unannounced-change-is-reported-first", n,
-                "is reported as a change nobody announced and this run did not observe it "
-                "move. The claim rests on no evidence at all"))
-    if d.group_wide and d.unannounced:
+                "is reported as moved and the watch did not observe it move. The claim rests "
+                "on no evidence at all"))
+    mostly = _mostly_moved(observation)
+    names = [n for n in d.unannounced if n[:3] in mostly]
+    if names or len(d.unannounced) > NAMES_AT_MOST:
         failures.append(Failure(
-            "a-group-wide-move-is-not-per-rule-notice", f"{len(d.unannounced)} rule(s)",
-            f"are named individually as changes nobody announced, out of a run where "
-            f"{d.share:.0%} of the {d.compared} compared source(s) moved together. A move "
-            "that took the whole group is ONE event with one cause (ADR 0010) -- a footer, "
-            "a template, or a stale baseline (#244) -- and naming it per rule publishes "
-            "that many confident findings about rule text that nobody observed"))
-    if d.group_wide and not d.withheld and (observation.moved - named):
-        failures.append(Failure(
-            "a-group-wide-move-is-not-per-rule-notice", "withheld",
-            "is empty on a group-wide run that had unannounced movement to withhold. The "
-            "finding is the count and the reason; dropping both satisfies the rule above "
-            "by reporting nothing at all"))
-    if observation.unjoinable:
-        failures.append(Failure(
-            "the-observation-accounts-for-every-watched-source",
-            ", ".join(sorted(observation.unjoinable)[:5]),
-            f"{len(observation.unjoinable)} watched source(s) carry an id that names no "
-            "rule number, so nothing in this report can be joined to them. They are "
-            "outside the universe this run believes it is watching, and a watched set "
-            "that quietly shrank is a denominator that quietly moved"))
+            "a-chapter-wide-move-is-not-per-rule-notice", f"{len(names or d.unannounced)} rule(s)",
+            "are named one by one, out of chapters where more than half of the watched rules moved, "
+            f"or more than {NAMES_AT_MOST} of them at once. That is ONE event with one cause, and "
+            "naming it per rule publishes that many findings about rule text nobody observed"))
+    expected, given = _chapters(observation.moved - named), _chapters(set(d.unannounced)) + Counter(d.withheld)
+    for c in sorted(set(expected) | set(given)):
+        if expected[c] != given[c] or (c in d.withheld and c in _chapters(d.unannounced)):
+            failures.append(Failure(
+                "every-moved-rule-is-named-or-counted", f"chapter {c}",
+                f"has {expected[c]} moved rule(s) the Bulletin does not name, and the report names "
+                f"{_chapters(d.unannounced)[c]} and counts {d.withheld.get(c, 0)}. Each is in exactly "
+                "one of the two, or a change is lost or told twice"))
     return failures
 
 
 # ---------------------------------------------------------------------------- the report
 
 
-class Report(namedtuple("Report", "census disagreement drift_path unread_months")):
+class Report(namedtuple("Report", "census disagreement unread_months")):
     """One run's whole finding: what was filed, and where it disagrees with what moved."""
 
     __slots__ = ()
@@ -568,16 +489,17 @@ class Report(namedtuple("Report", "census disagreement drift_path unread_months"
         c, d = self.census, self.disagreement
         out = [("month(s) whose bulletin NOBODY HAS READ -- the newest filings this "
                 "report knows nothing about", self.unread_months),
-               ("changes nobody announced", len(d.unannounced) if d else 0),
-               ("a group-wide move, per-rule attribution withheld",
-                len(d.withheld) if d else 0),
-               ("rules filed against with no hash observation at all",
+               ("rules with another version listed at the state that this Bulletin does not name",
+                d.unnamed() if d else 0),
+               ("rules served here as in force that no list names", len(d.unlisted) if d else 0),
+               ("rules the state lists that have no document here", len(d.without_document) if d else 0),
+               ("rules filed against that the watch cannot speak about",
                 len(d.not_watched) if d else 0)]
         # An absent observation is a finding only where the Bulletin named something: with
-        # nothing filed AND nothing hashed there is genuinely nothing this report knows,
+        # nothing filed AND nothing read there is genuinely nothing this report knows,
         # and an issue that says so every month trains its readers to close it unread.
         if d is None and self.census.rows:
-            out.append(("the disagreement could not be computed: no hash observation", 1))
+            out.append(("the disagreement could not be computed: no chapter listing read", 1))
         out += [("rule actions filed", len(c.rows)),
                 ("filings that could not be read, or leave open what is in force",
                  c.filings_unread()),
@@ -600,26 +522,58 @@ def _bullets(numbers, per_line=8) -> list:
     return [", ".join(numbers[i:i + per_line]) for i in range(0, len(numbers), per_line)]
 
 
-def issue_title(c: Census) -> str:
-    return ISSUE_TITLE.format(bulletin=c.bulletin or "unknown bulletin")
+def _by_chapter(entries: list) -> list:
+    """Chapters and their numbers, wrapped."""
+    return ["    " + "; ".join(entries[i:i + 6]) for i in range(0, len(entries), 6)]
+
+
+def issue_title(c: Census, today=None) -> str:
+    return ISSUE_TITLE.format(bulletin=c.bulletin or "unknown bulletin",
+                              month=(today or date.today()).strftime("%B %Y"))
+
+
+def _named_or_by_chapter(numbers, by_chapter: bool) -> list:
+    if not by_chapter:
+        return [f"    {line}" for line in _bullets(numbers)]
+    return ["    By chapter, the names being too many for one issue:", ""] + _by_chapter(
+        [f"{c} ({n})" for c, n in sorted(_chapters(numbers).items())])
 
 
 def issue_body(r: Report) -> str:
-    """The one issue's body. THE LOUD CASE IS FIRST, and everything counted is listed.
+    """The one issue's body. A list of the watch's with more than NAMES_AT_MOST rules is given by
+    chapter, and so is the longest one left while the whole is still too long, so no event at the
+    site makes the issue too long. The Bulletin's own lists are not shortened."""
+    d = r.disagreement
+    # the loud one last: of equally long lists it is the last to lose its names
+    lists = {"unlisted": d.unlisted, "missing": d.without_document, "unannounced": d.unannounced} if d else {}
+    by_chapter = {k for k, numbers in lists.items() if len(numbers) > NAMES_AT_MOST}
+    while True:
+        body = _body(r, by_chapter)
+        named = [k for k, numbers in lists.items() if numbers and k not in by_chapter]
+        if len(body) <= BODY_LIMIT or not named:
+            return body
+        by_chapter.add(max(named, key=lambda k: len(lists[k])))
+
+
+def _body(r: Report, by_chapter: set) -> str:
+    """The body, with the lists in `by_chapter` given by numbers. THE LOUD CASE IS FIRST, and
+    everything counted is listed.
 
     Section order is a rule (`an-unannounced-change-is-reported-first`), not a preference:
     a finding a reader has to scroll past a 549-row census to reach is one nobody reads,
     which is the whole of corpus-toolkit#67."""
     c, d = r.census, r.disagreement
     L = [f"Generated by `{REGENERATE}` from the committed "
-         f"`_meta/bulletin-worklist.yml`. Nothing here was re-fetched.", "",
+         f"`_meta/bulletin-worklist.yml` and the watch's `_meta/oar-watch.tsv` and `_meta/oar-texts.tsv`. "
+         "Nothing here was re-fetched.", "",
          f"**{c.bulletin}** — {c.url}", "",
-         f"Read {c.retrieved}; {c.filings} filing(s), {len(c.rows)} rule action(s).", ""]
+         f"Read {c.retrieved}; {c.filings} filing(s), {len(c.rows)} rule action(s)."
+         + (f" The state's chapter listings were read {d.read}." if d else ""), ""]
 
     if r.unread_months:
         L += [f"> ⚠️ **{r.unread_months} bulletin(s) have been published since "
-              f"{c.bulletin} and nobody has read them.** Everything below describes "
-              f"{c.bulletin} and says NOTHING about the months since. Run "
+              f"{c.bulletin} and nobody has read them.** What is said below about filings is "
+              f"that of {c.bulletin}: nothing they filed is in it. Run "
               "`python3 src/check_bulletin.py` and commit the worklist.", ""]
     L += ["## What this run found", ""]
     L += [f"- {n} {label}" for label, n in r.findings()] or ["- nothing", ""]
@@ -627,51 +581,65 @@ def issue_body(r: Report) -> str:
 
     L += [LOUD_HEADING, ""]
     if d is None:
-        L += [f"{NOT_COMPUTED} No hash observation was available — `{r.drift_path}` "
-              "was not written by this run, so no source was compared. That is not the "
-              "same as nothing having moved: a corpus nobody hashed and a corpus where "
-              "nothing changed produce the identical empty file (ADR 0006).", ""]
-    elif d.group_wide:
-        L += [f"**Per-rule attribution withheld.** {len(d.moved_total())} of the "
-              f"{d.compared} compared source(s) moved in the same run "
-              f"({d.share:.0%}), of which **{len(d.withheld)}** were not named by any "
-              "filing. A move that took the whole group is one event with one cause — a "
-              "footer, a template, or a stale baseline — not that many independent "
-              "unannounced rule changes, so this run reports the group and declines to "
-              "name the rules (ADR 0010; #244 is the live instance).", ""]
-    elif d.unannounced:
-        L += [f"**{len(d.unannounced)} rule(s) moved and no filing named them.** This is "
-              "the one combination that means something changed that nobody announced.",
-              ""] + [f"    {line}" for line in _bullets(d.unannounced)] + [""]
+        L += [f"{NOT_COMPUTED} `{RECORD.name}` holds no reading of any chapter listing, so "
+              "nothing was compared. That is not the same as nothing having moved (ADR 0006).", ""]
+    elif d.unnamed():
+        L += [f"**{d.unnamed()} rule(s) have another version listed at the state than the text held "
+              "here, and this Bulletin does not name them.** An earlier filing took effect, a temporary "
+              "change ran out, a Bulletin not read yet filed it, or something changed that nobody announced: "
+              "the rule's own History line says which. `src/reingest_oar.py --run` takes the new texts and "
+              "makes this list shorter.", ""]
+        withheld = d.withheld
+        if "unannounced" in by_chapter:
+            withheld = dict(sorted((Counter(d.withheld) + _chapters(d.unannounced)).items()))
+        elif d.unannounced:
+            L += [f"    {line}" for line in _bullets(d.unannounced)] + [""]
+        if withheld:
+            L += [f"{sum(withheld.values())} of them are given by chapter and not by name: more than "
+                  "half of the chapter's watched rules moved, which is one event, or the names would be "
+                  "too many for one issue. Each chapter with the rules that moved, of the watched ones:", ""]
+            L += _by_chapter([f"{c} ({d.sizes[c][0]} of {d.sizes[c][1]})" for c in withheld]) + [""]
     else:
-        L += ["None. Every source this run compared and saw move was named by a filing.",
-              ""]
+        L += ["None. Every rule with another version listed at the state was named by a filing.", ""]
+
+    L += [UNLISTED_HEADING, ""]
+    if d is None:
+        L += [f"{NOT_COMPUTED} No chapter listing has been read.", ""]
+    elif d.unlisted:
+        L += [f"**{len(d.unlisted)} rule(s)** are served here as in force and their chapter's list, as last "
+              "read, does not name them: repealed or suspended, renumbered, or a temporary rule that ran out. A person "
+              "decides: only the Bulletin changes a rule's status (ADR 0006).", ""]
+        L += _named_or_by_chapter(d.unlisted, "unlisted" in by_chapter) + [""]
+    else:
+        L += ["None.", ""]
 
     L += [UNCHECKED_HEADING, ""]
     if d is None:
-        L += ["Every rule the Bulletin named: no hash observation exists for this run.", ""]
+        L += ["Every rule the Bulletin named: no chapter listing has been read.", ""]
     else:
-        L += [f"**{len(d.not_watched)} rule(s)** the Bulletin filed against have no hash "
-              "reading at all — no source in `_meta/sources/oar.yml` watches them, or the "
-              "source that does carries no recorded baseline to differ from. Nothing here "
-              "says whether their text moved.", ""]
+        L += [f"**{len(d.not_watched)} rule(s)** the Bulletin filed against are ones the watch "
+              "cannot speak about: their text was taken before versions were recorded, no "
+              "listing names them, or this corpus does not hold them. Nothing here says "
+              "whether their text moved.", ""]
         if d.not_watched:
             L += [f"    {line}" for line in _bullets(d.not_watched)] + [""]
+        L += [f"Besides, for **{d.unconfirmed}** rule(s) that the Bulletin does not name nobody knows whether "
+              f"the text is the version listed (\"not confirmed\"), and **{d.unread}** chapter(s) have not "
+              "been read yet.", ""]
 
     L += [CALM_HEADING, ""]
     if d is None:
         L += ["Not computed — see above.", ""]
     else:
-        L += [f"{len(d.filed_not_moved)} rule(s) were filed against, are watched, carry a "
-              "recorded baseline, and this run did not report them as moved: filed but not "
-              "yet served, or served identically. Recorded, not a fault. `changed-sources."
-              "tsv` lists only what CHANGED, so a source whose fetch failed is absent from "
-              "it exactly as an unchanged one is (corpus-toolkit#160) — a failed fetch "
-              "would land here.", ""]
+        when = f" ({d.filed_read[0]} to {d.filed_read[-1]})" if d.filed_read else ""
+        L += [f"{len(d.filed_not_moved)} rule(s) were filed against and, when their chapters were last read"
+              f"{when}, the state listed the version held here: not in force by then, or filed without a "
+              "change to the text (or the text here was taken since). A change since then shows at the next "
+              "reading, within four weeks. Recorded, not a fault.", ""]
         if d.filed_not_moved:
             L += [f"    {line}" for line in _bullets(d.filed_not_moved)] + [""]
         L += [f"{len(d.agreement)} rule(s) were filed against and moved (agreement); "
-              f"{d.quiet} compared source(s) were silent in both signals.", ""]
+              f"{d.quiet} rule(s) were silent in both signals.", ""]
 
     L += [COUNTS_HEADING, "", "| action | rules |", "|---|---|"]
     L += [f"| {a} | {c.by_action.get(a, 0)} |" for a in check_bulletin.ACTIONS]
@@ -696,13 +664,19 @@ def issue_body(r: Report) -> str:
               "renumber with an unknown target is not a repeal — the text is somewhere:",
               ""] + [f"    {line}" for line in _bullets(c.unknown_targets)] + [""]
 
-    L += ["## Missing from a chapter this corpus mirrors", ""]
+    L += [MISSING_HEADING, ""]
     if c.gaps:
         L += [f"**{len(c.gaps)} rule(s)** were filed against in chapters this corpus "
               "mirrors and are absent from `rules/`. A coverage gap, not a boundary:", ""]
         L += [f"    {line}" for line in _bullets(c.gaps)] + [""]
     else:
-        L += ["None.", ""]
+        L += ["None filed against by this Bulletin.", ""]
+    if d is None:
+        L += ["What the state lists and is not here was not computed: no chapter listing has been read.", ""]
+    elif d.without_document:
+        L += [f"**{len(d.without_document)} rule(s)** are listed by the state and have no document here: "
+              "`src/catalog_oar.py --discover`, then `src/ingest_oar.py --ingest <chapter>`.", ""]
+        L += _named_or_by_chapter(d.without_document, "missing" in by_chapter) + [""]
     return "\n".join(L).rstrip() + "\n"
 
 
@@ -733,8 +707,8 @@ def check_body(r: Report, body: str) -> list:
     # rule existed nothing in `--check` compared their positions: a reworded or reordered
     # section passed CI with the finding buried under a 549-row census, which is
     # corpus-toolkit#67's failure reproduced inside the fix for it.
-    where = {h: body.find(h) for h in (LOUD_HEADING, UNCHECKED_HEADING, CALM_HEADING,
-                                       COUNTS_HEADING)}
+    where = {h: body.find(h) for h in (LOUD_HEADING, UNLISTED_HEADING, UNCHECKED_HEADING,
+                                       CALM_HEADING, COUNTS_HEADING)}
     for h, at in where.items():
         if at < 0:
             failures.append(Failure(
@@ -744,14 +718,14 @@ def check_body(r: Report, body: str) -> list:
                 "nothing returns the same clean answer as one that finds everything in "
                 "the right order"))
     if all(at >= 0 for at in where.values()) and not (
-            where[LOUD_HEADING] < where[UNCHECKED_HEADING] < where[CALM_HEADING]
-            < where[COUNTS_HEADING]):
+            where[LOUD_HEADING] < where[UNLISTED_HEADING] < where[UNCHECKED_HEADING]
+            < where[CALM_HEADING] < where[COUNTS_HEADING]):
         failures.append(Failure(
             "an-unannounced-change-is-reported-first",
             " then ".join(h for h, _ in sorted(where.items(), key=lambda kv: kv[1])),
-            f"is the order this body puts its sections in. `{LOUD_HEADING}` is the one "
-            "combination that means something changed nobody announced, and a finding a "
-            "reader reaches only after scrolling past the census is one nobody reads"))
+            f"is the order this body puts its sections in. `{LOUD_HEADING}` is the one that "
+            "asks for something to be done, and a finding a reader reaches only after "
+            "scrolling past the census is one nobody reads"))
     if len(body) > BODY_LIMIT:
         failures.append(Failure(
             "the-run-files-one-issue", f"{len(body)} characters",
@@ -797,11 +771,10 @@ def check_filing(r: Report, planned: list) -> list:
 
 
 def check_no_observation(r: Report, body: str) -> list:
-    """A run with no hash reading must SAY it has none.
+    """A run with no reading must SAY it has none.
 
-    The failure this rule exists for is a body that renders `0 changes nobody announced`
-    from an observation it never had: a positive claim about Oregon rule text derived from
-    an empty file."""
+    The failure this rule exists for is a body that renders `0 rules moved` from a reading it
+    never had: a positive claim about Oregon rule text derived from nothing."""
     if r.disagreement is not None:
         return []
     # SCOPED TO THE SECTION, because "None." is a truthful answer under other headings
@@ -811,10 +784,9 @@ def check_no_observation(r: Report, body: str) -> list:
     if A_COUNT_OF_RULES_RE.search(section) or NOT_COMPUTED not in section:
         return [Failure(
             "no-observation-is-not-no-disagreement", r.census.bulletin or "this run",
-            "has no hash observation and its issue body reports a disagreement result "
-            "anyway. `changed-sources.tsv` absent means nobody hashed anything, which is "
-            "exactly the file a corpus with no drift produces -- reporting the second is "
-            "the substitution ADR 0006 rejected replacement over")]
+            "has no reading of any chapter listing and its issue body reports a disagreement "
+            "result anyway: `nobody looked` published as `nothing moved`, the substitution ADR "
+            "0006 rejected replacement over")]
     return []
 
 
@@ -828,8 +800,7 @@ def workflow(text):
     """A workflow file's crons and its LIVE run commands, or None if it does not parse.
 
     STRUCTURE, NOT A SUBSTRING SCAN. Both gates below used to ask whether a string appeared
-    anywhere in the file, which a COMMENTED-OUT job satisfies -- `scheduled.yml` explains
-    its own history in 60 lines of comments, and the words `--group oar` sit in them. A job
+    anywhere in the file, which a COMMENTED-OUT job satisfies. A job
     switched off with `if: false`, or a step commented out, would have kept both gates green
     while nothing ran. `on:` is read under both spellings because YAML 1.1 parses the bare
     word as the boolean True and PyYAML still does."""
@@ -850,41 +821,14 @@ def workflow(text):
             if isinstance(st, dict) and "run" in st \
                     and str(st.get("if", "")).strip().lower() != "false":
                 runs.append(" ".join(str(st["run"]).split()))
-        # A JOB THAT `uses:` THE TOOLKIT'S DRIFT WORKFLOW IS A LIVE FETCH of the groups its
-        # `groups:` input names -- every group when it names none. corpus-toolkit ADR 0015
-        # grew that input and this repo's bespoke `monthly-drift` step became such a call, so
-        # a reader that counted only `run:` steps watched `--group oar` vanish from a
-        # workflow that still hashes it on the 5th, and failed a gate about a change that
-        # had not happened. The call is rendered here in the shape the run step had, so the
-        # two predicates below keep asking one question of one list.
-        uses = str(j.get("uses", ""))
-        if "corpus-toolkit/.github/workflows/detect-upstream-changes.yml" in uses:
-            groups = [g.strip() for g in str((j.get("with") or {}).get("groups") or "").splitlines()
-                      if g.strip()]
-            runs.append("corpus-detect-changes " + (" ".join(f"--group {g}" for g in groups)
-                                                     if groups else EVERY_GROUP))
     return crons, runs
-
-
-EVERY_GROUP = "(every group)"
-
-
-def _fetches_group(runs, group) -> bool:
-    """Whether a LIVE step -- a `run:` or a reusable drift call -- fetches `group`.
-
-    A reusable drift call with no `groups:` input fetches every group, which includes this
-    one; `workflow` renders that as `EVERY_GROUP` rather than inventing a `--group` line
-    for a group nobody typed."""
-    return any(f"--group {group}" in r or EVERY_GROUP in r for r in runs)
 
 
 def _runs_that(runs, needle) -> bool:
     """Whether any LIVE run step carries `needle`.
 
-    ONE PREDICATE, because two rules ask it of two different files for two different
-    reasons -- that THIS workflow produces the observation, and that the DRIFT workflow
-    keeps producing one beside it -- and a second spelling is where a flag reworded
-    upstream stops being recognised in one place and not the other."""
+    ONE PREDICATE, because two rules ask it of two different files: that THIS workflow runs
+    this reader, and that the watch's workflow keeps reading the listings beside it."""
     return any(needle in r for r in runs)
 
 
@@ -928,13 +872,6 @@ def check_schedule(text) -> list:
                 f"BUSINESS day, which is as late as the {EARLIEST_DAY}th -- the 1st a "
                 "Saturday, the 2nd a Sunday, the 3rd a Monday holiday. A run before it is "
                 "published reads last month's bulletin and reports it as this month's"))
-    if not _fetches_group(runs, DRIFT_GROUP):
-        failures.append(Failure(
-            "the-scheduled-run-fetches-the-group-this-reader-joins", f"--group {DRIFT_GROUP}",
-            "is the group this reader joins the drift observation on, and the workflow "
-            "fetches a different one. The run would produce a `changed-sources.tsv` with "
-            "no source this module can join, which is byte-identical to a group where "
-            "nothing moved"))
     if not _runs_that(runs, "bulletin_report.py"):
         failures.append(Failure(
             "the-reader-runs-on-the-bulletins-cadence", str(WORKFLOW),
@@ -944,88 +881,44 @@ def check_schedule(text) -> list:
     return failures
 
 
-def check_drift_still_runs(text) -> list:
-    """Hashing still runs beside this, which ADR 0006 requires and this file cannot assume.
+def check_watch_still_runs(text) -> list:
+    """The watch still runs beside this, which ADR 0006 requires and this file cannot assume.
 
-    ADR 0006 REJECTED REPLACEMENT. Hashing is kept for exactly one job it alone can do --
-    detecting change nobody announced -- so a change that quietly dropped `--group oar`
-    from the monthly drift job would leave the loud case of the four-case table
-    permanently empty, and an empty loud case looks like good news."""
+    ADR 0006 REJECTED REPLACEMENT. The watch is the ONLY signal that can see a change nobody
+    announced, so a change that quietly dropped it would leave the loud case of the four-case
+    table permanently empty, and an empty loud case looks like good news."""
     parsed = workflow(text)
     if parsed is None:
-        return [Failure("hash-drift-still-runs", str(DRIFT_WORKFLOW),
-                        "does not exist or does not parse, so nothing hashes the OAR "
-                        "sources on a schedule. ADR 0006 keeps hashing for the one job it "
-                        "alone can do")]
+        return [Failure("the-watch-still-runs", str(WATCH_WORKFLOW),
+                        "does not exist or does not parse, so nothing reads the state's chapter "
+                        "listings on a schedule")]
     crons, runs = parsed
     failures = []
-    if not crons:
-        failures.append(Failure("hash-drift-still-runs", str(DRIFT_WORKFLOW),
-                                "schedules no cron at all, so the drift detection this "
-                                "report reads runs only when somebody asks for it"))
-    if not _fetches_group(runs, DRIFT_GROUP):
+    # weekly: any day of any month, on named days of the week
+    if not any(len(c.split()) == 5 and c.split()[2:4] == ["*", "*"] for c in crons):
+        failures.append(Failure("the-watch-still-runs", ", ".join(crons) or "no cron",
+                                "is not a weekly (or more frequent) schedule. The readings take turns "
+                                "through the chapters, so a rarer one leaves most of them unread"))
+    if not _runs_that(runs, WATCH_STEP):
         failures.append(Failure(
-            "hash-drift-still-runs", f"--group {DRIFT_GROUP}",
-            "is in no LIVE step of the scheduled drift workflow -- neither a `run:` nor a "
-            "`groups:` input on a reusable drift call -- so the OAR sources are no longer "
-            "hashed on the monthly cadence. Hashing is the ONLY signal that can see a "
-            "change nobody announced, and without it `silent` and `unchanged` become the "
-            "same observation -- the substitution ADR 0006 rejected replacement over"))
+            "the-watch-still-runs", WATCH_STEP,
+            "is in no LIVE step of the watch's workflow, so nobody reads the chapter listings and "
+            "`silent` and `unchanged` become the same observation -- the substitution ADR 0006 "
+            "rejected replacement over"))
     return failures
 
 
-def check_drift_filename(source) -> list:
-    """The file this reads is the file the toolkit writes.
-
-    `changed-sources.tsv` is a literal in `corpus_toolkit.sources.changes` and a literal
-    here, with nothing between them. Renamed there, this reads a file nothing writes --
-    and `read_drift` correctly returns None for a file that is not there, so every run
-    would report NO HASH OBSERVATION forever, which is a defensible answer to a question
-    nobody is asking any more."""
-    if source is None:
-        return [Failure(
-            "the-drift-observation-is-the-file-the-toolkit-writes", DRIFT_FILE,
-            "could not be checked against corpus-toolkit: "
-            "`corpus_toolkit.sources.changes` is not importable here. That is a rule this "
-            "run did not apply, not a rule that passed")]
-    if DRIFT_FILE not in source:
-        return [Failure(
-            "the-drift-observation-is-the-file-the-toolkit-writes", DRIFT_FILE,
-            "is the drift observation this module reads and "
-            "`corpus_toolkit.sources.changes` no longer writes a file by that name. This "
-            "report would find no observation on every run, which is indistinguishable "
-            "from a corpus where nothing ever moves")]
-    return []
+WATCH_STEP = "src/oar_watch.py --read"
 
 
 # ------------------------------------------------ surviving a run that cannot finish (#420)
 
-# THE MEASURED BASELINE THIS BUDGET IS SIZED AGAINST, not a guess. The 2026-09-05
-# `monthly-drift` run's `corpus-detect-changes` step hashed 7,477 sources -- every
-# bulletin-cadence group `scheduled.yml` lists, oar included -- from 16:26:41.73Z to
-# 17:33:06.50Z: 3,985 seconds, 0.53 s/source. That matches this issue's own "even half a
-# second per fetch" estimate. Applied to the 6,614-source `oar` group alone (drift-state.json,
-# 2026-09), that is already ~58.7 minutes BEFORE the runner reports back -- inside the
-# 60-minute job budget that cancelled the only run this workflow has ever had (#420), with
-# no room left for upstream latency, which is exactly what varied on 2026-09-06.
-MEASURED_RATE_S_PER_SOURCE = 3985 / 7477
-OAR_SOURCE_COUNT = 6614
-EXPECTED_DRIFT_MINUTES = MEASURED_RATE_S_PER_SOURCE * OAR_SOURCE_COUNT / 60
-
-# THE SHORTEST TAIL A CANCELLED OR SLOW DRIFT STEP MUST LEAVE BEHIND. Setup (checkout,
-# pip, apt) measured under 90 seconds and the report and filing steps read committed data
-# and make at most a few GitHub API calls -- neither scales with the source count. Ten
-# minutes is several times that measured cost, so the job's OWN timeout stops being the
-# thing standing between a slow drift step and a filed report.
-MIN_TAIL_MINUTES = 10
-
 
 def _report_job(text):
-    """The `report` job's own steps, and the job-level `timeout-minutes` over them.
+    """The `report` job's own steps, or None.
 
     A SEPARATE READ FROM `workflow()`, which only ever returns run-command text: whether a
-    step can be trusted to run after an earlier one was cancelled is a question about
-    `if:` and `timeout-minutes`, neither of which `workflow()` keeps."""
+    step can be trusted to run after an earlier one failed is a question about `if:`."""
     try:
         d = yaml.safe_load(text) if text is not None else None
     except yaml.YAMLError:
@@ -1035,8 +928,7 @@ def _report_job(text):
     job = (d.get("jobs") or {}).get("report")
     if not isinstance(job, dict):
         return None
-    steps = [s for s in (job.get("steps") or []) if isinstance(s, dict)]
-    return job.get("timeout-minutes"), steps
+    return [s for s in (job.get("steps") or []) if isinstance(s, dict)]
 
 
 def _find_step(steps, *needles):
@@ -1049,63 +941,22 @@ def _find_step(steps, *needles):
 
 
 def check_survives_incomplete_run(text) -> list:
-    """A slow or failing drift step must not be able to take the report and the filing
-    down with it.
+    """A step that fails must not be able to take the report and the filing down with it.
 
-    THE ONLY RUN THIS WORKFLOW HAS EVER HAD was cancelled by the JOB's own
-    `timeout-minutes` at the drift step, and every step after it -- including the one
-    that files the issue -- was skipped (#420). `continue-on-error: true` on the drift
-    step catches a drift run that FAILS; it does nothing for a job-level timeout, which
-    cancels the whole job regardless of `continue-on-error` anywhere in it. So this checks
-    the other two levers: the drift step must be bounded well inside the job's own
-    budget, with real minutes left over for the steps that report on it, and those steps
-    must be willing to run even when something earlier in the job did not finish."""
+    THE FIRST RUN THIS WORKFLOW EVER HAD was cancelled at a long step before the report, and
+    every step after it -- including the one that files the issue -- was skipped (#420). The
+    long step is gone; the two that report must still be willing to run whatever happened
+    before them."""
     parsed = _report_job(text)
     if parsed is None:
         return [Failure(
             "a-non-completing-run-still-files-its-report", str(WORKFLOW),
             "does not exist, does not parse, or declares no `report` job, so nothing here "
             "can be checked for surviving a slow or failed run")]
-    job_timeout, steps = parsed
-    drift = _find_step(steps, "corpus_toolkit.sources.changes")
+    steps = parsed
     report_step = _find_step(steps, "bulletin_report.py")
     file_step = _find_step(steps, "bulletin_report.py", "--file-issue")
     failures = []
-    if drift is None:
-        return [Failure(
-            "a-non-completing-run-still-files-its-report", "Observe what moved upstream",
-            "no step in the `report` job runs the drift observation any more, so its "
-            "timeout cannot be checked against the job's budget")]
-    if not isinstance(job_timeout, int):
-        failures.append(Failure(
-            "the-drift-step-cannot-exhaust-the-jobs-budget", "timeout-minutes",
-            "the `report` job declares no job-level `timeout-minutes`, so there is no "
-            "budget to check the drift step's own timeout against"))
-    else:
-        step_timeout = drift.get("timeout-minutes")
-        if not isinstance(step_timeout, int):
-            failures.append(Failure(
-                "the-drift-step-cannot-exhaust-the-jobs-budget", "Observe what moved upstream",
-                f"carries no step-level `timeout-minutes`, so it can spend the whole "
-                f"{job_timeout}-minute job budget by itself -- exactly what cancelled the "
-                "2026-09-06 run and skipped every step after it, report and filing "
-                "included (#420)"))
-        else:
-            if job_timeout - step_timeout < MIN_TAIL_MINUTES:
-                failures.append(Failure(
-                    "the-drift-step-cannot-exhaust-the-jobs-budget",
-                    f"{step_timeout}m of {job_timeout}m",
-                    f"leaves only {job_timeout - step_timeout} minute(s) after the drift "
-                    f"step's own timeout for setup, the report and the filing -- fewer "
-                    f"than {MIN_TAIL_MINUTES}, which is not real headroom"))
-            if step_timeout <= EXPECTED_DRIFT_MINUTES:
-                failures.append(Failure(
-                    "the-drift-step-cannot-exhaust-the-jobs-budget", f"{step_timeout}m",
-                    f"is at or below the ~{EXPECTED_DRIFT_MINUTES:.0f}-minute time a full "
-                    f"`--group oar` observation is measured to take "
-                    f"({OAR_SOURCE_COUNT} sources at {MEASURED_RATE_S_PER_SOURCE:.2f} "
-                    "s/source) -- this budget would cut off every normal run, not just a "
-                    "slow one"))
     for step, label in ((report_step, "What the report would say"),
                         (file_step, "File the one issue this run has to file")):
         if step is None:
@@ -1125,14 +976,6 @@ def check_survives_incomplete_run(text) -> list:
     return failures
 
 
-def _toolkit_source():
-    try:
-        from corpus_toolkit.sources import changes
-        return Path(changes.__file__).read_text()
-    except Exception:
-        return None
-
-
 def _text(path: Path):
     try:
         return path.read_text()
@@ -1143,12 +986,8 @@ def _text(path: Path):
 # ------------------------------------------------------------------------------ commands
 
 
-def drift_path() -> Path:
-    return REPO_ROOT / DRIFT_FILE
-
-
 def build() -> tuple:
-    """(Report, failures) from committed data plus whatever drift reading exists."""
+    """(Report, failures) from committed data."""
     worklist = load_worklist()
     if not isinstance(worklist, dict):
         return None, [Failure(
@@ -1156,25 +995,18 @@ def build() -> tuple:
             "is absent or unreadable, so this run has no notice to report. A report built "
             "from no worklist is an empty one, and an empty one reads like a quiet month")]
     c = census(worklist)
+    observation, failures = None, []
     try:
-        manifest = yaml.safe_load(MANIFEST.read_text())
-    except (OSError, yaml.YAMLError):
-        # NAMED, NOT RAISED. Without the manifest the watched set is unknown, so every
-        # named rule would fall outside it and the whole month would report as `not
-        # watched` -- a clean, wrong answer. A gate that dies instead of naming its rule
-        # is what #226 exists to close.
-        return Report(census=c, disagreement=None, drift_path=drift_path().name,
-                      unread_months=months_unread(c.bulletin, date.today())), [Failure(
-            "the-observation-accounts-for-every-watched-source", str(MANIFEST),
-            "is absent or unreadable, so this run does not know which rules hashing "
-            "watches. Every rule would classify as never watched and the report would say "
-            "so with the same confidence it uses for a rule that genuinely has no source")]
-    path = drift_path()
-    observation = read_drift(path, manifest)
+        observation = read_watch(oar_watch.Watch.load(RECORD), oar_watch.documents(), oar_watch.load_texts())
+    except (OSError, ValueError) as e:
+        # NAMED, NOT RAISED: a gate that dies instead of naming its rule is what #226 closed.
+        failures.append(Failure(
+            "the-watchs-record-is-readable", str(RECORD),
+            f"cannot be read ({e}), so this run does not know what the watch saw"))
     d = classify(c.named, observation)
-    failures = check_census(c, check_bulletin.ACTIONS, check_bulletin.CORPUS_STATES)
+    failures += check_census(c, check_bulletin.ACTIONS, check_bulletin.CORPUS_STATES)
     failures += check_disagreement(c.named, observation, d)
-    return Report(census=c, disagreement=d, drift_path=path.name,
+    return Report(census=c, disagreement=d,
                   unread_months=months_unread(c.bulletin, date.today())), failures
 
 
@@ -1185,8 +1017,7 @@ def cmd_check() -> int:
         failures += check_body(r, body) + check_filing(r, issues_for(r))
         failures += check_no_observation(r, body)
     failures += check_schedule(_text(WORKFLOW))
-    failures += check_drift_still_runs(_text(DRIFT_WORKFLOW))
-    failures += check_drift_filename(_toolkit_source())
+    failures += check_watch_still_runs(_text(WATCH_WORKFLOW))
     failures += check_survives_incomplete_run(_text(WORKFLOW))
     if report(failures):
         print(f"\n{len(failures)} bulletin-report violation(s)", file=sys.stderr)
@@ -1201,13 +1032,13 @@ def _census_line(r: Report) -> None:
     d = r.disagreement
     print(f"{r.census.bulletin}: " + ", ".join(f"{n} {l}" for l, n in r.findings()))
     if d is None:
-        print(f"no hash observation ({r.drift_path} absent) — the disagreement was NOT "
-              "computed, which is not the same as no disagreement")
+        print("no chapter listing has been read — the disagreement was NOT computed, which is "
+              "not the same as no disagreement")
     else:
-        print(f"hash: {len(d.moved_total())} of {d.compared} compared source(s) moved "
-              f"({d.share:.0%}){' — GROUP-WIDE, per-rule attribution withheld' if d.group_wide else ''}; "
+        print(f"watch: {d.moved_total()} of {d.watched} watched rule(s) have another version listed at the state; "
+              f"{sum(d.withheld.values())} given by chapter; "
               f"{len(d.agreement)} agreement, {len(d.filed_not_moved)} filed and still, "
-              f"{len(d.not_watched)} filed and never watched, {d.quiet} quiet")
+              f"{len(d.not_watched)} filed and could not check, {d.quiet} quiet")
     print(f"{len(issues_for(r))} issue(s) would be filed")
 
 
@@ -1302,27 +1133,21 @@ def _fixture_worklist(*actions, unread=(), filings=3, bulletin=FIXTURE_BULLETIN)
             "unread_filings": [dict(u) for u in unread], "rules": rules}
 
 
-def _fixture_manifest(*numbers, seeded=True) -> dict:
-    return {"group": DRIFT_GROUP, "sources": [
-        {"id": f"oar-{n}", "url": f"https://x/{n}",
-         "sha256": ("a" * 64) if seeded else ""} for n in numbers]}
-
-
-def _fixture_drift(tmp: Path, *numbers, unseeded=()) -> Path:
-    tmp.write_text("".join(f"oar-{n}\thttps://x/{n}\t{'b' * 64}\t{'c' * 64}\n"
-                           for n in numbers)
-                   + "".join(f"oar-{n}\thttps://x/{n}\t\t{'c' * 64}\n" for n in unseeded))
-    return tmp
-
-
-def _observe(tmp, manifest, *moved, unseeded=()):
-    return read_drift(_fixture_drift(tmp, *moved, unseeded=unseeded), manifest)
+def _observe(numbers, *moved, unknown=(), listed=True):
+    """The watch over `numbers` after one reading: `moved` have another version listed at the state
+    than the text held here, `unknown` a text whose version nobody recorded."""
+    watch = oar_watch.Watch()
+    watch.follow({n[:3] for n in numbers})
+    for chapter in sorted({n[:3] for n in numbers}) if listed else ():
+        watch.see(chapter, {n: ("2" if n in moved else "1",) for n in numbers if n[:3] == chapter},
+                  "2027-01-04")
+    return read_watch(watch, {n: oar_watch.Document("" if n in unknown else "1") for n in numbers}, {})
 
 
 def _report_of(worklist, observation, unread_months=0) -> Report:
     c = census(worklist)
     return Report(census=c, disagreement=classify(c.named, observation),
-                  drift_path=DRIFT_FILE, unread_months=unread_months)
+                  unread_months=unread_months)
 
 
 def _proof_the_census_is_a_faithful_count(check) -> None:
@@ -1432,20 +1257,30 @@ def _proof_one_issue_or_none(check) -> None:
           build()[0].should_file() and len(issues_for(build()[0])) == 1)
 
 
-def _proof_the_four_cases(check, tmp) -> None:
+def _proof_each_month_files_its_own_issue(check) -> None:
+    """The watch's lists have no other way into the tracker: a worklist nobody renewed must not keep
+    them out of it, month after month."""
+    from datetime import date as _date
+    census = _report_of(_fixture_worklist(("999-001-0010", "amend", "held")), None).census
+    check("two runs in one month make the same title, and a run in the next month another one",
+          issue_title(census, _date(2027, 1, 6)) == issue_title(census, _date(2027, 1, 30))
+          != issue_title(census, _date(2027, 2, 6)) and "January 2027" in issue_title(census, _date(2027, 1, 6)))
+
+
+def _proof_the_four_cases(check) -> None:
     """ADR 0006'S TABLE, AND THE FIFTH CASE THE TABLE DOES NOT HAVE.
 
     Every case is built from POSITIVE evidence in the fixture -- a rule that is watched, a
     rule that moved, a rule the bulletin named -- so no outcome here is reached by an
     absence being read as a fact."""
-    # TWENTY WATCHED SOURCES AND TWO THAT MOVED, so the run is 10% and the group-wide
-    # guard is NOT what decides these cases. A four-source fixture with two movers is 50%
+    # TWENTY WATCHED RULES AND TWO THAT MOVED, so the chapter is at 10% and the guard
+    # is NOT what decides these cases. A four-rule fixture with three movers is 75%
     # and every per-rule outcome below would be withheld -- the guard passing the proofs
     # for the classification, which is a proof of the wrong thing.
-    manifest = _fixture_manifest(*[f"999-001-{i:04d}" for i in range(10, 210, 10)])
+    numbers = [f"999-001-{i:04d}" for i in range(10, 210, 10)]
     # 0010 named + moved (agreement); 0020 named + watched + still; 0030 moved + unnamed
     # (LOUD); the rest watched, still, unnamed (quiet); 888-001-0010 named + NOT watched.
-    obs = _observe(tmp, manifest, "999-001-0010", "999-001-0030")
+    obs = _observe(numbers, "999-001-0010", "999-001-0030")
     named = {"999-001-0010", "999-001-0020", "888-001-0010"}
     d = classify(named, obs)
     check("named and moved is agreement", d.agreement == ["999-001-0010"])
@@ -1465,36 +1300,40 @@ def _proof_the_four_cases(check, tmp) -> None:
     body = issue_body(_report_of(_fixture_worklist(*[(n, "amend", "held") for n in
                                                      sorted(named)]), obs))
     check("the loud case is reported FIRST -- before the without-alarm section",
-          body.index("Changed with nobody announcing it")
-          < body.index("Filed, no movement observed"))
+          body.index(LOUD_HEADING) < body.index(CALM_HEADING))
     check("...and before the counts a reader would otherwise scroll past",
-          body.index("Changed with nobody announcing it") < body.index("## Counts"))
-    # WATCHED BUT NEVER SEEDED is the quieter half of the same rule: the source exists,
-    # so `watched` alone would let the claim through, and it has been compared to nothing.
-    dry = dict(manifest)
-    dry["sources"] = [dict(s, sha256="") if s["id"] == "oar-999-001-0020" else s
-                      for s in manifest["sources"]]
-    unbaselined = _observe(tmp, dry, "999-001-0010", "999-001-0030")
-    check("a rule watched by a source with NO recorded baseline is `could not check`, "
-          "never `filed, not yet served`",
-          "999-001-0020" in classify(named, unbaselined).not_watched
-          and "999-001-0020" not in classify(named, unbaselined).filed_not_moved)
+          body.index(LOUD_HEADING) < body.index(COUNTS_HEADING))
+    # ONE MONTH'S BULLETIN CANNOT SAY THAT NOBODY ANNOUNCED IT (#434 said so of 122 rules, many
+    # of them filed in the two months nobody had read).
+    loud = body.split(LOUD_HEADING, 1)[1].split("\n## ", 1)[0]
+    check("...and says where to look, not that nobody announced it",
+          "999-001-0030" in loud and "History" in loud and "earlier filing" in loud)
+    # A TEXT WHOSE VERSION NOBODY RECORDED is the quieter half of the same rule: the state
+    # lists the rule, so `watched` alone would let the claim through, and the text held here
+    # has been compared to nothing.
+    unknown = _observe(numbers, "999-001-0010", "999-001-0030", unknown=("999-001-0020",))
+    check("a rule whose text here has no recorded version is `could not check`, never "
+          "`filed, not yet in force`",
+          "999-001-0020" in classify(named, unknown).not_watched
+          and "999-001-0020" not in classify(named, unknown).filed_not_moved)
     check("...and claiming it held still is caught",
           any(f.rule == "an-unwatched-rule-is-not-an-unchanged-one"
               and f.site == "999-001-0020"
-              for f in check_disagreement(named, unbaselined, classify(
-                  named, unbaselined)._replace(filed_not_moved=["999-001-0020"]))))
-    check("an unwatched rule reported as `filed, not yet served` is caught",
+              for f in check_disagreement(named, unknown, classify(
+                  named, unknown)._replace(filed_not_moved=["999-001-0020"]))))
+    check("...and it is not counted among the quiet ones either",
+          classify({"999-001-0010"}, unknown).quiet == 17)
+    check("an unwatched rule reported as `filed, not yet in force` is caught",
           any(f.rule == "an-unwatched-rule-is-not-an-unchanged-one"
               and f.site == "888-001-0010"
               for f in check_disagreement(named, obs, d._replace(
                   filed_not_moved=["999-001-0020", "888-001-0010"]))))
-    check("a rule the Bulletin NAMED reported as a change nobody announced is caught",
+    check("a rule the Bulletin NAMED reported as one it does not name is caught",
           any(f.rule == "a-filing-with-no-movement-is-not-an-alarm"
               and f.site == "999-001-0010"
               for f in check_disagreement(named, obs,
                                           d._replace(unannounced=["999-001-0010"]))))
-    check("a rule reported as unannounced that this run never saw move is caught",
+    check("a rule reported as moved that the watch never saw move is caught",
           any(f.rule == "an-unannounced-change-is-reported-first"
               and f.site == "999-009-9999"
               for f in check_disagreement(named, obs,
@@ -1506,66 +1345,180 @@ def _proof_the_four_cases(check, tmp) -> None:
                                           d._replace(filed_not_moved=["999-001-0010"]))))
     check("...and the honest classification fires none of them",
           not check_disagreement(named, obs, d))
-    # AN UNSEEDED SOURCE IS NOT A CHANGED SOURCE (ADR 0010, corpus-toolkit#145): it reports
-    # CHANGED every run because it has nothing to differ from.
-    unseeded = _observe(tmp, manifest, "999-001-0030", unseeded=("999-001-0040",))
-    check("a source with no recorded baseline is not counted as one that moved",
-          classify(named, unseeded).unannounced == ["999-001-0030"]
-          and unseeded.unseeded == {"999-001-0040"})
-    # A WATCHED SOURCE THAT NAMES NO RULE is carried, not dropped.
-    odd = dict(manifest)
-    odd["sources"] = manifest["sources"] + [{"id": "oar-chapter-125-index",
-                                             "url": "https://x", "sha256": "a" * 64}]
-    strange = _observe(tmp, odd, "999-001-0030")
-    check("a watched source whose id names no rule is reported, not silently dropped",
-          any(f.rule == "the-observation-accounts-for-every-watched-source"
-              for f in check_disagreement(named, strange, classify(named, strange))))
+    # A RULE THE STATE LISTS AND THIS CORPUS DOES NOT HOLD was compared to nothing.
+    watch = oar_watch.Watch()
+    watch.see("999", {"999-001-0010": ("1",), "999-001-0020": ("5",)}, "2027-01-04")
+    new = classify({"999-001-0020"}, read_watch(watch, {"999-001-0010": oar_watch.Document("1")}, {}))
+    check("a rule filed against that this corpus does not hold is `could not check`",
+          new.not_watched == ["999-001-0020"] and new.watched == 1 and not new.unannounced)
+    # THE READINGS ARE UP TO FOUR WEEKS OLD, and a change since then is not in this report.
+    watch = oar_watch.Watch()
+    watch.follow(("997", "998", "999"))
+    watch.see("999", {}, "2027-01-03")
+    watch.see("998", {}, "2027-01-17")
+    check("the body says from when the watch's readings are, and how many chapters it has none of",
+          "read between 2027-01-03 and 2027-01-17 (1 chapter(s) not yet)"
+          in issue_body(_report_of(_fixture_worklist(), read_watch(watch, {}, {}))))
 
 
-def _proof_a_group_wide_move_is_not_per_rule_notice(check, tmp) -> None:
-    """THE GUARD THAT KEEPS THE LOUD CASE HONEST, fired on the real shape of #244.
+def _proof_the_report_says_only_what_the_record_shows(check) -> None:
+    """A listing can go back to an older version, and a reading can be four weeks old."""
+    watch = oar_watch.Watch()
+    watch.follow(("996", "997", "998", "999"))
+    for chapter, day in (("996", "2026-12-27"), ("998", "2027-01-03"), ("999", "2027-01-17")):
+        watch.see(chapter, {f"{chapter}-001-{i:04d}": ("1",) for i in range(1, 6)}, day)
+    watch.see("999", {f"999-001-{i:04d}": ("2" if i == 1 else "1",) for i in range(1, 6)}, "2027-01-17")
+    docs = {f"998-001-{i:04d}": oar_watch.Document("1") for i in range(1, 6)}
+    docs |= {f"999-001-{i:04d}": oar_watch.Document("1" if i < 4 else "") for i in range(1, 6)}
+    docs |= {n: oar_watch.Document("") for n in ("997-001-0001", "999-001-0009")}     # not read yet; on no list
+    docs["996-001-0001"] = oar_watch.Document("1")     # read before the others, and nothing filed against it
+    named = [(n, "amend", "held") for n in ("998-001-0001", "999-001-0002", "999-001-0005")]
+    body = issue_body(_report_of(_fixture_worklist(*named), read_watch(watch, docs, {})))
 
-    This is the criterion this module could most easily satisfy vacuously: with no drift
-    file the loud list is empty and every rule about it passes. So the guard is fired on a
-    run where 100 of 100 compared sources moved -- what the OARD footer's version bump
-    does to every recorded baseline -- and watched refusing to name them."""
-    numbers = [f"999-001-{i:04d}" for i in range(100)]
-    manifest = _fixture_manifest(*numbers)
-    everything = _observe(tmp, manifest, *numbers)
-    named = {"999-001-0000"}
-    d = classify(named, everything)
-    check("a run where every compared source moved is group-wide", d.group_wide
-          and d.share == 1.0)
-    check("...and names NOT ONE rule as a change nobody announced", d.unannounced == [])
-    check("...while withholding, and saying how many, is the finding", len(d.withheld) == 99)
-    check("...and the body says the attribution was withheld and why",
-          "Per-rule attribution withheld" in issue_body(
-              _report_of(_fixture_worklist(("999-001-0000", "amend", "held")), everything)))
-    check("naming them per rule on a group-wide run is caught",
-          any(f.rule == "a-group-wide-move-is-not-per-rule-notice"
-              for f in check_disagreement(named, everything,
-                                          d._replace(unannounced=sorted(set(numbers) - named)))))
-    check("withholding the names AND the count -- reporting nothing at all -- is caught",
-          any(f.rule == "a-group-wide-move-is-not-per-rule-notice" and f.site == "withheld"
-              for f in check_disagreement(named, everything, d._replace(withheld=[]))))
-    # AND THE GUARD MUST NOT SWALLOW THE FINDING IT EXISTS FOR. One rule moving out of a
-    # hundred is the loud case and is named.
-    one = _observe(tmp, manifest, "999-001-0050")
-    check("a single unannounced change out of 100 compared sources is still NAMED",
-          classify(named, one).unannounced == ["999-001-0050"]
-          and not classify(named, one).group_wide)
-    check("...and the threshold is where the two part company",
-          classify(named, _observe(tmp, manifest, *numbers[:21])).group_wide
-          and not classify(named, _observe(tmp, manifest, *numbers[:20])).group_wide)
+    def section(heading):
+        return body.split(heading, 1)[1].split("\n## ", 1)[0]
+    loud, unchecked, calm = section(LOUD_HEADING), section(UNCHECKED_HEADING), section(CALM_HEADING)
+    check("another version is never called a newer one: a temporary change that ran out brings back an old one",
+          "newer" not in body and "another version" in loud)
+    check("...the three causes are named, and how the list gets shorter",
+          all(words in loud for words in ("earlier filing took effect", "temporary change ran out",
+                                          "Bulletin not read yet", "nobody announced", "src/reingest_oar.py --run")))
+    check("a filed rule that has not moved is said of the day its chapter was last read, not of today",
+          "when their chapters were last read (2027-01-03 to 2027-01-17), the state listed the version held here"
+          in calm and "within four weeks" in calm and "still" not in CALM_HEADING + calm)
+    check("...and the report says of how many unnamed rules nobody knows the version, and what is unread",
+          "for **1** rule(s) that the Bulletin does not name nobody knows whether the text is the version "
+          "listed (\"not confirmed\"), and **1** chapter(s) have not been read yet" in unchecked)
 
 
-def _proof_no_observation_is_not_no_disagreement(check, tmp) -> None:
+def _proof_the_two_lists_of_the_watch(check) -> None:
+    """A rule repealed or run out leaves its list, whatever the Bulletin says; a new one has no document."""
+    watch = oar_watch.Watch()
+    watch.follow(("999",))
+    watch.see("999", {"999-001-0010": ("1",), "999-001-0020": ("1",)}, "2027-01-03")
+    watch.see("999", {"999-001-0010": ("1",), "999-001-0030": ("1",)}, "2027-01-10")
+    docs = {n: oar_watch.Document("1") for n in ("999-001-0010", "999-001-0020")}
+    r = _report_of(_fixture_worklist(filings=0), read_watch(watch, docs, {}))
+    body = issue_body(r)
+    check("both are findings, with something to file though the Bulletin filed nothing",
+          [n for label, n in r.findings() if "in force that no list names" in label] == [1]
+          and [n for label, n in r.findings() if "no document here" in label] == [1] and len(issues_for(r)) == 1)
+    own = body.split(UNLISTED_HEADING, 1)[-1].split("\n## ", 1)[0]
+    check("a rule served here as in force that no list names has its own section, right after the loud one",
+          "999-001-0020" in own and "ADR 0006" in own
+          and body.index(LOUD_HEADING) < body.index(UNLISTED_HEADING) < body.index(UNCHECKED_HEADING))
+    check("...and a suspension is among the causes it names", "repealed or suspended" in own)
+    missing = body.split(MISSING_HEADING, 1)[1]
+    check("a rule the state lists that has no document here is named with the missing ones",
+          "999-001-0030" in missing and "src/ingest_oar.py --ingest" in missing)
+    check("a body that buried the list of rules no list names is caught",
+          any(f.rule == "an-unannounced-change-is-reported-first"
+              for f in check_body(r, body.replace(UNLISTED_HEADING + own, "") + UNLISTED_HEADING + own)))
+
+    def month(moved, unlisted, missing):
+        """Rules in chapters of 300, few of each kind in any one of them."""
+        watch = oar_watch.Watch()
+        chapters = [str(c) for c in range(100, 280)]
+        watch.follow(chapters)
+        docs, kinds = {}, ("moved", "unlisted", "missing")
+        left = dict(zip(kinds, (moved, unlisted, missing)))
+        for i, chapter in enumerate(chapters):
+            share = {k: (left[k] + len(chapters) - 1 - i) // len(chapters) for k in kinds}
+            here = {k: [f"{chapter}-{j:03d}-{n:04d}" for n in range(share[k])] for j, k in enumerate(kinds, 1)}
+            still = [f"{chapter}-004-{i2:04d}" for i2 in range(80)]
+            listed = {n: ("2",) for n in here["moved"]} | {n: ("1",) for n in here["missing"] + still}
+            watch.see(chapter, listed, "2027-01-03")
+            docs |= {n: oar_watch.Document("1") for n in here["moved"] + here["unlisted"] + still}
+        r = _report_of(_fixture_worklist(filings=0), read_watch(watch, docs, {}))
+        return r, issue_body(r)
+    r, body = month(0, 2001, 2001)
+    check("more than 2,000 names in either list are given by chapter instead",
+          "100-002-0000" not in body and "100-003-0000" not in body and "100 (12)" in body
+          and len(body) <= BODY_LIMIT)
+    r, body = month(500, 1900, 2000)
+    check("...and when the three do not fit together, the longest gives way first",
+          "100-001-0000" in body and "100-002-0000" in body and "100-003-0000" not in body and len(body) <= BODY_LIMIT)
+    r, body = month(1900, 1500, 1500)
+    check("...the loud one too, when it is the longest", "100 (11 of " in body and "100-002-0000" in body
+          and "100-003-0000" in body and len(body) <= BODY_LIMIT and not check_body(r, body))
+    r, body = month(1900, 1900, 1900)
+    check("three long lists that do not fit together: still one issue within GitHub's limit, every rule "
+          "named or counted", len(body) <= BODY_LIMIT and not check_body(r, body)
+          and "rule(s) have another version" in body and "100 (11)" in body)
+    check("...and of equally long lists the loud one keeps its names longest",
+          "100-001-0000" in body and "100-002-0000" not in body and "100-003-0000" in body)
+
+
+def _proof_a_chapter_wide_move_is_not_per_rule_notice(check) -> None:
+    """THE GUARD THAT KEEPS THE LOUD CASE HONEST, on 43,000 watched rules in 180 chapters. One
+    event at the site shows only in the chapters read since, so the share is taken by chapter."""
+    of = {str(c): [f"{c}-001-{i:04d}" for i in range(239)] for c in range(100, 280)}
+    numbers = [n for chapter in of.values() for n in chapter]
+
+    def month(moved):
+        obs = _observe(numbers, *moved)
+        r = _report_of(_fixture_worklist(), obs)
+        return obs, r.disagreement, issue_body(r)
+
+    def honest(obs, d, body):
+        return not check_disagreement(set(), obs, d) and len(body) <= BODY_LIMIT
+
+    renumbered = [n for c in range(100, 130) for n in of[str(c)]]
+    obs, d, body = month(renumbered + of["150"][:3])
+    check("30 chapters renumbered completely: each is given with its numbers, not one rule of them by name",
+          d.withheld == {str(c): 239 for c in range(100, 130)} and "100 (239 of 239)" in body
+          and not any(n in body for n in renumbered) and honest(obs, d, body))
+    check("...and the few that moved elsewhere are still named",
+          d.unannounced == of["150"][:3] and of["150"][2] in body)
+    for event, moved in (("40 % of the rules of every chapter", [n for c in of.values() for n in c[:96]]),
+                         ("43,000 rules moved", numbers)):
+        obs, d, body = month(moved)
+        check(f"{event}: every chapter is given with its numbers, and the issue fits",
+              d.unannounced == [] and len(d.withheld) == 180 and sum(d.withheld.values()) == len(moved)
+              and honest(obs, d, body))
+    ordinary = [n for c in range(100, 160) for n in of[str(c)][:6]] + [of[str(c)][6] for c in range(100, 140)]
+    obs, d, body = month(ordinary)
+    check("an ordinary month, 400 moved rules in 60 chapters: all of them are named",
+          d.unannounced == sorted(ordinary) and not d.withheld and all(n in body for n in ordinary)
+          and honest(obs, d, body))
+
+    def caught(rule, **changed):
+        return any(f.rule == rule for f in check_disagreement(set(), obs, d._replace(**changed)))
+    check("a moved rule that is neither named nor counted is caught",
+          caught("every-moved-rule-is-named-or-counted", unannounced=d.unannounced[1:]))
+    check("...and one that is both", caught("every-moved-rule-is-named-or-counted", withheld={"100": 1}))
+    check("...and a chapter told both ways, though its sum is right",
+          caught("every-moved-rule-is-named-or-counted", unannounced=d.unannounced[1:], withheld={"100": 1}))
+    check("...and one rule named twice in the place of another of its chapter",
+          caught("every-moved-rule-is-named-or-counted", unannounced=d.unannounced[:1] * 2 + d.unannounced[2:]))
+
+    few = [f"999-001-{i:04d}" for i in range(20)]
+    half, more = _observe(few, *few[:10]), _observe(few, *few[:11])
+    check("half of a chapter is still named, more than half is not",
+          (classify(set(), half).unannounced, classify(set(), more).withheld) == (few[:10], {"999": 11}))
+    watch = oar_watch.Watch()
+    watch.follow(("999",))
+    watch.see("999", {n: ("2",) for n in few[:8]} | {n: ("1",) for n in few[8:10]}, "2027-01-04")
+    watch.rules.update({n: oar_watch.Rule("2", "2027-01-04", "1") for n in few[:8]})
+    d = classify(set(), read_watch(watch, {n: oar_watch.Document("1") for n in few}, {}))
+    check("a rule on no list cannot move and does not count: 8 moved of 10 listed is more than half",
+          (d.unannounced, d.withheld, d.sizes) == ([], {"999": 8}, {"999": (8, 10)}))
+    check("naming them after all is caught",
+          any(f.rule == "a-chapter-wide-move-is-not-per-rule-notice" for f in check_disagreement(
+              set(), more, classify(set(), more)._replace(unannounced=few[:11], withheld={}))))
+    obs = _observe(numbers, *[n for c in of.values() for n in c[:12]])
+    d = classify(set(), obs)
+    check("...and so are more than 2,000 names", any(
+        f.rule == "a-chapter-wide-move-is-not-per-rule-notice" for f in check_disagreement(
+            set(), obs, d._replace(unannounced=sorted(obs.moved), withheld={}))))
+
+
+def _proof_no_observation_is_not_no_disagreement(check) -> None:
     """COULD NOT CHECK IS NEVER REPORTED AS IS NOT THERE, on the signal whose absence is
-    hardest to see: an unwritten `changed-sources.tsv` is byte-identical to the one a
-    corpus with no drift produces."""
-    manifest = _fixture_manifest("999-001-0010")
-    missing = read_drift(tmp / "nothing-here.tsv", manifest)
-    check("an absent drift file is None, not an empty observation", missing is None)
+    hardest to see: a record nobody has read a listing into shows no rule that moved, and so
+    does one whose every rule held still."""
+    missing = _observe(["999-001-0010"], listed=False)
+    check("a record without a reading is None, not an empty observation", missing is None)
     wl = _fixture_worklist(("999-001-0010", "amend", "held"))
     r = _report_of(wl, missing)
     body = issue_body(r)
@@ -1574,40 +1527,31 @@ def _proof_no_observation_is_not_no_disagreement(check, tmp) -> None:
     check("...and states no count of rules at all in that section",
           not A_COUNT_OF_RULES_RE.search(section))
     check("...and the run still has a finding to file", r.should_file())
-    check("a body that reported a clean disagreement result from no observation is caught",
+    check("a body that reported a clean disagreement result from no reading is caught",
           any(f.rule == "no-observation-is-not-no-disagreement"
               for f in check_no_observation(
                   r, body.replace(NOT_COMPUTED, "None. 0 rule(s) moved unannounced."))))
     check("...and a body that simply stopped mentioning it is caught too",
           any(f.rule == "no-observation-is-not-no-disagreement"
               for f in check_no_observation(r, LOUD_HEADING)))
-    empty_file = _fixture_drift(tmp / "empty.tsv")
-    check("an EMPTY drift file is an observation that nothing moved, and is not None",
-          read_drift(empty_file, manifest) is not None
-          and read_drift(empty_file, manifest).moved == set())
+    still = _observe(["999-001-0010"])
+    check("a reading in which nothing moved is an observation, and is not None",
+          still is not None and still.moved == set() and still.known == {"999-001-0010"})
 
 
-def _wf(cron=CRON, module="python3 src/bulletin_report.py --file-issue",
-        group=None, job_if=None, step_if=None, reusable_groups=None) -> str:
+def _wf(cron=CRON, run="python3 src/bulletin_report.py --file-issue", job_if=None, step_if=None) -> str:
     """A workflow file in the committed one's shape. Real YAML, because both gates parse
     rather than scan -- a fixture that was only a string would prove nothing about the
     thing that broke them, which was a job switched off and a comment left behind."""
-    group = f"changes --group {DRIFT_GROUP}" if group is None else group
-    jobs = {"report": dict(
-        {"if": job_if} if job_if is not None else {},
-        **{"steps": [{"run": group},
-                     dict({"if": step_if} if step_if is not None else {},
-                          **{"run": module})]})}
-    if reusable_groups is not None:
-        # The ADR 0015 shape: the drift job is a call to the toolkit's reusable workflow and
-        # the groups are its input, not a `run:` line. The report step stays a run step.
-        jobs = {"drift": {"uses": "OregonAI/corpus-toolkit/.github/workflows/detect-upstream-changes.yml@v1",
-                          "with": {"groups": "\n".join(reusable_groups)}},
-                "report": {"steps": [{"run": module}]}}
     return yaml.safe_dump({
         "on": {"schedule": [{"cron": cron}] if cron else [], "workflow_dispatch": None},
-        "jobs": jobs,
+        "jobs": {"report": dict({"if": job_if} if job_if is not None else {},
+                                steps=[dict({"if": step_if} if step_if is not None else {}, run=run)])},
     }, sort_keys=False)
+
+
+def _watch_wf(cron="20 13 * * 3", run=f"python3 {WATCH_STEP}", **options) -> str:
+    return _wf(cron=cron, run=run, **options)
 
 
 def _proof_the_two_facts_in_workflow_files(check) -> None:
@@ -1642,100 +1586,51 @@ def _proof_the_two_facts_in_workflow_files(check) -> None:
               for f in check_schedule(_wf(cron="0 15 9 * *"))))
     check("a cron on a workflow that never invokes this reader is caught",
           any(f.rule == "the-reader-runs-on-the-bulletins-cadence"
-              for f in check_schedule(_wf(module="python3 src/something.py"))))
+              for f in check_schedule(_wf(run="python3 src/something.py"))))
     check("...and a workflow whose ONLY step invoking it is switched off with `if: false` "
           "is caught too -- the case a substring scan of the file passed",
           any(f.rule == "the-reader-runs-on-the-bulletins-cadence"
               for f in check_schedule(_wf(step_if=False))))
-    check("a workflow that fetches a different group than this reader joins on is caught",
-          any(f.rule == "the-scheduled-run-fetches-the-group-this-reader-joins"
-              for f in check_schedule(_wf(group="changes --group something-else"))))
     check("...and the COMMITTED workflow satisfies every one of them",
           not check_schedule(_text(WORKFLOW)))
-    drift = _wf(cron="0 14 5 * *", module="python3 -m corpus_toolkit.sources.changes")
-    check("a drift workflow that stopped hashing the OAR group is caught -- the change "
-          "that would leave the loud case permanently empty",
-          any(f.rule == "hash-drift-still-runs"
-              for f in check_drift_still_runs(_wf(cron="0 14 5 * *", group="changes"))))
-    check("...and a drift JOB switched off with `if: false` is caught, which a scan of a "
-          "file that explains its own history in sixty lines of comments would not be",
-          any(f.rule == "hash-drift-still-runs"
-              for f in check_drift_still_runs(_wf(cron="0 14 5 * *", job_if=False))))
-    check("a drift job that CALLS the reusable workflow with the OAR group among its "
-          "`groups:` is a live fetch -- the ADR 0015 shape, which a reader counting only "
-          "`run:` steps failed a gate over",
-          not any(f.rule == "hash-drift-still-runs"
-                  for f in check_drift_still_runs(_wf(cron="0 14 5 * *",
-                                                      reusable_groups=["oam", DRIFT_GROUP]))))
-    check("...and one whose `groups:` OMIT the OAR group is caught",
-          any(f.rule == "hash-drift-still-runs"
-              for f in check_drift_still_runs(_wf(cron="0 14 5 * *", reusable_groups=["oam"]))))
-    check("...and one with NO `groups:` input fetches every group, this one included",
-          not any(f.rule == "hash-drift-still-runs"
-                  for f in check_drift_still_runs(_wf(cron="0 14 5 * *", reusable_groups=[]))))
-    check("a drift workflow with its cron removed is caught",
-          any(f.rule == "hash-drift-still-runs"
-              for f in check_drift_still_runs(_wf(cron=None))))
-    check("a missing drift workflow is caught, and is not a pass",
-          any(f.rule == "hash-drift-still-runs" for f in check_drift_still_runs(None)))
-    check("...and the COMMITTED drift workflow still hashes the OAR group on a cron, in a "
-          "live step", not check_drift_still_runs(_text(DRIFT_WORKFLOW)))
-    check("a toolkit that renamed the drift file out from under this reader is caught",
-          any(f.rule == "the-drift-observation-is-the-file-the-toolkit-writes"
-              for f in check_drift_filename("out = config.root / 'moved-sources.tsv'")))
-    check("a toolkit that could not be read is reported as UNAPPLIED, never as passing",
-          any(f.rule == "the-drift-observation-is-the-file-the-toolkit-writes"
-              for f in check_drift_filename(None)))
-    check("...and the INSTALLED corpus-toolkit still writes the file this reads",
-          not check_drift_filename(_toolkit_source()))
-    check("...and `drift` is a fixture this proof actually built", "cron" in drift)
+    check("a watch that runs every week in a live step is the shape this asks for",
+          not check_watch_still_runs(_watch_wf()))
+    for why, text in (
+            ("a watch workflow that stopped reading the listings -- the change that would leave "
+             "the loud case permanently empty", _watch_wf(run="python3 src/oar_watch.py --check")),
+            ("a watch JOB switched off with `if: false`", _watch_wf(job_if=False)),
+            ("a watch STEP switched off with `if: false`", _watch_wf(step_if=False)),
+            ("a watch workflow with its cron removed", _watch_wf(cron=None)),
+            ("a watch that runs once a month", _watch_wf(cron="20 13 5 * *")),
+            ("a missing watch workflow", None),
+            ("a watch workflow that does not parse", "on: [\n  unbalanced")):
+        check(f"{why} is caught, and is not a pass",
+              any(f.rule == "the-watch-still-runs" for f in check_watch_still_runs(text)))
+    check("...and the COMMITTED watch still reads the listings every week, in a live step",
+          not check_watch_still_runs(_text(WATCH_WORKFLOW)))
 
 
-def _report_wf(job_timeout=105, drift_timeout=90, report_if="always()",
-              file_if="always() && (github.event_name == 'schedule' || inputs.file_issue)",
-              drift_run="python3 -m corpus_toolkit.sources.changes --group oar") -> str:
-    """A `report` job in the committed workflow's shape, carrying the `timeout-minutes`
-    and `if:` attributes `_wf()` does not model -- COMPLETE BUT FOR THE THING UNDER TEST,
-    same discipline as `_wf()` itself. Defaults match what the FIXED workflow declares, so
-    every keyword argument is one knob away from the passing shape."""
-    steps = [dict({"timeout-minutes": drift_timeout} if drift_timeout is not None else {},
-                  **{"name": "Observe what moved upstream", "continue-on-error": True,
-                     "run": drift_run})]
-    steps.append(dict({"if": report_if} if report_if is not None else {},
-                      **{"name": "What the report would say",
-                         "run": "python3 src/bulletin_report.py"}))
-    steps.append(dict({"if": file_if} if file_if is not None else {},
-                      **{"name": "File the one issue this run has to file",
-                         "run": "python3 src/bulletin_report.py --file-issue"}))
-    job = dict({"timeout-minutes": job_timeout} if job_timeout is not None else {},
-              **{"steps": steps})
+def _report_wf(report_if="always()",
+               file_if="always() && (github.event_name == 'schedule' || inputs.file_issue)") -> str:
+    """A `report` job in the committed workflow's shape, carrying the `if:` attributes `_wf()`
+    does not model -- COMPLETE BUT FOR THE THING UNDER TEST, same discipline as `_wf()` itself.
+    Defaults match what the FIXED workflow declares, so every keyword argument is one knob away
+    from the passing shape."""
+    steps = [dict({"if": report_if} if report_if is not None else {},
+                  **{"name": "What the report would say", "run": "python3 src/bulletin_report.py"}),
+             dict({"if": file_if} if file_if is not None else {},
+                  **{"name": "File the one issue this run has to file",
+                     "run": "python3 src/bulletin_report.py --file-issue"})]
     return yaml.safe_dump({"on": {"schedule": [{"cron": CRON}], "workflow_dispatch": None},
-                           "jobs": {"report": job}}, sort_keys=False)
+                           "jobs": {"report": {"steps": steps}}}, sort_keys=False)
 
 
 def _proof_a_non_completing_run_still_files_its_report(check) -> None:
-    """#420: the only run this workflow has ever had was cancelled by the JOB's OWN
-    `timeout-minutes` at the drift step, and every step after it -- including the one
-    that files the issue -- was skipped. `continue-on-error` on the drift step catches a
-    drift run that FAILS; it does nothing for a job-level timeout."""
-    check("a drift step with no step-level timeout is caught -- it can spend the whole "
-          "job budget by itself, exactly what cancelled the 2026-09-06 run",
-          any(f.rule == "the-drift-step-cannot-exhaust-the-jobs-budget"
-              for f in check_survives_incomplete_run(_report_wf(drift_timeout=None))))
-    check("a job with no `timeout-minutes` at all is caught -- there is no budget to "
-          "check the drift step's own timeout against",
-          any(f.rule == "the-drift-step-cannot-exhaust-the-jobs-budget"
-              for f in check_survives_incomplete_run(_report_wf(job_timeout=None))))
-    check("a drift step timeout that leaves fewer than ten minutes for setup, the report "
-          "and the filing is caught",
-          any(f.rule == "the-drift-step-cannot-exhaust-the-jobs-budget"
-              for f in check_survives_incomplete_run(
-                  _report_wf(job_timeout=90, drift_timeout=85))))
-    check("a drift step timeout AT OR BELOW the measured full-`oar`-group runtime is "
-          "caught -- it would cut off every normal run, not just a slow one",
-          any(f.rule == "the-drift-step-cannot-exhaust-the-jobs-budget"
-              for f in check_survives_incomplete_run(_report_wf(drift_timeout=50))))
-    check("a report step left at the default `if:` is caught -- an earlier cancellation "
+    """#420: the first run of this workflow was cancelled at a long step, and every step after
+    it -- including the one that files the issue -- was skipped."""
+    check("a job whose two reporting steps are willing to run after a failure passes",
+          not check_survives_incomplete_run(_report_wf()))
+    check("a report step left at the default `if:` is caught -- an earlier failure "
           "skips it, which is the step #420 found silent",
           any(f.rule == "a-non-completing-run-still-files-its-report"
               for f in check_survives_incomplete_run(_report_wf(report_if=None))))
@@ -1775,6 +1670,8 @@ def _proof_a_month_nobody_read_is_a_finding(check) -> None:
     check("an unread month is a FINDING, so the run has something to file",
           any("NOBODY HAS READ" in label for label, _ in stale.findings())
           and stale.should_file())
+    check("...and it says nothing against what the watch read since",
+          "NOTHING about the months since" not in issue_body(stale) and "filed" in issue_body(stale).split("> ")[1])
     check("...and it is the FIRST thing the issue says, above the loud case",
           issue_body(stale).index("NOBODY HAS READ") < issue_body(stale).index(LOUD_HEADING))
     check("...while a run whose month WAS read says nothing of the kind",
@@ -1797,17 +1694,18 @@ def _proof_the_notice_must_be_readable(check) -> None:
     finally:
         legal_status.WORKLIST = saved
     check("...and the committed worklist reads", isinstance(load_worklist(), dict))
-    saved_manifest = globals()["MANIFEST"]
+    saved_record = globals()["RECORD"]
     try:
-        globals()["MANIFEST"] = REPO_ROOT / "_meta/sources/no-such-group.yml"
+        globals()["RECORD"] = REPO_ROOT / "_meta/no-such-watch.tsv"
         r, failures = build()
-        check("an unreadable source manifest names its rule instead of classifying every "
-              "rule in the month as never watched",
-              any(f.rule == "the-observation-accounts-for-every-watched-source"
-                  for f in failures))
+        check("an unreadable record of the watch names its rule instead of raising, and the "
+              "report says that nothing was compared",
+              any(f.rule == "the-watchs-record-is-readable" for f in failures)
+              and r.disagreement is None)
     finally:
-        globals()["MANIFEST"] = saved_manifest
-    check("...and the committed manifest reads", MANIFEST.exists())
+        globals()["RECORD"] = saved_record
+    check("...and the committed record reads",
+          not any(f.rule == "the-watchs-record-is-readable" for f in build()[1]))
 
 
 def orphaned_proofs(source) -> set:
@@ -1826,20 +1724,20 @@ def orphaned_proofs(source) -> set:
 
 
 def selftest() -> int:
-    import tempfile
     check = Checks()
-    with tempfile.TemporaryDirectory() as td:
-        tmp = Path(td)
-        _proof_the_census_is_a_faithful_count(check)
-        _proof_the_body_carries_what_it_counts(check)
-        _proof_one_issue_or_none(check)
-        _proof_the_four_cases(check, tmp / "drift.tsv")
-        _proof_a_group_wide_move_is_not_per_rule_notice(check, tmp / "wide.tsv")
-        _proof_no_observation_is_not_no_disagreement(check, tmp)
-        _proof_the_two_facts_in_workflow_files(check)
-        _proof_a_non_completing_run_still_files_its_report(check)
-        _proof_a_month_nobody_read_is_a_finding(check)
-        _proof_the_notice_must_be_readable(check)
+    _proof_the_census_is_a_faithful_count(check)
+    _proof_the_body_carries_what_it_counts(check)
+    _proof_one_issue_or_none(check)
+    _proof_each_month_files_its_own_issue(check)
+    _proof_the_four_cases(check)
+    _proof_the_report_says_only_what_the_record_shows(check)
+    _proof_the_two_lists_of_the_watch(check)
+    _proof_a_chapter_wide_move_is_not_per_rule_notice(check)
+    _proof_no_observation_is_not_no_disagreement(check)
+    _proof_the_two_facts_in_workflow_files(check)
+    _proof_a_non_completing_run_still_files_its_report(check)
+    _proof_a_month_nobody_read_is_a_finding(check)
+    _proof_the_notice_must_be_readable(check)
     check("every rule this module can report is declared",
           legal_status.emitted_rules(Path(__file__).read_text()) == set(CHECK_RULES))
     check("...and every declared rule was watched firing, not merely listed",
@@ -1854,7 +1752,7 @@ def selftest() -> int:
     source = Path(__file__).read_text()
     check("a proof written in this file and never called is caught",
           orphaned_proofs(source.replace(
-              "        _proof_a_month_nobody_read_is_a_finding(check)\n", ""))
+              "    _proof_a_month_nobody_read_is_a_finding(check)\n", ""))
           == {"_proof_a_month_nobody_read_is_a_finding"})
     check("...and every proof written in this file is one `selftest()` calls",
           orphaned_proofs(source) == set())
