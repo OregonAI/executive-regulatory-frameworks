@@ -1,5 +1,5 @@
 pyyaml
-corpus-toolkit[mcp,semantic] @ git+https://github.com/OregonAI/corpus-toolkit@v1.42.0
+corpus-toolkit[mcp,semantic] @ git+https://github.com/OregonAI/corpus-toolkit@v1.42.1
 
 # SEMANTIC SEARCH AT SERVE TIME. The server no longer builds or encodes with a local model:
 # the index is built in the image (Dockerfile stage 1, on the static model named in
