@@ -31,9 +31,11 @@ from pathlib import Path
 
 NUMBER = r"\d{3}-\d{3}-\d{4}"
 ID_RE = re.compile(rf"^oar-({NUMBER})(?:-v(\d+))?$")
-# the rsn is read off a pinned source_url: the one definition of that shape
-PINNED_RE = re.compile(r'^source_url:\s*"?https://secure\.sos\.state\.or\.us/oard/'
-                        r'viewSingleRule\.action\?ruleVrsnRsn=(\d+)', re.M)
+# The two addresses of a rule at the state's site, by number and pinned to a version: the one
+# definition of each shape. The rsn is read off a pinned source_url.
+PLAIN_ADDRESS = rf"https://secure\.sos\.state\.or\.us/oard/view\.action\?ruleNumber=({NUMBER})"
+PINNED_ADDRESS = r"https://secure\.sos\.state\.or\.us/oard/viewSingleRule\.action\?ruleVrsnRsn=(\d+)"
+PINNED_RE = re.compile(rf'^source_url:\s*"?{PINNED_ADDRESS}', re.M)
 
 
 def split_id(doc_id: str):

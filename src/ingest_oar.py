@@ -35,13 +35,13 @@ from pathlib import Path
 
 import yaml
 
-from check_source_urls import SOFT_404
 from ingest_lib import fetch_page
 from legal_status import bulletin_status_by_rule, resolve
 from oar_current_version import VERSION_URL as _OCV_VERSION_URL
 from repo_lib import (REPO_ROOT, SNAPSHOT_DIR, Checks, content_hash, division_status,
                       normalize_volatile, oar_rule_path, rule_title_from_html,
                       snapshot_slice, ws_only, snapshot_text)
+from rules_site import SEARCH_PAGE
 
 CATALOG = REPO_ROOT / "_meta/catalog/oar.yml"
 GROUP = REPO_ROOT / "_meta/sources/oar.yml"
@@ -91,10 +91,10 @@ _RESULTS_LIST = re.compile(r"returned \d+ results?\.\s*New Search")
 
 # The OTHER signal, and the one that does not depend on OARD's wording: where the request
 # ENDED UP. OARD answers an ambiguous or unknown ruleNumber with a 302 to
-# ruleSearchResults.action, and check_source_urls.py's SOFT_404 table already declares that
-# fact -- imported here, not retyped, so the ingester and the weekly source-url check cannot
-# disagree about what a results page is (#439).
-SEARCH_RESULTS_URL_MARK = SOFT_404["secure.sos.state.or.us"]
+# ruleSearchResults.action, and rules_site.py already declares that fact -- imported here, not
+# retyped, so the ingester and the weekly source-url check cannot disagree about what a results
+# page is (#439).
+SEARCH_RESULTS_URL_MARK = SEARCH_PAGE
 
 # A rule is fetched by its OWN version id when its bare number is shared (#439): OARD's
 # search lists every record that matches a number -- older and newer rules that were given the
@@ -1239,7 +1239,7 @@ def selftest() -> int:
 
     # #439: A RESULTS PAGE IS RECOGNISED BY WHERE OARD SENT US, not only by what it says.
     # OARD answers an ambiguous or unknown `ruleNumber` with a 302 to ruleSearchResults.action
-    # -- the same signal check_source_urls.py's SOFT_404 table uses. A singular "returned 1
+    # -- the same signal rules_site.py's SEARCH_PAGE is. A singular "returned 1
     # result." did not match the text pattern at all, and neither did any wording OARD changes.
     sr_url = "https://secure.sos.state.or.us/oard/ruleSearchResults.action;JSESSIONID_OARD=x?ruleNumber=1-001-0001"
     one_url = "https://secure.sos.state.or.us/oard/viewSingleRule.action?ruleVrsnRsn=7"
@@ -1249,8 +1249,8 @@ def selftest() -> int:
           is_search_results_page("Your search returned 1 result. New Search | Modify Search"))
     check("a real rule served from viewSingleRule.action is not a results page (#439)",
           not is_search_results_page("586-030-0025 Preliminary Matters (1) text", one_url))
-    check("the url signal is the SOFT_404 table's own entry, not a second copy (#439)",
-          SEARCH_RESULTS_URL_MARK == SOFT_404["secure.sos.state.or.us"])
+    check("the url signal is the rules site reader's own, not a second copy (#439)",
+          SEARCH_RESULTS_URL_MARK is SEARCH_PAGE)
 
     # #439: THE REAL RULE BEHIND A SHARED NUMBER is mirrored from its OWN page, by version id.
     page = (b"<html><body><strong>586-030-0025</strong><br><strong>Preliminary Matters</strong>"
