@@ -102,6 +102,18 @@ SEARCH_RESULTS_URL_MARK = SOFT_404["secure.sos.state.or.us"]
 VERSION_URL = _OCV_VERSION_URL   # one template, owned by oar_current_version (#440)
 
 
+# The title every page of the rules site carries: all 42,904 rule pages saved here, its "not
+# found" page and its error page (measured 2026-12-24). What answers instead when the site
+# takes the reader for a robot comes with HTTP 200 and another title.
+RULES_SITE_TITLE = "Oregon Secretary of State Administrative Rules"
+
+
+def is_rules_site_page(ws_text: str) -> bool:
+    """False when what came back is not a page of the rules site. Such a page says nothing about
+    any rule: the source could not be read."""
+    return RULES_SITE_TITLE in ws_text
+
+
 def is_search_results_page(ws_text: str, final_url: str = "") -> bool:
     """True when this OARD page is a search-results list rather than a single rule: it ended
     on ruleSearchResults.action (the soft-404 signal), or it says it is one."""

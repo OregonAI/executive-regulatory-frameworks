@@ -127,8 +127,10 @@ the Bulletin had marked repealed. A fresh ingest may assert `current` only where
 better information, and must never overwrite a status the Bulletin set. One writer, gated —
 the arrangement `name_basis` and `issuing_body_registry_fault` already use.
 
-**A repealed rule is marked, never deleted.** 66 repeals and 34 suspensions this month land
-on rules we hold. Deleting them breaks the citations that point at them; leaving them
+**A repealed rule is marked, never deleted.** 58 repeals and 25 suspensions this month land
+on rules we hold (corrected on 2026-12-24: 21 lines that ended only a temporary version of a
+rule had been read as repeals and suspensions of the rule; the other counts in this record are
+as first read). Deleting them breaks the citations that point at them; leaving them
 untouched publishes a repealed rule as current under provenance. The status is derived in
 `_meta/catalog/oar.yml` and stamped onto the document from there, so the catalog is the
 writer and the document is a reader.

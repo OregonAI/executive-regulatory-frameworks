@@ -1531,7 +1531,7 @@
   {
    "slug": "department-of-corrections",
    "name": "Department of Corrections",
-   "rules": 920,
+   "rules": 924,
    "parent": null,
    "group": "department-of-corrections",
    "group_name": "Department of Corrections",
@@ -1847,7 +1847,7 @@
   {
    "slug": "department-of-human-services-self-sufficiency-programs",
    "name": "Department of Human Services, Self-Sufficiency Programs",
-   "rules": 528,
+   "rules": 530,
    "parent": "department-of-human-services",
    "group": "department-of-human-services",
    "group_name": "Department of Human Services",
@@ -3245,7 +3245,7 @@
   {
    "slug": "oregon-health-authority-health-systems-division-medical-assistance-programs",
    "name": "Oregon Health Authority, Health Systems Division: Medical Assistance Programs",
-   "rules": 759,
+   "rules": 760,
    "parent": "oregon-health-authority",
    "group": "oregon-health-authority",
    "group_name": "Oregon Health Authority",
@@ -3595,7 +3595,7 @@
   {
    "slug": "oregon-state-treasury",
    "name": "Oregon State Treasury",
-   "rules": 104,
+   "rules": 105,
    "parent": null,
    "group": "oregon-state-treasury",
    "group_name": "Oregon State Treasury",
@@ -4016,7 +4016,7 @@
   {
    "slug": "veterinary-medical-examining-board",
    "name": "Oregon State Veterinary Medical Examining Board",
-   "rules": 33,
+   "rules": 34,
    "parent": null,
    "group": "veterinary-medical-examining-board",
    "group_name": "Oregon State Veterinary Medical Examining Board",
