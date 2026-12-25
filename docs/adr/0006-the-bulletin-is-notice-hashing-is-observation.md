@@ -1,5 +1,10 @@
 # The Bulletin is notice; hashing is observation
 
+> **Amended on 2026-12-24.** The rules are no longer hashed. The observation is the version number
+> that the state's chapter listing names for every rule; see the amendment at the end. The
+> distinction below stands, and so does "neither is the arbiter of the other". The figures, the four
+> rules of the request budget, the rolling sample and the two gates named here are history.
+
 Oregon publishes the **Oregon Bulletin** on the first business day of each month: the
 official digest of rule filings. `src/check_bulletin.py` reads it and writes
 `_meta/bulletin-worklist.yml` — every OAR rule number that month's permanent, temporary and
@@ -181,3 +186,77 @@ Whether the 49 rules the catalog marks `not_served` with the note *"OARD page co
 number (rule likely repealed)"* are in fact repealed. That is inference from absence, hedged,
 and predates this decision; the Bulletin can retire it as a backlog. Their documents currently
 say `current`.
+
+## Amendment (2026-12-24): the observation is the chapter listing, not the hash
+
+**Decided by the owner.** The state gives a rule a new version number (`ruleVrsnRsn`) whenever an
+amendment takes effect, and the listing of a chapter (`displayChapterRules.action`) names, for one
+request, the version in force of every rule of that chapter. `src/oar_watch.py` reads the 180
+listings, 48 each Sunday, so each one once in four weeks, and keeps in `_meta/oar-watch.tsv` which
+version the state lists for every rule. Which version the text here was taken from stands in
+`_meta/oar-texts.tsv`, written by the command that took it. When the two differ, the text here is
+another version. They are two files because they have two writers: the Sunday reading and the refresh
+after a Bulletin are about the same rules in the same week, and in one file they would collide.
+
+The listing also gives the address of each division's page, which prints the whole text of all of its
+rules for one request. The record keeps those addresses. `reingest_oar.py --run` reads every rule
+that the Bulletin or the watch names by whole division, through the same reader
+(`src/rules_site.py`). A filing that is not in force yet moves no text, and a History that would change
+a rule's status is refused and left to a person. `catalog_oar.py --discover` reads only new chapters and those where the record
+lists a rule that the catalog lacks.
+
+**Why.** Hashing asked for three pages a rule: about 20,850 requests a month to reach a sixth of the
+rules, and as many again on the 6th for the monthly report. In December 2026 the state's firewall
+began to refuse some of them. The listings take 48 requests a week and reach every rule but the 15
+of chapter 624, which the site offers no listing for. So the four rules of the request budget become
+one: **every rule of a chapter that has a listing is watched.** Nothing is sampled and nothing is
+seeded from the Bulletin.
+
+**What it was tried on.** In saved pages of 104 amendments that had taken effect, all 104 rules had a
+new number. The numbers are not in order of date: a version gets its number when the agency starts to
+draft it, not when it files it (813-037-0005: a temporary amendment filed on 21 September 2026 has
+number 311026, far below the numbers given out that month). A listing can also go back to an older
+number when a temporary change runs out. So the watch says "another version", never "newer". A filing
+that is not in force yet adds a line to the rule's History and no new number.
+
+The four cases, read with the listing:
+
+| Bulletin | version listed | what it means |
+|---|---|---|
+| names a rule | the one held here | filed but not yet in force |
+| silent | another one | **not in this Bulletin**: an earlier filing has taken effect, a temporary change ran out, a Bulletin not read yet filed it, or nobody announced it. The rule's own History line tells which |
+| names a rule | another one | agreement |
+| silent | the one held here | quiet |
+
+**What is lost, and stated.** A text can change on the site under the same version number: in the
+autumn of 2026 new headings changed pages that the drift run looked at. A hash
+sees that and a listing does not. That is the silent correction this record kept hashing for, so for
+that one case *nothing was reported* no longer means *nothing changed*. It comes out only when the
+text itself is read again. Of the 438 rules that the drift run had last seen changed, 161 are *not
+confirmed* and are named by no list; 91 of them are in 19 divisions that no refresh reads for now.
+The list they come from is `git show 2d677a2a3f:DRIFT.md`.
+
+**What the watch cannot say.** Most texts taken before the watch began carry no version number (740
+saved pages print theirs, and those were noted). While
+the listing has not moved, whether it is the version listed is *not confirmed* until the text is read
+again, and is never reported as unchanged. A rule that leaves its listing is *not listed*; whether it
+was repealed is the Bulletin's to say. `oar_watch.py` and the monthly report name the rules served
+here as in force that left their listing, because nobody files a notice when a temporary rule runs
+out. A listing that could not be read says nothing about its rules. Nor does one that names no rule
+at all where the last reading found some: it is asked for again the next week, and is believed only
+once that last reading is more than 40 days old. A chapter that has never had a rule on its listing
+(chapter 404, Office of Public Defense Services) is read like any other.
+
+**The reading is a guest at the state's site.** One sitting a week, on Sunday: one request at a time,
+a rest after each, and none after the first page that is not the site's own (`src/rules_site.py`). A
+refusal at a chapter read before is a warning, and the chapters not reached come first the next week.
+The run is red only when somebody has to act (`rules-watch.yml` lists when), among them a chapter
+that no reading has covered for 40 days. Nobody works around a refusal.
+
+**Consequences.** The group `oar` stays in `_meta/sources/` with an empty `sources:`, as
+`executive-orders` does, and the drift run no longer lists rules in `DRIFT.md`. The first record
+marks the texts that were already known to be another version: by the version number, by the rule's
+own History or by a filing in the Bulletins of September to December 2026. The weekly link check
+reads the record instead of the site's listings, and opens five unlisted links a week.
+`upstream_tracking` (*hashed* or *not hashed*) no longer tells rules apart and is not shown to agents
+any more.

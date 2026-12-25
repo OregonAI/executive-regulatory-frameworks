@@ -1148,8 +1148,8 @@ def marks_not_filed(before, catalog, worklist) -> list:
 
 
 # The `status:` line of a rule document, read off the text. The whole frontmatter is not
-# parsed here for one field: `mark_upstream_tracking --check` reads every rule document in
-# about two seconds this way and a YAML parse of the same set costs thirty. Applied to the
+# parsed here for one field: reading every rule document this way takes
+# about two seconds and a YAML parse of the same set costs thirty. Applied to the
 # FRONTMATTER BLOCK ONLY -- a rule's verbatim text can print `status:` at the start of a
 # line, and a body line read as the document's legal status would report a disagreement
 # that is not there.

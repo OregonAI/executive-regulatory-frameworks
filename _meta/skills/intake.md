@@ -24,11 +24,10 @@ checklist. Discovery below proceeds per body from the agency's own listing of re
    never trust a `(title TBD)` catalog entry as ground truth.
 1. Seed from the authoritative index pages:
    - DAS policies: https://www.oregon.gov/das/Pages/policies.aspx
-   - OARD single rules (works with plain fetch): https://secure.sos.state.or.us/oard/view.action?ruleNumber=XXX-XXX-XXXX
-     (OARD chapter/division listing pages render via JavaScript and return empty shells to
-     curl — use the per-rule URL, or oregon.public.law for discovery. DAS = chapter 125;
-     State CIO = chapter 128, incl. Division 30 State Information Security, renumbered
-     from 125-800 effective 5/1/2026.)
+   - OAR rules: `python3 src/catalog_oar.py --discover <chapter>` finds a chapter's rules and
+     `python3 src/ingest_oar.py --ingest <chapter>` takes them in. Do not fetch the state's rules
+     site any other way. (DAS = chapter 125; State CIO = chapter 128, incl. Division 30 State
+     Information Security, renumbered from 125-800 effective 5/1/2026.)
    - ORS chapter HTML: https://www.oregonlegislature.gov/bills_laws/ors/ors276A.html
      (pattern: orsNNN.html; windows-1252 encoded)
    - EIS/CSS standards: https://www.oregon.gov/eis/cyber-security-services/pages/guidance-for-state-agencies.aspx

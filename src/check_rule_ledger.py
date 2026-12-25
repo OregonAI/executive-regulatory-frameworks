@@ -20,8 +20,8 @@ bucket #319 measured it in, and by #334, which adopted it in `catalog_oar`, empt
 bucket): four have the full pattern (`legal_status`, `stated_census`, `catalog_agencies`,
 `catalog_oar`), two have `CHECK_RULES` and `_FIRED` with no AST scan (`reingest_oar`,
 `bulletin_report` -- an emitted-but-undeclared refusal these two cannot catch), five have
-`_FIRED` alone (`provenance_spelling`, `catalog_agreement`, `oar_watch_coverage`,
-`seed_oar_watch`, `snapshot_identity`), and none has neither. THIS TICKET
+`_FIRED` alone (`provenance_spelling`, `catalog_agreement`, `snapshot_identity`, and
+`oar_watch_coverage` and `seed_oar_watch`, both retired since), and none has neither. THIS TICKET
 EXTRACTED THE SHAPE FROM THE TWO THAT ALREADY HAD IT WHOLE AND ADOPTED IT IN EXACTLY THOSE
 TWO -- proving the extraction is faithful (identical `--check`/`--selftest` output, before
 and after) is the point, and mixing

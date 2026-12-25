@@ -15,8 +15,8 @@ WHY THIS EXISTS. On 2026-08-28, five of CONTEXT.md's figures were found stale --
 chapters, `81` relations -- staled by a commit that reached every generated view and did
 not reach the glossary. They were corrected by hand in #304. That is the FIFTH hand sweep
 of this shape: #299 and #279 are the same failure in docstrings, and `oar_watch_coverage.py`
-calls its own instance "the ninth case of one fact declared twice with nothing gating
-agreement." The repo had already built FOUR separate bespoke gates for exactly this --
+(retired with the hash watch it measured, 2026-12-24) called its own instance "the ninth case of
+one fact declared twice with nothing gating agreement." The repo had already built FOUR separate bespoke gates for exactly this --
 `chapter-page-count-current`, `note-agrees-with-refresh`, `note-covers-fields`,
 `oar_watch_coverage.py` -- each one regex, one comparison, one failure rule, for one figure.
 This is the general form, so the fifth hand sweep does not need a sixth.
@@ -294,8 +294,8 @@ def line_of(text: str, pos: int) -> int:
 # ------------------------------------------------------------------------- the censuses
 
 # {namespace: () -> {key: int}}. Each callable reads COMMITTED data fresh on every call --
-# no caching ACROSS a run, matching how `legal_status.py` and `oar_watch_coverage.py` read
-# their sources once per invocation -- so a --check run always measures the corpus as it
+# no caching ACROSS a run, matching how `legal_status.py` reads
+# its sources once per invocation -- so a --check run always measures the corpus as it
 # stands right now, never a value memoized from an earlier document read in the same run.
 
 
@@ -346,27 +346,6 @@ def _agencies_measurement() -> dict:
                if isinstance(v, int)})
     out.update({f"relation_{k}": v for k, v in ca.relation_counts(rows).items()})
     return out
-
-
-def _oar_watch_measurement() -> dict:
-    """The OAR hash watch's own coverage measurement (`oar_watch_coverage.measure()`,
-    CONTEXT.md's *Hash observation*), with its two SET-valued fields (`watched_chapters`,
-    `named_chapters`) reduced to their counts -- `measure()` returns the sets themselves
-    because `oar_watch_coverage.py`'s own gate needs the members, not just how many; this
-    namespace only ever needs the count a glossary sentence states."""
-    import oar_watch_coverage as owc
-    manifest = yaml.safe_load(owc.MANIFEST.read_text())
-    worklist = yaml.safe_load(owc.WORKLIST.read_text())
-    rules_dir = owc.REPO_ROOT / "rules"
-    mirrored = {p.name for p in rules_dir.iterdir() if p.is_dir()} if rules_dir.is_dir() \
-        else set()
-    m = owc.measure(manifest, worklist, mirrored)
-    return {
-        "watched": m["watched"], "watched_chapters": len(m["watched_chapters"]),
-        "named": m["named"], "named_chapters": len(m["named_chapters"]),
-        "overlap": m["overlap"],
-        "mirrored_chapters": m["mirrored_chapters"], "mirrored_rules": m["mirrored_rules"],
-    }
 
 
 def _legal_status_docs_measurement() -> dict:
@@ -449,7 +428,6 @@ def _ors_citation_gap_measurement(text=None) -> dict:
 CENSUSES = {
     "oar": _oar_measurement,
     "agencies": _agencies_measurement,
-    "oar_watch": _oar_watch_measurement,
     "legal_status_docs": _legal_status_docs_measurement,
     "ors_citation_gap": _ors_citation_gap_measurement,
 }

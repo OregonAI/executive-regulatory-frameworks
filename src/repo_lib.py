@@ -446,7 +446,9 @@ def _itcs_bounds(lines):
 
 
 RULE_TITLE_HTML_RE = re.compile(
-    r"<strong>\s*(\S+)\s*</strong>\s*<br\s*/?>\s*<strong>(.*?)</strong>", re.S)
+    r"<strong>\s*(?:<a [^>]*>\s*)?([^\s<]+)\s*(?:</a>\s*)?</strong>\s*"
+    r"(?:&nbsp;\s*<strong><span class=\"divTmpMsg\">[^<]*</span></strong>\s*)?"    # a division's page, a temporary text
+    r"<br\s*/?>\s*<strong>(.*?)</strong>", re.S)
 
 
 def rule_title_from_html(raw_html: str, target: str) -> str | None:

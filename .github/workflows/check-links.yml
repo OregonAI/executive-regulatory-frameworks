@@ -65,12 +65,11 @@ jobs:
       # being listed; a host that merely failed once is NOT here, because excluding a
       # working link is how a link check stops being one.
       #
-      # THE STATE'S RULES SITE is not dead, its links are checked in another way. DRIFT.md lists
+      # THE STATE'S RULES SITE is not dead, its links are checked in another way. DRIFT.md listed
       # hundreds of rules and lychee opened them all within a minute. The job below looks every rule
-      # link a document carries up in the site's chapter listings (one request a chapter), and opens
-      # five a week of the 2,600 that are on no listing. The drift job reads every rule in DRIFT.md.
-      # Of the links lychee read itself, one is then checked by nothing: a compilation PDF in
-      # repo-design.md.
+      # link a document carries up in what the weekly watch read off the site's chapter listings, and
+      # opens five a week of the 2,800 that are on no listing. Of the links lychee read itself, one
+      # is then checked by nothing: a compilation PDF in repo-design.md.
       # `python3 src/check_source_urls.py --check` fails if the line for this site goes.
       exclude-urls: |
         ^http://deq05/
@@ -92,14 +91,18 @@ jobs:
 
   # OUR OWN LINKS, which the lychee scope above no longer reads inside verbatim documents: the
   # `source_url` in every document's frontmatter, unless only the drift job reads it. The rule links
-  # (42,904, of which the drift job hashes 6,898 too) are looked up in the state's chapter
-  # listings, a quarter of the chapters each week: about 60 requests, one at a time, and none after
-  # the first page that is not the site's own. The 578 other links are opened every week, with a
+  # (42,904) are looked up in the watch's record of the state's chapter listings
+  # (_meta/oar-watch.tsv, written by rules-watch.yml). Only five links a week that no listing
+  # vouches for are opened at the state's site. The 578 other links are opened every week, with a
   # 40-minute deadline that reports what it did not reach as a warning (exit 0).
-  # See src/check_source_urls.py and src/rules_site.py.
+  # See src/check_source_urls.py and src/oar_watch.py.
   source-urls:
     runs-on: ubuntu-latest
     timeout-minutes: 75
+    # Never two sittings at the rules site at once: rules-watch.yml holds the same group for its own.
+    concurrency:
+      group: rules-site
+      cancel-in-progress: false
     # `actions: read` lets `gh run list` / `gh run download` (default token) read the last run's record.
     permissions:
       contents: read

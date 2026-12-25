@@ -1,80 +1,33 @@
 #!/usr/bin/env python3
-"""Populate _meta/catalog/oar.yml with every chapter's division/rule inventory
-(Gate #1 input for the mass OAR import: run this, review the printed summary,
-THEN run ingest_oar.py on approved chapters). Idempotent and resumable — the
-catalog is written after every chapter, and already-discovered chapters are
-skipped unless --redo is given.
+"""Populate _meta/catalog/oar.yml with every chapter's division and rule numbers, the input to the
+mass import: run this, review the printed summary, THEN run ingest_oar.py on approved chapters.
 
-  python3 src/catalog_oar.py --discover            # all registry chapters
-  python3 src/catalog_oar.py --discover 137 150    # specific chapters
+  python3 src/catalog_oar.py --discover            # new chapters, and those with rules the catalog lacks
+  python3 src/catalog_oar.py --discover 137 150    # these chapters
   python3 src/catalog_oar.py --summary             # counts only, no network
   python3 src/catalog_oar.py --check               # CI: every row matches the declared shape
   python3 src/catalog_oar.py --selftest            # CI: every rule --check enforces fires
 
-Discovery source: OARD itself (secure.sos.state.or.us/oard), since #270 — never
-oregon.public.law, an unofficial mirror measured 2026-08-27 to be missing 5,730
-rules in 325 divisions across the 168 chapters this corpus mirrors, and to be
-missing chapters 419 and 950 entirely. OARD's chapter-number -> internal
-`selectedChapter` id map is published as a static `<select>` on
-`ruleSearch.action` (362 `<option>`s, no JavaScript) and is resolved fresh from
-it every run rather than hardcoded, because it is OARD's internal bookkeeping
-and may move. `displayChapterRules.action?selectedChapter=<id>` then returns
-every division and every CURRENT rule number with its leadline, in one static
-page. Discovery only: rule CONTENT is always fetched from the official OARD
-per-rule URL by ingest_oar.py, same as before. Chapter titles come from the
-agency registry's OAR name (`oar_name` in _meta/catalog/agencies.yml — the title
-this same upstream index prints for the chapter); division titles from OARD's
-own chapter page. The chapter page also prints a leadline beside every rule
-number; nothing in this repo reads it (rule titles are recovered per-rule, from
-the rule's own cached snapshot, by backfill_oar_titles.py) so it is parsed only
-far enough to find the rule number and is not carried into the catalog.
+DISCOVERY reads the state's own rules site (#270; a mirror was measured to lack thousands of rules),
+through `rules_site.RulesSite`: one sitting a run, and nothing from a page that is not the site's own.
+First the chapter menu (`ruleSearch.action`), which gives the site's own id for each chapter, then one
+listing for each chapter worth it: never discovered, or one where the weekly watch's record
+(`oar_watch.py`) lists a rule the catalog does not claim. Rule CONTENT is ingest_oar.py's to fetch.
+Chapter titles are the registry's OAR names (`oar_name` in _meta/catalog/agencies.yml), division titles
+the listing's. The catalog is saved after every chapter, so a run that ends early is simply run again.
+A menu that names no chapter, or lacks more than a few, changes nothing.
 
-EVERY CHAPTER ROW'S `url` IS RE-RESOLVED AGAINST THE ID MAP ON EVERY --discover
-RUN (#280), never carried forward untouched — `refresh_chapter_urls()` applies the
-id_map fetched at the top of this run to every catalogued chapter, whether or not that
-chapter is otherwise skipped this run for already being discovered. OARD gives this
-corpus no chapter-NUMBER-keyed alternative to fall back on instead: measured 2026-08-28,
-`displayChapterRules.action?selectedChapter=<n>` reads `<n>` as an id and only an id — a
-request built from a chapter NUMBER lands on whatever chapter OARD's dropdown happens to
-assign that number to as an id, silently, and `?chapterNumber=`, `?selectedChapterNumber=`
-and `?chapter=` are all ignored outright. So a stored id is refreshed rather than trusted:
-the id map itself is resolved fresh every run regardless (as above), and this is what
-makes that freshness reach the FIELD a reader would actually follow, not just this run's
-in-memory dict. A chapter absent from the id map (624 is the only one today — outside
-OARD's dropdown entirely) never held a `selectedChapter` url to refresh and keeps
-pointing at `ruleSearch.action`'s own chapter picker instead, where a human resolves the
-chapter for themselves. THE FIELD'S SHELF LIFE IS THIS CATALOG'S OWN `retrieved` DATE, not
-the moment a reader clicks it — nothing runs `--discover` continuously, so an id OARD
-renumbers between one run and the next is wrong for exactly that window, until the next run
-resolves it fresh. The weekly link check reads the listings at these addresses once in four
-weeks and fails when one is another chapter's. That window is real and stated rather than hidden; it is
-the same tradeoff the id map itself already accepts by resolving fresh per run instead of
-per click, extended to the field a reader actually follows.
+EVERY CHAPTER ROW'S `url` IS RENEWED FROM THE MENU ON EVERY --discover RUN (#280). The id in it is not
+the chapter's number and may move, and the site has no address by number. A chapter the menu lacks
+(624) keeps the address it had and is marked `not_in_oard_dropdown` until the menu names it.
 
-WEIGHED AGAINST THE TICKET'S OTHER HONEST OPTION -- store the chapter NUMBER only and
-resolve `url` at read time -- and rejected for now, not on principle: that option closes
-the window this one leaves open, at the cost of a live network fetch (a full re-walk of
-`ruleSearch.action`'s dropdown, the same request this module already makes once per
-`--discover` run) at every point of use instead of once per run. Two readers follow this field
-between `--discover` runs: `oar_current_version.py` and the weekly `check_source_urls.py`
-(through `rules_site.py`). Both make sure that the page lists the chapter they asked for, so an
-id that moved is reported and never read as another chapter, and the extra request would tell
-them nothing more. The two options were never a question of which is more correct, only of where
-the volatility is cheapest to carry today.
-
-MERGE, NEVER REPLACE: OARD's chapter listing is a CURRENT rules view, so a
-rule already in this catalog and absent from it is history (a renumber or a
-repeal), not gone — and this corpus keeps history because deleting a document
-breaks every citation pointing at it. Existing per-rule statuses
-(ingested/renumbered/not_served/...) are preserved on merge, and
-`merge_divisions` + `WouldRemoveRules` (below) make that the rule of this
-module rather than a habit: a run whose merge would still drop a rule row
-already held REFUSES to save, rather than silently narrowing the catalog."""
+MERGE, NEVER REPLACE: a listing shows current rules, so a rule already in this catalog and absent from
+it is history (a renumber or a repeal), not gone, and deleting it would break every citation pointing
+at it. Statuses are kept on merge, and `merge_divisions` + `WouldRemoveRules` (below) make that the
+rule of this module: a run whose merge would drop a rule row already held REFUSES to save."""
 import ast
 import re
 import sys
-import time
-import urllib.request
 from collections import Counter, namedtuple
 from datetime import date
 from html import unescape
@@ -84,17 +37,18 @@ sys.path.insert(0, str(Path(__file__).parent))
 
 import yaml
 
+import oar_watch
 import write_site_scan
 from check_rule_ledger import RuleLedger
 from ingest_status import HELD_INGEST_STATUSES, INGEST_STATUS_VALUES
 from repo_lib import REPO_ROOT, Checks, division_status, oar_rule_path
+from rules_site import BASE, RulesSite, SittingOver, WrongPage
 
-OARD_BASE = "https://secure.sos.state.or.us/oard"
+OARD_BASE = BASE.rstrip("/")
 CHAPTER_LIST_URL = f"{OARD_BASE}/ruleSearch.action"
 CATALOG = REPO_ROOT / "_meta/catalog/oar.yml"
 SRC = REPO_ROOT / "src"
 REGISTRY = REPO_ROOT / "_meta/catalog/agencies.yml"
-UA = "executive-regulatory-frameworks (+https://github.com/OregonAI/executive-regulatory-frameworks)"
 TODAY = date.today().isoformat()
 
 # THE CHAPTER -> INTERNAL ID MAP, resolved at run time (#270). `value="<id>"` is OARD's
@@ -107,12 +61,6 @@ DIVISION_RE = re.compile(
 RULE_RE = re.compile(
     r"<p><strong><a href='[^']*?ruleVrsnRsn=\d+'>(\d{3}-\d{3}-\d{4})</a></strong>"
     r"&nbsp;&nbsp;(.*?)</p>", re.S)
-
-
-def get(url: str) -> str:
-    req = urllib.request.Request(url, headers={"User-Agent": UA})
-    with urllib.request.urlopen(req, timeout=60) as resp:
-        return resp.read().decode("utf-8", errors="replace")
 
 
 def load_catalog():
@@ -149,7 +97,7 @@ INITIAL_NOTE = (
     "OARD's dropdown) points at `ruleSearch.action`'s own chapter picker instead. The "
     "field's shelf life is this catalog's own `retrieved` date, not the moment a reader "
     "clicks it: an id OARD renumbers between one --discover run and the next is wrong for "
-    "exactly that window, until the next run resolves it fresh. The weekly link check reads "
+    "exactly that window, until the next run resolves it fresh. The weekly watch reads "
     "the listings at these addresses once in four weeks and fails when one is another chapter's.")
 
 
@@ -208,6 +156,9 @@ class WouldRemoveRules(Exception):
             f"in the catalog: {preview}{more}")
 
 
+MAY_LACK = 3    # chapters with a list address that the menu may lack and still be believed
+
+
 def chapter_id_map(raw: str) -> dict:
     """Chapter number -> OARD's internal `selectedChapter` id, read from the
     `ruleSearch.action` dropdown. Resolved fresh every run rather than hardcoded (#270):
@@ -215,47 +166,29 @@ def chapter_id_map(raw: str) -> dict:
     return {chapter: chapter_id for chapter_id, chapter in CHAPTER_OPTION_RE.findall(raw)}
 
 
+def menu_not_whole(cat: dict, id_map: dict) -> str:
+    """Why this chapter menu is not to be believed, "" when it is. A menu read wrongly would mark every
+    chapter it lacks as not offered, and the weekly watch would drop their rules. A few chapters may go."""
+    lacks = [c["chapter"] for c in cat["chapters"] if "displayChapterRules.action" in (c.get("url") or "")
+             and not c.get("not_in_oard_dropdown") and c["chapter"] not in id_map]
+    if not id_map:
+        return "it names no chapter"
+    if len(lacks) <= MAY_LACK:
+        return ""
+    return (f"it lacks {len(lacks)} chapters the catalog has: {', '.join(lacks)}. If they have really left, give "
+            f"each `not_in_oard_dropdown: true` in the catalog")
+
+
 def refresh_chapter_urls(cat: dict, id_map: dict) -> int:
-    """Re-resolve every already-catalogued chapter's `url` against THIS run's own
-    `id_map` (#280). `chapter_id_map()` was already re-fetched fresh every run before this
-    function existed; what was missing was anything that APPLIED that freshness to a
-    chapter's stored `url` once the chapter itself was no longer being walked --
-    `cmd_discover`'s already-discovered skip exists to avoid re-fetching and re-parsing a
-    chapter's own rules page every run, and had nothing to do with the id map, but it was
-    ALSO the only place `url` got written, so a skipped chapter kept whatever id an earlier
-    run had resolved, however long ago -- exactly the volatility `chapter_id_map()`'s own
-    docstring warns about, just not carried through to the field a reader clicks.
-
-    Measured 2026-08-28 that OARD has no chapter-NUMBER-keyed alternative to fall back on:
-    treating chapter 125's own NUMBER as if it belonged in the id slot --
-    `displayChapterRules.action?selectedChapter=125` -- served chapter 661, because 125 is
-    what OARD's dropdown assigns as the ID of a wholly different chapter, not what it
-    accepts as a chapter number. `?chapterNumber=125` and `?selectedChapterNumber=125` are
-    silently ignored, byte-identical (5,505 bytes, sha256 9f5b802449bd...) to the error
-    page a request with no parameter at all gets, which itself carries an explicit
-    `<div class="errors">...Error retrieving chapter and current rules.</div>`.
-    `?chapter=125` is ALSO ignored but not identically -- a shorter, different page (5,320
-    bytes, sha256 9fe7ee537c27...) that silently drops that error block rather than
-    reproducing it, so this one fails more quietly than the other two, not the same way.
-    None of the three route to a chapter by number regardless, so the distinction changes
-    nothing about the fix: the
-    id is the only key `displayChapterRules.action` accepts, so re-resolving it every run
-    -- rather than deriving a URL from the chapter number, which OARD gives this corpus no
-    way to do -- is the fix: a stale id is refreshed, not carried.
-
-    Every row whose chapter is in `id_map` gets its url set to what that map says today,
-    UNCONDITIONALLY -- cheap, since `id_map` is one dict already held in memory and this
-    touches no network. A chapter absent from `id_map` (624 is the live instance: not in
-    OARD's dropdown, so it never held a `selectedChapter` url and there is nothing here to
-    re-resolve it against) is left exactly as it is, same as `ChapterNotListed` already
-    treats it elsewhere in this module. Returns how many rows' `url` actually changed, so a
-    caller can report it rather than silently rewrite all 169 mapped rows to say the same
-    thing (170 catalogued chapters, minus 624, the one `id_map` never carries)."""
+    """Set every catalogued chapter's `url` to what this run's menu gives it, and take away the mark
+    that the site does not offer it (#280). A chapter the menu lacks is left as it is. Returns how many
+    addresses changed."""
     changed = 0
     for c in cat.get("chapters", []):
         chapter_id = id_map.get(c["chapter"])
         if chapter_id is None:
             continue
+        c.pop("not_in_oard_dropdown", None)     # offered again, whether or not this run walks it
         new_url = f"{OARD_BASE}/displayChapterRules.action?selectedChapter={chapter_id}"
         if c.get("url") != new_url:
             changed += 1
@@ -266,18 +199,9 @@ def refresh_chapter_urls(cat: dict, id_map: dict) -> int:
 def parse_chapter_rules(raw: str) -> list:
     """One `displayChapterRules.action` page -> [(division, title, [rule_number, ...])].
 
-    Pure parsing, no network -- the seam `--selftest` exercises directly. Each division's
-    heading is printed TWICE on the page (once as "Division N - TITLE", once as bare
-    "TITLE"); matching only the "Division N -" form and slicing the raw HTML between one
-    match and the next is what keeps a division's rules from leaking into its neighbour's,
-    and needs `re.S` -- a title that wraps a newline (`INTELLECTUAL PROPERTY\\n`) is exactly
-    where a `.` without DOTALL silently drops 23 of chapter 813's 82 divisions.
-
-    RULE_RE's second group matches the leadline text printed beside each rule number, which
-    the page requires `re.S` to reach across too (a leadline that wraps a newline before its
-    closing `</p>` is chapter 813 division 4, live) -- but nothing in this module or its
-    callers reads the captured text itself (module docstring), so it is discarded here
-    rather than threaded through merge_divisions and the catalog schema for no reader."""
+    Each heading is printed twice, once as "Division N - TITLE" and once bare: only the first form is
+    matched, and the page is cut there, so no division takes its neighbour's rules. Titles and leadlines
+    wrap over lines, hence re.S. The leadline is read and dropped: nothing wants it."""
     matches = list(DIVISION_RE.finditer(raw))
     divisions = []
     for i, m in enumerate(matches):
@@ -919,21 +843,27 @@ def cmd_check(catalog_path=None) -> int:
     return 0
 
 
-def discover_chapter(ch: str, title: str, chapter_id: str, cat: dict) -> tuple:
-    """Fetch one chapter's divisions + rule numbers from OARD; merge into cat preserving
-    existing rule statuses. Returns
-    (n_divisions, n_divisions_added, n_rules, n_new, n_claimed_elsewhere)."""
-    raw = get(f"{OARD_BASE}/displayChapterRules.action?selectedChapter={chapter_id}")
-    time.sleep(0.2)
-    discovered = parse_chapter_rules(raw)
+def still_listed(divisions: list) -> bool:
+    """Whether the catalog holds a rule here that the state has not been seen to drop."""
+    return any(HISTORY_MARK not in (r.get("note") or "") for d in divisions
+               if VANISHED_DIVISION_MARK not in (d.get("note") or "") for r in d.get("rules") or [])
 
+
+def discover_chapter(ch: str, title: str, chapter_id: str, cat: dict, site: RulesSite) -> tuple:
+    """Read one chapter's listing and merge it into cat, keeping the statuses held. Returns
+    (n_divisions, n_divisions_added, n_rules, n_new, n_claimed_elsewhere)."""
     existing = next((c for c in cat["chapters"] if c["chapter"] == ch), None)
+    url = f"{OARD_BASE}/displayChapterRules.action?selectedChapter={chapter_id}"
+    listing = site.chapter_listing(ch, url, may_be_empty=not still_listed((existing or {}).get("divisions") or []))
+    discovered = parse_chapter_rules(listing.html)
+    read = {n for _, _, numbers in discovered for n in numbers}
+    headings = {f"{ch}-{d.zfill(3)}" for d, _, _ in discovered}
+    if read != set(listing.rules) or not set(listing.divisions) <= headings:
+        # The page is whole and this parser cannot read all of it: nothing may be marked as gone for that.
+        raise WrongPage(f"{url}: the listing has {len(listing.rules)} rule(s) in {len(listing.divisions)} "
+                        f"division(s), and only {len(read)} in {len(discovered)} can be read with their titles")
     if not discovered and not (existing or {}).get("divisions"):
-        # A FETCH THAT FOUND NOTHING IS NOT A DISCOVERY (#259, carried over to OARD). The
-        # id came straight from OARD's own dropdown, so a real chapter with genuinely zero
-        # current divisions is not ruled out -- but neither is a transient or malformed
-        # response, and `get()` cannot tell the two apart. Could not check, written as is
-        # not there.
+        # A LISTING WITHOUT A DIVISION IS NOT A DISCOVERY (#259): nothing is written or stamped.
         raise DiscoveredNothing(ch)
 
     old_divisions = (existing or {}).get("divisions", [])
@@ -950,17 +880,9 @@ def discover_chapter(ch: str, title: str, chapter_id: str, cat: dict) -> tuple:
         raise WouldRemoveRules(ch, missing)
 
     if existing is None:
-        # `url` is set here ONLY because this row does not exist yet for
-        # `refresh_chapter_urls` (#280) to have already reached in cmd_discover's pass
-        # over `cat["chapters"]`, which runs before this loop. An EXISTING row's `url` is
-        # not touched here at all -- that pass already set it from this same id_map, and
-        # writing it twice from the same formula in the same run is not a second writer
-        # so much as an invitation for the two to be read as independent someday. One
-        # writer for a row that already exists; this is only the one-time exception for a
-        # row that, until this line, did not.
+        # A new row only: refresh_chapter_urls has already renewed the address of those there were.
         existing = {"chapter": ch, "title": title,
-                    "url": f"{OARD_BASE}/displayChapterRules.action?selectedChapter={chapter_id}",
-                    "divisions": []}
+                    "url": url, "divisions": []}
         cat["chapters"].append(existing)
     existing["title"] = title
     n_new = sum(1 for d in new_divisions for r in (d.get("rules") or [])
@@ -969,10 +891,6 @@ def discover_chapter(ch: str, title: str, chapter_id: str, cat: dict) -> tuple:
     n_divisions_added = sum(1 for d in new_divisions if d["division"] not in old_division_numbers)
     existing["divisions"] = new_divisions
     existing["discovered"] = TODAY
-    # SELF-CLEARING (#270 follow-up): this chapter WAS just found in OARD's dropdown and
-    # walked, so whatever an earlier run's NOT LISTED refusal recorded on this row is no
-    # longer true. See the marker's own write site below in cmd_discover.
-    existing.pop("not_in_oard_dropdown", None)
     # RECORDED, NOT SILENT (#237, #270): named on the row itself so a reader of the catalog
     # -- not just this run's stdout -- sees why OARD names more rules for this chapter than
     # this row lists. Cleared when a later run finds nothing to record, rather than left
@@ -1014,51 +932,32 @@ def registry_chapters(reg: dict) -> list:
     return chapters
 
 
-def run_discovery(chapters: list, cat: dict, id_map: dict, only: list,
-                   discover_fn=discover_chapter) -> dict:
-    """The assembled body of a --discover run, once `chapters` and `id_map` are already
-    resolved: the #280 url-refresh call plus the per-chapter loop, EXTRACTED from
-    `cmd_discover` (#280 follow-up) so the wiring between them is something a selftest can
-    reach without network, not only the four `refresh_chapter_urls()` calls a selftest
-    already made in isolation.
+def chapters_to_walk(chapters: list, cat: dict, watch: oar_watch.Watch) -> dict:
+    """{chapter: how many rules the weekly record lists there that the catalog does not claim}, for the
+    chapters worth a request: those with such a rule, and those never discovered."""
+    claimed = catalog_claimed_numbers(cat)
+    lacks = Counter(n[:3] for n, r in watch.rules.items() if r.listed != oar_watch.NONE and n not in claimed)
+    discovered = {c["chapter"] for c in cat["chapters"] if c.get("discovered")}
+    return {ch: lacks[ch] for ch, _ in chapters if ch not in discovered or lacks[ch]}
 
-    That distinction is not decorative. Sabotage-tested against this repo's own working
-    tree: deleting `n_urls_changed = refresh_chapter_urls(cat, id_map)` from what was then
-    inline in `cmd_discover` left `--selftest` printing OK, because every #280 check
-    called `refresh_chapter_urls()` directly -- proving the helper works, never that
-    `cmd_discover` actually calls it. `cmd_discover` now HAS no code path of its own that
-    could drop this call silently: it delegates the whole assembly here, so a selftest
-    against `run_discovery` is a selftest against what a real run executes, not a
-    parallel reimplementation of it that could drift from the real one the way the four
-    isolated checks did.
 
-    `discover_fn` is injectable so a caller can drive the loop without touching the
-    network at all, by supplying `chapters`/`cat` that route every chapter through the
-    already-discovered skip below (real `--discover` runs always pass the default,
-    `discover_chapter`). Returns a dict of the totals `cmd_discover` prints."""
-    # RE-RESOLVED EVERY RUN, EVEN FOR A CHAPTER THIS RUN OTHERWISE SKIPS OR DOES NOT
-    # TARGET (#280): `id_map` is a fetch of OARD's WHOLE dropdown regardless of `only`, so
-    # applying it to every catalogued row costs no extra network call and closes the gap
-    # the already-discovered skip below left open -- a chapter's `url` used to go stale
-    # the moment nobody happened to re-walk its rules page.
+def run_discovery(chapters: list, cat: dict, id_map: dict, walk, site: RulesSite) -> dict:
+    """The run itself, once the menu is read: every catalogued chapter's address is renewed, a chapter of
+    `chapters` that the menu lacks is marked, and those of `walk` are read and merged, the catalog saved
+    after each. Returns the totals `cmd_discover` prints."""
     n_urls_changed = refresh_chapter_urls(cat, id_map)
 
-    total_d = total_da = total_r = total_new = total_claimed = skipped = 0
+    total_d = total_da = total_r = total_new = total_claimed = done = 0
     found_nothing = []
     not_listed = []
     failed = []
-    for i, (ch, title) in enumerate(chapters, 1):
+    not_reached, why_over = [], ""
+    for ch, title in chapters:
         existing = next((c for c in cat["chapters"] if c["chapter"] == ch), None)
         pre_rule_count = sum(len(d.get("rules") or []) for d in (existing or {}).get("divisions", []))
         if ch not in id_map:
-            # A RECORDED REFUSAL, not a silent skip (#270, same shape as #259's
-            # DiscoveredNothing): checked -- and reported -- on EVERY run, ahead of the
-            # already-discovered skip below, because a chapter's absence from OARD's
-            # dropdown is a fact about this run and not something one run can clear for
-            # every run after it. The catalog entry is left exactly as it was, except for
-            # the marker below, which makes the refusal survive on the row itself and not
-            # just in this run's stdout -- and self-clears in discover_chapter the day the
-            # chapter reappears in the dropdown, rather than asserting it forever.
+            # A recorded refusal (#270), reported on every run whether or not the chapter is walked. The row
+            # keeps the mark until refresh_chapter_urls finds the chapter in the menu again.
             e = ChapterNotListed(ch, len(id_map))
             if existing is not None:
                 existing["not_in_oard_dropdown"] = True
@@ -1066,12 +965,15 @@ def run_discovery(chapters: list, cat: dict, id_map: dict, only: list,
             print(f"NOT LISTED chapter {ch} ({title[:50]}): {e} — catalog entry untouched "
                   f"({pre_rule_count} rules held), and the next run will try again")
             continue
-        if (existing and existing.get("discovered") and not only
-                and "--redo" not in sys.argv):
-            skipped += 1
+        if ch not in walk:
             continue
+        done += 1
         try:
-            nd, nda, nr, nn, nc = discover_fn(ch, title, id_map[ch], cat)
+            nd, nda, nr, nn, nc = discover_chapter(ch, title, id_map[ch], cat, site)
+        except SittingOver as e:     # every later call raises it too, and sends nothing
+            not_reached.append(ch)
+            why_over = str(e)
+            continue
         except DiscoveredNothing as e:
             found_nothing.append(ch)
             print(f"NOT DISCOVERED chapter {ch}: {e} — no entry written, not marked "
@@ -1085,11 +987,7 @@ def run_discovery(chapters: list, cat: dict, id_map: dict, only: list,
             print(f"REFUSED chapter {ch}: {e}", file=sys.stderr)
             raise
         except Exception as e:
-            # COULD NOT CHECK IS NEVER IS NOT THERE (CONTEXT.md): a transient fetch error
-            # or a malformed page is not the same fact as ChapterNotListed or
-            # DiscoveredNothing, and unlike them it used to get named once mid-scroll and
-            # then vanish -- a run short by N chapters ended with a summary that did not
-            # say so. `failed` is read below, same shape as `found_nothing`/`not_listed`.
+            # Could not check is never "is not there" (CONTEXT.md): named again in the summary.
             failed.append((ch, str(e)))
             print(f"FAILED chapter {ch}: {e}")
             continue
@@ -1099,40 +997,62 @@ def run_discovery(chapters: list, cat: dict, id_map: dict, only: list,
         total_new += nn
         total_claimed += nc
         claimed_note = f", {nc} already claimed under another row (#237)" if nc else ""
-        print(f"[{i}/{len(chapters)}] ch {ch:>4} ({title[:50]}): "
+        print(f"[{done}/{len(walk)}] ch {ch:>4} ({title[:50]}): "
               f"{nd} divisions ({nda} new), {nr} rules ({nn} new, {nr - pre_rule_count:+d} vs "
               f"catalog{claimed_note})")
         save_catalog(cat)  # checkpoint after every chapter — resumable
     return {
         "n_urls_changed": n_urls_changed, "total_d": total_d, "total_da": total_da,
         "total_r": total_r, "total_new": total_new, "total_claimed": total_claimed,
-        "skipped": skipped, "found_nothing": found_nothing, "not_listed": not_listed,
-        "failed": failed,
+        "found_nothing": found_nothing, "not_listed": not_listed,
+        "failed": failed, "not_reached": not_reached, "why_over": why_over,
     }
 
 
-def cmd_discover(only: list):
+def cmd_discover(only: list, site: RulesSite = None, watch: oar_watch.Watch = None) -> int:
     reg = yaml.safe_load(REGISTRY.read_text())
     chapters = registry_chapters(reg)
+    unknown = sorted(set(only) - {ch for ch, _ in chapters})
+    if unknown:
+        print(f"the registry knows no chapter {', '.join(unknown)}. Nothing was asked for or changed", file=sys.stderr)
+        return 1
     if only:
         chapters = [c for c in chapters if c[0] in only]
     cat = load_catalog()
+    walk = set(only)
+    if not only:
+        watch = watch or oar_watch.Watch.load()
+        lacking = chapters_to_walk(chapters, cat, watch)
+        walk = set(lacking)
+        unread = [ch for ch, _ in chapters if not watch.read.get(ch)]
+        if unread:
+            print(f"{len(unread)} chapter(s) without a reading in the weekly record, so nobody knows whether the "
+                  f"state lists new rules there: {', '.join(unread)}")
+        print(f"{len(lacking)} chapter(s) to walk, each with the number of rules the weekly record lists and "
+              f"the catalog lacks: {', '.join(f'{ch}: {n}' for ch, n in lacking.items())}" if lacking else
+              "no chapter to walk: all are discovered, and the catalog claims every rule the weekly record lists")
+    site = site or RulesSite()
 
-    id_map = chapter_id_map(get(CHAPTER_LIST_URL))
-    time.sleep(0.2)
+    try:
+        id_map = chapter_id_map(site.page(CHAPTER_LIST_URL).html)
+    except (SittingOver, WrongPage) as e:
+        print(f"the site's chapter menu could not be read: {e}. Nothing was changed", file=sys.stderr)
+        return 1
+    why = menu_not_whole(cat, id_map)
+    if why:
+        print(f"the site's chapter menu is not whole: {why}. Nothing was changed", file=sys.stderr)
+        return 1
 
-    stats = run_discovery(chapters, cat, id_map, only)
+    stats = run_discovery(chapters, cat, id_map, walk, site)
     n_urls_changed = stats["n_urls_changed"]
-    total_d, total_da, total_r, total_new, total_claimed, skipped = (
-        stats["total_d"], stats["total_da"], stats["total_r"], stats["total_new"],
-        stats["total_claimed"], stats["skipped"])
+    total_d, total_da, total_r, total_new, total_claimed = (
+        stats["total_d"], stats["total_da"], stats["total_r"], stats["total_new"], stats["total_claimed"])
     found_nothing, not_listed, failed = (
         stats["found_nothing"], stats["not_listed"], stats["failed"])
 
     save_catalog(cat, stamp_retrieved=total_d > 0)
     print(f"\ndiscovered: {total_d} divisions ({total_da} new to the catalog), {total_r} "
-          f"rules ({total_new} new added to the catalog); {skipped} chapters already "
-          f"discovered (use --redo to refresh)")
+          f"rules ({total_new} new added to the catalog)")
     # #280: every catalogued chapter's `url` is re-resolved against this run's own id_map
     # above, whether or not the chapter itself was walked this run -- this is that check's
     # own report, so a moved id is visible in stdout and not just in the diff.
@@ -1156,10 +1076,12 @@ def cmd_discover(only: list):
         print(f"{len(not_listed)} chapter(s) not in OARD's dropdown, REFUSED rather than "
               f"skipped ({held} rules held here and unwatched by this run): {names}")
     if failed:
-        print(f"{len(failed)} chapter(s) FAILED with an unexpected error and were NOT "
-              f"discovered this run -- a transient fetch or a malformed page, not a "
-              f"recorded refusal like NOT LISTED, so the next run should be watched: "
+        print(f"{len(failed)} chapter(s) FAILED and were NOT discovered this run: "
               f"{', '.join(ch for ch, _ in failed)}")
+    not_reached = stats["not_reached"]
+    if not_reached:
+        print(f"{stats['why_over']}. {len(not_reached)} chapter(s) not reached: {', '.join(not_reached)}")
+    return 1 if failed or not_reached else 0
 
 
 # The per-rule `status` vocabulary this catalog declares (CONTEXT.md's "Ingest status") is
@@ -1283,6 +1205,180 @@ def _fixture_registry():
     ]}
 
 
+def _entry(chapter: str, *rules, **extra) -> dict:
+    """A made-up catalog row of a discovered chapter, listed at its id in the pretend menu."""
+    return {"chapter": chapter, "title": f"Board {chapter}",
+            "url": f"{OARD_BASE}/displayChapterRules.action?selectedChapter=9{chapter}",
+            "discovered": "2026-01-01",
+            "divisions": [{"division": "1", "title": "A PART", "status": "not_ingested",
+                           "rules": [{"number": n, "status": "not_ingested"} for n in rules]}], **extra}
+
+
+def _menu(*chapters) -> str:
+    from rules_site_selftest import page
+    return page("<select>" + "".join(f'<option value="9{c}">{c} - A Board</option>' for c in chapters) + "</select>")
+
+
+def _discovery(entries, answers, registry, only=(), watched=(), left=(), unread=()):
+    """One --discover run at a pretend site, on made-up files. `answers`: {"menu" or a chapter: what the
+    site says}; `watched`: the numbers the weekly record lists. -> (exit code, {chapter: row} after,
+    what it printed, the addresses asked for)."""
+    import contextlib
+    import io
+    import tempfile
+    from rules_site_selftest import Pretend
+
+    def answer(url):
+        print("ASKED", url)     # beside what the run prints, to see which came first
+        got = answers["menu" if "ruleSearch" in url else url.rpartition("=9")[2]]
+        if got is KeyboardInterrupt:
+            raise got
+        return got
+
+    watch = oar_watch.Watch()
+    watch.rules = {n: oar_watch.Rule("5", oar_watch.NONE, "5") for n in watched}
+    watch.rules |= {n: oar_watch.Rule(oar_watch.NONE, "2026-12-01", "5") for n in left}
+    watch.read = {c: "2026-12-20" for c in registry if c not in unread}
+    site, out, held = Pretend(answer), io.StringIO(), (CATALOG, REGISTRY)
+    with tempfile.TemporaryDirectory() as d:
+        catalog, reg = Path(d) / "oar.yml", Path(d) / "agencies.yml"
+        catalog.write_text(yaml.safe_dump({"note": "made up", "chapters": entries}))
+        reg.write_text(yaml.safe_dump({"organizations": [
+            {"slug": f"b{c}", "oar_name": f"Board {c}", "oar_chapter": c} for c in registry]}))
+        globals().update(CATALOG=catalog, REGISTRY=reg)
+        try:
+            with contextlib.redirect_stdout(out), contextlib.redirect_stderr(out):
+                try:
+                    code = cmd_discover(list(only), site.site, watch)
+                except KeyboardInterrupt:
+                    code = "interrupted"
+            after = {c["chapter"]: c for c in yaml.safe_load(catalog.read_text())["chapters"]}
+        finally:
+            globals().update(CATALOG=held[0], REGISTRY=held[1])
+    return code, after, out.getvalue(), [str(r.url) for r in site.seen]
+
+
+def _numbers(row: dict) -> list:
+    return [r["number"] for d in row["divisions"] for r in d["rules"]]
+
+
+def _proof_asking(check) -> None:
+    from rules_site_selftest import listing
+    code, after, _, asked = _discovery(
+        [], {"menu": _menu("101"), "101": listing("101", ("101-001-0005", 1), ("101-002-0005", 2))}, ["101"])
+    check("a chapter is discovered through the reader: its divisions and rules are in the catalog",
+          code == 0 and _numbers(after["101"]) == ["101-001-0005", "101-002-0005"]
+          and after["101"]["divisions"][0]["title"] == "A PART")
+    check("...for the menu and one listing", len(asked) == 2)
+
+
+def _proof_menu(check) -> None:
+    from rules_site_selftest import SITE_ERROR
+    five = [_entry(c, f"{c}-001-0005") for c in ("101", "102", "103", "104", "105")]
+    for name, held, menu in (("names no chapter", five[:1], SITE_ERROR),
+                             ("lacks four chapters of the catalog", five, _menu("101"))):
+        code, after, said, asked = _discovery(held, {"menu": menu}, ["101"], only=["101"])
+        check(f"a menu that {name} changes nothing and the run fails",
+              code == 1 and after == {e["chapter"]: e for e in held} and len(asked) == 1 and "menu" in said)
+    check("...and for chapters that are lacking it says what to do when they have really left",
+          "not_in_oard_dropdown: true" in said)
+
+
+def _proof_mark(check) -> None:
+    gone = [_entry(c, f"{c}-001-0005") for c in ("101", "102", "103", "104")]
+    back = _entry("105", "105-001-0005", not_in_oard_dropdown=True)
+    back["url"] = f"{OARD_BASE}/displayChapterRules.action?selectedChapter=1"
+    others = [_entry("106", "106-001-0005", not_in_oard_dropdown=True),
+              _entry("107", "107-001-0005", url=f"{OARD_BASE}/ruleSearch.action")]
+    code, after, said, _ = _discovery(gone + [back] + others, {"menu": _menu("101", "105")}, ["102"], only=["102"])
+    check("a menu that lacks three chapters is believed, and a chapter that is back loses the mark "
+          "that the site does not offer it, walked or not", code == 0 and "not_in_oard_dropdown" not in after["105"])
+    check("...and the address the menu gives it now, walked or not, and the run says how many moved",
+          after["105"]["url"].endswith("selectedChapter=9105") and "1 chapter url(s) re-resolved" in said)
+    check("...and a chapter the menu lacks is marked as not offered", after["102"].get("not_in_oard_dropdown") is True)
+
+
+def _proof_which(check) -> None:
+    from rules_site_selftest import listing
+    registry = ["101", "102", "103"]
+    held = [_entry("102", "102-001-0005"), _entry("103", "103-001-0005", "103-001-0010")]
+    held[1]["divisions"][0]["rules"][1] = {"number": "101-001-0099", "status": "renumbered",
+                                           "served_as": "103-001-0010"}
+    pages = {"menu": _menu(*registry), "101": listing("101", ("101-001-0005", 1)),
+             "102": listing("102", ("102-001-0005", 1), ("102-001-0010", 2)),
+             "103": listing("103", ("103-001-0005", 1))}
+    record = ["102-001-0005", "102-001-0010", "103-001-0005", "103-001-0010"]
+    code, after, said, asked = _discovery(held, pages, registry, watched=record, left=["103-001-0099"])
+    check("--discover alone walks the chapters never discovered and those where the weekly record lists a "
+          "rule the catalog does not claim, and says which before it asks",
+          code == 0 and [a.rpartition("=")[2] for a in asked[1:]] == ["9101", "9102"]
+          and _numbers(after["102"]) == ["102-001-0005", "102-001-0010"]
+          and "101: 0, 102: 1" in said.partition("ASKED")[0])
+    code, _, said, asked = _discovery(held, pages, ["102", "103"], watched=record[:1])
+    check("...with no such chapter it says so and asks for nothing but the menu",
+          code == 0 and len(asked) == 1 and "no chapter to walk" in said)
+    _, _, said, _ = _discovery(held, pages, ["102", "103"], watched=record[:1], unread=["103"])
+    check("...and names the chapters that the record has not read: nobody knows what is new there",
+          "1 chapter(s) without a reading" in said and "there: 103" in said)
+    code, _, said, asked = _discovery(held, pages, registry, only=["101", "999"])
+    check("a chapter the registry does not know is named, nothing is asked for, and the run fails",
+          code == 1 and not asked and "999" in said)
+    code, _, _, asked = _discovery(held, pages, registry, only=["103"], watched=record)
+    check("chapters that are named are walked, and only they",
+          code == 0 and [a.rpartition("=")[2] for a in asked[1:]] == ["9103"])
+
+
+def _proof_ending(check) -> None:
+    from rules_site_selftest import REFUSAL, listing
+    registry = ["101", "102", "103"]
+    good = {c: listing(c, (f"{c}-001-0005", 1)) for c in registry}
+    code, after, said, asked = _discovery([], {"menu": _menu(*registry), **good, "102": REFUSAL}, registry)
+    check("a refusal ends the sitting: what was saved stays, the chapters not reached are named, the run fails",
+          code == 1 and list(after) == ["101"] and len(asked) == 3 and "not reached: 102, 103" in said)
+    code, after, said, _ = _discovery([], {"menu": _menu(*registry), **good, "101": listing("102")}, registry)
+    check("the wrong page of one chapter is that chapter's failure: the next is read, and the run fails",
+          code == 1 and sorted(after) == ["102", "103"] and "FAILED chapter 101" in said)
+    code, after, _, _ = _discovery([], {"menu": _menu(*registry), **good, "102": KeyboardInterrupt}, registry)
+    check("a run that is broken off keeps the chapters it had read", code == "interrupted" and list(after) == ["101"])
+    from unittest import mock
+    with mock.patch.dict(globals(), cmd_discover=lambda only: 1), mock.patch.object(sys, "argv", ["x", "--discover"]):
+        # Not main(): the write-site scan takes a function that only a proof calls for a test's helper.
+        check("the command ends with the run's own exit code", globals()["main"]() == 1)
+    for name, menu in (("refused", REFUSAL), ("HTTP 404 twice", 404)):
+        code, after, said, _ = _discovery([_entry("101")], {"menu": menu}, ["101"], only=["101"])
+        check(f"a menu that is {name} changes nothing and the run fails", code == 1 and after == {"101": _entry("101")})
+
+
+def _proof_whole(check) -> None:
+    from rules_site_selftest import CHAPTER_101, CUT_OFF, SITE_ERROR, listing, page
+    held = _entry("101", "101-001-0005", "101-001-0015")
+    unreadable = CHAPTER_101.replace("ruleVrsnRsn=328381", "x=1")
+    for name, answer in (("cut off", CUT_OFF), ("has a rule it cannot read", unreadable),
+                         ("is the site's error page", SITE_ERROR), ("lists nothing", listing("101"))):
+        code, after, _, _ = _discovery([held], {"menu": _menu("101"), "101": answer}, ["101"], only=["101"])
+        check(f"a listing that {name} marks no rule and no division", code == 1 and after["101"] == held)
+
+    two = listing("101", ("101-001-0005", 1), ("101-002-0005", 2))
+    for name, answer in (("every heading", CHAPTER_101.replace("'>Division ", "'>\n Division ")),
+                         ("one heading of two", two.replace("'>Division 2", "'>\n Division 2")),
+                         ("a rule", CHAPTER_101.replace("0015</a></strong>&nbsp;", "0015</a></strong>"))):
+        code, after, _, asked = _discovery([held], {"menu": _menu("101"), "101": answer}, ["101"], only=["101"])
+        check(f"a whole listing with {name} in a shape this parser cannot read marks nothing, and the run fails",
+              code == 1 and after["101"] == held and len(asked) == 2)
+
+    nothing = page("<h2>A Board - Chapter 101</h2><h3><a href='x?selectedDivision=7001'>"
+                   "Division 1&nbsp;-&nbsp;A PART</a></h3>")
+    old = _entry("101", "101-001-0005")
+    old["divisions"][0]["rules"][0]["note"] = f"{HISTORY_MARK} — history, kept (ADR 0006, #270)"
+    gone = _entry("101", "101-001-0005")
+    gone["divisions"][0]["note"] = f"division {VANISHED_DIVISION_MARK} — verify upstream"
+    for name, row in (("holds no rule", _entry("101")), ("holds only history", old),
+                      ("holds only a division no longer listed", gone)):
+        code, after, _, asked = _discovery([row], {"menu": _menu("101"), "101": nothing}, ["101"], only=["101"])
+        check(f"a chapter whose row {name} may be listed without a rule, and is asked for once",
+              code == 0 and len(asked) == 2 and after["101"]["discovered"] == TODAY)
+
+
 def selftest() -> int:
     check = Checks()
     reg = _fixture_registry()
@@ -1330,27 +1426,7 @@ def selftest() -> int:
     check("chapter 624 -- absent from the live dropdown 2026-08-27 -- is absent here too",
           "624" not in id_map)
 
-    # THE URL FIELD IS RE-RESOLVED AGAINST id_map EVERY RUN, DECOUPLED FROM THE
-    # ALREADY-DISCOVERED SKIP (#280). cmd_discover's "skip a chapter already discovered"
-    # check exists so a routine run does not re-fetch and re-parse every chapter's own
-    # rules page -- it was never about the id map, which chapter_id_map() already
-    # re-resolves fresh on every invocation regardless. Before this fix that fresh map sat
-    # in memory two lines above the skip and was simply never applied to a skipped row's
-    # `url`, which is why 169 chapters could carry a `selectedChapter` id from whatever run
-    # last walked them, however long ago, while the module's own docstring says the id "is
-    # OARD's own bookkeeping and may move". Measured live 2026-08-28 that OARD has no
-    # chapter-NUMBER-keyed route to fall back on instead: treating chapter 125's own
-    # NUMBER as if it belonged in the id slot -- `displayChapterRules.action
-    # ?selectedChapter=125` -- actually serves chapter 661, because 125 is what OARD's
-    # dropdown assigns as the ID of a wholly different chapter, not what it accepts as a
-    # chapter number. `?chapterNumber=125` and `?selectedChapterNumber=125` are silently
-    # ignored, producing the identical error page a request with no parameter at all does;
-    # `?chapter=125` is ALSO ignored but produces a different, shorter page that drops that
-    # page's explicit error message rather than reproducing it (measured 2026-08-28: 5,505
-    # vs 5,320 bytes) -- quieter, not identical, and beside the point either way, since none
-    # of the three route by chapter number. So the id is the only key OARD accepts, and this
-    # catalog's answer is to keep
-    # RE-RESOLVING it every run rather than pretend a stored one can be trusted between runs.
+    # EVERY ROW'S ADDRESS IS RENEWED from the menu's ids (#280): the id is the site's own number and may move.
     stale_cat = {"chapters": [
         {"chapter": "125", "title": "Department of Administrative Services",
          "url": f"{OARD_BASE}/displayChapterRules.action?selectedChapter=31",
@@ -1362,46 +1438,13 @@ def selftest() -> int:
     n_changed = refresh_chapter_urls(stale_cat, moved_id_map)
     ch125 = next(c for c in stale_cat["chapters"] if c["chapter"] == "125")
     ch624 = next(c for c in stale_cat["chapters"] if c["chapter"] == "624")
-    check("a skipped chapter's stale url is re-resolved against a moved id",
+    check("a chapter's stale url is re-resolved against a moved id",
           ch125["url"] == f"{OARD_BASE}/displayChapterRules.action?selectedChapter=999")
     check("refresh_chapter_urls reports exactly the row(s) that changed", n_changed == 1)
     check("a chapter absent from the id map (624 -- not in OARD's dropdown) is left alone",
           ch624["url"] == f"{OARD_BASE}/ruleSearch.action")
     check("re-running against an id map that has not moved changes and reports nothing",
           refresh_chapter_urls(stale_cat, moved_id_map) == 0)
-
-    # THE WIRING, NOT JUST THE HELPER (#280 follow-up). Every check above calls
-    # `refresh_chapter_urls()` directly, which proves the helper is correct and proves
-    # nothing about whether `cmd_discover` still calls it -- sabotaged and confirmed
-    # against this working tree: deleting that one line from what was then inline in
-    # `cmd_discover` left every check above green and `--selftest` printing OK. This
-    # drives `run_discovery` -- the function `cmd_discover` now delegates its whole
-    # assembly to, verbatim -- through the already-discovered skip path (no `discover_fn`
-    # call, so no network) and checks the SAME fact the isolated checks above check, but
-    # reached through the real call path instead of a second one built to match it.
-    wiring_cat = {"chapters": [
-        {"chapter": "125", "title": "Department of Administrative Services",
-         "url": f"{OARD_BASE}/displayChapterRules.action?selectedChapter=31",
-         "divisions": [], "discovered": "2026-01-01"},
-    ]}
-    wiring_id_map = {"125": "999"}  # OARD renumbered chapter 125's id since 2026-01-01
-
-    def _discover_fn_must_not_be_called(*a, **kw):
-        raise AssertionError(
-            "discover_fn was called for an already-discovered chapter -- the skip path "
-            "this fixture depends on to prove no network is needed did not fire")
-
-    wiring_stats = run_discovery(
-        [("125", "Department of Administrative Services")], wiring_cat, wiring_id_map,
-        only=[], discover_fn=_discover_fn_must_not_be_called)
-    check("run_discovery skipped the already-discovered chapter (no network touched)",
-          wiring_stats["skipped"] == 1)
-    check("run_discovery's own call to refresh_chapter_urls reached an already-discovered "
-          "chapter's url -- the exact wiring a deleted call site would leave undetected",
-          wiring_cat["chapters"][0]["url"] ==
-          f"{OARD_BASE}/displayChapterRules.action?selectedChapter=999")
-    check("...and run_discovery reports it in the same total cmd_discover prints",
-          wiring_stats["n_urls_changed"] == 1)
 
     # PARSING ONE CHAPTER PAGE (#270). Fixture shaped like the real
     # displayChapterRules.action structure measured against chapter 813: each division
@@ -2041,6 +2084,12 @@ def selftest() -> int:
     check("...and every declared rule was watched firing, not merely listed" + unfired_gap,
           not unfired_gap)
 
+    _proof_asking(check)
+    _proof_menu(check)
+    _proof_mark(check)
+    _proof_which(check)
+    _proof_ending(check)
+    _proof_whole(check)
     return check.report()
 
 
@@ -2051,7 +2100,7 @@ def main():
         return cmd_check()
     if "--discover" in sys.argv:
         only = [a for a in sys.argv[1:] if not a.startswith("--")]
-        cmd_discover(only)
+        return cmd_discover(only)
     elif "--summary" in sys.argv:
         cmd_summary()
     else:

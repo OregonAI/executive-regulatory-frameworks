@@ -2,16 +2,20 @@
 HC-1: everything written into '## Full text' comes from the fetched snapshot text —
 never from model knowledge. Effective/version dates are NEVER updated automatically;
 a changed source gets a TODO marker for human transcription."""
+import functools
 import re
 import subprocess
 import sys
 from collections import Counter
 from pathlib import Path
+from types import SimpleNamespace
+from urllib.parse import urlsplit
 
 from corpus_toolkit.sources.fetch import Fetcher
 
 from repo_lib import (DIR_DOC_TYPE, JURISDICTION_WIDE_DIRS, REPO_ROOT, SNAPSHOT_DIR,
                       content_hash, normalize_ws, parse_frontmatter, snapshot_slice)
+from rules_site import BASE as RULES_SITE, RECORD_VIEWER
 
 FURN_RE = re.compile(
     r"(Page[s]? \d+ of \d+\s*$)|(^Level 1, Published)|(^\.\d+ OF \.\d+$)|"
@@ -135,7 +139,24 @@ def _fetcher() -> Fetcher:
     if _FETCHER is None:
         from corpus_toolkit import config as config_mod
         _FETCHER = Fetcher(config_mod.load(REPO_ROOT / "_meta" / "corpus.yml"))
+        _FETCHER.client().event_hooks["request"].append(     # a redirect too
+            lambda request: leave_to_the_polite_reader(str(request.url)))
     return _FETCHER
+
+
+class OnlyThePoliteReader(ValueError):
+    """An address that only `rules_site.py` may ask."""
+
+
+def leave_to_the_polite_reader(url: str) -> None:
+    """The state's rules site and records server stand behind a firewall, so only `rules_site.py`,
+    which spaces and counts its requests, may ask them. Raises before anything is sent."""
+    asked = urlsplit(url)
+    rules, records = urlsplit(RULES_SITE), urlsplit(RECORD_VIEWER)
+    host = (asked.hostname or "").rstrip(".")     # a host may end in a dot, and IIS takes any case and `//`
+    path = re.sub("/+", "/", asked.path.lower())
+    if host == records.hostname or (host == rules.hostname and path.startswith(rules.path.rstrip("/"))):
+        raise OnlyThePoliteReader(f"{url}: only src/rules_site.py asks this server")
 
 
 def fetch(url: str) -> bytes:
@@ -151,12 +172,14 @@ def fetch(url: str) -> bytes:
     Raises rather than returning an error body: `Refused`/`Challenge` (both `FetchError`)
     for a refusal, httpx's `HTTPStatusError` for any other non-2xx. Callers that treated
     urllib's `HTTPError` as an exception keep working unchanged."""
+    leave_to_the_polite_reader(url)
     return _fetcher().get(url).body
 
 
 def fetch_page(url: str):
     """`fetch`, keeping what it throws away: the status, the content type and the FINAL url
     after redirects. A caller that must tell a rule from a soft-404 needs the last (#439)."""
+    leave_to_the_polite_reader(url)
     return _fetcher().get(url)
 
 
@@ -268,12 +291,71 @@ def refresh_document(md_path: Path, today: str) -> str:
 
 # ---------------------------------------------------------------- selftest
 
+def _selftest_the_state_servers_are_refused() -> list:
+    """Nothing but `rules_site.py` may ask the state's two servers. A pretend fetcher notes what is sent."""
+    global _FETCHER
+    sent, fails = [], []
+    real, _FETCHER = _FETCHER, SimpleNamespace(get=lambda url: sent.append(url) or SimpleNamespace(body=b""))
+    try:
+        for ask in (fetch, fetch_page):
+            for url in ("https://secure.sos.state.or.us/oard/view.action?ruleNumber=125-800-0005",
+                        "HTTP://Secure.SOS.State.OR.US:443/oard/displayBulletin.action",
+                        "https://records.sos.state.or.us/ORSOSCMSearch/Search/RecordViewer.aspx?uri=1",
+                        "https://secure.sos.state.or.us//OARD/home.action",
+                        "https://records.sos.state.or.us./x"):
+                try:
+                    ask(url)
+                    fails.append(f"FAIL {ask.__name__} refuses {url}: it did not")
+                except ValueError as e:
+                    if "src/rules_site.py" not in str(e):
+                        fails.append(f"FAIL {ask.__name__}'s refusal names src/rules_site.py: {e}")
+        if sent:
+            fails.append(f"FAIL a refused address is not sent: {sent}")
+        for url in ("https://secure.sos.state.or.us/prs/x", "https://sos.oregon.gov/oard.pdf"):
+            fetch(url)
+        if len(sent) != 2:
+            fails.append(f"FAIL every other address is still fetched: {sent}")
+    finally:
+        _FETCHER = real
+    return fails + _selftest_a_redirect_into_the_rules_site_is_not_followed()
+
+
+def _selftest_a_redirect_into_the_rules_site_is_not_followed() -> list:
+    """The toolkit's fetcher follows redirects, so another host can lead it there. A pretend network."""
+    global _FETCHER, Fetcher
+    import httpx
+    sent, fails = [], []
+
+    def answer(request):
+        sent.append(str(request.url))
+        if request.url.host == "www.oregon.gov":
+            return httpx.Response(302, headers={"Location": RULES_SITE + "view.action?ruleNumber=125-800-0005"})
+        return httpx.Response(200, html="<html>a page</html>")
+
+    real, toolkit = _FETCHER, Fetcher
+    Fetcher = functools.partial(toolkit, transport=httpx.MockTransport(answer), sleep=lambda seconds: None)
+    try:
+        for ask in (fetch, fetch_page):
+            _FETCHER = None
+            sent.clear()
+            try:
+                ask("https://www.oregon.gov/moved")
+                fails.append(f"FAIL {ask.__name__} refuses a redirect into the rules site: it did not")
+            except ValueError:
+                pass
+            if sent != ["https://www.oregon.gov/moved"]:
+                fails.append(f"FAIL only the other host is asked: {sent}")
+    finally:
+        _FETCHER, Fetcher = real, toolkit
+    return fails
+
+
 def _selftest() -> int:
     """`restamp_retrieved_prose()` in isolation, from strings only -- nothing here opens a
     file for writing. `src/provenance_dates.py --check` is the corpus-wide half of this
     proof (that every committed document's three dates actually agree); this is the unit
     the fix lives in."""
-    fails = []
+    fails = _selftest_the_state_servers_are_refused()
     old, new = "2026-07-18", "2026-09-09"
     fixture = (
         '---\n'
