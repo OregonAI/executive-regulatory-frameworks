@@ -93,10 +93,10 @@ plugins:
   # _meta/semantic-model.manifest.json), builds the index from the documents the image holds,
   # and leaves it at /embeddings (CORPUS_EMBEDDINGS_DIR). Queries are encoded by the shared
   # encoder named by CORPUS_SEMANTIC_ENCODER_URL, so the serving image holds neither the model
-  # nor model2vec. A local index in `_meta/embeddings/` (gitignored, except the tracked
-  # projection.2d.json) is for development only. To change the model: change all three keys
-  # and regenerate the manifest (corpus-toolkit docs/semantic.md, "Building the index in the
-  # image build"). The keys go HERE: the toolkit reads them from `plugins:` only.
+  # nor model2vec. A local index in `_meta/embeddings/` (gitignored) is for development only.
+  # To change the model: change all three keys and regenerate the manifest (corpus-toolkit
+  # docs/semantic.md, "Building the index in the image build"). The keys go HERE:
+  # the toolkit reads them from `plugins:` only.
   semantic_backend: "model2vec"
   semantic_model: "minishlab/potion-retrieval-32M"
   semantic_model_revision: "6fc8051fab2a1e0ee76689cf08c853792ac285e7"

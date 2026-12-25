@@ -34,8 +34,6 @@ VIZZES = [
      "Which ORS chapters get turned into the most administrative rules — and which lie dormant."),
     ("Policy documentation gap", "policy-documentation-gap.html",
      "93 agencies write binding rules; only 9 have any internal policy document ingested into this corpus — a governance-documentation gap, not a claim about missing policies."),
-    ("Semantic topic map", "topic-map.html",
-     "A 2-D UMAP of every document's embedding: proximity means similar text, so clusters surface topics across ORS, OAR, and policy."),
     ("Regulatory freshness", "regulatory-freshness.html",
      "The functional age of the rule &amp; policy body — which rules lag the statutes they implement, sliced by agency, with the specific documents worth reviewing."),
     ("Policy age", "policy-age.html",
