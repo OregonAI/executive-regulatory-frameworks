@@ -80,27 +80,27 @@
  
  
  
- 
  Oregon Health Authority 
- Health Systems Division: Behavioral Health Services - Chapter 309 
- 
- 
- 
+ Behavioral Health Services - Chapter 309 
  
  Division 8 CERTIFICATION OF BEHAVIORAL HEALTH TREATMENT SERVICES 
- 309-008-0300 
- Terms of Certification
  
+ 
+ 
+ 
+ 
+ 
+ 309-008-0300 
+ 
+   Temporary rule language in effect until 06/01/2027. 
+ 
+ Terms of Certification
  
  (1) Each applicant and provider shall: 
 
- (a) Permit Division staff to inspect the service delivery location where the applicant or provider intends to provide or currently provides behavioral health treatment services: 
+ (a) Permit Division staff to inspect the service delivery location(s) where the applicant or provider intends to provide or currently provides behavioral health treatment services: Allow immediate entry and inspection, extending to any premises the Division has reason to believe a provider is providing behavioral health treatment services. 
 
- (A) During regular business hours and at any other reasonable hour verify information contained in the application or  ensure compliance with all applicable statutes, administrative rules, other applicable regulations, or contractual obligations; and 
-
- (B) Allow immediate entry and inspection, extending to any premises the Division has reason to believe a provider provides behavioral health treatment services. 
-
- (b) Permit Division staff to inspect, audit, assess, and collect data or copies from all records maintained by the applicant or provider in relation to the certificate including but not be limited to: 
+ (b) Permit Division staff to inspect, audit, assess, and collect data or copies from all records maintained by the applicant or provider in relation to the certificate including but not limited to: 
 
  (A) Financial records; 
 
@@ -116,37 +116,41 @@
 
  (ii) Professional licenses; 
 
- (iii) Supervision notes, disciplinary actions, and logs;  
+ (iii) Supervision notes 
 
- (iv) Criminal background checks; 
+ (iv) disciplinary actions; 
 
- (v) All documentation required by applicable service delivery rules, statute, other applicable regulations, and administrative rules; 
+ (v) Criminal background checks; 
 
- (vi) Additional documentation deemed necessary by the Division to determine compliance with this or any other applicable administrative rules, statutes, or other applicable regulations. 
+ (vi) All documentation required by applicable service delivery rules, statute, other applicable regulations, and administrative rules; 
 
- (c) Assure the provider is certified to provide only those services that are specified in the scope of services and conditions listed on the certificate; 
+ (vii) Additional documentation deemed necessary by the Division to determine compliance with this or any other applicable administrative rules, statutes, or other applicable regulations. 
 
- (d) Post the certificate or a legible copy and any accompanying letter noting approved service delivery locations or applicable conditions in a public space of each approved service delivery location to be available for inspection at all times; 
+ (c) Only provide those services that are approved by the division for each location; 
+
+ (d) Post the certificate or a legible copy and any accompanying conditions, if applicable, in a public space of each approved service delivery location; 
 
  (e) Ascertain the certificate does not create an express or implied contract in the absence of a fully executed written contract; and 
 
- (f) Ensure that the certificate is not transferable to any other individual, provider, or service delivery location without Division approval. 
+ (f) Attest that the certificate is not transferable to any other individual, provider, or service delivery location without Division approval. 
 
- (2) The Division may not discriminate in its review procedures or services on the basis of race, color, national origin, age, or disability. The Division may issue certificates to specialized programs to assure maximum benefit for special populations, in which case the Division may identify that special population in the certificates and impose applicable program criteria under the applicable service delivery rules. 
+ (g) Ensure that all clients must receive the opportunity to voluntarily choose how they receive services, either in-person or telehealth. The decision must be documented by the client with their signature prior to the start of services. 
+
+ (2) The Division may not discriminate in its review procedures or services on the basis of race, color, national origin, age, or disability 
 
  (3) A certificate is void immediately: 
 
  (a) Upon voluntary closure by a provider; 
 
- (b) Upon change in the provider’s majority or controlling ownership; or 
+ (b) Upon change in the provider’s ownership not approved by the division; or 
 
- (c) Upon the listed expiration date of the certificate if the provider fails to timely submit a complete application for certification renewal pursuant to these rules. 
+ (c) Prior to the listed expiration date of the certificate if the provider fails submit a completed renewal application for certification renewal pursuant to these rules. 
 
  (4) Discontinuation of services: 
 
  (a) A provider discontinuing services voluntarily must: 
 
- (A) Notify the Division at least 60 days prior to the date of voluntary closure and provide a written plan to comply with record retention standards set out in OAR 309-014-0035(4) and 42 CFR Part 2, “Federal Confidentiality Regulations” as applicable; 
+ (A) Notify the Division at least 60 days prior to the date of voluntary closure and provide a written plan to comply with record retention in accordance with OAR 166-005-0000 through 166-040-0010 (State Archivist) and 42 CFR Part 2, “Federal Confidentiality Regulations” as applicable. Financial records, supporting documents, statistical records, and all other records (except client records) shall be retained for a minimum of three years after the close of the contract period, or until audited. Client records shall be kept for a minimum of seven years. 
 
  (B) Make reasonable and timely efforts to obtain alternative treatment placement or other services for individuals currently being served; and 
 
@@ -154,6 +158,7 @@
 
  (b) A provider discontinuing services must provide individuals with a minimum 30-day written notice regarding discontinuation of services. In circumstances where undue delay might jeopardize the health, safety, or welfare of individuals or the public, including where the Division has revoked or immediately suspended the certificate pursuant to OAR 309-008-1100, the provider must notify individuals regarding the discontinuation of services as soon as possible. 
 
+ (5) A provider may not utilize independent contractors whose business is represented by the individuals’ private practice. All services rendered by the certified entity and its employees must be represented by the certified entity and billed under the certified entity’s contract. 
  
  
  
@@ -164,6 +169,21 @@
  Statutes/Other Implemented:  ORS 413.520, 426.060, 426.140, 430.010, 430.254, 430.335, 430.590, 430.620 & 430.637 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ BHS 32-2026, temporary amend filed 12/04/2026, effective 12/04/2026 through 06/01/2027 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -219,44 +239,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

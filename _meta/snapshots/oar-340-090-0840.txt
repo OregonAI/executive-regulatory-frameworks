@@ -79,21 +79,25 @@
  
  
  
- 
  Department of Environmental Quality 
  Chapter 340 
  
  
- 
- 
- 
  Division 90 RECYCLING AND WASTE REDUCTION 
- 340-090-0840 
- Covered Products 
  
+ 
+ 
+ 
+ 
+ 
+ 340-090-0840 
+ 
+   Temporary rule language in effect until 03/12/2027. 
+ 
+ Covered Products 
  (1) Food serviceware and packaging. For purposes of ORS 459A.863(7) and (18): 
 
- (a) Packaging includes materials used in storage. A storage item is an item purchased empty and used for storage of other material, including but not limited to file boxes and folders, moving boxes, plastic storage bags including garbage bags, food containers for perishable or non-perishable foods, and plastic storage containers for durable items including large bins with and without lids. 
+ (a) Packaging includes materials used in storage. A storage item is an item purchased empty and used for storage of other material, including but not limited to file boxes and folders, moving boxes, plastic storage bags, food containers for perishable or non-perishable foods, plastic storage containers for durable items including large bins with and without lids, and garbage bags unless exempted by OAR 340-090-0840(2)(f) . 
 
  (b) Packaging includes service packaging. Service packaging is packaging that is filled at the point of sale for the purpose of transferring goods to a consumer. Service packaging includes but is not limited to: 
 
@@ -113,7 +117,7 @@
 
  (2) The following are not covered products: 
 
- (a) Packaging that is used for the long-term (five or more years) storage of a durable good as defined by the Bureau of Economic Analysis, United States Department of Commerce, in its online glossary at https://www.bea.gov/help/glossary/durable-goods . 
+ (a) Packaging that is used for the long-term (five or more years) storage of a durable good as defined by the Bureau of Economic Analysis, United States Department of Commerce, in its online glossary at https://www.bea.gov/help/glossary/durable-goods. 
 
  (b) Packaging of the following medical devices: 
 
@@ -145,6 +149,22 @@
 
  (C) Carbon dioxide cylinders, 5 lbs. and larger in size. 
 
+ (f) Garbage bags.  For purposes of this exemption a garbage bag is a plastic bag intended to be used primarily for containing landfill-bound garbage.  In determining the intended use of the plastic bag for this exemption, DEQ will consider how the plastic bags are marketed to the public in Oregon and any other relevant information.  Plastic bags that are labeled or marketed as a storage item, intended to be used primarily for the purposes of containing or presenting a consumer product, or primarily for any purpose other than containing landfill-bound garbage, are not eligible for this exemption.   
+
+ (A) To qualify for this exemption a producer must: 
+
+ (i) Not market in Oregon, through text on the packaging, that any plastic bags similar to a garbage bag sold at physical retail in Oregon fulfill a purpose of recycling any covered products on Oregon’s uniform statewide collection list, 
+
+ (ii) Not market in Oregon, through text on either the packaging or the e-commerce platform, that any plastic bags similar to a garbage bag remotely sold or distributed into Oregon fulfill a purpose of recycling any covered products on Oregon’s uniform statewide collection list,   
+
+ (iii) If the producer becomes aware of another party selling its plastic bags similar to a garbage bag in or into Oregon in packaging that indicates that the bags fulfill a purpose of recycling any covered products on Oregon’s uniform statewide collection list, submit a request to that party, or to the party that owns the selling platform being used, directing or asking them to stop selling the product in or into Oregon or to remove the claim that the bags fulfill that purpose, 
+
+ (iv) Annually certify that it meets the conditions described in subparagraph (i) through (iii) of this paragraph. 
+
+ (v) Be in compliance with the requirements of ORS 459A.869 prior to January 1 2027, or otherwise have entered into an agreement with a Department-approved producer responsibility organization to pay back fees that the producer would have owed prior to January 1 2027.   
+
+ (B) For purposes of this exemption, the term “market” means to provide, create, use, communicate, approve or distribute packaging and labeling claims, product descriptions, and promotional materials including on-product packaging, producer websites, and producer-managed sales channels. The term “market” includes only activities performed by or on behalf of the producer for products sold or offered for sale in the state of Oregon, and does not include any marketing content directed to states other than Oregon, including third-party retailer product-detail pages, search-engine summaries, and consumer-generated content, unless the producer provided the specific text or imagery, or authorization of such text or imagery. General statements about film strength, transparency, or capacity, and depictions of ordinary household refuse, do not constitute a representation, nor do design elements such as color or dimensions. 
+
  (3) For purposes of ORS 459A.869(13), an exemption for products collected and recycled outside of Opportunity To Recycle: 
 
  (a) Collection services not provided under the opportunity to recycle include but are not limited to the following. 
@@ -162,7 +182,6 @@
  (c) A material is recycled at a responsible end market if the end market has been verified as responsible by a producer responsibility organization pursuant to OAR 340-090-0670(3)(f) or certified responsible through third-party certification from an Environmental Quality Commission-approved program pursuant to ORS 459A.955(2)(h)(A)(ii) and OAR 340-090-0670(3)(a)(B). The certification, verification, or the most recent renewal audit of either the certification or the verification conducted pursuant to OAR 340-090-0670(3)(g) must have occurred within a calendar year of the producer requesting the exemption. 
 
  (d) Materials collected through a recycling collection service provided under ORS 459A.896(1) and used by a producer responsibility organization to satisfy the convenience standards are not eligible for the exemption. This applies both to physical collection points counted by a producer responsibility organization toward the convenience standard at OAR 340-090-0640(2) and to collection applied by a producer responsibility organization toward alternative compliance to convenience standards pursuant to OAR 340-090-0640(6). 
-
  
  
  
@@ -180,6 +199,21 @@
  
  
  
+ DEQ 10-2026, temporary amend filed 09/14/2026, effective 09/14/2026 through 03/12/2027 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
  DEQ 20-2024, adopt filed 11/24/2024, effective 11/24/2024 
  
  
@@ -189,44 +223,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

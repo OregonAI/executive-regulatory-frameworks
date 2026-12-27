@@ -79,18 +79,20 @@
  
  
  
- 
  Oregon State Lottery 
  Chapter 177 
  
  
- 
- 
- 
  Division 46 LOTTERY GAMES GENERAL OPERATING RULES 
- 177-046-0110 
- Payment of Prizes
  
+ 
+ 
+ 
+ 
+ 
+ 177-046-0110 
+ 
+ Payment of Prizes
  
  (1) General Provisions for Claiming Prizes; Determining the Validity of Claims; and Paying Claims: 
 
@@ -116,7 +118,7 @@
 
  (2) Retailer Validation and Payment of Prizes: To determine whether a physical Lottery ticket or share presented for payment entitles the holder to a prize, a retailer must validate the claim with the Lottery by scanning the bar code or manually entering the bar code number printed on each Lottery ticket or share into equipment provided by the Lottery, and, if authorized by the Lottery, pay the holder the prize amount due. 
 
- (a) Retailer Payment: Unless the prize has multiple owners, a retailer is authorized to pay a prize of $600 or less and shall pay that prize in cash or check, or any combination thereof. 
+ (a) Retailer Payment: Unless the prize has multiple owners, a retailer is authorized to pay a prize of $600 or less and shall pay that prize in cash or by check or money order, or any combination thereof. A retailer may not pay prizes in tokens, chips, or merchandise or charge a fee for paying a prize or for issuing payment. 
 
  (b) Dishonored Check: If a retailer’s prize payment check is dishonored, the payee of the check may seek payment from the Lottery by presenting a copy of the dishonored check at Lottery Headquarters or a Lottery Branch during Lottery business hours, or by mailing a copy of the dishonored check with a winner claim form to the Lottery Mailing Address. If the Lottery determines that payment of the prize is authorized, the retailer has not paid the prize, and it is unlikely that the retailer will pay the prize, the Lottery may then issue a check to the payee of the dishonored check in the amount of the prize due. The Lottery may require submission of the original check issued by the retailer prior to making payment to the payee. 
 
@@ -215,7 +217,6 @@
  (h) Retailer Sanctions: The Director may sanction a Lottery game retailer for the loss, damage or destruction of a winning ticket or share including, but not limited to imposing, a requirement for training for the retailer or the retailer's employees, and any other actions that the Lottery may take in response to a retailer's failure to perform contract duties or requirements as described in the Lottery retailer contract. 
 
  (i) Notification of Denial: If the Director determines that the ticket or share is invalid, or a non-winning ticket or share, or the claim is invalid, the Director shall deny the claim and notify the claimant. An invalid ticket or share will not be returned to the claimant and is not eligible for any second chance or promotional drawing. A non-winning ticket or share will be returned to the claimant if the claimant provides return postage and a self-addressed envelope or mailing container in which to return the ticket or share. If a claim is denied, the Director may, in his or her discretion, provide the claimant with one or more replacement tickets as provided by OAR 177-046-0160. 
-
  
  
  
@@ -226,6 +227,21 @@
  Statutes/Other Implemented:  Or Const, Art XV, § 4(4), ORS 316.194, 461.020, 461.220, 461.240, 461.560, ORS 461.120, 461.130, 461.150, 461.210, 461.230, 461.240, 461.250, 461.260, 461.400, 461.440, 461.715, 461.719 & Or Laws 2025, ch. 46 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ LOTT 4-2026, amend filed 08/28/2026, effective 09/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -521,44 +537,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

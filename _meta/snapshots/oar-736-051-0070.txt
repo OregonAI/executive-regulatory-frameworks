@@ -79,24 +79,26 @@
  
  
  
- 
  Parks and Recreation Department 
  Chapter 736 
  
  
- 
- 
- 
  Division 51 ARCHAEOLOGICAL PERMITS 
- 736-051-0070 
- Archaeological Permits: Definitions
  
+ 
+ 
+ 
+ 
+ 
+ 736-051-0070 
+ 
+ Archaeological Permits: Definitions
  
  As used in OAR 736-051-0080 through 736-051-0090 unless the context requires otherwise: 
 
  (1) “Alter” means to disturb or remove any part of an archaeological site. 
 
- (2) “Applicant” means the qualified archaeologist (as defined in ORS 390.235 (6)(b)) or person responsible for the terms and any conditions of an archaeological permit pursuant to ORS 390.235 where; 
+ (2) “Applicant” means the qualified archaeologist (as defined in ORS 390.235(6)(b)) or person responsible for the terms and any conditions of an archaeological permit pursuant to ORS 390.235 where; 
 
  (a) The qualified archaeologist or person obtains the permit for the benefit of a recognized scientific or educational institution with a view to promoting the knowledge of archaeology or anthropology; 
 
@@ -116,47 +118,49 @@
 
  (8) “Burial” has the meaning in ORS 358.905. 
 
- (9) “Conditions” means any additional permit terms relating to property access, research, notifications, field methods, analyses, monitoring, curation, and reporting, by an entity with approval authority. 
+ (9) “Conditions” means any additional permit requirements specific to property access, research, notifications, field methods, analyses, monitoring, curation, and reporting, by an entity with approval authority which become terms once a permit is issued. 
 
  (10) “Curatorial facility” means either: 
 
  (a) The “state designated curatorial facility”, which is the UOMNCH incorporating the OSMA; or 
 
- (b) “Alternate curatorial facility” means the institution meeting standards in ORS 390.235 approved by UOMNCH and appropriate Indian tribe(s).  
+ (b) “Alternate curatorial facility” means the institution meeting standards in ORS 390.235 approved by UOMNCH and appropriate Indian tribe(s). 
 
  (11) “Destroy” means to injure in entirety. 
 
  (12) “Director” means the Director of the Oregon State Parks and Recreation Department or their designee. 
 
- (13) “Entity with approval authority” means, as appropriate to the context, one or more of the following: The director, the landowner or land managing agency, and the most appropriate Indian tribe(s). 
+ (13) “Disposition” means the treatment and placement following the permit issuance, of archaeological objects, human remains, funerary objects, sacred objects, or objects of cultural patrimony. Disposition will follow the treatment of archaeological materials as described in ORS 390.235 and the treatment of human remains, funerary objects, sacred objects, and objects of cultural patrimony as described in ORS 97.745 and ORS 97.750. 
 
- (14) “Exploratory excavation” is a type of archaeological excavation inventory method for identifying the presence or absence of a buried archaeological object or site, not visible from the surface, requiring a permit on non-federal public lands. 
+ (14) “Entity with approval authority” means, as appropriate to the context, one or more of the following: The director, the landowner or land managing agency, and the most appropriate Indian tribe(s). 
 
- (15) “Funerary objects” has the meaning in ORS 358.905. 
+ (15) “Exploratory excavation” is a type of archaeological excavation inventory method for identifying the presence or absence of a buried archaeological object or site, not visible from the surface, requiring a permit on non-federal public lands. 
 
- (16) “Historic cemetery” has the meaning given in ORS 97.772. 
+ (16) “Funerary objects” has the meaning in ORS 358.905. 
 
- (17) “Human remains” has the meaning given that term in ORS 358.905. 
+ (17) “Historic cemetery” has the meaning given in ORS 97.772. 
 
- (18) “Injure” means to inflict damage of any kind. 
+ (18) “Human remains” has the meaning given that term in ORS 358.905. 
 
- (19) “Object of cultural patrimony” has the meaning given that term in ORS 358.905.  
+ (19) “Injure” means to inflict damage of any kind. 
 
- (20) “Person” means an individual, a partnership, a public or private corporation, an unincorporated association or any other legal entity. “Person” includes any subsidiary subcontractor, parent company or other affiliate. Business entities are considered affiliates when one controls or has the power to control the other or when both are controlled directly or indirectly by a third person. 
+ (20) “Object of cultural patrimony” has the meaning given that term in ORS 358.905. 
 
- (a) A “person” that is an individual may be an applicant for an archaeological permit as provided in ORS 390.235(2)(a), for the benefit of a recognized scientific or educational institution with a view to promoting the knowledge of archaeology or anthropology.   
+ (21) “Person” means an individual, a partnership, a public or private corporation, an unincorporated association or any other legal entity. “Person” includes any subsidiary subcontractor, parent company or other affiliate. Business entities are considered affiliates when one controls or has the power to control the other or when both are controlled directly or indirectly by a third person. 
+
+ (a) A “person” that is an individual may be an applicant for an archaeological permit as provided in ORS 390.235(2)(a), for the benefit of a recognized scientific or educational institution with a view to promoting the knowledge of archaeology or anthropology. 
 
  (b) Any other “person” must have a qualified archaeologist as the applicant for a permit. 
 
- (21) “Private lands” means lands within the State of Oregon owned by a person, except “private lands” do not include federal lands or nonfederal public lands, or any lands the title to which is: 
+ (22) “Private lands” means lands within the State of Oregon owned by a person, except “private lands” do not include federal lands or nonfederal public lands, or any lands the title to which is: 
 
  (a) Held in trust by the United States for the benefit of any Indian tribe or individual; 
 
  (b) Held by an Indian tribe or individual subject to a restriction by the United States against alienation. 
 
- (22) “Public lands” means any lands owned by the State of Oregon, a city, county, district or municipal or public corporation in Oregon. 
+ (23) “Public lands” means any lands owned by the State of Oregon, a city, county, district or municipal or public corporation in Oregon. 
 
- (23) “Qualified Archaeologist” means a person that meets the ORS 390.235(6)(b) education, fieldwork, laboratory or curation, and reporting experience specific to archaeological excavation and analysis, supporting their ability to comply with any terms and conditions of a State of Oregon issued archaeological permit. The “Qualified Archaeologist” must be able to demonstrate that they: 
+ (24) “Qualified Archaeologist” means a person that meets the ORS 390.235(6)(b) education, fieldwork, laboratory or curation, and reporting experience specific to archaeological excavation and analysis, supporting their ability to comply with any terms and conditions of a State of Oregon issued archaeological permit. The “Qualified Archaeologist” must be able to demonstrate that they: 
 
  (a) Possess a post-graduate degree in archaeology, anthropology, history, classics or other germane discipline with a specialization in archaeology, or a documented equivalency of such a degree; 
 
@@ -170,9 +174,9 @@
 
  (b) Have 12 weeks (480 hours) of supervised experience in basic archaeological field research, including both survey and excavation, and four weeks (160 hours) of archaeological laboratory analysis or curating; 
 
- (A) Where supervised archaeological field research means at the professional level, as opposed to that obtained as a volunteer, or for undergraduate or graduate school credit. 
+ (A) Where supervised archaeological field research means at the professional level or is experience gained from an archaeological field school sponsored by an accredited educational institution, tribe, or federal or state agency. 
 
- (B) Where 480 hours of both survey and excavation means a minimum of 240 hours each. 
+ (B) Where 480 hours of both survey and excavation means a minimum of 240 hours each.    
 
  (c) Have designed and executed an archaeological study, as evidenced by a Master’s thesis or report equivalent in scope and quality, dealing with archaeological field research, of which they are the sole, or primary/lead author. 
 
@@ -182,7 +186,7 @@
 
  (ii) Sets out a problem, clearly follows the theme or themes involved, includes review of relevant literature, and shows an ability to synthesize material in a way that brings it to bear on the chosen problem; 
 
- (iii) Involves a proposal that is reviewed by faculty and provides context to the research, why the topic is important, how the project will address the topic and the methods and materials required to conduct the project; 
+ (iii) Provides context to the research, why the topic is important, how the project will address the topic and the methods and materials required to conduct the project; 
 
  (iv) Explains how the work addresses archaeological theory, laboratory analysis, archival research, fieldwork, description of materials analyzed, and quantitative methods; 
 
@@ -200,20 +204,21 @@
 
  (D) Where a primary/lead author may demonstrate their specific contribution evidencing they were principally responsible for designing and executing the archaeological study. 
 
- (24) “Recognized educational institution” means: 
+ (E) Where an applicant’s direct supervisor or co-author(s), may submit written testimony to the director supporting the applicant’s role as the lead archaeologist responsible for designing and executing the study.  It must be clear from the study which parts were not directly authored by the applicant. 
+
+ (25) “Recognized educational institution” means: 
 
  (a) An accredited member of a state system of higher education; or 
 
  (b) An accredited academic or higher education institution, with a department comprising archaeology faculty, through a graduate school program, that offers graduate degrees with a specialization in archaeology. 
 
- (25) “Recognized scientific institution” means a chartered museum, organization, or society with a commitment to the scientific method. 
+ (26) “Recognized scientific institution” means a chartered museum, organization, or society with a commitment to the scientific method. 
 
- (26) “Remove” means taking any material, whether archaeological or not, embedded in or on the surface, or under the surface of the ground. 
+ (27) “Remove” means taking any material, whether archaeological or not, embedded in or on the surface, or under the surface of the ground. 
 
- (27) “Sacred object” has the meaning given that term in ORS 358.905. 
+ (28) “Sacred object” has the meaning given that term in ORS 358.905. 
 
- (28) “Tribal Coordination” means a bilateral process of discussion, cooperation, and decision-making about a proposed investigation to assist with the development of an archaeological permit research design. 
-
+ (29) “Tribal Coordination” means a bilateral process of discussion, cooperation, and decision-making about a proposed investigation to assist with the development of an archaeological permit research design. 
  
  
  
@@ -224,6 +229,21 @@
  Statutes/Other Implemented:  ORS 358.920 & ORS 390.235 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ PRD 6-2026, amend filed 09/25/2026, effective 09/25/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -276,44 +296,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

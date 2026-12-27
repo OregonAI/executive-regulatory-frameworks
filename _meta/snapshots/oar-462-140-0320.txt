@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 01/03/2027. 
- 
- 
  
  
  
@@ -86,13 +83,18 @@
  Chapter 462 
  
  
- 
- 
- 
  Division 140 DUTIES 
- 462-140-0320 
- Trainer
  
+ 
+ 
+ 
+ 
+ 
+ 462-140-0320 
+ 
+   Temporary rule language in effect until 01/03/2027. 
+ 
+ Trainer
  
  (1) The trainer shall be responsible for and shall be the absolute insurer of the condition of horses entered in an official workout or race, regardless of the acts of third persons. 
 
@@ -167,7 +169,6 @@
  (9) No trainer shall employ a jockey for the purpose of preventing the jockey from riding in any race. 
 
  (10) Any trainer that accepts the responsibility, either whole or in part, for the care or racing of another trainer’s horse or horses may be held equally responsible for any violation of the Oregon rules of racing that occur while in his/her care. 
-
  
  
  
@@ -248,44 +249,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

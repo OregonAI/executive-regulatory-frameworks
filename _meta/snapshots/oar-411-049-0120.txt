@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 01/27/2027. 
- 
- 
  
  
  
@@ -86,13 +83,16 @@
  Department of Human Services 
  Aging and People with Disabilities and Developmental Disabilities - Chapter 411 
  
- 
- 
- 
  Division 49 ADULT FOSTER HOMES FOR OLDER ADULTS OR ADULTS WITH PHYSICAL DISABILITIES - PURPOSE, DEFINITIONS, AND LICENSURE 
- 411-049-0120 
- Background Check 
  
+ 
+ 
+ 
+ 
+ 
+ 411-049-0120 
+ 
+ Background Check 
  (1) All subject individuals (SI) must have an approved background check, which for non-licensees or non-licensee applicants, may include an approved preliminary fitness determination, prior to operating, working in, training in, or living in an AFH. 
 
  (a) Licensees must maintain documentation of preliminary and final fitness determinations with the home's facility records in accordance with these rules and the background check rules. 
@@ -103,13 +103,13 @@
 
  (3) A new background check must be completed: 
 
- (a) Every three years; or 
+ (a) Every three years. 
 
  (b) If the Department has reason to believe a new background check is needed. 
 
  (4) If the SI is approved and in good standing on the Background Check Unit's registry pursuant to OAR 407-007-0600 to 407-007-0640, three-year renewals and changes in position may be handled through the registry. 
 
- (5) An SI may be hired on a preliminary basis following completion of a preliminary fitness determination according to the background check rules. An SI who is hired on a preliminary basis shall be actively supervised at all times they are on duty by a qualified caregiver who has been approved without restrictions. Active supervision means a qualified caregiver must: 
+ (5) An SI may be hired on a preliminary basis following completion of a preliminary fitness determination according to the background check rules. An SI who is hired on a preliminary basis shall be actively supervised at all times when they are on duty by a qualified caregiver who has been approved without restrictions. Active supervision means a qualified caregiver must: 
 
  (a) Be within line-of-sight and within hearing of the SI both in and on the AFH premises. 
 
@@ -138,7 +138,6 @@
  (10) If a licensee's background check is denied by the Department, the licensee may continue to operate and work in the home pending potential appeal and a final order, except as stated in (11) of this rule. 
 
  (11) The Department may take immediate action if there is reason to believe any resident's health, safety, or welfare is at risk. Such action may include, but is not limited to, conditions on the license or suspension of the license. If the final order upholds the Department's decision to deny the background check, the Department shall pursue the denial, revocation, non-renewal, or suspension of the AFH license. 
-
  
  
  
@@ -149,6 +148,21 @@
  Statutes/Other Implemented:  ORS 181A.200, 409.050, 410.070, 413.085, 443.001 - 443.004, 443.705 - 443.825, 443.875 & 443.991 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ APD 29-2026, amend filed 11/20/2026, effective 12/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -180,44 +194,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

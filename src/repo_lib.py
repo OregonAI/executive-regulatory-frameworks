@@ -9,6 +9,7 @@ import os
 import re
 import subprocess
 import sys
+import tempfile
 from collections import namedtuple
 from pathlib import Path
 
@@ -44,9 +45,10 @@ def normalize_volatile(data: bytes) -> bytes:
     return _tk.normalize_volatile(data, CONFIG.volatile_patterns)
 
 
-def content_hash(raw: bytes, fmt: str, watch=None) -> str:
+def content_hash(raw: bytes, fmt: str, watch=None, patterns=None) -> str:
     """Content hash of freshly fetched bytes -- the toolkit's, with this corpus's patterns:
-    the hash `corpus-detect-changes` records in the manifest and compares against.
+    the hash `corpus-detect-changes` records in the manifest and compares against, except on
+    an html or xml page with a bare less-than sign, where the detector still loses words.
 
     `watch`, forwarded straight through to `_tk.content_hash` (corpus-toolkit#72): a json
     source's `watch:` list, when a source declares one, so a watched source is hashed the
@@ -54,8 +56,19 @@ def content_hash(raw: bytes, fmt: str, watch=None) -> str:
     the whole document. No source in this corpus's manifests declares `watch` today
     (`grep -rn 'watch:' _meta/sources/*.yml` finds nothing at this writing), so this
     parameter is latent, not yet exercised by any real call -- forwarded now rather than
-    left for a second divergence the day one does."""
-    return _tk.content_hash(raw, fmt, CONFIG.volatile_patterns, watch=watch)
+    left for a second divergence the day one does.
+
+    `patterns` stands in for the corpus's volatile patterns, so that `snapshot_identity`'s
+    selftest can watch its gate fail."""
+    if fmt in ("html", "xml"):
+        # The toolkit's own html_to_text takes a bare `<` for a tag; hand it none. A page too
+        # short for its text is hashed by its bytes, which must stay as they are stored.
+        from html_to_text import escape_bare_less_than
+        escaped = escape_bare_less_than(raw)
+        if escaped != raw and normalized_text_hash(snapshot_text(raw)) is not None:
+            raw = escaped
+    return _tk.content_hash(raw, fmt, CONFIG.volatile_patterns if patterns is None else patterns,
+                            watch=watch)
 
 
 def source_format(url: str, declared) -> str:
@@ -1529,6 +1542,42 @@ def _proof_content_hash_forwards_watch(check) -> None:
           == _tk.content_hash(body, "json", CONFIG.volatile_patterns, watch=["a", "c"]))
 
 
+def _proof_bare_less_than_is_text(check) -> None:
+    """The state prints some less-than signs as they are; the words after one are words of the law."""
+    from html_to_text import html_to_text
+    check("the words after a bare less-than sign stay, with the sign",
+          html_to_text(b"<p>0 Fry <60 mm 0.02; 0+ Fry >60 mm 0.05</p>").strip()
+          == "0 Fry <60 mm 0.02; 0+ Fry >60 mm 0.05")
+    check("...also where the sign is the last one on the page and no > follows it",
+          html_to_text(b"Fry <60 mm").strip() == "Fry <60 mm"
+          and html_to_text(b"<p>Fry</p> <").strip() == "Fry <")
+    check("...and where several stand together",
+          html_to_text(b"<p>a <<< b</p>").strip() == "a <<< b")
+    check("opening and closing tags, a comment, a doctype and an XML declaration still go",
+          html_to_text(b'<?xml version="1.0"?><!DOCTYPE html><!-- note --><p class="a">law</p>').split()
+          == ["law"])
+    check("an address in angle brackets starts no tag and stays",
+          html_to_text(b"at: <name@example.org> or <http://example.org/a?b=1>.").strip()
+          == "at: <name@example.org> or <http://example.org/a?b=1>.")
+    check("...while a tag whose name has a colon or a hyphen still goes",
+          html_to_text(b'<o:p>the</o:p> <my-tag id="1">law</my-tag><br/>').split() == ["the", "law"])
+    words = "Fry <60 mm 0.02; 0+ Fry >60 mm 0.05 of the mirrored rule. " * 5
+    page = f"<html><body><p>{words}</p></body></html>".encode()
+    with tempfile.TemporaryDirectory() as d:
+        (Path(d) / "page.html").write_bytes(page)
+        (Path(d) / "page.txt").write_text(words, encoding="utf-8")
+        check("a page with a bare sign has one hash, from its bytes or from its stored text",
+              content_hash(page, "html") == content_hash(page, "xml") == hash_snapshot("page", "html", Path(d)))
+    pdf = b"%PDF-1.4 " + page
+    check("bytes of another format go to the toolkit as they are",
+          content_hash(pdf, "pdf") == _tk.content_hash(pdf, "pdf", CONFIG.volatile_patterns))
+    short = b"<p>Fry <60 mm</p>"
+    with tempfile.TemporaryDirectory() as d:
+        (Path(d) / "short.html").write_bytes(short)
+        check("a page too short to hash by its text still has the hash of the bytes as stored",
+              content_hash(short, "html") == hash_snapshot("short", "html", Path(d)))
+
+
 def selftest() -> int:
     check = Checks()
     _ledger()  # binds the module-level `Failure` name before the proofs above call it bare
@@ -1537,6 +1586,7 @@ def selftest() -> int:
     _proof_division_status_distinguishes_the_five_states(check)
     _proof_source_format_binds_the_toolkit(check)
     _proof_content_hash_forwards_watch(check)
+    _proof_bare_less_than_is_text(check)
 
     gaps = _LEDGER.gaps()
     declared_gap = (f" (emitted-not-declared={sorted(gaps.emitted_but_undeclared)}, "

@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 10/04/2026. 
- 
- 
  
  
  
@@ -86,13 +83,16 @@
  Department of Consumer and Business Services 
  Workers' Compensation Division - Chapter 436 
  
- 
- 
- 
  Division 10 MEDICAL SERVICES 
- 436-010-0210 
- Attending Physician, Nurse Practitioner, and Temporary Disability Authorization
  
+ 
+ 
+ 
+ 
+ 
+ 436-010-0210 
+ 
+ Attending Physician, Nurse Practitioner, and Temporary Disability Authorization
  
  (1) An attending physician is primarily responsible for the patient’s care, authorizes temporary disability, and prescribes and monitors ancillary care and specialized care. 
 
@@ -153,13 +153,9 @@
  (A) Disapprove an out-of-state attending physician; or 
 
  (B) Withdraw the approval of the out-of-state attending physician. 
-
  
  
- 
- 
- 
- [ED. NOTE: To view attachments referenced in rule text, click here for PDF copy.] 
+ [ED. NOTE: To view attachments referenced in rule text, click here to view rule.] 
  
  
  
@@ -169,6 +165,21 @@
  Statutes/Other Implemented:  ORS 656.005(12), ORS 656.245, ORS 656.260 & ORS 656.799 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ WCD 4-2026, amend filed 09/09/2026, effective 10/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -323,44 +334,6 @@ WCD 5-1982, f. 2-23-82, cert. ef. 3-1-82
  
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

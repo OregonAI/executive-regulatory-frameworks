@@ -80,18 +80,19 @@
  
  
  
- 
  Department of Transportation 
  Driver and Motor Vehicle Services Division - Chapter 735 
  
- 
- 
- 
  Division 150 VEHICLE DEALERS 
+ 
+ 
+ 
+ 
+ 
+ 
  735-150-0010 
- Definitions
  
- 
+ Definitions 
  As used in this division and ORS Chapter 822: 
 
  (1) “Additional (or supplemental) place of business” or “additional (or supplemental) location” means a location, other than one exempted under OAR 735-150-0020, that is more than 500 feet from any other business location of the dealer that is operated under the same name as the main business location. 
@@ -120,13 +121,13 @@
 
  (b) The delay was a result of the security interest holder failing to release title; or 
 
- (c) DMV may consider the follow mitigating circumstances if those circumstances result in the physical destruction of, or inaccessibility to, vehicle records necessary to prove compliance with ORS 822.045(1) and OAR 735-150-0050(5): 
+ (c) DMV may consider the following mitigating circumstances if those circumstances result in the physical destruction of, or inaccessibility to, vehicle records necessary to prove compliance with ORS 822.045(1) and OAR 735-150-0050(5): 
 
  (A) The direct result of clearly-established fraud or other criminal activity against the vehicle dealer, as determined in a criminal or civil action in a court of law or independently corroborated by a report of a law enforcement agency or insurer or the sworn testimony or affidavit of an accountant or the person who actually engaged in the criminal activity. This mitigating circumstance does not apply if the dealer is the perpetrator of the wrongdoing described in this paragraph; or 
 
  (B) The direct result of fire, flood or other calamitous event, resulting in physical destruction of, or inaccessibility to vehicle records to prove compliance with ORS 822.045(1) and OAR 735-150-0050(5). 
 
- (12) “Closure” means a vehicle dealership that no longer has legal authority to conduct dealer-related activity. For example, a dealer’s certificate issued under ORS 822.020 is expired, cancelled, suspended or revoked. 
+ (12) “Closure” means a vehicle dealership that no longer has legal authority to conduct dealer-related activity, including when a dealer’s certificate issued under ORS 822.020 is expired, cancelled, suspended or revoked. 
 
  (13) “Clearly marked” means the notice and dealer contact information required under ORS 822.040(4)(b) and OAR 735-150-0033 is conspicuously posted on the window of each display vehicle, is in plain view of the public and is legible at a distance of six feet or more. 
 
@@ -142,7 +143,7 @@
 
  (19) “DMV Administrator” means the administrator of the Driver and Motor Vehicles Services Division of the Oregon Department of Transportation. 
 
- (20) “Employee,” for purposes of ORS 822.015 and OAR division 150 means a person over whom a dealer exercises the type of control typically associated with an employer, including but not limited to: 
+ (20) “Employee,” for purposes of ORS 822.015 and OAR division 150, means a person over whom a dealer exercises the type of control typically associated with an employer, including but not limited to: 
 
  (a) Determining the frequency, method and amount of compensation; 
 
@@ -162,42 +163,45 @@
 
  (b) DMV will not accept a good faith effort by a dealer if, before the sale of the vehicle, the dealer knows or reasonably should know that title transfer could not be completed within 30 days. 
 
- (22) “Licensed dealer” as used in ORS 822.015, 822.045 and division 150 means a person who is currently licensed as a vehicle dealer in another jurisdiction. 
+ (22) “Level 1 VIN inspection” has the meaning given the term in OAR 735-022-0070.   
 
- (23) “Location,” “main business location” or “main dealership” means a location identified and listed as the dealer’s main business location on the most current application for vehicle dealer certificate. 
+ (23) “Licensed dealer” as used in ORS 822.015, 822.045 and division 150, means a person who is currently licensed as a vehicle dealer in another jurisdiction. 
 
- (24) “Normal business hours” means: 
+ (24) “Location,” “main business location” or “main dealership” means a location identified and listed as the dealer’s main business location on the most current application for vehicle dealer certificate. 
+
+ (25) “Normal business hours” means: 
 
  (a) With respect to vehicle dealer’s normal business hours, all times during which a dealer engages in any of the activities described in ORS 822.005, except as exempted by ORS 822.015; or 
 
  (b) With respect to DMV’s normal business hours, Monday through Friday, 8:00 a.m. to 5:00 p.m. 
 
- (25) “Person” means an individual, corporation, business trust, estate, trust, partnership, limited liability company, association, joint venture, public corporation or any other legal or commercial entity. 
+ (26) “Person” means an individual, corporation, business trust, estate, trust, partnership, limited liability company, association, joint venture, public corporation or any other legal or commercial entity. 
 
- (26) “Permanent revocation” means to permanently revoke a vehicle dealer certificate and the right to apply for a vehicle dealer certificate. 
+ (27) “Permanent revocation” means to permanently revoke a vehicle dealer certificate and the right to apply for a vehicle dealer certificate. 
 
- (27) “Probation” means a period of time specified by DMV during which a vehicle dealer may continue to operate, but only under the terms or conditions established by DMV. 
+ (28) “Probation” means a period of time specified by DMV during which a vehicle dealer may continue to operate, but only under the terms or conditions established by DMV. 
 
- (28) “Principal” means any owner, partner of a partnership, corporate officer, proprietor of a sole proprietorship, LLC member, or other person who controls the business entity. 
+ (29) “Principal” means any owner, partner of a partnership, corporate officer, proprietor of a sole proprietorship, LLC member, or other person who controls the business entity. 
 
- (29) “Purchaser” has the same meaning as buyer or lessee. 
+ (30) “Purchaser” has the same meaning as buyer or lessee. 
 
- (30) “Rebuilder” means a person engaged in conducting a “vehicle rebuilding business” as specified in ORS 822.070. 
+ (31) “Rebuilder” means a person engaged in conducting a “vehicle rebuilding business” as specified in ORS 822.070. 
 
- (31) “Revocation” means to void and terminate a vehicle dealer certificate. Unless permanently revoked, DMV will specify the period of time before the person subject to the revocation may apply for a new vehicle dealer certificate. 
+ (32) “Revocation” means to void and terminate a vehicle dealer certificate. Unless permanently revoked, DMV will specify the period of time before the person subject to the revocation may apply for a new vehicle dealer certificate. 
 
- (32) “Sanction” means an action taken against a vehicle dealer by DMV in cases of non-compliance, fraud, misuse or abuse of privileges granted by a vehicle dealer certificate pursuant to a violation of the Oregon Vehicle Code or any rule adopted by DMV relating to vehicle dealers or the operation of a vehicle dealership. 
+ (33) “Sanction” means an action taken against a vehicle dealer by DMV in cases of non-compliance, fraud, misuse or abuse of privileges granted by a vehicle dealer certificate pursuant to a violation of the Oregon Vehicle Code or any rule adopted by DMV relating to vehicle dealers or the operation of a vehicle dealership. 
 
- (33) ”Suspension” means a period of time specified by DMV during which a vehicle dealer is prohibited from: 
+ (34) ”Suspension” means a period of time specified by DMV during which a vehicle dealer is prohibited from: 
 
- (a) Buying, selling, trading, exchanging any vehicle or providing brokerage services. This includes, but is not limited to, providing information about price, quality, availability, payment terms, or any other information specific to the sale of a vehicle; and 
+ (a) Buying, selling, trading, exchanging any vehicle or providing brokerage services, including, but is not limited to, providing information about price, quality, availability, payment terms, or any other information specific to the sale of a vehicle; and 
 
  (b) Acting as DMV’s agent. 
 
- (34) “Violation” means any violation by a person or vehicle dealer of the Oregon Vehicle Code or any rules adopted by DMV in accordance with ORS 822.009(1) and (2). 
+ (35) “VIN” has the meaning given the term in ORS 801.600. 
 
- (35) “Warning” means a documented oral warning to the principal of a dealership or a written correction notice issued to the principal, or an employee of the dealership. 
+ (36) “Violation” means any violation by a person or vehicle dealer of the Oregon Vehicle Code or any rule adopted by DMV in accordance with ORS 822.009(1) and (2). 
 
+ (37) “Warning” means a documented oral warning to the principal of a dealership or a written correction notice issued to the principal, or an employee of the dealership. 
  
  
  
@@ -208,6 +212,21 @@
  Statutes/Other Implemented:  ORS 822.005 - 822.080 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DMV 27-2026, amend filed 08/13/2026, effective 08/13/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -428,44 +447,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

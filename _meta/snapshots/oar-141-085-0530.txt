@@ -79,18 +79,20 @@
  
  
  
- 
  Department of State Lands 
  Chapter 141 
  
  
- 
- 
- 
  Division 85 ADMINISTRATIVE RULES GOVERNING THE ISSUANCE AND ENFORCEMENT OF REMOVAL-FILL AUTHORIZATIONS WITHIN WATERS OF OREGON INCLUDING WETLANDS 
- 141-085-0530 
- Exemptions for Certain Activities and Structures
  
+ 
+ 
+ 
+ 
+ 
+ 141-085-0530 
+ 
+ Exemptions for Certain Activities and Structures
  
  These exemptions apply in all waters of this state except State Scenic Waterways. 
 
@@ -110,9 +112,9 @@
 
  (4) Maintenance or Reconstruction of Water Control Structures. Fill or removal or both for maintenance or reconstruction of water control structures such as culverts, dikes, dams, levees, groins, riprap, tidegates, drainage ditches, irrigation ditches, and tile drain systems are exempt if: 
 
- (a) The project meets the definition of maintenance under OAR 141-085-0510(57); or 
+ (a) The project meets the definition of maintenance under OAR 141-085-0510(56); or 
 
- (b) The project meets the definition of reconstruction under OAR 141-085-0510(87); 
+ (b) The project meets the definition of reconstruction under OAR 141-085-0510(85); 
 
  (c) The structure was serviceable within the past five years; and 
 
@@ -139,7 +141,6 @@
  (c) It prevents or obstructs navigation within the beds or banks of any waters of this state ; and 
 
  (d) The removal is no more than the amount necessary to reduce or eliminate the threat. 
-
  
  
  
@@ -150,6 +151,21 @@
  Statutes/Other Implemented:  ORS 196.600-196.692 & 196.800-196.990 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DSL 4-2026, minor correction filed 08/07/2026, effective 08/07/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -241,44 +257,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

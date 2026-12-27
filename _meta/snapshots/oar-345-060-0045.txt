@@ -80,28 +80,52 @@
  
  
  
- 
  Department of Energy 
  Energy Facility Siting Council - Chapter 345 
  
- 
- 
- 
  Division 60 TRANSPORTATION OF RADIOACTIVE MATERIAL 
+ 
+ 
+ 
+ 
+ 
+ 
  345-060-0045 
- Financial Assurances 
  
- (1) If required by the Price-Anderson Act (42 USC Section 2210, in effect as of the date of this rule), the carrier or shipper shall maintain insurance on shipments of spent nuclear reactor fuel.  (2) Carriers of radioactive materials shall comply with applicable federal and Oregon insurance requirements (see Oregon Administrative Rules, chapter 740, division 40, Oregon Department of Transportation rules and Title 49 CFR, Part 387, in effect as of the date of this rule).  (3) Carriers of radioactive material shall indemnify the State of Oregon and its political subdivisions and agents for any claims arising from the release of radioactive material during transportation and pay for the cost of response to an accident. 
+ Financial Assurances
+ 
+ (1) If required by the Price-Anderson Act (42 USC Section 2210, in effect as of the date of this rule), the carrier or shipper shall maintain insurance on shipments of spent nuclear reactor fuel. 
+
+ (2) Motor carriers of radioactive materials shall comply with applicable federal and Oregon insurance requirements (see Oregon Administrative Rules, chapter 740, division 40, Oregon Department of Transportation rules and Title 49 CFR, Part 387, in effect as of the date of this rule). 
+
+ (3) Rail carriers of radioactive materials shall comply with applicable Federal Railroad Administration regulations, including, but not limited to 49 CFR Parts 200-299, and Oregon insurance and financial assurance requirements. 
+
+ (4) Carriers of radioactive material shall indemnify the State of Oregon and its political subdivisions and agents for any claims arising from the release of radioactive material during transportation and pay for the cost of response to an accident. 
  
  
  
  
- Statutory/Other Authority:  ORS 469.470 & 469.607 
+ Statutory/Other Authority:  ORS 469.470 & ORS 469.607 
  
  
- Statutes/Other Implemented:  ORS 469.603, 469.605, 469.607 & 469.615 
+ Statutes/Other Implemented:  ORS 469.603, ORS 469.605, ORS 469.607 & ORS 469.615 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ EFSC 9-2026, amend filed 08/25/2026, effective 08/25/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -195,44 +219,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

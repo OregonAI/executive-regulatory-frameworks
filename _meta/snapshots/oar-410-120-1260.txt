@@ -80,17 +80,19 @@
  
  
  
- 
  Oregon Health Authority 
  Health Systems Division: Medical Assistance Programs - Chapter 410 
  
- 
- 
- 
  Division 120 MEDICAL ASSISTANCE PROGRAMS 
- 410-120-1260 
- Provider Enrollment
  
+ 
+ 
+ 
+ 
+ 
+ 410-120-1260 
+ 
+ Provider Enrollment
  
  (1) This rule applies to providers requesting enrollment, currently enrolled, and previously enrolled  with the Oregon Health Authority (Authority), Health Systems Division (Division). 
 
@@ -345,7 +347,6 @@
  (28) Providers seeking to enroll in the Authority must be a provider type established in the State Plan as approved for Medicaid reimbursement. 
 
  [NOTE: Publications referenced are available from the agency.] 
-
  
  
  
@@ -356,6 +357,21 @@
  Statutes/Other Implemented:  ORS 414.610 - 414.685 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DMAP 56-2026, amend filed 12/16/2026, effective 01/01/2027 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -542,44 +558,6 @@ PWC 683, f. 7-19-74, cert. ef. 8-11-74
  
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

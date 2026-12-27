@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 12/01/2026. 
- 
- 
  
  
  
@@ -86,13 +83,16 @@
  Chapter 407 
  
  
- 
- 
- 
  Division 7 CRIMINAL HISTORY AND ABUSE CHECKS 
- 407-007-0210 
- Definitions
  
+ 
+ 
+ 
+ 
+ 
+ 407-007-0210 
+ 
+ Definitions
  
  OAR 125-007-0210 and 407-007-0010 include definitions for words and terms used in OAR chapter 407, division 007. The following definitions apply specifically to OAR 407-007-0200 to 407-007-0370: 
 
@@ -194,7 +194,7 @@
 
  (C) Department, Authority, or QE clients. The only circumstance in which BCU allows a check to be performed on a client pursuant to this paragraph is if the client falls within the definition of “subject individual” as listed in sections (12)(a)(A)-(E) and (12)(a)(G)-(S) of this rule, or if the facility is dually licensed for different populations of vulnerable individuals. 
 
- (D) Individuals required to complete a background check through the Central Background Registry under  the Office of Child Care of the Oregon Department of Education  (known as the Department of Education, Early Learning Division effective 7/1/2023) . 
+ (D) Individuals required to complete a background check through the Central Background Registry under  the Oregon Department of Early Learning and Care . 
 
  (E) Volunteers providing any care or services for a QE’s special event lasting no more than 2 weeks whose access to clients is no more than three days within the two-week period. These volunteers must always be actively supervised in accordance with OAR 407-007-0315 and have no unsupervised contact with clients. 
 
@@ -216,7 +216,7 @@
 
  (N) Hemodialysis technicians. 
 
- (O) Employees, contractors, temporary workers, or volunteers who provide care, or have direct contact with clients, client information, or client funds of an alcohol and drug program that is certified, licensed, or approved by the Authority’s Health Systems Division to provide prevention, evaluation, or treatment services. This exclusion does not apply to programs specifically required by other Authority program rules to conduct criminal records checks in accordance with these rules. 
+ (O) Employees, contractors, temporary workers, or volunteers who provide care, or have direct contact with clients, client information, or client funds of an alcohol and drug program that is certified, licensed, or approved by the Authority’s Behavioral Health Division to provide prevention, evaluation, or treatment services. This exclusion does not apply to programs specifically required by other Authority program rules to conduct criminal records checks in accordance with these rules. 
 
  (P) Individuals working for a transit service provider which conducts background checks pursuant to ORS 267.237. 
 
@@ -229,7 +229,6 @@
  (T) An employee, contractor, temporary worker, or volunteer who provides care or has direct contact with specific clients, client information, or client funds within or on behalf of any entity or agency licensed, certified, registered, or otherwise regulated by the Department or Authority, where the clients served permanently reside in another state. 
 
  (U)  An employee, volunteer or contractor subject to OAR 407-007-0000 to 407-007-0100, including individuals working or placed in a residential facility owned or operated by the Department or the Authority. 
-
  
  
  
@@ -240,6 +239,21 @@
  Statutes/Other Implemented:  ORS 181A.200, 409.027, ORS 181A.195, 443.004, ORS 418.248, ORS 475A.486 & Or. Law 2026 ch. 59 (2026 HB 4115) 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DHS 3-2026, amend filed 12/02/2026, effective 12/02/2026 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -436,44 +450,6 @@ OMAP 8-2004, f. 2-26-04, cert. ef. 3-1-04
  
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

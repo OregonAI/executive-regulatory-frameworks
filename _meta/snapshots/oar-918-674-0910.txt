@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 12/27/2026. 
- 
- 
  
  
  
@@ -86,15 +83,18 @@
  Department of Consumer and Business Services 
  Building Codes Division - Chapter 918 
  
- 
- 
- 
  Division 674 PREFABRICATED CONSTRUCTION 
+ 
+ 
+ 
+ 
+ 
+ 
  918-674-0910 
+ 
  Monitoring of Prefabricated Third-Party Agencies
  
- 
- (1) A prefabricated third-party agency must provide the division with an agreement in writing that the division has the right to monitor the prefabricated third party’s performance as described in this rule. Monitoring will be accomplished by examining: 
+ (1) A prefabricated third-party agency must provide the division with an agreement in writing that the division has the right to monitor the prefabricated third-party agency’s performance as described in this rule. Monitoring will be accomplished by examining: 
 
  (a) The performance of individuals completing the duties outlined in these rules; 
 
@@ -126,14 +126,13 @@
 
  (e) Test records and reports; 
 
- (f) Copies of division-approved alternate methods and materials; and 
+ (f) Copies of division approved alternate methods and materials; and 
 
  (g) Contracts. 
 
- (7) A prefabricated third-party agency must pay all monitoring fees according to OAR 918-674-0730. 
+ (7) A prefabricated third-party agency must pay all monitoring fees according to OAR 918-674-0740. 
 
  [Publications: Publications referenced are available from the agency.] 
-
  
  
  
@@ -144,6 +143,21 @@
  Statutes/Other Implemented:  ORS 455.705 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ BCD 15-2026, amend filed 09/30/2026, effective 10/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -201,42 +215,6 @@
  
  
  
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

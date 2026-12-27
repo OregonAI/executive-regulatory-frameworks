@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 02/15/2027. 
- 
- 
  
  
  
@@ -86,13 +83,18 @@
  Oregon Health Authority 
  Health Systems Division: Medical Assistance Programs - Chapter 410 
  
- 
- 
- 
  Division 172 MEDICAID PAYMENT FOR BEHAVIORAL  HEALTH SERVICES 
- 410-172-0774 
- State Plan Personal Care Program: Purpose and Scope 
  
+ 
+ 
+ 
+ 
+ 
+ 410-172-0774 
+ 
+   Temporary rule language in effect until 02/15/2027. 
+ 
+ State Plan Personal Care Program: Purpose and Scope 
  (1) The State Plan Personal Care (SPPC) program provides state plan personal care services support to individuals in accordance with the State Medicaid Plan. The SPPC program is intended to enhance an individual’s independence, empowerment, dignity and human potential through the provision of flexible, efficient and suitable personal care services to eligible adults and children. The SPPC program is not intended to replace an individual's own personal abilities or natural and other supports.    
 
  (2) The rules applicable to the SPPC program are set out in OARs 410-172-0774 through 410-172-0845.  
@@ -108,7 +110,6 @@
  (4) When a provision in OARs 410-172-0600, 410-172-0774 through 410-172-0845 references another rule in a different OAR chapter and division or in a different division within OAR chapter 410, the rule that must be given effect is the version that is or was in effect as of August 10, 2026.  
 
  (5) These rules are not intended to conflict with or supersede any applicable collective bargaining agreement governing homecare workers, personal support workers, or personal care attendants. In the event of a conflict, applicable state or federal law and the terms of the collective bargaining agreement shall control.  
-
  
  
  
@@ -126,53 +127,15 @@
  
  
  
- 
  DMAP 36-2026, temporary adopt filed 08/20/2026, effective 08/20/2026 through 02/15/2027 
  
  
  
  
-
-
- 
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
  
 
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
 
+ 
  
  
  

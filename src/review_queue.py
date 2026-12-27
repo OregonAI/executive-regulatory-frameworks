@@ -19,7 +19,8 @@ import yaml
 # a key is how a reader silently stops finding what the writer writes -- the arrangement
 # `CADENCES`/`recheck` and `CURATED_KEYS`/`FIELDS` already use in this repo.
 from catalog_oar import CLAIMED_ELSEWHERE_DIVISION_MARK, CONFIRMED_EMPTY_DIVISION_MARK, display_note
-from legal_status import ACTION_KEY, CATALOG_KEY, HIST_LINE_RE, NOTICE_KEY, sunset_records
+from legal_status import (ACTION_KEY, CATALOG_KEY, END_KEY, NOTICE_KEY, catalog_rules, held_as, history_line,
+                          sunset_records)
 from repo_lib import REPO_ROOT, Checks, content_files, parse_frontmatter
 # THE INGEST-STATUS WORDS THIS QUEUE MUST SURFACE, IMPORTED RATHER THAN RESPELLED (#336):
 # `("renumbered", "not_served", "not_sliceable")` used to be this module's own literal,
@@ -119,18 +120,32 @@ def oar_review_items(oar: dict, statuses=None) -> list:
     return out
 
 
+def force_items(oar: dict) -> list:
+    """(label, note) for every rule the Bulletin took out of force.
+
+    A CLAIM ABOUT LEGAL FORCE REACHES A PERSON (ADR 0006, #229). An amendment is a text refresh
+    the provenance chain verifies and it re-ingests on its own; a repeal or a suspension is a
+    statement about Oregon law, so it is listed here rather than applied silently. READ off the
+    catalog row, never re-derived: `src/legal_status.py` is the one writer, and a second module
+    deciding what a filed action means is the drift its gate exists to refuse."""
+    return [(f"OAR {held_as(r)}",
+             f"{r.get(ACTION_KEY)}{f' through {r[END_KEY]}' if r.get(END_KEY) else ''} — the document is "
+             f"stamped `status: {r[CATALOG_KEY]}` and stays retrievable; filed in {r.get(NOTICE_KEY)}")
+            for r in catalog_rules(oar) if r.get(CATALOG_KEY) is not None]
+
+
 def undecided_sunset_item(body: str):
     """The review line for a rule whose History prints a sunset that the History does not
     place (`legal_status.sunset_records()` kind `undecided`, #444), or None. READ off the
     History through the one classifier, never a second reading of it. Such a sunset is not
     counted, so the rule keeps the status it had; a person decides whether it is the rule's."""
-    m = HIST_LINE_RE.search(body)
-    if not m or not any(k == "undecided" for _, k in sunset_records(m.group(1))):
+    line = history_line(body) or ""
+    if not any(k == "undecided" for _, k in sunset_records(line)):
         return None
     return ("History prints a sunset it does not place (a `Renumbered from` above it, no "
             "bracketed old record and no repeat of the old document after it), so the sunset is "
             "NOT counted and the status is unchanged; confirm or repeal. History: "
-            + m.group(1).strip())
+            + line.strip())
 
 
 def scan():
@@ -224,23 +239,11 @@ def scan():
                           if s not in _REGISTRY_STATUSES)
     cat_items["renumbered"].extend(oar_review_items(oar, _non_registry))
     cat_items["registry"].extend(oar_review_items(oar, _REGISTRY_STATUSES))
+    cat_items["force"] = force_items(oar)
     for c in oar["chapters"]:
         for d in c["divisions"]:
             rules = d.get("rules")
             if isinstance(rules, list):
-                for r in rules:
-                    # A CLAIM ABOUT LEGAL FORCE REACHES A PERSON (ADR 0006, #229). An
-                    # amendment is a text refresh the provenance chain verifies and it
-                    # re-ingests on its own; a repeal or a suspension is a statement about
-                    # Oregon law, so it is listed here rather than applied silently. READ
-                    # off the catalog row, never re-derived: `src/legal_status.py` is the
-                    # one writer, and a second module deciding what a filed action means
-                    # is the drift its gate exists to refuse.
-                    if r.get(CATALOG_KEY) is not None:
-                        cat_items["force"].append(
-                            (f"OAR {r['number']}", f"{r.get(ACTION_KEY)} — the document is "
-                             f"stamped `status: {r[CATALOG_KEY]}` and stays retrievable; "
-                             f"filed in {r.get(NOTICE_KEY)}"))
                 if not rules and d.get("status") == "not_ingested":
                     # #270: discovery reads OARD directly now, not oregon.public.law, and
                     # merge_divisions() marks the two ways it mechanically confirms a
@@ -377,8 +380,9 @@ def render(q, cat_items, body_counts):
             "its `status` frontmatter now says it is not current text. An amendment is a "
             "text refresh that re-ingests on its own; a claim about legal FORCE is not "
             "applied silently, which is why these are listed here. A SUSPENSION IS NOT A "
-            "REPEAL — every suspension Oregon files carries an end date, so check whether "
-            "one has lapsed before treating the rule as gone. Derived from "
+            "REPEAL — a line names its last day where the filing states one, and "
+            "`python3 src/legal_status.py --mark` takes the mark back once a Bulletin is "
+            "read after that day. Derived from "
             "`_meta/catalog/oar.yml` (`legal_status`), written by "
             "`python3 src/legal_status.py --mark`; verify each against the bulletin named "
             "beside it and record the review in the file.",
@@ -530,7 +534,22 @@ def cmd_selftest() -> int:
           hit is not None and "Sunset on 09-28-2017" in hit and "150-309.360" in hit)
     check("an own-record sunset is not listed",
           undecided_sunset_item("## Full text\n\nText.\n\n" + own) is None)
+    check("the History is the last line that begins so: a rule's own text may hold one too",
+          undecided_sunset_item("## Full text\n\nHistory: of the program.\n\n" + undecided) is not None)
     check("a body with no History is not listed", undecided_sunset_item("## Full text\n") is None)
+
+    # LEGAL STATUS - NOT-A-RULE: two made-up marked rows
+    marked = {CATALOG_KEY: "superseded", ACTION_KEY: "suspend", NOTICE_KEY: "B"}
+    two = {"chapters": [{"divisions": [{"rules": [
+        {"number": "1-1-0005", **marked, END_KEY: "2027-03-19"}, {"number": "1-1-0006", **marked},
+        {"number": "1-1-0007"}]}]}]}
+    stamped = " — the document is stamped `status: superseded` and stays retrievable; filed in B"
+    check("a marked rule is listed, a suspension that ends by itself with its last day",
+          force_items(two) == [("OAR 1-1-0005", "suspend through 2027-03-19" + stamped),
+                               ("OAR 1-1-0006", "suspend" + stamped)])
+    two["chapters"][0]["divisions"][0]["rules"][0]["served_as"] = "1-1-0008"
+    check("...and one the state serves under another number, under that one",
+          force_items(two)[0][0] == "OAR 1-1-0008")
 
     return check.report()
 

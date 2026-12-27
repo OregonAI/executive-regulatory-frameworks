@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 12/01/2026. 
- 
- 
  
  
  
@@ -86,13 +83,16 @@
  Chapter 123 
  
  
- 
- 
- 
  Division 670 JOBS CREATION TAX CREDIT 
- 123-670-0011 
- Qualified Industry Definitions 
  
+ 
+ 
+ 
+ 
+ 
+ 123-670-0011 
+ 
+ Qualified Industry Definitions 
  (1) This rule defines the qualified industries eligible for the Qualified Jobs Creation Tax Credit. A taxpayer must have its primary business activity in one of these industries to be eligible for certification. 
 
  (2) A business whose primary business activity consists of providing services, supplies, or other support to a qualified industry, but that does not itself operate within a qualified industry as defined in this rule, is not eligible solely based on that relationship. 
@@ -180,7 +180,6 @@
  (25) Outdoor Gear and Apparel does not include the retail sale of outdoor products to end consumers, operation of outdoor recreation facilities, resorts, or guided recreation services, or provision of repair, rental, or resale services for outdoor products. 
 
  (26) Qualifying NAICS codes for Outdoor Gear and Apparel: 3132 (Fabric Mills), 3149 (Other Textile Product Mills), 3151 (Apparel Knitting Mills), 3152 (Cut and Sew Apparel manufacturing), 3159 (Apparel Accessories and Other Apparel Manufacturing), 3162 (Footwear Manufacturing), 3161 (Leather and Hide Tanning and Finishing), 3169 (Other Leather and Allied Product manufacturing), 3322 (Cutlery and Handtool Manufacturing), 3399 (Other Miscellaneous Manufacturing), 3362 (Motor Vehicle Body and Trailer manufacturing), 3366 (Ship and Boat Building), 4234 (Professional and Commercial Equipment and Supplies Merchant Wholesalers), 4239 (Miscellaneous Durable Goods Merchant Wholesalers), 4243 (Apparel, Piece Goods, and Notions Merchant Wholesalers). 
-
  
  
  
@@ -198,8 +197,23 @@
  
  
  
+ OBDD 23-2026, adopt filed 11/24/2026, effective 11/24/2026 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+ 
+ 
+ 
+ 
+ 
  
  OBDD 15-2026, temporary adopt filed 08/10/2026, effective 08/10/2026 through 12/01/2026 
+ 
  
  
  
@@ -222,44 +236,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

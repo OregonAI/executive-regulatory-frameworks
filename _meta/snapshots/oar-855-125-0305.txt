@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 12/13/2026. 
- 
- 
  
  
  
@@ -86,13 +83,16 @@
  Chapter 855 
  
  
- 
- 
- 
  Division 125 CERTIFIED OREGON PHARMACY TECHNICIANS AND PHARMACY TECHNICIANS 
- 855-125-0305 
- Services: Vaccine Administration 
  
+ 
+ 
+ 
+ 
+ 
+ 855-125-0305 
+ 
+ Services: Vaccine Administration 
  (1) A Certified Oregon Pharmacy Technician or Pharmacy Technician may perform the physical act of administering vaccines under the supervision of an appropriately trained and qualified Pharmacist: 
 
  (a) To a person who is seven years of age or older; 
@@ -118,7 +118,6 @@
  (5) The training required in (2) may include programs approved by the ACPE, curriculum-based programs from an ACPE-accredited college or school of pharmacy or state or local health department programs, training by an appropriately qualified practitioner, or programs approved by the board. 
 
  (6) The records and forms required by this section must be filed in the pharmacy, made available to the board for inspection upon request, and must be retained for three years. 
-
  
  
  
@@ -129,6 +128,21 @@
  Statutes/Other Implemented:  ORS 689.151 & ORS 689.645 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ BP 23-2026, amend filed 12/10/2026, effective 12/10/2026 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -162,42 +176,6 @@
  
  
  
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

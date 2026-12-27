@@ -76,23 +76,23 @@
  
  
  
-   Temporary rule language in effect until 01/09/2027. 
- 
- 
  
  
  
  
  Oregon Health Authority 
- Health Systems Division: Behavioral Health Services - Chapter 309 
- 
- 
- 
+ Behavioral Health Services - Chapter 309 
  
  Division 72 MOBILE CRISIS INTERVENTION SERVICES AND STABILIZATION SERVICES 
- 309-072-0120 
- Personnel Documentation, Training, and Supervision 
  
+ 
+ 
+ 
+ 
+ 
+ 309-072-0120 
+ 
+ Personnel Documentation, Training, and Supervision 
  (1) Written policies and procedures must: 
 
  (a) Ensure all program staff are trained in applicable evidence-based or promising practices that are developmentally, culturally, and linguistically appropriate for the individuals and families; and 
@@ -161,9 +161,9 @@
 
  (B) Offer ongoing training opportunities specific to the unique, diverse, and cultural needs of the individuals and families in each service area. 
 
- (3) A Mobile Crisis Intervention Services (MCIS) organization shall: 
+ (4) A Mobile Crisis Intervention Services (MCIS) organization shall: 
 
- (a) Implement a written policy or plan for the physical safety of individuals working for the Mobile Crisis Intervention Services employer. 
+ (a) Implement a written policy or plan for the physical safety of individuals working for the M CIS and or MRSS employer effective July 1st, 2027. 
 
  (b) Provide a copy of the safety policy or plan to new workers upon hire. 
 
@@ -171,20 +171,19 @@
 
  (A) Include a plan for addressing the physical safety of lone workers 
 
- (B) Include a plan for the safety of the built and community-based environments , including: 
+ (B) Include a plan for the safety of the built and community-based environments, including: 
 
- (i) How workers may report structural security hazards; 
+ (i) How workers may report safety hazards in built environments; 
 
  (ii) How workers will report safety concerns and precautions while in the community; and 
 
- (iii) The time frame within which the MCIS employer must respond to a report of structural security hazards. 
+ (iii) The time frame within which the MCIS employer must respond to a report of safety hazards. 
 
  (C) Include information for workers about the safety training that the MCIS employer is required to provide under ORS 430.775, including the time frame within which the employer must provide all required training for a new worker and how often the employer must provide renewal training for current workers. 
 
  (D) Be tailored to the MCIS employer’s specific context. 
 
  (E) Be easily accessible to staff. 
-
  
  
  
@@ -195,6 +194,21 @@
  Statutes/Other Implemented:  ORS 413.520, 426.060, 426.140, 430.010, 430.254, 430.335, 430.590, 430.620, 430.626-430.630 & 430.637 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ BHS 28-2026, amend filed 11/19/2026, effective 12/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -226,44 +240,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

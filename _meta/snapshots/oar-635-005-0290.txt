@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 12/27/2026. 
- 
- 
  
  
  
@@ -86,17 +83,20 @@
  Chapter 635 
  
  
- 
- 
- 
  Division 5 COMMERCIAL SHELLFISH AND MARINE INVERTEBRATE FISHERIES 
- 635-005-0290 
- Closed Seasons and Areas
  
+ 
+ 
+ 
+ 
+ 
+ 635-005-0290 
+ 
+ Closed Seasons and Areas
  
  It is unlawful to take for commercial purposes: 
 
- (1) Gaper clams from January 1 through June 30, except under a limited entry Bay Clam Dive Permit (OAR 635- 005-0310) an incidental catch of one gaper clam per eight butter clams, or 25 pounds of gaper clams per 100 pounds of butter clams, whichever allows the greater gaper clam incidental catch. 
+ (1) Gaper clams from January 1 through June 30, except under a limited entry Bay Clam Dive Permit (OAR 635-005-0310) an incidental catch of one gaper clam per eight butter clams, or 25 pounds of gaper clams per 100 pounds of butter clams, whichever allows the greater gaper clam incidental catch. 
 
  (2) Razor clams from July 15 through September 30 in the area north of Tillamook Head in Clatsop County. 
 
@@ -145,7 +145,6 @@
  (12) Littleneck clams (Leukoma staminea). 
 
  (13) Subtidal clams from Yaquina Bay. 
-
  
  
  
@@ -156,6 +155,21 @@
  Statutes/Other Implemented:  ORS 506.109 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DFW 116-2026, amend filed 12/14/2026, effective 12/14/2026 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -417,44 +431,6 @@ FC 241-1972, f. 4-5-72, cert. ef. 4-15-72, Renumbered from 625-010-0065, 1975, R
  
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

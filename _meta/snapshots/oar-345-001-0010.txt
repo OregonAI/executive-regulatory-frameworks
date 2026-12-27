@@ -80,17 +80,19 @@
  
  
  
- 
  Department of Energy 
  Energy Facility Siting Council - Chapter 345 
  
- 
- 
- 
  Division 1 GENERAL PROVISIONS 
- 345-001-0010 
- Definitions
  
+ 
+ 
+ 
+ 
+ 
+ 345-001-0010 
+ 
+ Definitions
  
  In this chapter, unless the context requires otherwise or a term is specifically defined within a division or a rule, terms have the meaning provided in ORS 469.300 and the following definitions: 
 
@@ -294,7 +296,7 @@
 
  (32) “Solar photovoltaic power generation facility” includes, but is not limited to, an assembly of equipment that converts sunlight into electricity and then stores or transfers that electricity. This includes photovoltaic modules, mounting and tracking equipment, posts, electrical cabling, inverters, transformers, collection systems, fencing, and other components. 
 
- (a) For the purposes of applying the acreage standards of ORS 469.300(11)(a)(D), the land used by a solar photovoltaic power generation facility includes the land occupied by its related or supporting facilities. Related or supporting facilities are not otherwise considered to be components of the solar photovoltaic power generation facility; 
+ (a) For the purposes of applying the acreage standards of ORS 469.300(12)(a)(D), the land used by a solar photovoltaic power generation facility includes the land occupied by its related or supporting facilities. Related or supporting facilities are not otherwise considered to be components of the solar photovoltaic power generation facility; 
 
  (b) A proposed solar photovoltaic power generation project may be determined to be an expansion of any existing or proposed solar photovoltaic power generation facility that is: 
 
@@ -345,7 +347,6 @@
  (40) “Useful thermal energy” means the verifiable thermal energy used in any industrial or commercial process, heating or cooling application; 
 
  (41) “Vice-chair” means the vice-chair of the Energy Facility Siting Council. 
-
  
  
  
@@ -356,6 +357,21 @@
  Statutes/Other Implemented:  ORS 469.300-469.570, ORS 469.590-469.619, ORS 469.992 & ORS 469.480 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ EFSC 10-2026, minor correction filed 10/19/2026, effective 10/19/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -499,44 +515,6 @@ EFSC 1-1980, f. & cert. ef. 2-28-80
  
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

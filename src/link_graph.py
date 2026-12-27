@@ -22,6 +22,7 @@ import re
 import sys
 from pathlib import Path
 
+from legal_status import catalog_rules, held_as
 from repo_lib import (REPO_ROOT, content_files, extract_fulltext, parse_frontmatter, ws_only,
                       yaml_load)
 # The toolkit's render-and-compare: missing, unreadable, stale and current kept apart,
@@ -57,18 +58,23 @@ OAR_CATALOG = REPO_ROOT / "_meta/catalog/oar.yml"
 # 73.0114/73.0401) and every one of those is a real citation, "ORS" prefix and all.
 # Requiring a literal "ORS" immediately before a single-digit chapter — never optional,
 # unlike the 2-3-digit case's still-optional prefix, which is what #293 needed and is safe
-# because it is gated on the id resolving to a real held document either way — closes the
-# false-positive hole without narrowing what #293 fixed: every single-digit ORS citation
+# because it is gated on the id resolving to a real held document and on the guards below —
+# closes the false-positive hole without narrowing what #293 fixed: every single-digit ORS citation
 # actually cited in this corpus's whole-body-scanned text already carries an explicit
 # "ORS" prefix (measured: 0 counterexamples among 135 single-digit-chapter matches that
 # resolve to a real ORS document, across the 5 whole-body-scanned agencies).
 ORS_RE = re.compile(
     r"\bORS\s+(\d{1,3}[A-Z]?\.\d{3,4})\b"         # "ORS" prefix: any chapter width
-    r"|\b(\d{2,3}[A-Z]?\.\d{3,4})\b(?!\.\d)"       # bare: 2-3-digit chapter only, and not the
+    r"|(?<!\d CFR )"                                # bare: not after a title of the federal code,
+    r"(?<!\b[a-z]{2} § )(?<!\b[a-z]{2} §)"            # not after 'of §' or 'to § ',
+    r"\b(\d{2,3}[A-Z]?\.\d{3,4})\b(?!\.\d)"         # 2-3-digit chapter only, and not the
                                                     # head of a longer dotted number
 )
+# '42 CFR 431.220' is a federal regulation, not ORS 431.220. The title number is what marks it: a list
+# item 'CFR 412.072' without one is Oregon's section under a wrong label.
+# Nor is 'pursuant to § 93.310' (of 42 CFR 93): Oregon's text names the statute or 'ORS' before the sign.
 # The bare branch refuses a number followed by '.<digit>' (the head of a LONGER dotted number).
-# It does not look behind: 'ORS.243.125(1)' and '285B.285B.218' are typos of real citations. DAS HR
+# It does not look behind for a dot: 'ORS.243.125(1)' and '285B.285B.218' are typos of real citations. DAS HR
 # policy numbers print as '70.005.02' and 'Policy 70.005.05'; with the prefix optional for a
 # two-digit chapter, '70.005' inside them resolved to ORS 70.005 (limited-partnership
 # definitions) the moment chapter 70 was mirrored, and gave both policies a false 'implements'
@@ -116,7 +122,7 @@ def contributes_implements_edges(doc_type, status, doc_id, suspended):
     return doc_id in suspended
 
 
-def suspended_rule_ids():
+def suspended_rule_ids(cat=None):
     """Rule ids the Bulletin SUSPENDED, which is not the same as repealed (#242).
 
     A suspension is temporary and dated: 30 of 40 sampled documents print their own end
@@ -131,14 +137,9 @@ def suspended_rule_ids():
     catalog rather than the document -- and a rule marked superseded by anything OTHER than a
     filed suspension keeps the old behaviour.
     """
-    cat = yaml_load(OAR_CATALOG.read_text())
-    out = set()
-    for c in cat["chapters"]:
-        for d in c["divisions"]:
-            for r in (d.get("rules") or []):
-                if isinstance(r, dict) and r.get("legal_status_action") == "suspend":
-                    out.add(f"oar-{r['number']}")
-    return out
+    cat = cat if cat is not None else yaml_load(OAR_CATALOG.read_text())
+    return {f"oar-{held_as(r)}" for r in catalog_rules(cat)
+            if isinstance(r, dict) and r.get("legal_status_action") == "suspend"}
 
 
 def build_renumber_map():
@@ -202,7 +203,8 @@ def authority_text(fm, body):
     enrich_oar.py from the body's "Statutes/Other Implemented:" line) — never
     legal_authority, never the raw "Statutory/Other Authority:" text."""
     if fm["doc_type"] == "rule":
-        return " ".join(str(x) for x in (fm.get("statutes_implemented") or []))
+        # Not a blank: '414.117' before the item 'CFR 412.072' would read as a federal title.
+        return "; ".join(str(x) for x in (fm.get("statutes_implemented") or []))
     parts = [" ".join(str(x) for x in (fm.get("legal_authority") or []))]
     ft = extract_fulltext(body)
     if not ft:
@@ -400,8 +402,7 @@ def main():
         # repeal produced identical graphs. Each case runs BOTH rules over the same fixtures
         # and requires the old one to collapse them and the new one not to.
         # LEGAL STATUS - NOT-A-RULE: chapter 9-999 does not exist in the OAR. These are
-        # synthetic fixtures for the proof below and assert nothing about Oregon law;
-        # the real suspended set comes from the catalog, checked as case 4.
+        # synthetic fixtures for the proof below and assert nothing about Oregon law.
         docs = {"oar-9-999-0001": "superseded",   # stands in for a suspended rule
                 "oar-9-999-0002": "repealed"}     # and for a repealed one
         susp = {"oar-9-999-0001"}
@@ -431,11 +432,12 @@ def main():
             fails.append("FAIL a-repealed-rule-still-loses-its-edge: a repealed rule "
                          "implements nothing in force, which is why the drop exists at all")
 
-        # 4. AND THE CATALOG MUST REALLY SUPPLY THE SET, or all of the above is synthetic.
-        live = suspended_rule_ids()
-        if not live:
-            fails.append("FAIL the-catalog-supplies-the-suspended-set: none found, so the "
-                         "rule cannot fire on real data")
+        # 4. A row may keep the number asked for while the document is filed under `served_as`.
+        rows = [{"number": "9-999-0003", "served_as": "9-999-0004", "legal_status_action": "suspend"}]
+        got = suspended_rule_ids({"chapters": [{"divisions": [{"rules": rows}]}]})
+        if got != {"oar-9-999-0004"}:
+            fails.append(f"FAIL a-suspended-rule-held-under-another-number-keeps-its-edge: "
+                         f"got {sorted(got)}, wanted the number its document is filed under")
 
         # 5. A DOTTED POLICY NUMBER IS NOT AN ORS CITATION. DAS HR policy 70.005.02 prints its
         #    own number, and ORS 70.005 exists in this corpus once chapter 70 is mirrored.
@@ -464,13 +466,42 @@ def main():
             fails.append(f"FAIL a-prefixed-citation-with-a-mistyped-tail-still-resolves: "
                          f"got {sorted(got)}")
 
+        # 6. A SECTION OF THE FEDERAL CODE IS NOT AN ORS SECTION, though ORS 431.220 is held.
+        fed_docs = {"ors-431.220": 1, "ors-431.230": 1, "ors-411.816": 1,
+                    "ors-412.072": 1, "ors-468B.035": 1, "ors-468B.047": 1, "ors-346.510": 1,
+                    "ors-93.310": 1}
+        for text in ("42 CFR 431.220",
+                     "42 CFR 431.221 42 CFR 431.220 42 CFR 431.231 42 CFR 431.230",
+                     # a policy on research misconduct, citing 42 CFR 93 by the section sign alone
+                     "pursuant to § 93.310(g)",
+                     "the procedures of §93.310 - §93.317"):
+            got = resolve_citations(text, fed_docs, {}, {}, {}, "x", {})
+            if got:
+                fails.append(f"FAIL a-federal-section-is-not-an-ors-citation: {text!r} "
+                             f"resolved to {sorted(got)}")
+
+        # 7. AND A FEDERAL WORD NEARBY TAKES NO OREGON LINK AWAY. Each list is a rule's
+        #    statutes_implemented, read as compute() reads it.
+        for items, want in (
+                (["45 CFR 261.56", "411.816"], {"ors-411.816"}),
+                (["414.117", "CFR 435.916", "CFR 412.072"], {"ors-412.072"}),
+                (["33 USC 1341", "ORS 468B.035 - 468B.047"], {"ors-468B.035", "ors-468B.047"}),
+                (["34 CFR § 395", "ORS 346.510 to 346.570"], {"ors-346.510"}),
+                (["42 CFR 431.220", "ORS 431.220"], {"ors-431.220"})):
+            text = authority_text({"doc_type": "rule", "statutes_implemented": items}, "")
+            got = resolve_citations(text, {t.lower(): 1 for t in fed_docs}, {}, {}, {}, "x", {})
+            if got != {t.lower() for t in want}:
+                fails.append(f"FAIL an-oregon-citation-beside-a-federal-one-still-resolves: "
+                             f"{items} resolved to {sorted(got)}, wanted {sorted(want)}")
+
         for f in fails:
             print(f)
         if fails:
             print(f"{len(fails)} rule(s) did not hold")
             sys.exit(1)
-        print(f"5 rule(s) held, each watched against the collapse it forbids; "
-              f"{len(live)} suspended rule(s) keep their authority edges on real data")
+        # Zero is an answer too: the Bulletin's marks are lifted when the last suspension ends.
+        print(f"7 rule(s) held, each watched against the collapse it forbids; "
+              f"{len(suspended_rule_ids())} suspended rule(s) keep their authority edges on real data")
         return
 
     if "--check" in sys.argv:

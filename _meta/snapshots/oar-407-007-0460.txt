@@ -79,27 +79,34 @@
  
  
  
- 
  Department of Human Services 
  Chapter 407 
  
  
- 
- 
- 
  Division 7 CRIMINAL HISTORY AND ABUSE CHECKS 
- 407-007-0460 
- Confidentiality
  
+ 
+ 
+ 
+ 
+ 
+ 407-007-0460 
+ 
+ Confidentiality
  
  (1) The Department shall maintain abuse investigation reports as confidential pursuant to ORS 409.027, 413.036 and other applicable state and federal laws and rules. 
 
  (2) All abuse information and other records collected or developed during the abuse check process shall be kept confidential and disseminated only on a need-to-know basis as permitted by applicable Oregon statutes and administrative rules. 
 
- (3) Abuse investigation reports may be used among the organizational units of the Department for the purpose of screening SIs necessary to protect the Department’s vulnerable clients from abuse. 
+ (3) An SI may not have access to confidential information contained in abuse investigation reports or other records collected or developed during the abuse check process without an order of discovery limiting further disclosure of the information during the contested case hearing process. 
 
- (4) The Department may use abuse and neglect reports for decisions directly affecting vulnerable individuals if the vulnerable individual is also an SI. 
+ (a) A protective order issued pursuant to this section must be issued by an administrative law judge as provided in OAR 137-003-0568(5) or by a court of law. 
 
+ (b) In conjunction with a protective order issued pursuant to this section, individually identifying information relating to clients, witnesses, and other persons identified in abuse investigation reports or other records collected, or developed during the abuse check process shall be redacted prior to disclosure, except for the information identifying the SI. 
+
+ (4) Abuse investigation reports may be used among the organizational units of the Department for the purpose of screening SIs necessary to protect the Department’s vulnerable clients from abuse. 
+
+ (5) The Department may use abuse and neglect reports for decisions directly affecting vulnerable individuals if the vulnerable individual is also an SI. 
  
  
  
@@ -110,6 +117,21 @@
  Statutes/Other Implemented:  ORS 409.027, 409.050 & 413.036 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DHS 2-2026, amend filed 11/30/2026, effective 12/02/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -165,44 +187,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

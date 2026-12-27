@@ -79,18 +79,20 @@
  
  
  
- 
  Water Resources Department 
  Chapter 690 
  
  
- 
- 
- 
  Division 380 WATER RIGHT TRANSFERS 
- 690-380-5050 
- Consent to Injury of Instream Water Rights
  
+ 
+ 
+ 
+ 
+ 
+ 690-380-5050 
+ 
+ Consent to Injury of Instream Water Rights
  
  (1) Following the issuance of an initial review pursuant to OAR 690-380-4000, if the applicant notifies the Department that the applicant intends to request consent to injury to an instream water right resulting from a change in point of diversion or appropriation as outlined in OAR 690-380-4000(8)(b), the Department shall seek a recommendation on whether to consent or not consent from the agency that requested the instream water right. 
 
@@ -129,7 +131,6 @@
  (b) Findings on the net benefit that will occur as a result of the change that reflect an analysis of the cumulative impact of any previously approved changes that injured the instream water right; and 
 
  (c) Any conditions necessary to ensure that the change will be consistent with the findings and will result in a continued net benefit to the resource consistent with the purposes of the instream water right. 
-
  
  
  
@@ -137,9 +138,24 @@
  Statutory/Other Authority:  ORS 536.025 & ORS 536.027 
  
  
- Statutes/Other Implemented:  ORS 540.510 - 540.532, Or Laws 2025, ch 282 & Or Laws 2025, ch 575 
+ Statutes/Other Implemented:  ORS 540.510 - 540.532, ORS 536.076, ORS 536.077 & ORS 536.623 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ WRD 86-2026, minor correction filed 09/17/2026, effective 09/17/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -168,44 +184,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

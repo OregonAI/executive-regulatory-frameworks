@@ -79,26 +79,28 @@
  
  
  
- 
  Board of Optometry 
  Chapter 852 
  
  
- 
- 
- 
  Division 10 GENERAL 
+ 
+ 
+ 
+ 
+ 
+ 
  852-010-0051 
+ 
  Records
  
- 
- (1) Optometric physicians must keep complete and accurate records for each patient, including, but not limited to, case histories, examinations, diagnostic and therapeutic services, prescriptions, instructions for home therapies, referral recommendations and any other information required to make the record complete. Patient records must be sufficiently detailed and legible so that an appropriate provider could continue care without requiring additional information and without detriment to the patient. It is unprofessional conduct to keep incomplete or inaccurate records for a patient. 
+ (1) Optometric physicians must keep complete and accurate records for each patient, including, but not limited to, case histories, examinations, diagnostic and therapeutic services, prescriptions, instructions for home therapies, referral recommendations and any other information required to make the record complete. Patient records must be sufficiently detailed and legible so that an appropriate provider could continue care without requiring additional information and without detriment to the patient. It is unprofessional conduct to keep incomplete or inaccurate records for a patient. Optometric physicians working for non-optometry owned practices must maintain patient records or patient records access to meet the requirements of 852-010-0051. Failure to timely respond to a patient records request or Board records request may lead to discipline per 852-060-0025, 852-060-0027 and 852-060-0028. 
 
  (2) Retention Schedule: A patient’s records must be kept in an accessible print or electronic format. The records must be controlled by an Oregon-licensed optometric physician and kept for a minimum of seven years from the date of the last office visit or pertinent clinical notation on the record. If a patient is a minor, the records must be kept seven years or until the patient is 21 years of age, whichever is longer. 
 
  (3) When changing practice locations, closing a practice location, selling a practice or retiring, an optometric physician must retain patient records for the required amount of time or transfer the custody of patient records to a doctor of optometry licensed and practicing optometry in Oregon. Transfer of patient records pursuant to this section of this rule must be reported to the Board in writing within 14 days of transfer, but not later than the effective date of the change in practice location, closure of the practice location or retirement. It is unprofessional conduct for a doctor of optometry not to retain and release patient records or fail to transfer the custody of patient records as required in this rule. 
 
- (4) Telehealth patient records must be transferred to an Oregon licensed optometrist at the time the telehealth provider stops providing patient care in Oregon. 
+ (4) Telemedicine patient records must be transferred to an Oregon licensed optometrist at the time the telemedicine provider stops providing patient care in Oregon. 
 
  (5) Upon the death or permanent disability of an optometric physician, the administrator, executor, personal representative, guardian, conservator or receiver of the former optometrist must notify the Board in writing of the management arrangement for the custody and transfer of patient records. This individual must ensure the security of and access to patient records by the patient or other authorized party, and must report arrangements for permanent custody of patient records to the Board in writing within 90 days. Transfer of patient records to another Oregon-licensed optometric physician must occur within one year of the death or permanent disability of the optometric physician. 
 
@@ -111,7 +113,6 @@
  (9) Optometric physicians may establish reasonable charges to patients for copies of their records and for faxing prescriptions by long distance phone services, or for any unusual mailing or handling costs per ORS 192.521 
 
  (10) Optometric physicians must release copies of patient prescriptions without additional charges and may not withhold release of patient records or additional copies of prescriptions for lack of payment for prior services or goods. 
-
  
  
  
@@ -119,9 +120,24 @@
  Statutory/Other Authority:  ORS 683 & 182 
  
  
- Statutes/Other Implemented:  ORS 683.140 & 683.270 & 182.466 
+ Statutes/Other Implemented:  ORS 683.140, 182.466 & 683.270 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ OPT 3-2026, amend filed 11/12/2026, effective 11/12/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -225,44 +241,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

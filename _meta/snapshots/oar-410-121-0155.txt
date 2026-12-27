@@ -80,17 +80,19 @@
  
  
  
- 
  Oregon Health Authority 
  Health Systems Division: Medical Assistance Programs - Chapter 410 
  
- 
- 
- 
  Division 121 PHARMACEUTICAL SERVICES 
- 410-121-0155 
- Reimbursement
  
+ 
+ 
+ 
+ 
+ 
+ 410-121-0155 
+ 
+ Reimbursement
  
  (1) The Division shall pay the lesser of the provider's billed amount or the ingredient cost plus a professional dispensing fee. 
 
@@ -133,7 +135,6 @@
  (10) A prescription is required for glucose monitors and related diabetic supplies. 
 
  (11) Payment for glucose monitors and related diabetic supplies billed with an NDC shall be reimbursed at a percentage of Medicare’s rate for the HCPCS procedure code. The Division’s reimbursement rates are listed in the Division’s fee schedule located at: http://www.oregon.gov/OHA/healthplan/pages/feeschedule.aspx. 
-
  
  
  
@@ -144,6 +145,21 @@
  Statutes/Other Implemented:  ORS 414.065 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DMAP 54-2026, amend filed 12/15/2026, effective 01/01/2027 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -266,44 +282,6 @@ PWC 818(Temp), f. 10-22-76, cert. ef. 11-1-76
  
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

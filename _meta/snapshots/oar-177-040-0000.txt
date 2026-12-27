@@ -79,18 +79,20 @@
  
  
  
- 
  Oregon State Lottery 
  Chapter 177 
  
  
- 
- 
- 
  Division 40 RETAILER CONTRACT 
- 177-040-0000 
- Definitions
  
+ 
+ 
+ 
+ 
+ 
+ 177-040-0000 
+ 
+ Definitions
  
  For purposes of OAR Chapter 177 Division 40, the following definitions apply except as otherwise specifically provided in OAR Chapter 177 or unless the context requires otherwise: 
 
@@ -110,7 +112,7 @@
 
  (5) “Complete application” means an application that is completely filled out, and when required, is signed by the applicant, and includes all the documentation and information requested by the Lottery. 
 
- (6) “Premises” means the building and grounds occupied by a business (including those areas not normally open to the public), where traditional Lottery game tickets and shares, Video LotterySM game shares, or both, are sold. Premises includes an area designated by the Lottery at any single location identified in an application as a proposed site for Oregon Video LotterySM terminals. 
+ (6) “Premises” means the building and grounds occupied by a business (including those areas not normally open to the public), where traditional Lottery game tickets and shares, Video Lottery game shares, or both, are sold. Premises includes an area designated by the Lottery at any single location identified in an application as a proposed site for Oregon Video Lottery terminals. 
 
  (7) “Key person” means: 
 
@@ -130,7 +132,7 @@
 
  (C) Each manager in charge of the food, beverage, Lottery, or other gambling-related activities of the private club. 
 
- The provisions of paragraphs (7)(a)(A), (B), and (C) of this rule do not apply to private clubs. 
+ (D) The provisions of paragraphs (7)(a)(A), (B), and (C) of this rule do not apply to private clubs. 
 
  (c) Trusts: The trustee and all persons entitled to receive income or benefit from the trust. 
 
@@ -176,7 +178,7 @@
 
  (k) Landlord: A landlord who receives 40 percent or more of the retailer’s Lottery commissions as a part of lease payments or rent, or any landlord who the Director finds, based on reasonably reliable information, exerts influence over the operation of the retailer’s business. 
 
- (l) Contractual Relationship: Any person who has a lease, contract, or other agreement with the applicant or retailer or anyone else, to provide food service or to manage or operate any part of the business in a Video LotterySM retailer’s premises other than as an employee. 
+ (l) Contractual Relationship: Any person who has a lease, contract, or other agreement with the applicant or retailer or anyone else, to provide food service or to manage or operate any part of the business in a Video Lottery retailer’s premises other than as an employee. This subsection does not include a person who contracts with the applicant or retailer to provide food service via a food truck or mobile food service provider located outside the business. 
 
  (m) Control Person: Any reference to a “control person” of a retailer in OAR Chapter 177, a Lottery retailer contract, or Lottery form in effect or in use on or after the effective date of this rule shall be deemed to refer to a “key person” as defined in this section. 
 
@@ -194,18 +196,32 @@
 
  (c) Sells no Oregon Lottery® games except traditional lottery games within the State of Oregon. 
 
- (12) “Public Company” means a retailer, including an applicant, who is a business entity that offers securities registered for sale by the federal Securities and Exchange Commission to the general public and sells no Oregon Lottery® games except traditional lottery games within the State of Oregon. 
-
+ (12) “Public Company” means a retailer, including an applicant, who is a business entity that offers securities registered for sale by the federal Securities and Exchange Commission to the general public and sells no Oregon Lottery games except traditional lottery games within the State of Oregon. 
  
  
  
  
- Statutory/Other Authority:  OR Const. Art. XV & Sec. 4(4) 
+ Statutory/Other Authority:  Or Const, Art XV, § 4(4)(a), ORS 461.110, 461.120, 461.130, 461.150, 461.190, 461.217, 461.250, 461.260 & 461.300 
  
  
- Statutes/Other Implemented:  ORS 461 
+ Statutes/Other Implemented:  Or Const, Art XV, § 4(4), ORS 461.010, ORS 461.110, 461.120, 461.130, 461.150, 461.190, 461.217, 461.250, 461.260 & 461.300 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ LOTT 3-2026, amend filed 08/28/2026, effective 09/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -247,44 +263,6 @@ LOTT 6-2000, f. 7-26-00, cert. ef. 8-1-00
  
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

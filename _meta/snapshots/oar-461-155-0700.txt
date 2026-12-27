@@ -80,17 +80,19 @@
  
  
  
- 
  Department of Human Services 
  Self-Sufficiency Programs - Chapter 461 
  
- 
- 
- 
  Division 155 INCOME AND PAYMENT STANDARDS, AND SPECIAL NEEDS 
- 461-155-0700 
- Special Need; Personal Incidentals and Room and Board Allowances; OSIPM
  
+ 
+ 
+ 
+ 
+ 
+ 461-155-0700 
+ 
+ Special Need; Personal Incidentals and Room and Board Allowances; OSIPM
  
  In the Oregon Supplemental Income Program Medical (OSIPM) program: 
 
@@ -108,7 +110,7 @@
 
  (B) The payment is the difference between the countable income of the individual and the OSIPM program adjusted income standard (see OAR 461-155-0250). 
 
- (c) Is a qualified non-citizen under OAR 461-120-0125 who is not eligible for SSI due to not meeting the requirements to become a naturalized citizen within the SSI time limit. 
+ (c) Is a qualified non-citizen under OAR 461-120-0112 who is not eligible for SSI due to not meeting the requirements to become a naturalized citizen within the SSI time limit. 
 
  (A) The individual must pursue naturalization. 
 
@@ -131,7 +133,6 @@
  (d) If SSI is reinstated or reinstatement of SSI is denied, the individual is no longer eligible for this allowance. 
 
  (3) The payment amount is prorated in the first month for an individual who moves to a community-based care facility on any day other than the first day of the month. 
-
  
  
  
@@ -142,6 +143,21 @@
  Statutes/Other Implemented:  ORS 411.060, 411.070, 411.704 & 411.706 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ SSP 37-2026, minor correction filed 10/01/2026, effective 10/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -251,44 +267,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

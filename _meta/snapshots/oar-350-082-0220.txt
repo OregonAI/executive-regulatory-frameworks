@@ -79,18 +79,20 @@
  
  
  
- 
  Columbia River Gorge Commission 
  Chapter 350 
  
  
- 
- 
- 
  Division 82 LAND USE ORDINANCE 
- 350-082-0220 
- Development and Uses Eligible for Expedited Review 
  
+ 
+ 
+ 
+ 
+ 
+ 350-082-0220 
+ 
+ Development and Uses Eligible for Expedited Review 
  (1) The following development and uses may be allowed, provided they comply with the resource protection guidelines contained in section (2) below. 
 (a) Except in Open Space and Agriculture-Special, accessory structures between 60 and 200 square feet in area and ten feet or less in height. Only one accessory building per parcel may be allowed under this guideline, regardless of whether the parcel already includes an accessory building(s). Additional accessory buildings shall be subject to full review. This category does not include signs, decks, fences, outdoor lights, retaining walls, transportation facilities, or utility facilities. 
 (b) Additions and covered decks for existing buildings, provided the existing building is at least 500 square feet in area and the addition or covered deck is no larger than 200 square feet in area and no taller than the height of the existing building. Only one addition and one covered deck per parcel may be allowed under this guideline, regardless of whether the parcel already includes an addition or covered deck. 
@@ -129,6 +131,8 @@
 (t) Retaining walls accessory to existing dwellings less than or equal to two feet in height and less than or equal to 100 feet in length. 
 (u) In the SMAs, wind machines for frost control in conjunction with agricultural use. 
 (v) Additions to existing buildings or structures that generate solar power for approved uses, provided that the panels and hardware are non-reflective black or dark earth tone colors and do not increase the overall roof height. This category does not include free-standing solar arrays, which are subject to full review as new structures under 350-082-0540. 
+
+ (w) Replacement of Existing Structures Destroyed by Disaster as provided 350-082-0200(4). Only the procedural guidelines in 350-082-0080 through 350-082-0190 applicable to expedited development and uses and 350-082-0220(2)(e)(B) apply to this use. 
 (2) Proposed development reviewed using the expedited review process shall comply with the following resource protection guidelines: 
 (a) Scenic 
 (A) In the GMA, the scenic resource protection guidelines shall not apply to woven-wire fences for agricultural use that would enclose 80 acres or less. 
@@ -154,7 +158,6 @@
 (A) Proposed development shall not affect or modify any treaty or other rights of any Indian tribe. 
 (B) The expedited development review process shall cease and the proposed development shall be reviewed using the full development review process if a tribal government submits substantive written comments during the comment period that identify the treaty rights that exist in the project vicinity and explain how they would be affected or modified by the proposed development. 
 (C) Except as provided in subsection (B) above, 350-082-0130 shall not apply to proposed development reviewed under the expedited review process. 
-
  
  
  
@@ -172,8 +175,8 @@
  
  
  
- 
  CRGC 2-2026, amend filed 08/24/2026, effective 10/01/2026 
+ 
  
  
  
@@ -196,44 +199,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

@@ -79,20 +79,22 @@
  
  
  
- 
  Department of Justice 
  Chapter 137 
  
  
- 
- 
- 
  Division 55 OREGON CHILD SUPPORT PROGRAM 
+ 
+ 
+ 
+ 
+ 
+ 
  137-055-3430 
+ 
  Substantial Change in Circumstance Modification of Child Support Order Amounts
  
- 
- (1) For purposes of this rule: “Substantial compliance” means that the difference between the existing support order and the amount calculated using current guidelines is not greater than $50 or 15% of the current guideline amount, whichever is less. 
+ (1) For purposes of this rule, “substantial compliance” means that the difference between the existing support order and the amount calculated using current guidelines is not greater than $50 or 15% of the current guideline amount, whichever is less. 
 
  (2) Notwithstanding OAR 137-055-3420 and except as provided in paragraph (3)(b)(A) of this rule, proceedings may be initiated at any time to review and modify a support obligation based upon a substantial change in circumstance. 
 
@@ -108,7 +110,7 @@
 
  (c) At least one of the following criteria is met: 
 
- (A) A change in the written parenting time agreement or order has taken place; 
+ (A) A change in the written parenting time agreement or court order has taken place, or the parenting time agreement or court order is not being followed ; 
 
  (B) The financial or household circumstances of one or more of the parties have changed; 
 
@@ -140,7 +142,7 @@
 
  (4) When a review is initiated, the administrator will notify the parties in writing that they have 30 days to provide information regarding the calculation of support.        
 
- (5) If the order is currently suspended pursuant to OAR 137-055-3300 or 137-055-5400, a request for modification will be denied unless the basis of the request is paragraph (3)(c)(I) of this rule, whereby the children are now in the custody of the obligor and the obligor would now be the obligee under a new calculation. 
+ (5)  If the order is currently suspended pursuant to OAR 137-055-3300 or 137-055-5400, a request for modification will be denied unless the basis of the request is paragraph (3)(c)(I) of this rule, and either the obligor would now be the obligee under a new calculation or the action would join and redirect support to a third party, modify support to zero, or terminate the order. 
 
  (6) If the review determines that the conditions in section (3) of this rule are met and the request is based on the criteria in paragraphs (3)(c)(A), (B), or (F) of this rule, a modification will be initiated only if the order is not in substantial compliance with the guidelines and the change that has been identified occurred after the following date: 
 
@@ -148,13 +150,13 @@
 
  (b) The date the order was signed by a judge, when the order was issued by a court and no hearing was held; or 
 
- (c) The date the order that became final was generated as a proposed order when the order was issued by the administrator and no hearing was held. 
+ (c) The date the order that became final was generated as a proposed order, when the order was issued by the administrator and no hearing was held. 
 
  (7) A modification will be initiated regardless of whether the order is in substantial compliance with the guidelines when: 
 
  (a) The review determines that the conditions in section (3) of this rule are met and the request is based on the criteria in paragraphs (3)(c)(C) through (E) and (G) through (K) of this rule; or 
 
- (b) The review determines that the conditions in section (3) of this rule are met and the request is based on paragraphs (3)(c)(A), (B), or (F) of this rule, and any of the following are true: 
+ (b) The review determines that the conditions in section (3) of this rule are met, the request is based on paragraphs (3)(c)(A), (B), or (F) of this rule, and any of the following are true: 
 
  (A) The parties have consented to the support amount as provided in OAR 137-050-0765; 
 
@@ -179,7 +181,6 @@
  (12) No provision of this rule prevents the parties from obtaining the services of private legal counsel at any time to pursue modification of the support order. 
 
  (13) If a request for review and modification is received because a change in the physical custody of the minor children has taken place, a party may also request a credit back to the date the change in physical custody took place in accordance with OAR 137-055-5510. 
-
  
  
  
@@ -187,9 +188,24 @@
  Statutory/Other Authority:  ORS 25.247, 25.505 & 180.345 
  
  
- Statutes/Other Implemented:  ORS 25.080, 25.247, 25.287, 25.321 to 25.343, 25.527, 107.108 & 107.135 
+ Statutes/Other Implemented:  ORS 25.080, 25.247, 25.287, 25.321 - 25.343, 25.527, 107.108 & 107.135 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DOJ 18-2026, amend filed 09/30/2026, effective 10/09/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -518,44 +534,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

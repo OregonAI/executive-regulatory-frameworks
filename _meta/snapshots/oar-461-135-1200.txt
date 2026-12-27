@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 01/10/2027. 
- 
- 
  
  
  
@@ -86,13 +83,18 @@
  Department of Human Services 
  Self-Sufficiency Programs - Chapter 461 
  
- 
- 
- 
  Division 135 SPECIFIC PROGRAM REQUIREMENTS 
- 461-135-1200 
- Specific Requirements; TA-DVS
  
+ 
+ 
+ 
+ 
+ 
+ 461-135-1200 
+ 
+   Temporary rule language in effect until 12/31/2026. 
+ 
+ Specific Requirements; TA-DVS
  
  (1) The Temporary Assistance for Domestic Violence Survivors (TA-DVS) program addresses temporary needs of individuals -- 
 
@@ -185,7 +187,6 @@
  (c) The TANF requirement of residency (see OAR 461-120-0010) except when an individual does not intend to stay in Oregon if the reason for leaving is due to their current domestic violence situation. 
 
  (d) Income or resource limits except as specifically provided in OAR 461-140-0020 and OAR 461-140-0040. 
-
  
  
  
@@ -196,6 +197,21 @@
  Statutes/Other Implemented:  ORS 409.010, 411.060, 412.049, 45 CFR 260.50 - 260.55 & 412.072 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ SSP 45-2026, amend filed 12/17/2026, effective 01/01/2027 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -371,44 +387,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

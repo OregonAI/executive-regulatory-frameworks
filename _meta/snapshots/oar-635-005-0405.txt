@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 08/14/2026. 
- 
- 
  
  
  
@@ -86,13 +83,16 @@
  Chapter 635 
  
  
- 
- 
- 
  Division 5 COMMERCIAL SHELLFISH AND MARINE INVERTEBRATE FISHERIES 
- 635-005-0405 
- Requirement for Ocean Dungeness Crab Permit
  
+ 
+ 
+ 
+ 
+ 
+ 635-005-0405 
+ 
+ Requirement for Ocean Dungeness Crab Permit
  
  (1) It is unlawful to take, land or possess Dungeness crab from the ocean Dungeness crab fishery without first obtaining an Ocean Dungeness Crab Permit issued pursuant to ORS 508.931 or 508.941. An Ocean Dungeness Crab Permit is not required for vessels that are engaged solely in setting gear for a permitted vessel and which do not retrieve, retain or possess Dungeness crab. 
 
@@ -122,22 +122,21 @@
 
  (9) Applications for Ocean Dungeness Crab Permits shall be in such form and contain such information as the Department may prescribe. Proof of length of a vessel may be required at the time of application. 
 
- (10) Notwithstanding section (5) of this rule, from April 1 through August 14 the amount of Dungeness crab gear allocated to a permit required under section (1) of this rule shall be reduced to 80 percent of the amount allocated under section (5) of this rule. A permit assigned a Dungeness crab gear allocation per section (5) of this rule of: 
+ (10) Notwithstanding section (5) of this rule, from May 1 through August 14 the amount of Dungeness crab gear allocated to a permit required under section (1) of this rule shall be reduced to 80 percent of the amount allocated under section (5) of this rule. A permit assigned a Dungeness crab gear allocation per section (5) of this rule of: 
 
  (a) 200 shall be assigned a Dungeness crab gear allocation of 160; 
 
  (b) 300 shall be assigned a Dungeness crab gear allocation of 240; or 
 
  (c) 500 shall be assigned a Dungeness crab gear allocation of 400. 
-
  
  
  
  
- Statutory/Other Authority:  ORS 506.036, ORS 506.119 & ORS 506.129 
+ Statutory/Other Authority:  ORS 506.036, 506.119 & 506.129 
  
  
- Statutes/Other Implemented:  ORS 506.109, ORS 506.129, ORS 506.306, ORS 508.926 & ORS 508.931 
+ Statutes/Other Implemented:  ORS 506.109, 506.129, 506.306, 508.926 & 508.931 
  
  History: 
  
@@ -198,44 +197,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

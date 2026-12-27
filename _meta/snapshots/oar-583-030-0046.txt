@@ -80,54 +80,111 @@
  
  
  
- 
  Higher Education Coordinating Commission 
  Office of Degree Authorization - Chapter 583 
  
- 
- 
- 
  Division 30 STANDARDS AND PROCEDURES FOR SCHOOLS  REQUIRED TO OBTAIN AUTHORIZATION TO OFFER ACADEMIC DEGREES IN OREGON, OR REQUIRED TO ESTABLISH EXEMPTION 
+ 
+ 
+ 
+ 
+ 
+ 
  583-030-0046 
+ 
  Fees and Expenses
  
- 
- (1) Each application from a school seeking new or renewed authorization to confer or offer to confer a degree, or through instruction or related services to provide academic credit applicable to a degree, shall be accompanied by payment of a fee to the "Higher Education Coordinating Commission." There is no entitlement to refund of a paid fee under any circumstances. The fee is intended to recover the expenses of carrying out a review and providing services to a school during its period of authorization. 
-(2) The Commission may impose the following fees on any school applying for new or renewed authorization to confer or offer to confer a degree or to provide academic credit applicable to a degree. The following fees are nonrefundable. 
-(a) For periodic review of an Oregon school’s general administrative and academic operations, and continued oversight and support of the school, the Commission may impose the following fee on each school, to be paid biennially: 
-(A) $2,000 for a full review and oversight of a school with a complex organizational structure. 
-(B) $1,000 for a full review and oversight of a school wholly administered and governed at a single campus in this state. 
-(b) For periodic evaluation of academic programs offered by Oregon schools subject to continued oversight, the Commission may impose the following fees per program for the following degrees or certificates: 
-(A) $2,000 for a nondegree undergraduate or post-graduate certificate. 
-(B) $3,000 for an associate degree. 
-(C) $4,000 for a bachelor’s degree, master’s degree or doctoral degree. 
-(c) Notwithstanding subsections (a) and (b) of this section, the Commission may impose the following fees on each school that is not based in Oregon, offers distance learning courses or programs in Oregon and is not operating as a participant in an interstate agreement entered into under ORS 350.075(3): 
-(A) $7,000, to be paid biennially, for a full review and oversight of a school. 
-(B) $1,000 for each new program application not offered at the time of the school’s initial application to the Commission. 
-(d) In addition to the fees described in subsections (a) to (c) of this section, the Commission may impose on each school that is not based in Oregon a fee of $1,000 per program that, as part of the program, places students in a practicum based in Oregon. 
-(A) This subsection does not apply to a placement that is part of an online program offered by a school. 
-(B) The Commission may waive the fee imposed under this subsection for limited placements or special circumstances that involve Oregon residents who return to this state for a practicum. 
-(e) In addition to the fees described in subsections (a) to (d) of this section:  
-(A) The commission may impose a fee of not more than $500 for a change in program, based on the scope and complexity of the proposed program change.  
-(B) For review of qualifications of staff prior to hiring, the Commission may impose a fee of: 
-(i) Not more than $50 for each new instructor. 
-(ii) Not more than $100 for each new administrator or senior academic staff person. 
-(f) In addition to the fees described in subsections (a) to (e) of this section, the Commission may assess: 
-(A) The actual costs related to the use of experts to evaluate programs leading to professional licensure by the state, if such costs exceed 10 percent of the base fees. 
-(B) Costs associated with travel expenses for: 
-(i) Schools subject to review and oversight under subsection (a) of this section; or 
-(ii) Schools located outside this state that seek authorization to offer degrees without accreditation to residents of this state. 
-(g) The Commission may assess a fee not to exceed $1,000 on a school that applies for an exemption under ORS 348.604.   
-(h) Any fees collected under this section shall be deposited in the Degree Authorization Account established under ORS 348.601. 
-(i) As used in this section, “practicum” means a portion of a degree program that involves a supervised field placement in a professional or workplace environment. 
-(3) If a copy of a student transcript maintained by the Commission from a closed postsecondary school is requested from the Commission, the Commission may impose a fee of $12 to the requester.  The Commission will provide 3 official copies and one unofficial copy of student transcripts. 
-(4) Fee discounts. 
-(a) In reviewing simultaneous application for two or more degrees, the Commission, at its discretion, may reduce the fee for review of a degree that is closely related in type and content to one on the same level for which the full fee is paid. Such a reduction ordinarily depends on the provision of instruction by a single faculty for both degrees. Degrees on the same level using at least 50 percent of the same courses, taught by at least 50 percent of the same faculty, will be treated as one degree application for review and fee purposes. 
-(b) The Commission, at its discretion, may also reduce the fee when institution size, low faculty and administrative turnover, stability of ownership or board membership or other factors substantially reduce staff time required for evaluation and subsequent oversight and service. Such reductions are limited to 20 percent below the basic fee. 
-(c) The fee for religious-exempt schools may not exceed the actual cost to the Commission of determining the school's compliance with the requirements for an exemption under ORS 348.604, or may not exceed $1,000, whichever is the lesser amount. 
-(5) Application from a school for authorization to offer instruction or related services providing academic credit applicable to a degree offered only by another school or schools shall be accompanied by fees proportionate to those established in the paragraph immediately above. However, such fees may be discounted at the discretion of the Commission to reflect a program of reduced dimension if and only when the necessary review analysis is concomitantly reduced. 
-(6) When the Commission’s Executive Director finds it necessary to pay an expert outside consultant for assistance in reviewing an application, or when it incurs other unusual expenses in the course of review, all costs thus incurred may be charged to the applicant school in addition to the basic fee. 
+ (1) An applicant seeking authorization or approval from the Higher Education Coordination Commission as provided in OAR 583-030-0030 shall pay the fee amounts set forth in this rule. All fees are nonrefundable and shall be paid to the Higher Education Coordinating Commission.  
 
+ (2) Oregon School, New Application Fee. An Oregon school submitting a new application for authorization to confer or offer to confer a degree, or provide academic credit applicable to a degree, shall pay a fee of $2,000 through June 30, 2029, and $2,090 effective July 1, 2029, plus a per program fee of: 
+
+ (a) $2,800 through June 30, 2029, and $2,920 effective July 1, 2029, for a nondegree undergraduate or post-graduate certificate. 
+
+ (b) $4,200 through June 30, 2029, and $4,390 effective July 1, 2029, for an associate degree. 
+
+ (c) $5,600 through June 30, 2029, and $5,850 effective July 1, 2029, for a bachelor’s degree. 
+
+ (d) $6,000 through June 30, 2029, and $6,270 effective July 1, 2029, for a master’s degree or doctoral degree. 
+
+ (3) Oregon School, Biennial Renewal Fee. An Oregon school submitting its biennial renewal application for continued authorization to confer or offer to confer a degree, or provide academic credit applicable to a degree, shall pay a fee of $2,000 through June 30, 2029, and $2,090 effective July 1, 2029, plus a per program fee of: 
+
+ (a) $2,800 through June 30, 2029, and $2,920 effective July 1, 2029, for a nondegree undergraduate or post-graduate certificate. 
+
+ (b) $4,200 through June 30, 2029, and $4,390 effective July 1, 2029, for an associate degree. 
+
+ (c) $5,600 through June 30, 2029, and $5,850 effective July 1, 2029, for a bachelor’s degree. 
+
+ (d) $6,000 through June 30, 2029, and $6,270 effective July 1, 2029, for a master’s degree or doctoral degree. 
+
+ (4) Oregon School, New Program Fee. An Oregon school submitting an application for approval of a new program shall pay a fee as outlined below. If a new program consists of multiple degrees, the applicant must pay a per program fee for each degree. For example, a new program submitted prior to June 30, 2029 that contains both a bachelor’s and master’s degree track must pay $5,600 plus $6,000. 
+
+ (a) $2,800 through June 30, 2029, and $2,920 effective July 1, 2029, for a nondegree undergraduate or post-graduate certificate. 
+
+ (b) $4,200 through June 30, 2029, and $4,390 effective July 1, 2029, for an associate degree. 
+
+ (c) $5,600 through June 30, 2029, and $5,850 effective July 1, 2029, for a bachelor’s degree. 
+
+ (d) $6,000 through June 30, 2029, and $6,270 effective July 1, 2029, for a master’s degree or doctoral degree. 
+
+ (5) Oregon School, Personnel Evaluation Fee: An Oregon school submitting an application for initial review and approval of qualifications of staff at an Oregon school required prior to hiring, shall pay a fee of:  
+
+ (a) $100 for each new instructor; and 
+
+ (b) $150 for each new administrator or senior academic staff person. 
+
+ (6) Oregon School, Academic Program Change Fee: An Oregon school submitting an application to change a previously approved program shall pay a fee of $750 per program proposed to be changed. 
+
+ (7) Non-Oregon School, New Application Fee. A non-Oregon school submitting an application  for new authorization to confer or offer to confer a degree, or to provide academic credit applicable to a degree, shall pay the following fees: 
+
+ (a) $10,000 through June 30, 2029, and $10,440 effective July 1, 2029, if the school offers up to 10 programs. 
+
+ (b) $12,000 through June 30, 2029, and $12,530 effective July 1, 2029, if the school offers between 11 and 20 programs. 
+
+ (c) $14,000 through June 30, 2029, and $14,620 effective July 1, 2029, if the school offers between 21 and 40 programs. 
+
+ (d) $16,000 through June 30, 2029, and $16,710 effective July 1, 2029, if the school offers between 41 and 59 programs. 
+
+ (e) $18,000 through June 30, 2029, and $18,800 effective July 1, 2029, if the school offers between 60 and 99 programs. 
+
+ (f) $20,000 through June 30, 2029, and $20,890 effective July 1, 2029, if the school offers between 100 and 149 programs. 
+
+ (g) $22,000 through June 30, 2029, and $22,980 effective July 1, 2029, if the school offers between 150 and 249 programs. 
+
+ (h) Schools with 250 or more programs shall pay the fee in subsection (g) plus $2,000 through June 30, 2029, and $2,090 effective July 1, 2029, for every 100 programs at or above 150 programs. For example, prior to June 30, 2029, a school with 250 programs would pay $24,000. A school with 350 would pay $26,000. 
+
+ (8) Non-Oregon School, Biennial Renewal Fee: A non-Oregon school submitting its biennial renewal application for continued authorization to confer or offer to confer a degree, or provide academic credit applicable to a degree, shall pay the following fees: 
+
+ (a) $10,000 through June 30, 2029, and $10,440 effective July 1, 2029, if the school offers up to 10 programs. 
+
+ (b) $12,000 through June 30, 2029, and $12,530 effective July 1, 2029, if the school offers between 11 and 20 programs. 
+
+ (c) $14,000 through June 30, 2029, and $14,620 effective July 1, 2029, if the school offers between 21 and 40 programs. 
+
+ (d) $16,000 through June 30, 2029, and $16,710 effective July 1, 2029, if the school offers between 41 and 59 programs. 
+
+ (e) $18,000 through June 30, 2029, and $18,800 effective July 1, 2029, if the school offers between 60 and 99 programs. 
+
+ (f) $20,000 through June 30, 2029, and $20,890 effective July 1, 2029, if the school offers 100 and 149 programs. 
+
+ (g) $22,000 through June 30, 2029, and $22,980 effective July 1, 2029, if the school offers between 150 and 249 programs. 
+
+ (h) Schools with 250 or more programs shall pay the fee in subsection (g) plus $2,000 through June 30, 2029, and $2,090 effective July 1, 2029, for every 100 programs at or above 150 programs. For example, a school with 250 programs would pay $24,000. A school with 350 would pay $26,000. 
+
+ (9) Non-Oregon School, New Program Fee. A non-Oregon school submitting an application for approval of a new program shall pay a fee of $2,500 per program. If a new program consists of multiple degrees, the applicant must pay a per program fee for each degree. For example, a new program that contains both a bachelor’s and master’s degree tract must pay $2,500 plus another $2,500. 
+
+ (10) Non-Oregon School, Practicum Authorization Fee: A non-Oregon school submitting an application for approval to place one or more students in a practicum based in Oregon shall pay a fee of $1,500 per practicum program. A higher fee of $2,500 applies to requests received less than 30 days before a student’s practicum placement begins.  This fee does not apply to a placement that is part of a degree program previously authorized by the Commission and has paid its new or biennial renewal fee. 
+
+ (11) Non-Oregon, NC-SARA Online schools. Non-Oregon schools that participate in an interstate agreement entered into under ORS 350.075(3) and operate within Oregon solely to provide online education within the terms of that agreement are not required to pay the fees outlined in subsections (7), (8), (9), and (10) of this rule.  
+
+ (12) Expert and Travel Fees: In addition to any other applicable fees described in this rule, the Commission may assess any Oregon and non-Oregon schools a fee equal to: 
+
+ (a) The actual costs related to the use of experts to evaluate programs leading to professional licensure by the state, if such costs exceed 10 percent of the base fees; and 
+
+ (b) Costs associated with travel expenses necessary for effective review and oversight of schools located within Oregon. 
+
+ (13) Fee for Application for Exemption: A school submitting an application for a religious exemption under ORS 348.604 shall pay a fee of $1,500. 
+
+ (14) Transcript Request Fee. A student seeking a copy of their transcript maintained by the Commission from a closed postsecondary school shall pay a fee of $20. The Commission will provide 3 official copies and one unofficial copy of student transcripts. 
  
  
  
@@ -138,6 +195,21 @@
  Statutes/Other Implemented:  ORS 348.603, ORS 348.606, ORS 348.607 & ORS 348.604 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ ODA 2-2026, amend filed 11/05/2026, effective 11/05/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -394,44 +466,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

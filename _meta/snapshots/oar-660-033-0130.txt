@@ -79,18 +79,20 @@
  
  
  
- 
  Land Conservation and Development Department 
  Chapter 660 
  
  
- 
- 
- 
  Division 33 AGRICULTURAL LAND 
- 660-033-0130 
- Minimum Standards Applicable to the Schedule of Permitted and Conditional Uses
  
+ 
+ 
+ 
+ 
+ 
+ 660-033-0130 
+ 
+ Minimum Standards Applicable to the Schedule of Permitted and Conditional Uses
  
  The following requirements apply to uses specified, and as listed in the table adopted by OAR 660-033-0120. For each section of this rule, the corresponding section number is shown in the table. Where no numerical reference is indicated on the table, this rule does not specify any minimum review or approval criteria. Counties may include procedures and conditions in addition to those listed in the table, as authorized by law. 
 
@@ -290,15 +292,9 @@
 
  (f)(A) A replacement dwelling under ORS 215.213(1)(q) or 215.283(1)(p) must comply with applicable building codes, plumbing codes, sanitation codes and other requirements relating to health and safety or to siting at the time of construction. 
 
- (B) The replacement dwelling may be sited on any part of the same lot or parcel: 
+ (B) The replacement dwelling may be sited on any part of the same lot or parcel. 
 
- (C) The replacement dwelling must comply with applicable siting standards. However, the standards may not be applied in a manner that prohibits the siting of the replacement dwelling. 
-
- (D) The replacement dwelling must comply with the construction provisions of section R327 of the Oregon Residential Specialty Code, if: 
-
- (i) The dwelling is in an area identified as extreme or high wildfire risk on the statewide map of wildfire risk described in ORS 477.490; or 
-
- (ii) No statewide map of wildfire risk has been adopted. 
+ (C) The replacement dwelling must comply with applicable siting standards. However, the standards may not be applied in a manner that prohibits the siting of the replacement dwelling. 
 
  (9)(a) To qualify for a relative farm help dwelling, a dwelling shall be occupied by relatives whose assistance in the management and farm use of the existing commercial farming operation is required by the farm operator. However, farming of a marijuana crop may not be used to demonstrate compliance with the approval criteria for a relative farm help dwelling. The farm operator shall continue to play the predominant role in the management and farm use of the farm. A farm operator is a person who operates a farm, doing the work and making the day-to-day decisions about such things as planting, harvesting, feeding and marketing. 
 
@@ -324,7 +320,7 @@
 
  (11) Subject to the issuance of a license, permit or other approval by the Department of Environmental Quality under ORS 454.695, 459.205, 468B.050, 468B.053 or 468B.055, or in compliance with rules adopted under ORS 468B.095, and with the requirements of ORS 215.246, 215.247, 215.249 and 215.251, the land application of reclaimed water, agricultural process or industrial process water or biosolids, or the onsite treatment of septage prior to the land application of biosolids, for agricultural, horticultural or silvicultural production, or for irrigation in connection with a use allowed in an exclusive farm use zones under this division is allowed. For the purposes of this section, onsite treatment of septage prior to the land application of biosolids is limited to treatment using treatment facilities that are portable, temporary and transportable by truck trailer, as defined in ORS 801.580, during a period of time within which land application of biosolids is authorized under the license, permit or other approval. 
 
- (12) In order to meet the requirements specified in the statute, a historic dwelling shall be listed on the National Register of Historic Places. 
+ (12) In order to meet the requirements specified in the statute, a historic dwelling shall be classified as historic property as described in ORS 358.487(4). 
 
  (13) Roads, highways and other transportation facilities, and improvements not otherwise allowed under this rule may be established, subject to the adoption of the governing body or its designate of an exception to Goal 3, Agricultural Lands, and to any other applicable goal with which the facility or improvement does not comply. In addition, transportation uses and improvements may be authorized under conditions and standards as set forth in OAR 660-012-0035 and 660-012-0065. 
 
@@ -332,17 +328,29 @@
 
  (a) Home occupations shall be operated substantially in the dwelling or other buildings normally associated with uses permitted in the zone in which the property is located. 
 
- (b) A home occupation shall be operated by a resident or employee of a resident of the property on which the business is located, and shall employ on the site no more than five full-time or part-time persons.  
+ (b) A home occupation shall be operated by a resident or employee of a resident of the property on which the business is located, and shall employ on the site no more than five full-time or part-time persons. 
 
  (c) A governing body may only approve a use provided in OAR 660-033-0120 as a home occupation if: 
 
  (A) The scale and intensity of the use is no more intensive than the limitations and conditions otherwise specified for the use in OAR 660-033-0120, and 
 
- (B) The use is accessory, incidental and subordinate to the primary residential use of a dwelling on the property . 
+ (B) The use is accessory, incidental and subordinate to the primary residential use of a dwelling on the property. 
 
  (15) New uses that batch and blend mineral and aggregate into asphalt cement may not be authorized within two miles of a planted vineyard. Planted vineyard means one or more vineyards totaling 40 acres or more that are planted as of the date the application for batching and blending is filed. 
 
- (16)(a) A utility facility established under ORS 215.213(1)(c) or 215.283(1)(c) is necessary for public service if the facility must be sited in an exclusive farm use zone in order to provide the service. To demonstrate that a utility facility is necessary, an applicant must: 
+ (16)(a) Utility facilities needed for public service do not include commercial facilities for the purpose of generating electrical power for public use by sale or transmission towers over 200 feet in height. 
+
+ (b) Utility facilities needed for public service do include: 
+
+ (A) Utility facilities as provided in ORS 215.275; 
+
+ (B) Utility facilities that are associated transmission lines, as defined in ORS 215.274 and 469.300; 
+
+ (C) Wetland waste treatment systems; or 
+
+ (D) Facilities and service lines needed to provide water or wastewater services allowed under ORS 215.256. 
+
+ (c) A utility facility established under ORS 215.213(1)(c) or 215.283(1)(c) is necessary for public service if the facility must be sited in an exclusive farm use zone in order to provide the service. To demonstrate that a utility facility is necessary, an applicant must: 
 
  (A) Show that reasonable alternatives have been considered and that the facility must be sited in an exclusive farm use zone due to one or more of the following factors: 
 
@@ -370,7 +378,7 @@
 
  (G) The provisions of paragraphs (A) to (D) of this subsection do not apply to interstate natural gas pipelines and associated facilities authorized by and subject to regulation by the Federal Energy Regulatory Commission. 
 
- (b) An associated transmission line is necessary for public service and shall be approved by the governing body of a county or its designee if an applicant for approval under ORS 215.213(1)(c) or 215.283(1)(c) demonstrates to the governing body of a county or its designee that the associated transmission line meets either the requirements of paragraph (A) of this subsection or the requirements of paragraph (B) of this subsection. 
+ (d) An associated transmission line is necessary for public service and shall be approved by the governing body of a county or its designee if an applicant for approval under ORS 215.213(1)(c) or 215.283(1)(c) demonstrates to the governing body of a county or its designee that the associated transmission line meets either the requirements of paragraph (A) of this subsection or the requirements of paragraph (B) of this subsection. 
 
  (A) An applicant demonstrates that the entire route of the associated transmission line meets at least one of the following requirements: 
 
@@ -484,7 +492,7 @@
 
  (e) A farm stand may not be used for the sale, or to promote the sale, of marijuana products or extracts. 
 
- (f) At the request of a local government with land use jurisdiction over the farm stand, the farm stand operator of a farm stand approved under this section shall submit to the local government evidence of compliance with the annual sales requirement of subsection (a).  Such evidence shall consist of an IRS tax return transcript and any other information the local jurisdiction may require to document ongoing compliance with this section or any other condition of approval required by the county.   
+ (f) At the request of a local government with land use jurisdiction over the farm stand, the farm stand operator of a farm stand approved under this section shall submit to the local government evidence of compliance with the annual sales requirement of subsection (a). Such evidence shall consist of an IRS tax return transcript and any other information the local jurisdiction may require to document ongoing compliance with this section or any other condition of approval required by the county. 
 
  (24) Accessory farm dwellings as defined by subsection (e) of this section may be considered customarily provided in conjunction with farm use if: 
 
@@ -578,7 +586,7 @@
 
  (c) The property to be served by the utility. 
 
- (33) An outdoor mass gathering as defined in ORS 433.735, subject to the provisions of ORS 433.735 to 433.770. A county may not require an outdoor mass gathering permit under ORS 433.750 for agri-tourism and other commercial events or activities permitted under ORS 215.213(11), 215.283(4), 215.449, 215.451, and215.452. 
+ (33) An outdoor mass gathering as defined in ORS 433.735, subject to the provisions of ORS 433.735 to 433.770. A county may not require an outdoor mass gathering permit under ORS 433.750 for agri-tourism and other commercial events or activities permitted under ORS 215.213(11), 215.283(4), 215.449, 215.451, and 215.452. 
 
  (34) An outdoor mass gathering of more than 3,000 persons any part of which is held outdoors and which continues or can reasonably be expected to continue for a period exceeding that allowable for an outdoor mass gathering as defined in ORS 433.735 is subject to review under the provisions of ORS 433.763. 
 
@@ -636,11 +644,7 @@
 
  (f) “Photovoltaic solar power generation facility” includes, but is not limited to, an assembly of equipment that converts sunlight into electricity and then stores, transfers, or both, that electricity. This includes photovoltaic modules, mounting and solar tracking equipment, foundations, inverters, wiring, storage devices and other components. Photovoltaic solar power generation facilities also include electrical cable collection systems connecting the photovoltaic solar generation facility to a transmission line, all necessary grid integration equipment, new or expanded private roads constructed to serve the photovoltaic solar power generation facility, office, operation and maintenance buildings, staging areas and all other necessary appurtenances. For purposes of applying the acreage standards of this section, a photovoltaic solar power generation facility includes all existing and proposed facilities on a single tract, as well as any existing and proposed facilities determined to be under common ownership on lands with fewer than 1320 feet of separation from the tract on which the new facility is proposed to be sited. Projects connected to the same parent company or individuals shall be considered to be in common ownership, regardless of the operating business structure. A photovoltaic solar power generation facility does not include a net metering project established consistent with ORS 757.300 and OAR chapter 860, division 39 or a Feed-in-Tariff project established consistent with ORS 757.365 and OAR chapter 860, division 84. 
 
- (g) For high-value farmland described at ORS 195.300(10), a photovoltaic solar power generation facility shall not use, occupy, or cover more than 12 acres unless: 
-
- (A) The provisions of paragraph (h)(H) are satisfied; or 
-
- (B) A county adopts, and an applicant satisfies, land use provisions authorizing projects subject to a dual-use development plan. Land use provisions adopted by a county pursuant to this paragraph may not allow a project in excess of 20 acres. Land use provisions adopted by the county must require sufficient assurances that the farm use element of the dual-use development plan is established and maintained so long as the photovoltaic solar power generation facility is operational or components of the facility remain on site. The provisions of this subsection are repealed on January 1, 2022. 
+ (g) For high-value farmland described at ORS 195.300(10), a photovoltaic solar power generation facility shall not use, occupy, or cover more than 12 acres unless the provisions of paragraph (h)(H) are satisfied. 
 
  (h) The following criteria must be satisfied in order to approve a photovoltaic solar power generation facility on high-value farmland described at ORS 195.300(10). 
 
@@ -830,7 +834,7 @@
 
  (H) An infirmary, which may provide sleeping quarters for medical care providers (e.g., a doctor, registered nurse, or emergency medical technician); 
 
- (I) A caretaker's residence, provided no other dwelling is on the lawfully established unit of land on which the youth camp is located. 
+ (I) A caretaker’s residence, provided no other dwelling is on the lawfully established unit of land on which the youth camp is located. 
 
  (g) A campground as described in ORS 215.283(2)(c), OAR 660-033-0120, and section (19) of this rule may not be established in conjunction with a youth camp. 
 
@@ -868,7 +872,7 @@
 
  (E) The county shall require, as a condition of approval of a youth camp, that the land owner of the youth camp sign and record in the deed records for the county a document binding the land owner, the operator of the youth camp if different from the owner, and the land owner's or operator's successors in interest, prohibiting: 
 
- (i) A claim for relief or cause of action alleging injury from farming or forest practices for which no action or claim is allowed under ORS 30.936 or 30.937; 
+ (i) A claim for relief or cause of action alleging injury from farming or forest practices for which no action or claim is allowed under ORS 30.936 or 30.937; 
 
  (ii) Future land divisions resulting in a lawfully established unit of land containing the youth camp that is smaller in size than required by the county for the original youth camp approval; and 
 
@@ -904,7 +908,7 @@
 
  (b) A determination under ORS 215.213(11)(d)(A) or 215.283(4)(d)(A) that an event or activity is ‘necessary to support’ either the commercial farm uses or commercial agricultural enterprises in the area means that the events are essential in order to maintain the existence of either the commercial farm or the commercial agricultural enterprises in the area. 
 
- (43) As used in ORS 215.213(2)(e) or 215.283(2)(c), a ‘private park’ means an area devoted to low-intensity, outdoor, recreational uses for which enjoyment of the outdoors in an open space, or on land in its natural state, is a necessary component and the primary focus.  
+ (43) As used in ORS 215.213(2)(e) or 215.283(2)(c), a ‘private park’ means an area devoted to low-intensity, outdoor, recreational uses for which enjoyment of the outdoors in an open space, or on land in its natural state, is a necessary component and the primary focus. 
 
  (44)(a) A county may review a proposed photovoltaic solar power generation facility on agricultural land in eastern Oregon under one of the following three alternatives: 
 
@@ -938,9 +942,9 @@
 
  (B) A county may choose to consider photovoltaic solar power generation facilities under paragraphs (a)(A) or (C). 
 
- (d) A county may approve a photovoltaic solar power generation facility under paragraph  (a)(B) as follows: 
+ (d) A county may approve a photovoltaic solar power generation facility under paragraph (a)(B) as follows: 
 
- (A) On high-value farmland that qualifies for an exemption pursuant to the provisions of subparagraph  (D)(vii) and that is not otherwise limited by the provisions of subparagraph (D)(vi), the facility may not use, occupy, or cover more than 160 acres not including lands devoted to temporary workforce housing. 
+ (A) On high-value farmland that qualifies for an exemption pursuant to the provisions of subparagraph (D)(vii) and that is not otherwise limited by the provisions of subparagraph (D)(vi), the facility may not use, occupy, or cover more than 160 acres not including lands devoted to temporary workforce housing. 
 
  (B) On arable land, the photovoltaic solar power generation facility may not use, occupy, or cover more than 1,280 acres not including lands devoted to temporary workforce housing. 
 
@@ -954,17 +958,17 @@
 
  (iii) High Use and Very High Use Wildlife Migration Corridors designated by ODFW. The county may refine the exact location of high use and very high use wildlife mitigation corridors during consideration of a specific photovoltaic solar power generation facility but must consult with ODFW. 
 
- (iv) Wildlife habitat characterized by ODFW as Category 1 based on field data provided by the applicant and developed in consultation with ODFW.   The county may refine the exact location and characterization of Category 1 wildlife habitat during consideration of a specific photovoltaic solar power generation facility but must must consult with ODFW.  
+ (iv) Wildlife habitat characterized by ODFW as Category 1 based on field data provided by the applicant and developed in consultation with ODFW. The county may refine the exact location and characterization of Category 1 wildlife habitat during consideration of a specific photovoltaic solar power generation facility but must consult with ODFW. 
 
  (v) On lands included within Urban Reserve Areas acknowledged pursuant to OAR chapter 660, division 21. 
 
  (vi) Soils that are irrigated or not irrigated and NRCS classified as prime, unique, Class I or Class II, unless such soils make up no more than five percent of a proposed photovoltaic solar site and are present in an irregular configuration or configurations that prevent them from being independently managed for farm use. 
 
- (vii) High-Value Farmland as defined at ORS 195.300(10)(c) through (f) except otherwise described in paragraphs (vi) and (viii).  
+ (vii) High-Value Farmland as defined at ORS 195.300(10)(c) through (f) except otherwise described in paragraphs (vi) and (viii). 
 
  (viii) Agricultural lands protected under Goal 3 with an appurtenant water right on January 1, 2024. This subparagraph does not apply if the ability to use the appurtenant water right to irrigate subject property becomes prohibited due to a situation that is beyond the control of the water right holder including but not limited to: critical groundwater designations or other state regulatory action, reduced federal contract allocations, and other similar regulatory circumstances. If retained, the appurtenant water right has been transferred to another portion of the subject property, tract or another property and maintained for agricultural purposes. Where this paragraph does not apply then no agricultural mitigation is required. 
 
- (ix) High-Value Farmland as defined at ORS 195.300(10)(c) through (f) except otherwise described in subparagraphs (vi) and (vii).  
+ (ix) High-Value Farmland as defined at ORS 195.300(10)(c) through (f) except otherwise described in subparagraphs (vi) and (vii). 
 
  (x) Sites where the construction and operation of the photovoltaic solar power generation facility will result in significant adverse impacts to historic, cultural or archaeological Resources that cannot be mitigated pursuant to OAR 660-023-0195(6). 
 
@@ -992,9 +996,9 @@
 
  (E) The proposed photovoltaic solar power generation facility shall mitigate potential impacts to fish and wildlife habitat pursuant to the requirements of ORS 215.446(3)(a). 
 
- (F) The proposed photovoltaic solar power generation facility shall mitigate potential impacts to historic, cultural, and archeological resources pursuant to  OAR 660-023-0195(6). 
+ (F) The proposed photovoltaic solar power generation facility shall mitigate potential impacts to historic, cultural, and archeological resources pursuant to OAR 660-023-0195(6). 
 
- (G) (i) The application will demonstrate that considerations for the amount, type, and location of temporary workforce housing have been made.  This provision may be satisfied by the submittal and county approval of a workforce housing plan prepared by an individual with qualifications determined to be acceptable by the county demonstrating that such temporary housing is reasonably likely to occur.  The plan need not obligate the applicant to financially secure the temporary housing.  The approved workforce housing plan shall be attached to the decision as a condition of approval. 
+ (G) (i) The application will demonstrate that considerations for the amount, type, and location of temporary workforce housing have been made. This provision may be satisfied by the submittal and county approval of a workforce housing plan prepared by an individual with qualifications determined to be acceptable by the county demonstrating that such temporary housing is reasonably likely to occur. The plan need not obligate the applicant to financially secure the temporary housing. The approved workforce housing plan shall be attached to the decision as a condition of approval. 
 
  (ii) On-site and off-site facilities for temporary workforce housing for workers constructing a photovoltaic solar power generation facility must be removed or converted to an allowed use under section (19) or other statute or rule when project construction is complete. 
 
@@ -1012,7 +1016,7 @@
 
  (K) For a photovoltaic solar power generation facility located on nonarable lands no more than 1,280 acres of the facility will be located on arable soils. 
 
- (L) A county that receives an application for a permit under this section shall, upon receipt of the application, provide notice as required by ORS 215.446(6) and (7).  
+ (L) A county that receives an application for a permit under this section shall, upon receipt of the application, provide notice as required by ORS 215.446(6) and (7). 
 
  (f) Notwithstanding any other rule in this division, a county may determine that ORS 215.296 and section (5) for a proposed photovoltaic solar power generation facility are met when it finds that the applicable provisions of subsections (b) through (e) are satisfied. 
 
@@ -1022,7 +1026,7 @@
 
  (i) Any applicable local provisions have been satisfied. 
 
- (j) A permit approved for a photovoltaic solar power generation facility shall be valid until commencement of construction or for six years, whichever is less.  A county may grant up to two extensions for a period of up to 24 months each when an applicant submits a written request for an extension of the development approval period prior to the expiration of the approval period. 
+ (j) A permit approved for a photovoltaic solar power generation facility shall be valid until commencement of construction or for six years, whichever is less. A county may grant up to two extensions for a period of up to 24 months each when an applicant submits a written request for an extension of the development approval period prior to the expiration of the approval period. 
 
  (k) A county may grant a permit described in subsection (j) a third and final extension for a period of up to 24 months if: 
 
@@ -1037,7 +1041,6 @@
  (m) The county governing body or its designate shall require as a condition of approval for a photovoltaic solar power generation facility, that the project owner sign and record in the deed records for the county a document binding the project owner and the project owner's successors in interest, prohibiting them from pursuing a claim for relief or cause of action alleging injury from farming or forest practices as defined in ORS 30.930(2) and (4). 
 
  (n) Nothing in this section shall prevent a county from requiring a bond or other security from a developer or otherwise imposing on a developer the responsibility for retiring the photovoltaic solar power generation facility. 
-
  
  
  
@@ -1048,6 +1051,36 @@
  Statutes/Other Implemented:  ORS 197.040, ORS 215.213, ORS 215.275, ORS 215.282, ORS 215.283, ORS 215.301, ORS 215.448, ORS 215.459, ORS 215.705 & ORS 215.449 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ LCDD 15-2026, amend filed 12/11/2026, effective 01/01/2027 
+ 
+ 
+ 
+ 
+
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ LCDD 10-2026, amend filed 09/02/2026, effective 10/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -1568,44 +1601,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

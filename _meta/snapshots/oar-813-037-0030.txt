@@ -79,19 +79,23 @@
  
  
  
- 
  Oregon Housing and Community Services Department 
  Chapter 813 
  
  
- 
- 
- 
  Division 37 AFFORDABLE HOUSING LAND ACQUISITION REVOLVING LOAN PROGRAM (LAP) 
- 813-037-0030 
- Award Determination 
  
- (1) There is no maximum loan amount on LAP loans; however, LAP is not intended to cover 100 percent of site acquisition costs. The amount of any LAP loan is subject to the discretion of  OHCS considering factors that may include, but are not limited to: 
+ 
+ 
+ 
+ 
+ 
+ 813-037-0030 
+ 
+   Temporary rule language in effect until 03/19/2027. 
+ 
+ Award Determination 
+ (1) There is no maximum loan amount on LAP loans; however, LAP is not intended to cover 100 percent of site acquisition costs. The amount of any LAP loan is subject to the discretion of  OHCS considering factors that may include, but are not limited to: 
 
  (a) the availability of LAP funds; 
 
@@ -101,11 +105,11 @@
 
  (d) the timing of the proposed development; 
 
- (e) the capacity and past performance of the applicant in developing and managing affordable housing; and 
+ (e) the capacity and past performance of the applicant in developing and managing affordable housing; and, 
 
  (f) the need for affordable housing in the area. 
 
- (2)  OHCS shall be in the first lien position on all property loan documents. 
+ (2)   OHCS shall be in the first lien position on all property loan documents. 
 
  (3) Loan applications must include development plans as described in ORS 456.502(4). 
 
@@ -119,16 +123,32 @@
 
  (8) Loan payments may be deferred by OHCS. However, repayment shall begin no later than when the project financing has closed. Loan documents must be satisfactory to OHCS in its sole discretion. Loan recipients must reimburse OHCS for its legal costs in negotiating terms of applicable loan documents. 
 
+ (9) To ensure equitable distribution of limited funds, OHCS limits partners to having two open Land Acquisition loans at any given time. To apply for additional loans from the LAP program, at least one open loan must be repaid prior to submitting a new intake. 
  
  
  
  
- Statutory/Other Authority:  ORS 456.502 
+ Statutory/Other Authority:  ORS 183.333 
  
  
  Statutes/Other Implemented:  ORS 456.502 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ OHCS 28-2026, temporary amend filed 09/21/2026, effective 09/21/2026 through 03/19/2027 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -160,44 +180,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

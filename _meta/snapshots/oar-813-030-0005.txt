@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 01/08/2027. 
- 
- 
  
  
  
@@ -86,16 +83,18 @@
  Chapter 813 
  
  
- 
- 
- 
  Division 30 ELDERLY & DISABLED HOUSING PROGRAM 
+ 
+ 
+ 
+ 
+ 
+ 
  813-030-0005 
+ 
  Purpose and Objectives
  
- 
  The rules of OAR chapter 813, division 030, are promulgated to carry out the provisions of ORS 456.515 through 456.547, as they pertain to the administration by the Housing and Community Services Department (Department) of the Elderly and Disabled Housing program. These rules and the related determinations and orders of the Department constitute the Department’s Elderly and Disabled Housing program. The purpose of the program is to provide funds to finance the construction, rehabilitation, and acquisition of multifamily housing for elderly and disabled households in the State of Oregon while providing sufficient safeguards to protect the financial interests of the state. Funding may be provided to eligible projects in the form of a program loan, a program contribution or a combination of both. 
-
  
  
  
@@ -106,6 +105,21 @@
  Statutes/Other Implemented:  456.515 - 456.723 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ OHCS 37-2026, amend filed 12/17/2026, effective 12/17/2026 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -266,44 +280,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

@@ -80,19 +80,21 @@
  
  
  
- 
  Department of Energy 
  Energy Facility Siting Council - Chapter 345 
  
- 
- 
- 
  Division 29 NOTICE OF VIOLATION, CIVIL PENALTIES, REVOCATION OR SUSPENSION 
+ 
+ 
+ 
+ 
+ 
+ 
  345-029-0040 
+ 
  Response to Notice of Violation
  
- 
- In the written response required by OAR 345-029-0020(2)(c), the responsible party must include, as a minimum, the following: 
+ In the written response required by OAR 345-029-0020(3)(c), the responsible party must include, as a minimum, the following: 
 
  (1) Admission or denial of the violation; 
 
@@ -105,7 +107,6 @@
  (c) The date by which the responsible party expects to achieve full compliance; and 
 
  (3) If the responsible party admits the violation and cannot determine suitable corrective actions within the 30-day or other time period specified in the notice of violation, a preliminary response that includes a date by which the responsible party will submit a final response that includes all information described in section (2). 
-
  
  
  
@@ -113,9 +114,24 @@
  Statutory/Other Authority:  ORS 469.470 
  
  
- Statutes/Other Implemented:  ORS 469.085, 469.440 & 469.992 
+ Statutes/Other Implemented:  ORS 469.085, ORS 469.440 & ORS 469.992 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ EFSC 12-2026, amend filed 11/30/2026, effective 11/30/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -168,44 +184,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

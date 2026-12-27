@@ -79,29 +79,26 @@
  
  
  
- 
  Department of Agriculture 
  Chapter 603 
  
  
- 
- 
- 
  Division 24 DEFINITIONS AND STANDARDS OF IDENTITY, LABELING AND OTHER REGULATIONS RELATING TO FLUID MILK AND DAIRY PRODUCTS 
+ 
+ 
+ 
+ 
+ 
+ 
  603-024-0211 
+ 
  Adoption of the Grade A Pasteurized Milk Ordinance (PMO) and Related Documents
  
- 
- On all dairy farms, plants, and transport tankers, the standards for building construction, equipment construction, sanitation, sampling, pasteurization, transportation and handling of milk and dairy products shall be those given in the Grade “A” Pasteurized Milk Ordinance (PMO), 20 23 Revision. This adoption shall also include the following related documents: 
-
- (1) 2023 Revision of the Methods of Making Sanitation Ratings (MMSR); 
-
- (2) 2023 Revision of Procedures Governing the Cooperative State-Public Health Service/Food and Drug Administration Program of the Conference on Interstate Milk Shipments; and 
-
- (3) The 2023 Revision of the Evaluation of Milk Laboratories (EML). 
-
- [Publications: Publications referenced are available from the agency.] 
-
+ On all dairy farms, plants, and transport tankers, the standards for building construction, equipment construction, sanitation, sampling, pasteurization, transportation and handling of milk and dairy products shall be those given in the Grade “A” Pasteurized Milk Ordinance (PMO), 2025 Revision. This adoption shall also include the following related documents: 
+(1) 2025 Revision of the Methods of Making Sanitation Ratings (MMSR); 
+(2) 2025 Revision of Procedures Governing the Cooperative State-Public Health Service/Food and Drug Administration Program of the Conference on Interstate Milk Shipments; and 
+(3) The 2025 Revision of the Evaluation of Milk Laboratories (EML). 
+[Publications: Publications referenced are available from the agency.] 
  
  
  
@@ -112,6 +109,21 @@
  Statutes/Other Implemented:  ORS 621.058 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DOA 114-2026, amend filed 10/08/2026, effective 10/08/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -230,44 +242,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

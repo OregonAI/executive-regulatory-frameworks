@@ -80,17 +80,19 @@
  
  
  
- 
  Department of Human Services 
  Aging and People with Disabilities and Developmental Disabilities - Chapter 411 
  
- 
- 
- 
  Division 54 RESIDENTIAL CARE AND ASSISTED LIVING FACILITIES 
- 411-054-0026 
- Disclosure and Notification to Potential Residents 
  
+ 
+ 
+ 
+ 
+ 
+ 411-054-0026 
+ 
+ Disclosure and Notification to Potential Residents 
  The facility must provide the following documents to potential residents before move-in: 
 
  (1) UNIFORM DISCLOSURE STATEMENT. This is a Department-designated form (form APD 9098A) to provide to each individual who requests information about the facility. 
@@ -127,9 +129,9 @@
 
  (o) The facility's staffing plan. 
 
- (p) Additional elements as listed in 411-054-0027(2). 
+ (p) Additional elements as listed in OAR 411-054-0027(2). 
 
- (3) CONSUMER SUMMARY STATEMENT. The facility must develop a Consumer Summary Statement specific to the facility. This form is separate from the residency agreement. For a model consumer summary that may be used as an example, please see the Department form (form APD 9098CS). 
+ (3) CONSUMER SUMMARY STATEMENT. The facility must use the Department-designated Consumer Summary Statement form (APD 9098CS). This form is separate from the residency agreement. 
 
  (a) Similar to the residency agreement, this summary statement must be provided to a potential resident before move-in. The consumer summary must include the following: 
 
@@ -141,9 +143,11 @@
 
  (D) A statement explaining that, if a resident leaves the facility to receive acute medical, psychiatric, nursing or other specialized care, the facility will evaluate the facility’s ability to meet the resident’s care needs before the resident is permitted to return to the facility, in accordance with OAR 411-054-0080(6). 
 
- (E) An explanation of the resident’s right to appeal should the facility either require the resident to leave the facility, or not permit the resident to return following treatment as described in paragraph (D). Appeal rights are explained in OAR 411-054-0080(7). 
+ (E) An explanation of the resident’s right to appeal should the facility either require the resident to leave the facility or not permit the resident to return following treatment as described in paragraph (D). Appeal rights are explained in OAR 411-054-0080(7). 
 
  (F) A statement as to whether the facility will arrange or coordinate hospice care for a resident upon request. 
+
+ (G) A summary explanation of the licensing and survey process including information about where to find licensing and survey results for the facility. 
 
  (b) The information in the summary statement outlined in subsection (a) above must: 
 
@@ -151,15 +155,19 @@
 
  (B) Be written in plain English. 
 
- (C) Be explained to the individual or the person acting on behalf of the individual in a manner the individual or representative understands. 
+ (C) Be explained to the individual or the person acting on behalf of the individual in a manner the individual or designated representative understands. 
 
  (D) Be provided separately from all other disclosure documents, such as the Uniform Disclosure Statement (APD form 9098A), and the facility’s Residency Agreement. 
 
- (E) Be signed by the individual or the person acting on behalf of the individual, acknowledging that the individual or representative understands the content and implications of the information. 
+ (E) Be signed by the individual or the person acting on behalf of the individual, acknowledging that the individual or designated representative understands the content and implications of the information. 
 
- (c) The facility must submit an updated Consumer Summary Statement to the Department any time the facility has a management or ownership change. The Consumer Summary Statement must be submitted to the Department 60 days prior to the change of ownership or management. All Consumer Summary Statements will be posted on the Department’s licensing webpage. 
+ (c) The facility must submit an updated Consumer Summary Statement to the Department any time the facility has a management or ownership change. The Consumer Summary Statement must be submitted to the Department 60 days prior to the change of ownership or management. 
 
- (4) LGBTQIA2S+ PROTECTIONS. A facility shall provide a copy of the LGBTQIA2S+ Protections as described in OAR 411-054-0027(2), and the facility’s LGBTQIA2S+ Nondiscrimination Notice, as described in OAR 411-054-0025(7)(i). 
+ (d) The facility must submit an updated Consumer Summary Statement to the Department any time the facility makes changes to the form. 
+
+ (e) Current facility Consumer Summary Statements must be posted on the Department’s licensing webpage. 
+
+ (4) LGBTQIA2S+ and HIV PROTECTIONS. A facility shall provide a copy of the LGBTQIA2S+ and HIV Protections as described in OAR 411-054-0027(2), and the facility’s LGBTQIA2S+ and HIV Nondiscrimination Notice, as described in OAR 411-054-0025(8)(G). 
 
  (5) All disclosure information and residency agreements must be written in compliance with these rules. 
 
@@ -169,6 +177,7 @@
 
  (c) The facility must give residents 30 days prior written notice of any additions or changes to the residency agreement. Changes to the residency agreement must be faxed, emailed, or mailed to the Department before distribution. 
 
+ (6) Prior to admission, the facility must provide written notification to prospective residents of the facility’s enrollment in the Facility Enhanced Oversight and Supervision (FEOS) Program. 
  
  
  
@@ -179,6 +188,36 @@
  Statutes/Other Implemented:  ORS 441.112, 441.114 & 443.443 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ APD 30-2026, amend filed 11/20/2026, effective 12/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ APD 21-2026, temporary amend filed 08/03/2026, effective 08/10/2026 through 02/05/2027 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -240,44 +279,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

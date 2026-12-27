@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 01/08/2027. 
- 
- 
  
  
  
@@ -86,16 +83,18 @@
  Chapter 813 
  
  
- 
- 
- 
  Division 30 ELDERLY & DISABLED HOUSING PROGRAM 
+ 
+ 
+ 
+ 
+ 
+ 
  813-030-0031 
+ 
  Standard Underwriting Criteria for Program Loans and Program Contributions
  
- 
- The Department will underwrite each program loan pursuant to underwriting criteria that shall be established by the Department and updated from time to time in accordance with acceptable risk tolerance criteria for a direct lending program operated by the State of Oregon. 
-
+ The Department will underwrite each program loan pursuant to underwriting criteria that shall be established by the Department, including as set forth in the Multifamily Rental Financing: Permanent Loan Program Manual dated November 2026 and the General Program Guidance Manual dated July 13, 2026, and updated from time to time in accordance with acceptable risk tolerance criteria for a direct lending program operated by the State of Oregon. 
  
  
  
@@ -106,6 +105,21 @@
  Statutes/Other Implemented:  456.515 - 456.723 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ OHCS 37-2026, amend filed 12/17/2026, effective 12/17/2026 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -274,44 +288,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

@@ -80,102 +80,108 @@
  
  
  
- 
  Oregon Health Authority 
  Health Systems Division: Medical Assistance Programs - Chapter 410 
  
- 
- 
- 
  Division 172 MEDICAID PAYMENT FOR BEHAVIORAL  HEALTH SERVICES 
+ 
+ 
+ 
+ 
+ 
+ 
  410-172-0830 
- Personal Care Attendant Service Assessment, Authorization and Monitoring
  
+   Temporary rule language in effect until 02/15/2027. 
  
- (1) The Division administers the personal care services program and may use a designee also known as the Independent and Qualified Agent (IQA). The IQA is responsible for: 
+ Service Assessment, Authorization and Reassessment
+ 
+ (1) The Authority is responsible for administering the State Plan Personal Care (SPPC) program and may contract with a designee, known as the Independent and Qualified Agent (IQA) and other qualified contracted parties, to fulfill some of the Authority’s administrative obligations with respect to assessment, authorization, and monitoring of SPPC services provided to individuals.    
 
- (a) Receiving and processing requests for personal care attendant services from any source; 
+ (2) After an individual is referred and applies for SPPC services, the Authority is responsible for the following:  
 
- (b) Conducting a BH PCA assessments of eligible individuals using Agency-provided assessment tools, prior to initiating services through the BH PCA program and at least every 12 months following initial authorization to determine program eligibility and level of service need, and when the individual’s circumstances or needs change. The IQA shall comply with the following: 
+ (a) Receiving and processing requests for personal care services from any source; and  
 
- (A) Assessment must be performed on all individuals by a PCA Service Coordinator prior to receiving personal care services to determine their level of need. Personal Care Services are available to all eligible individuals, including children who are not in a foster care setting; 
+ (b) Designating a service coordinator who is a qualified mental health professional to conduct needs-based assessments of individuals using Authority approved tools to determine an eligible individual’s level of need for personal care services.    
 
- (B) In all following reassessments, the PCA Service Coordinator shall review the individuals service eligibility, the cost effectiveness of the individual’s service plan, and whether the services provided are medically appropriate and meeting the individual’s identified service needs; 
+ (3) The tools used to perform needs-based assessments enable the service coordinator to:  
 
- (C) The PCA Service Coordinator may adjust the number of hours authorized or the types of BH PCA services included in the individual’s service plan and shall authorize a new or revised service plan based on the individual’s current service needs. All adjustments must be documented in individual’s medical record and be authorized in EVV system. 
+ (a) Determine the ability of individuals to perform the ADL, IADL, and other personal care activities and tasks; and  
 
- (c) Facilitating the PCA enrollment process; 
+  (b) Assess an individual’s service needs, identify the resources required to meet the individual’s needs and determine if the individual is eligible for other approved programs or other services.  
 
- (d) Providing ongoing Service Coordination; and 
+ (4) Needs-based assessments are required to be performed when:  
 
- (e) Provide notice of action, including: 
+ (a) The initial request for  personal care services is received;    
 
- (A) Notice of adverse benefit determination (NOABD) with Medicaid contested case hearing rights to individuals denied services through the BH PCA program in whole or in part; or 
+ (b) At least every 12 months after the individual’s first needs-based assessment was performed if that first assessment resulted in an authorization of personal care services;   
 
- (B) Notice of determination describing increases in services hours based on assessed needs; and 
+ (c) When requested by the individual or their authorized representative after they have been authorized and started receiving personal care services even if there has been less than 12 months since the last needs-based assessment was performed; and  
 
- (C) The NOABD must be provided to the individual within the timeframes required by OAR 410-120-1865; and 
+ (d) When the individual’s circumstances or needs change.   
 
- (D) Notify the requesting provider in accordance with OAR 410-120-1860 to 1865. 
+ (5) When an individual is reassessed for service need (needs-based reassessment) as required under section (2) above of this rule, the Authority will designate a service coordinator to perform the reassessment.  
 
- (2) The PCA Service Coordinator shall meet in person with an individual to perform a personal care assessment to document the individual’s ability to perform the ADL, IADL, and personal care tasks listed in Oregon Administrative Rule (OAR) 410-172-0780: 
+ (a) The service coordinator must determine whether:  
 
- (a) An individual’s natural supports may participate in the assessment if requested by the individual or their representative, if applicable; 
+ (A) Individual meets all service eligibility criteria; 
 
- (b) The PCA Service Coordinator shall assess an individual’s service needs, identify the resources required to meet the individual’s needs and determine if the individual is eligible for the BH PCA program or other services; 
+ (B) Individual’s person-centered service plan (PCSP), as described in OAR 410-172-0776, is cost effective;    
 
- (c) The PCA Service Coordinator shall meet with an individual in person at least once every 365 days to reassess the individual’s service needs; or 
+ (C) Personal care services provided to the individual are medically necessary and appropriate; and   
 
- (d) When the individual or their legal representative, requests reassessment; or 
+ (D) Personal care services provided meet the individual’s identified service needs.  
 
- (e) When there is documented evidence indicating the individual’s needs or circumstances have changed. 
+ (b) If the individual remains eligible for the SPPC program the service coordinator must:  
 
- (3) The PCA Service Coordinator shall prepare a person-centered service plan identifying the tasks for which an individual requires assistance and the number of monthly authorized service hours. The PCA Service Coordinator shall document an individual’s natural supports that currently meet some or all the individual’s service needs: 
+ (A) If needed, revise the PCSP as outlined in OAR 410-172-0776;   
 
- (a) The service plan shall describe the tasks to be performed by a qualified provider and shall authorize the maximum hours that may be reimbursed for those services during a 14-day pay period; 
+ (B) If needed, adjust the number of hours authorized, the types of personal care services included in the individual’s service plan, or both;   
 
- (b) The PCA Service Coordinator shall consider the cost effectiveness of services that adequately meet the individual’s service needs when developing person-centered service plans; 
+ (C) Document all personal care needs-based reassessment activities and tasks in individual’s medical record; and  
 
- (c) Payment for services authorized through the BH PCA program shall be prior authorized as described in OAR 410-172-0650 PCA Service Coordinator and based on the service needs of an individual as documented in the individual’s written person centered service plan. 
+ (D) Provide the individual’s approved tasks and hours to the designated OHA staff member to process for submission to the applicable EVV system.  
 
- (4) The PCA Service Coordinator shall provide ongoing coordination of services through the BH PCA program, including authorizing changes in providers and service hours, addressing risks and monitoring and providing information and referral to an individual when indicated. 
+ (6) Each individual who participates in a SPPC needs-based assessment and reassessment will be provided with a notice of action advising whether they have been approved for or denied SPPC services.    
 
- (5) Monitoring is necessary to ensure the service plan is effectively implemented and adequately addresses the needs of the individual and includes documentation of: 
+ (a) If the SPPC services are approved in full or in part, the notice will identify the scope, amount, and duration of the services approved.  
 
- (a) Quarterly, or more frequent, in-person, face-to-face asynchronous audio/video telehealth, or telephone interviews with the individual or their legal representative were completed by the PCA Service Coordinator, as directed by the individual; 
+ (b) If the SPPC services are denied in full or are approved but in an amount, scope, and duration that is less than requested, the individual’s notice, called a notice of adverse benefit determination (NOABD), will provide the individual with information regarding their right to a contested case hearing as outlined in OARs 410-120-1855, 410-120-1860, and 410-120-1865.  
 
- (A) Monitoring preferences shall be determined by the individual or their legal representative and identified in the person-centered service plan; and 
+ (c) All notices will be provided to the individual within the timeframes outlined in OAR 410-120-1865.  
 
- (B) An in-person monitoring visit shall be completed annually, or more often, as determined by the individual or their legal representative. 
+ (d) Providers requesting the SPPC services on behalf of an individual will receive the same notice the individual receives as outlined in  OARs 410-120-1860 and 410-120-1865.  
 
- (b) Services delivered in accordance with the individual’s service plan and applicable Oregon Administrative Rules; 
+ (7) The service coordinator shall meet with the individual when performing the needs-based assessment. The individual and the service coordinator may meet in person or using, telehealth technology. The individual has the right to choose whether to meet with the service coordinator in person or via telehealth.    
 
- (c) How the person-centered service plan adequately meets the individual’s assessed needs and identified goals; 
+ (a) An individual’s natural supports may attend, and if needed participate in, the needs-based assessment if requested by the individual or their authorized representative, if applicable;  
 
- (d) Changes in the needs or status of the individual; 
-
- (e) Follow-up activities identified to ensure the service plan is adjusted to meet the individual’s need. 
-
- (6) The Authority may not authorize services within an eligible individual’s home when: 
-
- (a) The individual’s home has dangerous conditions that jeopardize the health or safety of the individual or the provider and necessary safeguards cannot be taken to improve the setting; 
-
- (b) The services cannot be provided safely by the PCA, in the individual’s home; 
-
- (c) The individual does not have the ability to make an informed decision, does not have a designated representative to make decisions on their behalf, and necessary safeguards cannot be provided to protect the individual’s safety, health, and welfare. 
-
- (7) The PCA Service Coordinator shall give an individual or the individual’s representative information on service alternatives and provide assistance to assess other choices when a provider or service setting selected by the individual or the individual’s representative is not authorized. Eligible individuals have free choice of providers. 
-
+ (b) An individual’s authorized representative may also attend, and if needed participate in, the needs-based assessment.   
  
  
  
  
- Statutory/Other Authority:  ORS 413.042 & 430.640 
+ Statutory/Other Authority:  ORS 413.042 & 414.065 
  
  
- Statutes/Other Implemented:  ORS 413.042, 414.025, 414.065, 430.640, 430.705 & 430.715 
+ Statutes/Other Implemented:  ORS 414.025 & 414.065 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DMAP 36-2026, temporary amend filed 08/20/2026, effective 08/20/2026 through 02/15/2027 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -237,44 +243,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

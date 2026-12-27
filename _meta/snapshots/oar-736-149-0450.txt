@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 10/19/2026. 
- 
- 
  
  
  
@@ -86,13 +83,16 @@
  Chapter 736 
  
  
- 
- 
- 
  Division 149 GENERAL PROVISIONS RELATED TO PUBLIC CONTRACTS FOR CONSTRUCTION SERVICES 
- 736-149-0450 
- Protest of Formal Contract Awards 
  
+ 
+ 
+ 
+ 
+ 
+ 736-149-0450 
+ 
+ Protest of Formal Contract Awards 
  (1) Award Protest Opportunity: Any offeror who submitted an offer in response to a formal procurement may protest the award by submitting a protest to the department within five days following the date of the award notice, unless a different time period is specified in the solicitation document. 
 
  (2) Award Protest Content: All award protests must be received in writing and signed either in writing or electronic form by the offeror’s authorized representative. The award protest must be received by the department by the time set forth in subsection (1) above, and provide relevant legal and factual arguments that: 
@@ -109,10 +109,7 @@
 
  (4) Late Protests: The department will not consider an offeror’s protest submitted after the timelines specified for submission in this rule. 
 
- (5) Successful Protest: If the department sustains any or all of a protest, the department may, in its sole discretion, withdraw the award and issue a subsequent award, or withdraw the award and cancel the offeror selection process. The department may, at any time after cancellation of the offeror selection process or award withdrawal, conduct a new offeror selection process, including issuing a new Invitation to Bid with the same or revised terms, conditions and specifications as used in the original solicitation document. 
-
-   
-
+ (5) Successful Protest: If the department sustains any or all of a protest, the department may, in its sole discretion, withdraw the award and issue a subsequent award, or withdraw the award and cancel the offeror selection process. The department may, at any time after cancellation of the offeror selection process or award withdrawal, conduct a new offeror selection process, including issuing a new invitation to bid with the same or revised terms, conditions and specifications as used in the original solicitation document. 
  
  
  
@@ -130,6 +127,21 @@
  
  
  
+ PRD 8-2026, adopt filed 10/01/2026, effective 10/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
  PRD 2-2026, temporary adopt filed 04/23/2026, effective 04/24/2026 through 10/19/2026 
  
  
@@ -139,44 +151,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 10/04/2026. 
- 
- 
  
  
  
@@ -86,13 +83,16 @@
  Department of Consumer and Business Services 
  Workers' Compensation Division - Chapter 436 
  
- 
- 
- 
  Division 10 MEDICAL SERVICES 
- 436-010-0250 
- Elective Surgery
  
+ 
+ 
+ 
+ 
+ 
+ 436-010-0250 
+ 
+ Elective Surgery
  
  (1) “Elective surgery” is surgery that may be required to recover from an injury or illness, but is not an emergency surgery to preserve life, function, or health. 
 
@@ -123,7 +123,6 @@
  (i) A recommending physician who prescribes or performs elective surgery and fails to give the insurer the seven day notice requirement may be subject to civil penalties as provided in ORS 656.254 and OAR 436-010-0340. The insurer may still be responsible to pay for the elective surgery. 
 
  (j) Surgery that must be performed before seven days, because the condition is life threatening or there is rapidly progressing deterioration or acute pain not manageable without surgical intervention, is not considered elective surgery. In such cases, the attending physician should try to notify the insurer of the need for emergency surgery. 
-
  
  
  
@@ -134,6 +133,21 @@
  Statutes/Other Implemented:  ORS 656.245, 656.248, 656.252, 656.260 & 656.327 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ WCD 4-2026, amend filed 09/09/2026, effective 10/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -218,44 +232,6 @@ WCD 5-1982, f. 2-23-82, cert. ef. 3-1-82
  
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

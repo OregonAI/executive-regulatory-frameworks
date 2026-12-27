@@ -80,17 +80,19 @@
  
  
  
- 
  Department of Consumer and Business Services 
  Insurance Regulation - Chapter 836 
  
- 
- 
- 
  Division 150 OREGON REINSURANCE PROGRAM 
- 836-150-0020 
- Definitions 
  
+ 
+ 
+ 
+ 
+ 
+ 836-150-0020 
+ 
+ Definitions 
  The terms used in OAR 836-150-0010 to 836-150-0060 have the meaning prescribed in section 19, chapter 538, Oregon Laws 2017 (Enrolled House Bill 2391) and: 
 
  (1) “Benefit year” means a calendar year beginning on or after January 1, 2018 for which a reinsurance eligible health benefit plan provides health insurance coverage. 
@@ -102,7 +104,6 @@
  (4) “Reinsurance eligible issuer” means an insurer or health care service contractor who offers a reinsurance eligible health benefit plan to reinsurance eligible individuals. 
 
  (5) “Reinsurance payment” means payments issued to a reinsurance eligible issuer in accordance with section 2(3), chapter 538 Oregon Laws 2017 (Enrolled House Bill 2391) and OAR 836-150-0050. 
-
  
  
  
@@ -120,6 +121,21 @@
  
  
  
+ ID 18-2026, amend filed 10/22/2026, effective 01/01/2027 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
  ID 38-2018, adopt filed 12/19/2018, effective 01/01/2019 
  
  
@@ -129,44 +145,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

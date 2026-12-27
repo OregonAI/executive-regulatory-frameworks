@@ -79,18 +79,20 @@
  
  
  
- 
  Land Conservation and Development Department 
  Chapter 660 
  
  
- 
- 
- 
  Division 38 SIMPLIFIED URBAN GROWTH BOUNDARY METHOD 
- 660-038-0140 
- Translate Job Forecast to Employment Land Need
  
+ 
+ 
+ 
+ 
+ 
+ 660-038-0140 
+ 
+ Translate Job Forecast to Employment Land Need
  
  (1) Determine the current density (jobs per acre) of developed commercial land, as follows: 
 
@@ -112,7 +114,7 @@
 
  (d) Divide the number of jobs determined in subsection (c) by the amount of developed industrial land determined in subsection (a). The result is the current density of industrial uses (jobs per acre) on industrial land in the UGB. 
 
- (3) To account for redevelopment and the anticipated long term increase in efficiency of employment land, the city must: 
+ (3) To account for redevelopment and the anticipated long-term increase in efficiency of employment land, the city must: 
 
  (a) Multiply the result of section (1) for commercial uses, and section (2) for industrial uses, by the applicable factors in paragraphs (A) or (B) of this subsection: 
 
@@ -125,13 +127,9 @@
  (4) Divide the number of commercial and industrial jobs forecast in OAR 660-038-0100 and 660-038-0110 by the applicable results in section (3) to determine the net new land need for commercial and industrial uses over the planning period. 
 
  (5) The city must increase the results of section (4) by 15 percent to convert net land need to gross land need in consideration of land need for streets, roads and other public facilities due to employment land growth over the planning period. 
-
  
  
- 
- 
- 
- [ED. NOTE: To view attachments referenced in rule text, click here for PDF copy.] 
+ [ED. NOTE: To view attachments referenced in rule text, click here to view rule.] 
  
  
  
@@ -141,6 +139,21 @@
  Statutes/Other Implemented:  ORS 197A.315, ORS 197A.320, ORS 197A.325, ORS 197A.300, ORS 197A.302, ORS 197A.305, ORS 197A.310 & ORS 197A.312 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ LCDD 9-2026, amend filed 08/28/2026, effective 09/12/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -244,44 +257,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

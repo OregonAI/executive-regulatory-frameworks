@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 12/01/2026. 
- 
- 
  
  
  
@@ -86,28 +83,30 @@
  Chapter 123 
  
  
- 
- 
- 
  Division 674 STANDARD EXEMPTION ON TAXABLE ENTERPRISE ZONE PROPERTY 
- 123-674-1300 
- Eligible Business Firm with Ineligible Activities
  
+ 
+ 
+ 
+ 
+ 
+ 123-674-1300 
+ 
+ Eligible Business Firm with Ineligible Activities
  
  For purposes of ORS 285C.135(3)(a): 
 
- (1) A Firm/applicant is eligible: 
+ (1) A firm/applicant is eligible: 
 
  (a) If when qualified, it engages in an eligible activity in the enterprise zone; 
 
- (b) Provided that any ineligible activity of the Firm/applicant is at a separate business operation; and 
+ (b) Provided that any ineligible activity of the firm/applicant is at a separate business operation; and 
 
- (c) Regardless of the degree to which an ineligible activity represents the Firm/applicant’s main commercial pursuit. 
+ (c) Regardless of the degree to which an ineligible activity represents the firm/applicant’s main commercial pursuit. 
 
- (2) Any requirement to hire, maintain or compensate employees under ORS 285C.050 to 285C.250 applies only to “eligible employees,” as used in ORS 285C.140(1)(a), consistent with OAR 123-674-0200. 
+ (2) Any requirement to hire, maintain or compensate employees under ORS 285C.050 to 285C.250 applies only to eligible employees, as that term is used in ORS 285C.140(1)(a), consistent with OAR 123-674-0200. 
 
  (3) Firm/applicant and the local zone manager shall see that the Preauthorization Conference addresses distinctions relevant to this rule, and the local zone manager shall assist the firm and the county assessor in determining such portions of the firm’s property that will qualify. 
-
  
  
  
@@ -118,6 +117,21 @@
  Statutes/Other Implemented:  ORS 285C.135, ORS 285C.200 & ORS 285C.210 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ OBDD 22-2026, amend filed 11/24/2026, effective 11/24/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -146,44 +160,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

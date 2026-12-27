@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 10/19/2026. 
- 
- 
  
  
  
@@ -86,13 +83,16 @@
  Chapter 736 
  
  
- 
- 
- 
  Division 149 GENERAL PROVISIONS RELATED TO PUBLIC CONTRACTS FOR CONSTRUCTION SERVICES 
- 736-149-0830 
- Contractor Progress Payments 
  
+ 
+ 
+ 
+ 
+ 
+ 736-149-0830 
+ 
+ Contractor Progress Payments 
  (1) Request for progress payments. Each month the contractor shall submit to the department its written request for a progress payment based upon an estimated percentage of contract completion. At the department's discretion, this request may also include the value of material to be incorporated in the completed work that has been delivered to the premises and appropriately stored. The sum of these estimates is referred to as the "value of completed work." With these estimates as a base, the department will make a progress payment to the contractor, which shall be equal to: 
 
  (a) The value of completed work; 
@@ -104,7 +104,6 @@
  (d) Less the appropriate amount of retainage. 
 
  (2) Progress payments do not mean acceptance of work. Progress payments shall not be construed as an acceptance or approval of any part of the work, and shall not relieve the contractor of responsibility for defective workmanship or material. 
-
  
  
  
@@ -122,6 +121,21 @@
  
  
  
+ PRD 8-2026, adopt filed 10/01/2026, effective 10/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
  PRD 2-2026, temporary adopt filed 04/23/2026, effective 04/24/2026 through 10/19/2026 
  
  
@@ -131,44 +145,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

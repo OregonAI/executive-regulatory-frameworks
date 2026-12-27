@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 12/21/2026. 
- 
- 
  
  
  
@@ -86,55 +83,41 @@
  Oregon Health Authority 
  Public Health Division - Chapter 333 
  
- 
- 
- 
  Division 610 DEMONSTRATION OF NEED FOR LONG-TERM CARE SERVICES 
+ 
+ 
+ 
+ 
+ 
+ 
  333-610-0020 
- Principles
  
- 
- (1) In evaluating need in the service area, the Oregon Health Authority shall consider indicators such as: 
-(a) Documented hospital discharge delays due to insufficient nursing facility placement; 
-(b) Travel distance and travel‑time burdens to the nearest appropriate facility; 
-(c) Limited or unavailable specialized services (such as ventilator care, bariatric care, complex behavioral health); 
-(d) Local workforce constraints that limit the number of set‑up beds relative to licensed capacity; or 
-
- (e) Hospital readmissions. 
-
- (2) Population forecasting must be evidence‑based and must distinguish short‑stay and long‑stay utilization. 
-(3) Forecasts must incorporate: 
-(a) Anticipated hospital discharge volumes; 
-(b) Statewide clinical and demographic trends; 
-(c) Patterns of Home and Community Based Service (HCBS) utilization; and 
-(d) Projected growth in the population age 65 and over, while recognizing that age is no longer a primary predictor of nursing facility use. 
-
- (4) Need determinations must reflect Oregon’s statutory preference for supporting individuals in the least restrictive setting. 
-
- (5) Increased utilization of Home and Community Based Services does not, by itself, demonstrate reduced need for nursing facility beds if post‑acute or specialized nursing facility capacity remains insufficient. 
-
- (6) Rural areas with limited facilities, or counties with no facilities, are permitted to propose an alternate service area. The Oregon Health Authority shall consider the following exception criteria. Factors include: 
-
- (a) Hospital referral patterns; 
-
- (b) Travel‑time access; 
-
- (c) Clinical service availability; and 
-
- (d) Other factors consistent with statewide health planning. 
-
- (7) All analyses must rely on the best available data. Applicants and the Oregon Health Authority may use hospital discharge data, Medicaid claims, cost reports, Minimum Data Set data, set‑up bed inventories, Home and Community Based Services utilization data, and population forecasts from Portland State University or other approved sources. 
-
+ Principles 
+ The following principles will be applied in the review of applications for certificate of need for nursing home beds:  (1) Clinical and epidemiological research indicates that, on the average, 30 nursing home beds per 1,000 persons age 65 and over would be sufficient to meet the need for care for those functional deficits for which nursing home care is medically necessary and cost effective. This does not include utilization which is socially convenient rather than medically necessary. The experience of some states and some Oregon counties indicates that when sufficient alternatives are available, a ratio of less than 30 nursing home beds per 1,000 persons age 65 and over may be sufficient to meet the population’s needs.  (2) Oregon data are consistent with section (1) of this rule. Because about ten percent of Oregon nursing home residents are not age 65 and over, and to allow for local variations, a goal of 40 beds (actually, a range of 35 to 45) (per 1,000 persons age 65 and older is hereby set, 33 percent greater than the research figure in section (1) of this rule. No county should exceed this bed ratio; although, as noted in section (1) of this rule, ratios well under 40 beds per 1,000 persons age 65 and over are often sufficient to meet community needs.  (3) By 1991, there shall be no more than 40 nursing home beds per 1,000 persons age 65 and over in any Oregon county:  (a) For counties which had 54 or fewer beds per 1,000 in 1980, the goal is to be reached by 1986;  (b) For counties which had more than 54 beds in 1980, or have population densities below the state median, up to five additional years are allowed (see Tables 1, 2, and 3), recognizing the greater amount of time required to organize the expansion of alternative care under such circumstances.  (4) An average county or service area minimum occupancy of 95 percent, before adding beds, is to be used except when plans of state agencies utilizing beds, anticipated population changes, plans of other service area providers, and considerations of maintaining access at reasonable cost indicate that 90 percent is appropriate.  (5) Proposed beds are evaluated in relation to the entire local long-term care system; to resources in the local service area and in the health service areas as a whole; to plans of state and local agencies; and to state policies expressed by the legislature. Additional beds will not be approved simply on the basis of “need” at a specific facility.  (6) Need should be projected on the basis of forecasted elderly population in three years. This time period will be extended for counties with population densities below the state median. It will be shortened when utilization of beds by state agencies has declined, and compensating utilization of alternative care has occurred and is projected to continue.  (7) For future years, population projections prepared and published by the Portland State University Center for Population Research and Census (CPRC) in Population Projections, Oregon and Its Counties: 1980 to 2000, June 1984, will be used unless the applicant can demonstrate invalidity. If existing projections are shown to be invalid, an alternative acceptable to both the Public Health Division and CPRC will be substituted.  (8) Separate capacity levels for ICF and SNF beds are not set because these bed categories are not separately licensed.  [ED. NOTE: Tables & Publications referenced are available from the agency.]  
  
  
  
+ Statutory/Other Authority:  ORS 431.120(6) & 442.315 
  
- Statutory/Other Authority:  ORS 431.120 & 442.315 
  
- 
- Statutes/Other Implemented:  ORS 431.120 & 442.315 
+ Statutes/Other Implemented:  ORS 431.120(6) & 442.315 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ PH 30-2026, temporary amend filed 08/14/2026, effective 08/14/2026 through 12/21/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -163,44 +146,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

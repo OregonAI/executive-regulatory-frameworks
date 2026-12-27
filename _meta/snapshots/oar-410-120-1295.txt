@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 01/16/2027. 
- 
- 
  
  
  
@@ -86,13 +83,18 @@
  Oregon Health Authority 
  Health Systems Division: Medical Assistance Programs - Chapter 410 
  
- 
- 
- 
  Division 120 MEDICAL ASSISTANCE PROGRAMS 
- 410-120-1295 
- Non-Participating Provider
  
+ 
+ 
+ 
+ 
+ 
+ 410-120-1295 
+ 
+   Temporary rule language in effect until 12/31/2026. 
+ 
+ Non-Participating Provider
  
  (1) For purposes of this rule, a provider enrolled with the Health Systems Division (Division) that does not have a contract with a Division-contracted Managed Care Entity (MCE) is referred to as a non-participating provider.  
 
@@ -145,7 +147,6 @@
  (c) Perform case management activities.  
 
  (6) In the event of a disagreement between the MCE and hospital, the provider may appeal the decision by asking for an administrative review as specified in OAR 410-120-1580.  
-
  
  
  
@@ -156,6 +157,21 @@
  Statutes/Other Implemented:  ORS 414.065, 414.025 & 414.743 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DMAP 56-2026, amend filed 12/16/2026, effective 01/01/2027 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -382,44 +398,6 @@ OMAP 10-2001, f. 3-30-01, cert. ef. 4-1-01
  
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

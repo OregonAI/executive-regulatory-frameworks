@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 10/04/2026. 
- 
- 
  
  
  
@@ -86,13 +83,16 @@
  Department of Consumer and Business Services 
  Workers' Compensation Division - Chapter 436 
  
- 
- 
- 
  Division 60 CLAIMS ADMINISTRATION 
- 436-060-0147 
- Worker Requested Medical Examination
  
+ 
+ 
+ 
+ 
+ 
+ 436-060-0147 
+ 
+ Worker Requested Medical Examination
  
  (1) Eligibility. The worker is eligible for a worker requested medical examination if: 
 
@@ -157,7 +157,6 @@
  (11) Failure to attend exam. If the worker does not attend the scheduled worker requested medical exam, the insurer must pay the physician for the missed exam under OAR 436-009-0010(13). The insurer is not required to pay for another exam unless the worker did not attend the missed examination for reasons beyond the worker’s reasonable control. 
 
  (12) Reimbursement for services. The insurer must reimburse the worker for all necessary related services under ORS 656.325(1). 
-
  
  
  
@@ -168,6 +167,21 @@
  Statutes/Other Implemented:  ORS 656.325(1) 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ WCD 4-2026, amend filed 09/09/2026, effective 10/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -349,44 +363,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

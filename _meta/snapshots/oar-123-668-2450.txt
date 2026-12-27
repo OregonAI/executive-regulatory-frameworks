@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 12/01/2026. 
- 
- 
  
  
  
@@ -86,13 +83,16 @@
  Chapter 123 
  
  
- 
- 
- 
  Division 668 LOCAL ENTERPRISE ZONE SPONSORSHIP 
- 123-668-2450 
- Approving Agreements
  
+ 
+ 
+ 
+ 
+ 
+ 123-668-2450 
+ 
+ Approving Agreements
  
  The sponsoring city, port or county governments of an enterprise zone may authorize the written agreement with a business firm in the case of OAR 123-668-2000(1) or (2)(a) or 2(b) through a number of approaches, which may differ among the cosponsors, including but not limited to the following examples: 
 
@@ -107,7 +107,6 @@
  (5) A standing policy adopted by the cosponsor that empowers a particular agent to negotiate such an agreement with all or some firms on behalf of the cosponsor (for example, the local zone manager); or 
 
  (6) An intergovernmental agreement that delegates to the cosponsor(s), in whose jurisdiction the firm will locate its exempt property, the right to execute the agreement on behalf of the entire zone sponsor. 
-
  
  
  
@@ -118,6 +117,21 @@
  Statutes/Other Implemented:  ORS 285C.105, ORS 285C.160 & ORS 285C.403 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ OBDD 22-2026, amend filed 11/24/2026, effective 11/24/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -146,44 +160,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

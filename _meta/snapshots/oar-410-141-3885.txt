@@ -80,17 +80,19 @@
  
  
  
- 
  Oregon Health Authority 
  Health Systems Division: Medical Assistance Programs - Chapter 410 
  
- 
- 
- 
  Division 141 OREGON HEALTH PLAN 
- 410-141-3885 
- Grievances & Appeals: Notice of Action/Adverse Benefit Determination 
  
+ 
+ 
+ 
+ 
+ 
+ 410-141-3885 
+ 
+ Grievances & Appeals: Notice of Action/Adverse Benefit Determination 
  (1) When a Managed Care Entity (MCE) has made an adverse benefit determination, the MCE shall give the requesting provider, the Member and the member’s representative a written Notice of Adverse Benefit Determination (NOABD). The notice shall: 
 
  (a) Comply with the Authority’s formatting and readability standards in OAR 410-141-3585 and 42 CFR § 438.10 and be written in plain language sufficiently clear that a layperson could understand the notice and make an informed decision about appealing and following the process for requesting an appeal; 
@@ -222,7 +224,6 @@
  (c) For denial of payment, the adverse benefit determination shall be mailed at the time of any adverse benefit determination that affects the claim. 
 
  (8) Within sixty (60) days from the date on the notice: The member or provider may file an appeal; the member may request a Contested Case Hearing with the Authority after receiving notice that the MCE’s adverse benefit determination is upheld; or if the MCE fails to adhere to the notice and timing requirements in 42 CFR 438.408, the Authority may consider the MCE appeals process exhausted. 
-
  
  
  
@@ -233,6 +234,21 @@
  Statutes/Other Implemented:  ORS 414.065 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DMAP 52-2026, amend filed 12/14/2026, effective 01/01/2027 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -324,44 +340,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

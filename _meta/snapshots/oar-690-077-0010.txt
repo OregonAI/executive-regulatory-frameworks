@@ -79,18 +79,20 @@
  
  
  
- 
  Water Resources Department 
  Chapter 690 
  
  
- 
- 
- 
  Division 77 INSTREAM WATER RIGHTS 
- 690-077-0010 
- Definitions 
  
+ 
+ 
+ 
+ 
+ 
+ 690-077-0010 
+ 
+ Definitions 
  As used in this Division: 
 
  (1) "Affected Local Government" means any local government, as defined in OAR 690-005-0015, within whose jurisdiction the diversion, conveyance, instream or out-of-stream use, or reservation of water is proposed or established. 
@@ -172,7 +174,6 @@
  (33) "Water Purveyor" means an entity including, but not limited to, a public utility, a mutual water company, a county service district, a water cooperative, or a municipality or quasi-municipality that delivers water to customers.  
 
  (34) “Water quality limited” has the meaning provided in the OAR 340-041-0002.  
-
  
  
  
@@ -180,9 +181,24 @@
  Statutory/Other Authority:  ORS 197, ORS 536.025, ORS 536.027, ORS 536.220, ORS 536.310, ORS 536.332, ORS 537.338, ORS 537.348 & ORS 537.356 - 537.358 
  
  
- Statutes/Other Implemented:  ORS 537.332 - 537.360, ORS 540.505 & Or Laws 2025, ch 575 
+ Statutes/Other Implemented:  ORS 537.332 - 537.360, ORS 540.505 & ORS 536.077 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ WRD 63-2026, minor correction filed 08/10/2026, effective 08/10/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -298,44 +314,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

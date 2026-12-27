@@ -80,36 +80,35 @@
  
  
  
- 
  Oregon Health Authority 
- Health Systems Division: Behavioral Health Services - Chapter 309 
- 
- 
- 
+ Behavioral Health Services - Chapter 309 
  
  Division 8 CERTIFICATION OF BEHAVIORAL HEALTH TREATMENT SERVICES 
- 309-008-1000 
- Modification to Certification
  
+ 
+ 
+ 
+ 
+ 
+ 309-008-1000 
+ 
+   Temporary rule language in effect until 06/01/2027. 
+ 
+ Modification to Certification
  
  (1) A provider with a current certificate seeking to open new service delivery locations, relocate current service delivery locations, or provide additional types of treatment services under different service delivery rules must submit a written request for Division approval prior to any such changes: 
 
- (a) The Division must receive the written request for such changes at least 60 days prior to the desired effective date for any such changes; 
+ (a) The Division must receive the written request on the Division approved form at least 60 days prior to the desired effective date for any such changes; 
 
  (b) The Division shall make reasonable efforts to make final determination for approval or disapproval of changes to the certificate within 45 days of receiving the written request. 
 
- (2) A provider with a current certificate seeking to designate a new program director must submit a written request for Division approval prior to making such a designation: 
+ (2) A provider with a current certificate seeking to designate a new medical director, new program director, or new clinical supervisor must submit a written request on the Division approved form for Division approval prior to making such a designation. 
 
- (a) The provider must include copies of relevant qualifications with its written request when designating a new program director; 
+ (3) When an emergency requires a provider to designate a new program director prior to Division approval: 
 
- (b) The Division shall make every reasonable effort to review documents and make a final determination regarding whether the proposed program director meets applicable service delivery rule requirements and qualifications within 30 days of receipt of the provider’s written request. The Division shall provide written notice of its determination; 
+ (a) The provider must make every reasonable effort to expediently designate a new program director and must submit a written request on the Division approved form within 15 calendar days of the new designation; and 
 
- (c) When an emergency requires a provider to designate a new program director prior to Division approval: 
-
- (A) The provider must make every reasonable effort to expediently designate a new program director and must submit a request for the designation to the Division within 15 calendar days of the new designation and include copies of relevant qualifications of the new program director; and 
-
- (B) The Division shall make every reasonable effort to expediently review the provider’s request for the designation and make a final determination whether the proposed program director meets applicable service delivery rule requirements. The Division shall provide written notice of its determination. 
-
+ (b) The Division shall make every reasonable effort to expediently review the provider’s request for the designation and make a final determination whether the proposed program director meets applicable service delivery rule requirements. The Division shall provide written notice of its determination. 
  
  
  
@@ -120,6 +119,21 @@
  Statutes/Other Implemented:  413.520, 426.060, 426.140, 430.010, 430.254, 430.335, 430.590, 430.620 & 430.637 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ BHS 32-2026, temporary amend filed 12/04/2026, effective 12/04/2026 through 06/01/2027 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -175,44 +189,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

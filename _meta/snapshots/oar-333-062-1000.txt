@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 12/18/2026. 
- 
- 
  
  
  
@@ -86,34 +83,41 @@
  Oregon Health Authority 
  Public Health Division - Chapter 333 
  
- 
- 
- 
  Division 62 PUBLIC AQUATIC FACILITIES – OPERATIONS AND POLICIES 
- 333-062-1000 
- Aquatic Facilities, Operations and Policies 
  
+ 
+ 
+ 
+ 
+ 
+ 333-062-1000 
+ 
+ Aquatic Facilities, Operations and Policies 
  (1) Authority and Purpose. OAR 333-062-1000 to 333-062-1025 (these rules) establish definitions and set standards for management and personnel, pool safety, and equipment and facilities, water supply, and sewage disposal. 
 
  (2) Incorporation by Reference. The requirements in the U.S. Public Health Service, Centers for Disease Control and Prevention (CDC), 2023 Model Aquatic Health Code 4th Edition, Chapters 2, 5 and 6 are adopted and incorporated by reference. 
 
  (a) For purposes of these rules, the structural nomenclature of the 2023 Model Aquatic Health Code is as follows: 
 
- (A) Chapter 9; 
+ 
+ Chapter 9 
 
- (B) Part 9.1; 
+ Part 9.1 
 
- (C) Subpart 9.1.1; 
+ Subpart 9.1.1 
 
- (D) Section (§) 9.1.1.1; 
+ Section (§) 9.1.1.1 
 
- (E) Paragraph (¶) 9.1.1.1.1;and  
+ Paragraph (¶) 9.1.1.1.1 
 
- (F) Subparagraph 9.1.1.1.1.1. 
+ Subparagraph 9.1.1.1.1.1 
+ 
 
- (b) Section numbers with superscript “A” (e.g., 4.0A) denote a corresponding discussion in the Annex to the 2023 Model Aquatic Health Code. 
+ 
+ Note: Section numbers with superscript “A” (e.g., 4.0A) denote a corresponding discussion in the Annex to the 2023 Model Aquatic Health Code. 
+ 
 
- (c) References in these rules to the 2023 Model Aquatic Health Code use the structural nomenclature identified in subsection (2)(a) of this rule. 
+ (b) References in these rules to the 2023 Model Aquatic Health Code use the structural nomenclature identified in subsection (2)(a) of this rule. 
 
  (3) Deletions. The following are deleted from the 2023 Model Aquatic Health Code as adopted and incorporated by reference, in their entirety: 
 
@@ -541,7 +545,7 @@
 
  (t) Delete 6.4.1.3.2, Other Inspection Items. 
 
- (u) Amend 6.4.2.2.1, Facility Rules to read: The operator shall post and enforce the AQUATIC FACILITY rules governing health, SAFETY, and sanitation. Pools with pool rule signs in use on April 1, 2025 may wait to comply with the requirements of this rule until the signs are replaced, repaired or moved. Pools may also fully omit the text in subparagraphs (6)(w)(N)(i) and (ii) of this rule. 
+ (u) Amend 6.4.2.2.1, Facility Rules to read: The operator shall post and enforce the AQUATIC FACILITY rules governing health, SAFETY, and sanitation. Pools with existing pool rule signs may wait to comply with the requirements of this rule until the signs are replaced, repaired or moved. 
 
  (v) Amend 6.4.2.2.2, Lettering to read: The lettering shall be legible and at least one inch (25.4 mm or three-point type) high, unless otherwise noted, with a contrasting background. 
 
@@ -573,13 +577,7 @@
 
  (M) No rough play or running; 
 
- (N) 
-
- (N) Either: 
-
- (i) The Oregon Health Authority recommends children under the age of 14 years have direct supervision by a person aged 18 years or older; or 
-
- (ii) Children under the age of 14 years must have direct supervision by a person aged 18 years or older; 
+ (N) Children under the age of 14 years must have direct supervision by a person aged 18 years or older; 
 
  (O) BATHERS who are incontinent or not toilet trained must wear a swim diaper; 
 
@@ -734,13 +732,9 @@
  (ll) Amend 6.6.3.2, Required Closing to read: An AQUATIC FACILITY owner, QUALIFIED OPERATOR, or RESPONSIBLE SUPERVISOR of an AQUATIC FACILITY or AHJ shall close an AQUATIC VENUE for any of the IMMINENT HEALTH HAZARDS in 6.6.3.1. 
 
  (mm) Delete 6.6.4, Enforcement. 
-
  
  
- 
- 
- 
- [ED. NOTE: To view attachments referenced in rule text, click here for PDF copy.] 
+ [ED. NOTE: To view attachments referenced in rule text, click here to view rule.] 
  
  
  
@@ -781,44 +775,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

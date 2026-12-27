@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 12/01/2026. 
- 
- 
  
  
  
@@ -86,13 +83,16 @@
  Chapter 123 
  
  
- 
- 
- 
  Division 670 JOBS CREATION TAX CREDIT 
- 123-670-0010 
- Definitions 
  
+ 
+ 
+ 
+ 
+ 
+ 123-670-0010 
+ 
+ Definitions 
  (1) For the purposes of OAR 123-670-0001 through 123-670-0110, in addition to definitions found in OAR 123-001-0050 (Procedural Rules), the following terms have the meanings set forth below, unless the context clearly indicates otherwise. 
 
  (2) "Annual Program Cap" means the maximum total amount of tax credits that may be certified by OBDD for all taxpayers for a single tax year, as established by statute at $12,500,000. 
@@ -132,7 +132,6 @@
  (16) "Taxpayer" means an individual, c orporation, or other legally recognized business organization that is seeking or has received certification under these rules. See OAR 123-670-0015 for rules governing taxpayer identification and filing structure. 
 
  (17) "Wage Threshold" means the minimum hourly rate of compensation required for a covered employee to be included in the calculation of average annual covered employment under these rules, equal to 150 percent of the applicable Oregon minimum wage as determined under ORS 653.025 for the county in which the employee's primary work is performed. The wage threshold is applied on an hourly basis to each individual covered employee's hourly rate of compensation as defined in section (6) of this rule, regardless of whether the employee works full-time, part-time, or on a seasonal or temporary basis. A covered employee whose hourly rate of compensation does not meet the wage threshold in a given calendar month is excluded from the monthly covered employee count for that month and does not contribute to average annual covered employment for purposes of these rules. 
-
  
  
  
@@ -150,6 +149,21 @@
  
  
  
+ OBDD 23-2026, adopt filed 11/24/2026, effective 11/24/2026 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
  OBDD 9-2026, temporary adopt filed 06/02/2026, effective 06/05/2026 through 12/01/2026 
  
  
@@ -159,44 +173,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

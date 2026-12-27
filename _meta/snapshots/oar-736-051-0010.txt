@@ -79,18 +79,20 @@
  
  
  
- 
  Parks and Recreation Department 
  Chapter 736 
  
  
- 
- 
- 
  Division 51 ARCHAEOLOGICAL PERMITS 
- 736-051-0010 
- Dispute Resolution Definitions 
  
+ 
+ 
+ 
+ 
+ 
+ 736-051-0010 
+ 
+ Dispute Resolution Definitions 
  As used in OAR 736-051-0020 through 736-051-0050, unless the context requires otherwise: 
 
  (1) “Alternate curatorial facility” means the institution approved by the University of Oregon Museum of Natural and Cultural History (UOMNCH) incorporating the Oregon State Museum of Anthropology (OSMA), and appropriate Indian tribe(s), meeting standards in ORS 390.235; 
@@ -99,7 +101,7 @@
 
  (b) Where “scholars” means but is not limited to: tribal members, traditional cultural practitioners, traditional cultural authorities, archaeologists, academic professionals, and students. 
 
- (2) “Applicant” means the qualified archaeologist (as defined in ORS 390.235 (6)(b)) or person responsible for the terms and any conditions of an archaeological permit pursuant to ORS 390.235 where; 
+ (2) “Applicant” means the qualified archaeologist (as defined in ORS 390.235(6)(b)) or person responsible for the terms and any conditions of an archaeological permit pursuant to ORS 390.235 where; 
 
  (a) The qualified archaeologist or person obtains the permit for the benefit of a recognized scientific or educational institution with a view to promoting the knowledge of archaeology or anthropology; 
 
@@ -119,30 +121,35 @@
 
  (8) “Burial” has the meaning given that term in ORS 358.905. 
 
- (9) “Conditions” means any additional permit terms from an entity with approval authority for property access, research, notifications, field methods, analyses, monitoring, curation, and reporting. 
+ (9) “Conditions” means any additional permit requirements from an entity with approval authority specific to property access, research, notifications, field methods, analyses, monitoring, curation, and reporting, which become terms once the director issues a permit. 
 
  (10) “Director” means the Director of the Oregon State Parks and Recreation Department or their designee. 
 
- (11) “Entity with approval authority” means, as appropriate to the context, one or more of the following: The director, the private landowner as applicable or land managing agency, and the appropriate Indian tribe(s). 
+ (11) “Disposition” means the treatment and placement following the permit issuance, of archaeological objects, human remains, funerary objects, sacred objects, or objects of cultural patrimony. Disposition will follow the treatment of archaeological materials as described in ORS 390.235 and the treatment of human remains, funerary objects, sacred objects, and objects of cultural patrimony as described in ORS 97.745 and ORS 97.750. 
 
- (12) “Funerary objects” have the meanings given that term in ORS 358.905. 
+ (12) “Disputing Parties” means the applicant and any entities with review authority who have objected to a permit and are entering the permit dispute resolution process. 
 
- (13) “Human remains” has the meaning given that term in ORS 358.905. 
+ (13) “Entity with approval authority” means, as appropriate to the context, one or more of the following: The director, the private landowner as applicable or land managing agency, and the appropriate Indian tribe(s). 
 
- (14) “Indian tribe” has the meaning given that term in ORS 97.740. 
+ (14) “Funerary objects” have the meanings given that term in ORS 358.905. 
 
- (15) “Mediation” means a process in which a third party assists and facilitates two or more parties to a dispute in reaching a mutually acceptable resolution of the dispute. 
+ (15) “Human remains” has the meaning given that term in ORS 358.905. 
 
- (16) “Negotiation” means an informal process by which an attempt is made by disputing parties to resolve the dispute without the need for mediation or arbitration. 
+ (16) “Indian tribe” has the meaning given that term in ORS 97.740. 
 
- (17) “Object of cultural patrimony” has the meaning given that term in ORS 358.905 
+ (17) “Mediation” means a process in which a third party assists and facilitates two or more parties to a dispute in reaching a mutually acceptable resolution of the dispute. 
 
- (18) “Qualified archaeologist” means a person that meets ORS 390.235 education and experience criteria related to archaeological collection and excavation, as support of their ability to comply with terms and conditions of a State of Oregon issued archaeological permit. 
+ (18) “Negotiation” means an informal process by which an attempt is made by disputing parties to resolve the dispute without the need for mediation or arbitration. 
 
- (19) “Sacred object” has the meaning given that term in ORS 358.905. 
+ (19) “Object of cultural patrimony” has the meaning given that term in ORS 358.905 
 
- (20) “State designated curatorial facility” means the UOMNCH incorporating the OSMA. 
+ (20) “Qualified archaeologist” means a person that meets ORS 390.235 education and experience criteria related to archaeological collection and excavation, as support of their ability to comply with terms and conditions of a State of Oregon issued archaeological permit. 
 
+ (21) “Sacred object” has the meaning given that term in ORS 358.905. 
+
+ (22) “State designated curatorial facility” means the UOMNCH incorporating the OSMA. 
+
+ (23) “Terms” means any obligations or requirements of an issued permit. 
  
  
  
@@ -153,6 +160,21 @@
  Statutes/Other Implemented:  ORS 390.124 & ORS 390.240 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ PRD 6-2026, amend filed 09/25/2026, effective 09/25/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -181,44 +203,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

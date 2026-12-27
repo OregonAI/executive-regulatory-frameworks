@@ -80,17 +80,19 @@
  
  
  
- 
  Oregon Health Authority 
  Health Systems Division: Medical Assistance Programs - Chapter 410 
  
- 
- 
- 
  Division 141 OREGON HEALTH PLAN 
- 410-141-3820 
- Covered Services 
  
+ 
+ 
+ 
+ 
+ 
+ 410-141-3820 
+ 
+ Covered Services 
  (1) General standard. The OHP Benefit Package includes treatments and health services which pair together with a condition on the same line of the Health Evidence Review Commission (HERC) Prioritized List of Health Services adopted under OAR 410-141-3830, to the extent that such line appears in the funded portion of the Prioritized List of Health Services. Coverage of these services is included in the benefit package when provided as specified in any relevant Statements of Intent and Guideline Notes of the Prioritized List of Health Services. The Benefit Package also covers the additional services described in this rule.  
 
  (a) As used in OAR 410-141-3820 and OAR 410-141-3825, the word “health services” has the meaning given in ORS 414.025(13);  
@@ -192,7 +194,6 @@
  (c) For treatments determined to not be appropriate and necessary under (a) in this section the hearing process shall proceed.  
 
  (17) General anesthesia for dental procedures. General anesthesia for dental procedures that are medically necessary and medically or dentally appropriate to be performed in a hospital or ambulatory surgical setting may be used only for those members as detailed in OAR 410-123-1490.   
-
  
  
  
@@ -203,6 +204,21 @@
  Statutes/Other Implemented:  ORS 414.065, 414.572, 414.605, 414.665 & 414.719 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DMAP 52-2026, amend filed 12/14/2026, effective 01/01/2027 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -324,44 +340,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

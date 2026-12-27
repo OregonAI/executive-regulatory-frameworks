@@ -80,37 +80,33 @@
  
  
  
- 
  Department of Human Services 
  Child Welfare Programs - Chapter 413 
  
- 
- 
- 
  Division 200 RESOURCE HOME CERTIFICATION 
- 413-200-0275 
- Assessment for Issuance of a Temporary Certificate of Approval
  
+ 
+ 
+ 
+ 
+ 
+ 413-200-0275 
+ 
+ Assessment for Issuance of a Temporary Certificate of Approval
  
  The Department may only use the assessment described in this rule for the purpose of issuing a Temporary Certificate of Approval. 
 
  (1) A Temporary Certificate of Approval may be issued in the following circumstances: 
 
- (a) The applicant is known to the child or the child’s family, outside of the involvement of the Department; 
+ (a) The applicant is known to the child or the child’s family, outside of the applicant's employment with the Department; 
 
- (b) The applicant is a former resource parent or respite provider for the child; 
+ (b) The applicant is a former resource parent, relative resource parent, or respite provider for the child; 
 
- (c) The applicant is a former certified or licensed resource parent with a skill set or knowledge to meet the needs of the child requiring placement; or 
+ (c) The applicant is a former certified or licensed resource parent, or relative resource parent, with a skill set or knowledge to meet the needs of the child requiring placement; or 
 
- (d) The applicant does not meet criteria in (a)-(c) above, but, has a skill set or knowledge to meet the specific needs of the child requiring placement. 
+ (d) The applicant is not eligible to be issued a Temporary Certificate of Approval under this subsection if they are currently issued a Relative Temporary Certificate of Approval or a Relative Certificate of Approval. 
 
- (2) If (1)(d) applies: 
-
- (a) Approval of the Foster Care Program Manager or designee is required; and 
-
- (b) The applicant is not eligible to be issued a Temporary Certificate of Approval under this subsection if they are currently issued a Relative Temporary Certificate of Approval or a Relative Certificate of Approval. 
-
- (3) To complete an assessment of an applicant and issue a Temporary Certificate of Approval, the certifier must: 
+ (2) To complete an assessment of an applicant and issue a Temporary Certificate of Approval, the certifier must: 
 
  (a) Review the completed application. 
 
@@ -134,13 +130,15 @@
 
  (A) The home will exceed the maximum placement capacity as described in OAR 413-200-0278. 
 
- (B) An applicant or other member of the household provides child care in the home or is a foster care provider licensed by another child-caring agency. 
+ (B) The applicant has an existing relationship as a previously certified respite provider and will continue to provide respite services to that child pending issuance of the Certificate of Approval or Child Specific Certificate of Approval. 
 
- (C) An applicant or other member of the household provides foster care or day care to adults in the home. 
+ (C) An applicant or other member of the household provides child care in the home or is a foster care provider licensed by another child-caring agency. 
 
- (D) An applicant is married, in a domestic partnership, or cohabitating but the spouse or partner is not an applicant, unless the individual is in the military stationed out of state. 
+ (D) An applicant or other member of the household provides foster care or day care to adults in the home. 
 
- (E) The applicant applies for a Child-Specific Non-Relative Certificate of Approval through a Department office other than the office in the county in which the family resides. 
+ (E) An applicant is married, in a domestic partnership, or cohabitating but the spouse or partner is not an applicant, unless the individual is in the military stationed out of state. 
+
+ (F) The applicant applies for a Child-Specific Non-Relative Certificate of Approval through a Department office other than the office in the county in which the family resides. 
 
  (i) Gather information from a minimum of two personal references for the applicant. If information from references are not able to be gathered prior to or on the day of issuance of the Temporary Certificate of Approval, then obtain within 24 hours. 
 
@@ -194,8 +192,7 @@
 
  (C) Proceed to further assess as described in OAR 413-200-0276. 
 
- (4) If the Department issues a Temporary Certificate of Approval, it must comply with OAR 413-200-0276. 
-
+ (3) If the Department issues a Temporary Certificate of Approval, it must comply with OAR 413-200-0276. 
  
  
  
@@ -206,6 +203,21 @@
  Statutes/Other Implemented:  ORS 418.005, ORS 418.016, ORS 409.010, ORS 418.625, ORS 418.627, ORS 418.630, ORS 418.635, ORS 418.640, ORS 418.642, ORS 418.643, ORS 418.644, ORS 418.647 & ORS 418.648 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ CWP 68-2026, amend filed 08/19/2026, effective 08/20/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -399,44 +411,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 11/27/2026. 
- 
- 
  
  
  
@@ -86,13 +83,16 @@
  Department of Human Services 
  Self-Sufficiency Programs - Chapter 461 
  
- 
- 
- 
  Division 1 GENERAL DEFINITIONS AND RULEMAKING 
- 461-001-0025 
- Definitions of Terms, Components, and Activities; JOBS, Pre-TANF, TANF
  
+ 
+ 
+ 
+ 
+ 
+ 461-001-0025 
+ 
+ Definitions of Terms, Components, and Activities; JOBS, Pre-TANF, TANF
  
  In the Job Opportunity and Basic Skills (JOBS), Pre-Temporary Assistance for Needy Families (Pre-TANF), and Temporary Assistance for Needy Families (TANF) programs, the following definitions apply to rules in OAR chapter 461 unless the context indicates otherwise. 
 
@@ -187,7 +187,6 @@
  (43) "Work experience" means an activity in the unpaid employment component in which the participant works without pay at a job site to develop good work habits and basic vocational skills that enhance the likelihood the participant will become employed. "Work experience" is available through private for-profit businesses, nonprofit organizations, or public agencies. 
 
  (44) “Working” means an activity in the unsubsidized employment component in which a participant is working full- or part-time in the public or private sector. 
-
  
  
  
@@ -198,6 +197,21 @@
  Statutes/Other Implemented:  ORS 409.010, 409.050, 411.060, 411.070, 411.878, 412.001, 412.006, 412.016, 412.009 & 412.049 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ SSP 36-2026, amend filed 09/28/2026, effective 10/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -379,44 +393,6 @@ AFS 80-1989, f. 12-21-89, cert. ef. 2-1-90
  
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

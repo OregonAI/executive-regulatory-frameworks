@@ -80,17 +80,21 @@
  
  
  
- 
  Department of Human Services 
  Self-Sufficiency Programs - Chapter 461 
  
- 
- 
- 
  Division 160 DETERMINING FINANCIAL ELIGIBILITY AND CALCULATING BENEFIT LEVEL 
- 461-160-0015 
- Resource Limits
  
+ 
+ 
+ 
+ 
+ 
+ 461-160-0015 
+ 
+   Temporary rule language in effect until 03/28/2027. 
+ 
+ Resource Limits
  
  (1) In the Emergency Assistance (EA) program, all countable (see OAR 461-001-0000) resources must be used to meet the emergent need. 
 
@@ -108,10 +112,9 @@
 
  (6) In the Supplemental Nutrition Assistance Program (SNAP), unless categorically eligible (see OAR 461-135-0505), the resource limit is: 
 
- (a) $4,500 for a financial group (see OAR 461-110-0530) with at least one member who is elderly (see OAR 461-001-0015) or an individual with a disability (see OAR 461-001-0015). 
+ (a) $4,750 for a financial group (see OAR 461-110-0530) with at least one member who is elderly (see OAR 461-001-0015) or an individual with a disability (see OAR 461-001-0015). 
 
  (b) $3,000 for all other financial groups. 
-
  
  
  
@@ -122,6 +125,21 @@
  Statutes/Other Implemented:  ORS 409.010, 411.060, 411.070, 411.083, 411.404, 411.704, 411.706, 411.816, 411.837, 412.049, 413.085, 414.685, 414.839 & HB 5202 Oregon 2022 Sess. 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ SSP 38-2026, temporary amend filed 10/01/2026, effective 10/01/2026 through 03/28/2027 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -858,44 +876,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

@@ -80,17 +80,19 @@
  
  
  
- 
  Department of Transportation 
  Public Transportation Division - Chapter 732 
  
- 
- 
- 
  Division 40 STATEWIDE TRANSPORTATION IMPROVEMENT FUND - GENERAL INFORMATION 
- 732-040-0020 
- Accounting Requirements 
  
+ 
+ 
+ 
+ 
+ 
+ 732-040-0020 
+ 
+ Accounting Requirements 
  (1) The Agency shall account separately for moneys in the STIF Formula Fund, Discretionary Fund, and Intercommunity Discretionary Fund. 
 
  (2) Recipients shall manage STIF moneys in separate governmental accounts for each of the applicable STIF funds: STIF Formula Fund, STIF Discretionary Fund, and STIF Intercommunity Discretionary Fund. Any interest accrued must be added to the moneys and must be reported to the Agency 60 days after the end of the Fiscal Year in which it was earned. 
@@ -99,10 +101,9 @@
 
  (4) Record Retention: 
 
- (a) Recipients shall maintain all financial records for at least three years after the Agency’s final disbursement under the STIF Plan or grant agreement; and 
+ (a) Recipients shall maintain all financial records for at least six years after the Agency’s final disbursement under the STIF Plan or grant agreement; and 
 
- (b) Recipients shall maintain all records relating to Capital Assets for three years after disposition. 
-
+ (b) Recipients shall maintain all records relating to Capital Assets for six years after disposition. 
  
  
  
@@ -113,6 +114,21 @@
  Statutes/Other Implemented:  ORS 184.751-184.766 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ PTD 4-2026, amend filed 10/08/2026, effective 10/08/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -174,44 +190,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

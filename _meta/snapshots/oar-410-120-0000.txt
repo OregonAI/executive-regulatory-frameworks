@@ -80,17 +80,19 @@
  
  
  
- 
  Oregon Health Authority 
  Health Systems Division: Medical Assistance Programs - Chapter 410 
  
- 
- 
- 
  Division 120 MEDICAL ASSISTANCE PROGRAMS 
- 410-120-0000 
- Acronyms and Definitions
  
+ 
+ 
+ 
+ 
+ 
+ 410-120-0000 
+ 
+ Acronyms and Definitions
  
  Identification of acronyms and definitions within this rule specifically pertain to their use within the Oregon Health Authority (Authority), chapter 410 administrative rules, applicable to medical assistance programs. This rule does not include an exhaustive list of program acronyms and definitions. For program and services definitions, see the appropriate OAR in the applicable division of chapter 410 administrative rules, and any appropriate governing acronyms and definitions in other Authority chapters such as 309 and 943 or the Oregon Department of Human Services (Department) administrative rules found in chapters 411, 413, or 461, or contact the Authority. 
 
@@ -1109,7 +1111,6 @@
  (336) “Volunteer” (for the purposes of NEMT) means an individual selected, trained and under the supervision of the Department who is providing services on behalf of the Department in a non-paid capacity except for incidental expense reimbursement under the Department Volunteer Program authorized by ORS 409.360. 
 
  (337) “Young Adults with Special Health Care Needs (YSHCN)” means a program that provides young adults who meet pre-determined social and clinical criteria with supplementary benefits, in addition to OHP Plus or Healthier Oregon coverage. The supplementary benefits include EPSDT services, HRSN services, and extended vision and dental services. The YSHCN program is more fully described in OAR 410-200-0455. 
-
  
  
  
@@ -1120,6 +1121,21 @@
  Statutes/Other Implemented:  ORS 414.025 & ORS 414.065 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DMAP 56-2026, amend filed 12/16/2026, effective 01/01/2027 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -1554,44 +1570,6 @@ AFS 5-1981, f. 1-23-81, cert. ef. 3-1-81
  
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

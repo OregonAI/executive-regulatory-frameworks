@@ -79,23 +79,24 @@
  
  
  
- 
  Water Resources Department 
  Chapter 690 
  
  
- 
- 
- 
  Division 380 WATER RIGHT TRANSFERS 
+ 
+ 
+ 
+ 
+ 
+ 
  690-380-4030 
+ 
  Protests and Hearings
  
- 
- (1) Except as described subsection (2) of this rule, protests of, requests for party status, and contested case proceedings concerning proposed final orders are governed by Or Laws 2025, ch 575 and OAR chapter 690 division 002. Proposed final orders shall become final if no protest is filed or by default as provided in OAR 690-002-0235. 
+ (1) Except as described subsection (2) of this rule, protests of, requests for party status, and contested case proceedings concerning proposed final orders are governed by ORS 536.076, ORS 536.077, and OAR chapter 690 division 002. Proposed final orders shall become final if no protest is filed or by default as provided in OAR 690-002-0235. 
 
  (2) Within 30 days after the publication in the department’s weekly public notice any person may file a protest against the proposed final order. 
-
  
  
  
@@ -103,9 +104,24 @@
  Statutory/Other Authority:  ORS 536.025 & ORS 536.027 
  
  
- Statutes/Other Implemented:  ORS 183.310 - 183.550, ORS 536.050, ORS 540.530 & Or Laws 2025, ch 575 
+ Statutes/Other Implemented:  ORS 183.310 - 183.550, ORS 536.050, ORS 540.530, ORS 536.076, ORS 536.077 & ORS 536.620 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ WRD 74-2026, minor correction filed 08/12/2026, effective 08/12/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -173,44 +189,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

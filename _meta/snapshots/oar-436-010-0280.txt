@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 10/04/2026. 
- 
- 
  
  
  
@@ -86,13 +83,16 @@
  Department of Consumer and Business Services 
  Workers' Compensation Division - Chapter 436 
  
- 
- 
- 
  Division 10 MEDICAL SERVICES 
- 436-010-0280 
- Determination of Impairment/Closing Exams
  
+ 
+ 
+ 
+ 
+ 
+ 436-010-0280 
+ 
+ Determination of Impairment/Closing Exams
  
  (1) When a worker becomes medically stationary and there is a reasonable expectation of permanent disability, the attending physician must complete a closing exam or refer the worker to a consulting physician for all or part of the closing exam. If the worker is under the care of a naturopathic physician, the provider must refer the worker to a type A attending physician to do a closing exam. 
 (2) The closing exam must be completed under OAR 436-030 and 436-035 and Bulletin 239. (See Appendix A “Matrix for Health Care Provider Types”.) 
@@ -134,8 +134,9 @@
 (A) If the examining physician, physician associate, or nurse practitioner determines that a finding of impairment is invalid, the closing report must include a statement that identifies the basis for the determination that the finding is invalid. 
 (B) If the examining physician, physician associate, or nurse practitioner determines that a finding of impairment is valid but the finding is not addressed by any applicable validity criteria under Bulletin 239, the closing report must include a statement that identifies the basis for the determination that the finding is valid. 
 (C) If the examining physician, physician associate, or nurse practitioner chooses to disregard applicable validity criteria under Bulletin 239 because the criteria are medically inappropriate for the worker, the closing report must include a statement that describes why the criteria would be inappropriate. 
-
  
+ 
+ [ED. NOTE: To view attachments referenced in rule text, click here to view rule.] 
  
  
  
@@ -145,6 +146,21 @@
  Statutes/Other Implemented:  ORS 656.245 & 656.252 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ WCD 4-2026, amend filed 09/09/2026, effective 10/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -263,44 +279,6 @@ WCD 5-1982, f. 2-23-82, cert. ef. 3-1-82
  
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

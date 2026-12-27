@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 12/01/2026. 
- 
- 
  
  
  
@@ -86,18 +83,30 @@
  Chapter 407 
  
  
- 
- 
- 
  Division 7 CRIMINAL HISTORY AND ABUSE CHECKS 
+ 
+ 
+ 
+ 
+ 
+ 
  407-007-0640 
+ 
  Access and Release of Information
  
- 
- (1) BCU shall maintain the registry through ORCHARDS. ORCHARDSusers for facilities and homecare workers may access the registry online through ORCHARDS. 
+ (1) BCU shall maintain the registry through ORCHARDS. BCU adds, maintains and removes SIs to the registry in accordance with OAR 407-007-0620. 
 
- (2) An SI may request in writing that BCU provide documentation of information included in the registry about the SI. 
+ (2)  Only ORCHARDS users may access the registry online through ORCHARDS, including: 
 
+ (a) ORCHARDS provider users for qualified entities, facilities and homecare workers; 
+
+ (b) ORCHARDS division users monitoring the background checks of qualified entities, facilities and homecare workers; and 
+
+ (c) ORCHARDS state users working in BCU. 
+
+ (3) An SI may request in writing that BCU provide documentation of information included in the registry about the SI. 
+
+ (4)  The Department may only release de-identified, anonymized and aggregate data regarding background checks. . 
  
  
  
@@ -108,6 +117,21 @@
  Statutes/Other Implemented:  ORS 181A.195, 181A.200, 183.459, 409.010, 409.025, 409.027, 411.060, 443.004 & 443.006 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DHS 2-2026, amend filed 11/30/2026, effective 12/02/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -165,42 +189,6 @@
  
  
  
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

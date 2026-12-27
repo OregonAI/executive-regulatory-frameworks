@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 07/31/2026. 
- 
- 
  
  
  
@@ -86,13 +83,16 @@
  Chapter 635 
  
  
- 
- 
- 
  Division 41 COLUMBIA RIVER SYSTEM TREATY INDIAN FISHERIES 
- 635-041-0045 
- Closed Commercial Fishing Areas
  
+ 
+ 
+ 
+ 
+ 
+ 635-041-0045 
+ 
+ Closed Commercial Fishing Areas
  
  Unless otherwise specified in this rule and OAR 635-041-0063, the following waters are closed to commercial fishing: 
 
@@ -100,13 +100,13 @@
 
  (2) The Columbia River westerly and downstream of the Bridge of the Gods except: 
 
- (a) Effective 6:00 a.m. June 16 through 11:59 p.m. July 31, fisheries conducted by the Yakama, Warm Springs, Nez Perce, and Umatilla tribes downstream of Bonneville Dam (bank fishing only) under provisions of the agreements with the states of Oregon and Washington are open only during days and times open under tribal rules. 
+ (a) Fisheries conducted by the Yakama, Warm Springs, Nez Perce, and Umatilla tribes downstream of Bonneville Dam (bank fishing only) under provisions of the agreements with the states of Oregon and Washington are open until further notice. 
 
- (A) Allowable sales include [Chinook} salmon (any species), steelhead, walleye, shad, yellow perch, bass, catfish, and carp. Sturgeon caught in the tribal fisheries downstream of Bonneville Dam may not be retained or sold. Fish may not be sold on USACE property downstream of Bonneville Dam but may be caught and transported off USACE property for sale. 
+ (A) Allowable sales include Chinook, steelhead, sockeye, coho, walleye, shad, yellow perch, bass and carp. Sturgeon caught in the tribal fisheries downstream of Bonneville Dam may not be retained or sold. Fish may not be sold on USACE property downstream of Bonneville Dam, but may be caught and transported off USACE property for sale. 
 
- (B) Gear is restricted to subsistence fishing gear which includes hoopnets, dipnets, spears, gaffs, clubs, fouling hooks , and rod and reel with hook-and-line. 
+ (B) Gear is restricted to subsistence fishing gear which includes hoopnets, dipnets, spears, gaffs, clubs, fouling hooks and rod and reel with hook-and-line. 
 
- (C) Fish species identified as allowable sales in 2(a)(A) above and landed during an open treaty commercial fishing period may be sold at any time. 
+ (C) Salmon, steelhead, walleye, shad, carp, bass and yellow perch landed during an open treaty commercial fishing period may be sold at any time. 
 
  (b) Platform and hook-and-line fisheries from the Bridge of the Gods downstream to the subsistence fishing deadline as described in OAR 635-041-0020(1) are open to commercial sales whenever sales are authorized for platform and hook-and-line fisheries in the remainder of Bonneville Pool. 
 
@@ -122,16 +122,15 @@
 
  (8) The Columbia River within an area at and adjacent to the mouth of Drano Lake (Little White Salmon River). The closed area is along the Washington side of the Columbia River and extends out to midstream at right angles to the thread of the Columbia River between Light "27" upstream to a marker located approximately 1/2 mile upriver of the outlet of Drano Lake. 
 
- (9) The Columbia River within an area and adjacent to the mouth of the Wind River. The closed area is along the Washington side of the Columbia River and extends to midstream at right angles to the thread of the Columbia River between markers located 11/4 miles downstream from the west bank and 1/2 mile upstream from the east bank. 
+ (9) The Columbia River within an area and adjacent to the mouth of the Wind River. The closed area is along the Washington side of the Columbia River and extends to midstream at right angles to the thread of the Columbia River between markers located 1‑1/4 miles downstream from the west bank and 1/2 mile upstream from the east bank. 
 
  (10) The Columbia River within areas at and adjacent to the mouth of Hood River. The closed area is along the Oregon side of the Columbia River and extends to midstream at right angles to the thread of the Columbia River between markers located approximately 0.85 miles downriver from the west bank at end of the breakwall at the west end of the Port of Hood River and 1/2 mile upriver from the east bank. 
 
- (11) The Columbia River within a radius of 150 feet of the Spring Creek Hatchery fishway, except that during the period of August 25-September 20 inclusive the closed area is along the Washington side of the Columbia River and extends to midstream at right angles to the thread of the Columbia River between a marker located 11/2 miles downriver of the Spring Creek Hatchery fishway up to the downstream marker of the Big White Salmon sanctuary located approximately 1/2 mile upriver of the Spring Creek Hatchery fishway. 
+ (11) The Columbia River within a radius of 150 feet of the Spring Creek Hatchery fishway, except that during the period of August 25-September 20 inclusive the closed area is along the Washington side of the Columbia River and extends to midstream at right angles to the thread of the Columbia River between a marker located 1‑1/2 miles downriver of the Spring Creek Hatchery fishway up to the downstream marker of the Big White Salmon sanctuary located approximately 1/2 mile upriver of the Spring Creek Hatchery fishway. 
 
  (12) Herman Creek upstream from a line between deadline markers near the mouth. One marker is located on the east bank piling and the other is located on the west bank to the north of the boat ramp. 
 
- (13) The Columbia River within an area and adjacent to the mouth of the Klickitat River. The closed area is along the Washington side of the Columbia River and extends to midstream at right angles to the thread of the Columbia River between the downstream margin of Lyle Landing downstream to a marker located near the railroad tunnel approximately 11/8 miles downstream from the west bank. 
-
+ (13) The Columbia River within an area and adjacent to the mouth of the Klickitat River. The closed area is along the Washington side of the Columbia River and extends to midstream at right angles to the thread of the Columbia River between the downstream margin of Lyle Landing downstream to a marker located near the railroad tunnel approximately 1‑1/8 miles downstream from the west bank. 
  
  
  
@@ -142,6 +141,21 @@
  Statutes/Other Implemented:  ORS 506.129 & ORS 507.030 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DFW 76-2026, temporary amend filed 08/01/2026, effective 08/01/2026 through 10/31/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -1216,44 +1230,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

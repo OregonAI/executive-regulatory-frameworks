@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 10/04/2026. 
- 
- 
  
  
  
@@ -86,13 +83,16 @@
  Department of Consumer and Business Services 
  Workers' Compensation Division - Chapter 436 
  
- 
- 
- 
  Division 35 DISABILITY RATING STANDARDS 
- 436-035-0260 
- Visual Loss
  
+ 
+ 
+ 
+ 
+ 
+ 436-035-0260 
+ 
+ Visual Loss
  
  (1) Visual loss due to a work-related illness or injury is rated for central visual acuity, integrity of the peripheral visual fields, and ocular motility. For ocular disturbances that cause visual impairment that is not reflected in visual acuity, visual fields or ocular motility refer to section (5) of this rule. Visual loss is measured with best correction, using the lenses recommended by the worker’s provider. For lacrimal system disturbances refer to OAR 436-035-0440. 
 
@@ -151,13 +151,9 @@
  (9) Enucleation of an eye is rated at 100% of an eye. 
 
  [ED. NOTE: Formula and Ratings referenced are available from the agency.] 
-
  
  
- 
- 
- 
- [ED. NOTE: To view attachments referenced in rule text, click here for PDF copy.] 
+ [ED. NOTE: To view attachments referenced in rule text, click here to view rule.] 
  
  
  
@@ -167,6 +163,21 @@
  Statutes/Other Implemented:  ORS 656.005, 656.214, 656.268 & 656.726 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ WCD 4-2026, amend filed 09/09/2026, effective 10/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -357,44 +368,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

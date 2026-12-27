@@ -459,14 +459,14 @@ Single-context — `CONTEXT.md` and `docs/adr/` at the repo root. See
   rule's own History line, so an automatic re-ingest of an amended rule would have resurrected
   one the Bulletin marked repealed. Both are readers now. The order is fixed: a status the
   Bulletin set (the OAR catalog row's `legal_status`), then a repeal in the rule's own served
-  History, then what the document already says — the state **39** rules are in, because OARD
-  prints no History line inside them and "read no history" is not "read one that is not a
-  repeal" — then `current`, which a fresh ingest may assert ONLY where nothing better is
-  known. Any site in `src/` that writes one of those five words must say, where it sits, which
+  History that has taken effect, then what the document already says — which holds for a rule whose
+  page prints no History line, because "read no history" is not "read one that is not a repeal" (no
+  document is in that state today) — then `current`, which a fresh ingest may assert ONLY where nothing
+  better is known. Any site in `src/` that writes one of those five words must say, where it sits, which
   it is — WRITER, READER, NOT-A-RULE or NOT-A-LEGAL-STATUS — and
   `python3 src/legal_status.py --check` (CI, every PR) fails on an unmarked one, on a second
   module marked WRITER, on a "reader" that kept a literal of its own, on either field named
-  `status` holding the other's vocabulary across the 42,615 catalog rule entries, and on a
+  `status` holding the other's vocabulary across all catalog rule entries, and on a
   document that stopped agreeing with the catalog row it was stamped from. `--selftest` proves
   every one of those can fail, the two mutations included.
   A REPEALED OR SUSPENDED RULE IS MARKED, NEVER DELETED (#229, ADR 0006). The August 2026
@@ -475,8 +475,16 @@ Single-context — `CONTEXT.md` and `docs/adr/` at the repo root. See
   `_meta/bulletin-worklist.yml` onto the catalog row — `legal_status`, `legal_status_action`
   and `legal_status_notice`, none of which may appear without the others — and
   `python3 src/enrich_oar.py` stamps the documents from there, so the catalog writes and the
-  document reads. `--mark` also takes back a mark that this same bulletin does not file,
-  unless a filing on the worklist's unread list may be the one that files it.
+  document reads. One that takes effect after the day the Bulletin was read (`effective` on the
+  worklist's row) is not marked yet: `reingest_oar.py --run` reads the rule's text, so that its own
+  History carries the filing, and `enrich_oar.py` acts on it on its day. A rule that is out of force
+  already is marked at once, because its text is not read again. `--mark` also takes back a mark
+  that this same bulletin does not file, unless a filing on the worklist's unread list may be the
+  one that files it. A suspension also states its last day (`through` on the worklist's row,
+  `legal_status_through` on the catalog's), and once a Bulletin is read after that day `--mark`
+  takes the mark back, whichever Bulletin made it, and names the rule. Where a later Bulletin's
+  filing puts a marked rule back in force before that (an amendment that ends a suspension early, a
+  repealed rule adopted again), `reingest_oar.py` names the rule and says what a person has to do.
   **Nothing is deleted**: path, ingest status and file are untouched, because
   this corpus mirrors ORS sections that cite administrative rules and a deleted rule breaks
   every citation pointing at it. **A SUSPENSION IS NOT A REPEAL** — the shared schema enum has
@@ -484,9 +492,10 @@ Single-context — `CONTEXT.md` and `docs/adr/` at the repo root. See
   `superseded` (the strongest true thing the enum can say) and `legal_status_action` carries
   the part it cannot — the gap in the shared enum is filed as corpus-toolkit#159 rather
   than papered over. `--check` also reads the worklist and fails if a filed repeal or
-  suspension is not recorded, which is the only rule here that deleting information cannot
-  satisfy. The 83 rules are listed in REVIEW.md, because a claim about legal force reaches a
-  person rather than being applied silently.
+  suspension that is in force is not recorded, which is the only rule here that deleting
+  information cannot satisfy, and it counts the ones that take effect later. Every marked rule
+  is listed in REVIEW.md, and `enrich_oar.py` names every rule whose status it changes, because a
+  claim about legal force reaches a person rather than being applied silently.
   A RULE'S OWN HISTORY CAN ALSO SAY IT SUNSET OR IS SUSPENDED (#441, operator decision
   2026-10-07). `legal_status.history_force()` reads two things from the History text, and
   `resolve()` / `force_fields()` are the only code that turns them into a status and fields:
@@ -505,14 +514,25 @@ Single-context — `CONTEXT.md` and `docs/adr/` at the repo root. See
   suffix of the actions printed above it: the old document's History again) or
   `undecided` (a `Renumbered from` precedes it and the History says no more). Only `own` counts;
   `undecided` is not counted, the status stays as it was, and `review_queue.py` lists the rule
-  in REVIEW.md for the owner. A suspension that is the NEWEST History action and has not ended stays
-  `current` with `suspended_by`, `suspended_effective` and `suspended_through` (an older
+  in REVIEW.md for the owner. A suspension that is the newest History action to have begun, and has not
+  ended, stays `current` with `suspended_by`, `suspended_effective` and `suspended_through` (an older
   suspension that ended records nothing). THE BULLETIN STAYS AUTHORITATIVE where it has
   spoken: `resolve()` returns its status unchanged and `force_fields()` records nothing for
   such a rule, so a filed suspension (`superseded`) is never also described by a History
-  field. These facts depend on the date, so the fields are derived by `enrich_oar.py` (its
-  nightly `--check` compares them) and `legal_status.py --check` enforces only what cannot
-  go stale: field/status agreement and that a passed operative sunset is recorded.
+  field. These facts depend on the date, so the fields are derived by `enrich_oar.py`, and
+  `legal_status.py --check` enforces only what cannot go stale: field/status agreement and that a
+  passed operative sunset is recorded.
+  A FILING COUNTS FROM THE DAY IT TAKES EFFECT (CONTEXT.md, *Filing in force*). The first filing a
+  History prints is not always the one in force: the state prints a filing from the day it is made
+  and leaves a temporary one there after it has ended. `enrich_oar.parse_history(history, day)` is
+  the only reader of which one is. A document is dated by the filing in force when its text was
+  taken (by a repeal once its own History prints one that has taken effect, and never by a
+  suspension that has ended), and its status, where no Bulletin has set one, follows the filing in
+  force today. A rule that has only temporary filings, all of them ended, has none: it stays
+  `current` until the owner decides whether such a rule is marked. `python3 src/enrich_oar.py`
+  writes what holds on the day it runs, so run it with every change of the data, and
+  `src/link_graph.py` after it; its nightly `--check` accepts what the document's own History
+  said on any day since its text was taken, so nothing turns red because a day has passed.
   A DOCUMENT PINNED TO A `ruleVrsnRsn` RESOLVES ITS CURRENT VERSION THROUGH OARD'S CHAPTER
   LISTING (#440). OARD issues a new `ruleVrsnRsn` when it amends a rule, so a pin never
   changes. `src/oar_current_version.py` (`--resolve`, `--mark`) reads the versions in the weekly
@@ -562,8 +582,11 @@ Single-context — `CONTEXT.md` and `docs/adr/` at the repo root. See
   compares the two; CI runs `--check`. WHEN IT PRINTS CHANGED RULES, run
   `python3 src/reingest_oar.py --run`. It and `ingest_oar.py --ingest` read whole divisions, one
   request each; when a sitting ends early, what was read is kept and the next run goes on, on a later
-  day from another division. A filing at the head of a History that is not in force yet moves no text,
-  and a History that would change a rule's status is refused by name: a person decides.
+  day from another division. A text that was compared after the Bulletin came out is not asked for
+  again, unless the watch calls it changed. The page's title is taken over with the text. A filing that
+  takes effect later is stored in the History and changes neither date nor status before its day, and
+  `--check` fails while the History of a rule with a repeal or suspension ahead does not hold it. A
+  History that would change a rule's status now is refused by name: a person decides.
   ASK THE RECORD, NOT THE SITE: anything that wants to know what the state lists reads
   `_meta/oar-watch.tsv`. ONLY `src/rules_site.py` ASKS THE STATE'S RULES SITE AND RECORDS SERVER
   (`ingest_lib.fetch` refuses both): one request at a time, and nothing more after a refusal. Never

@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 12/01/2026. 
- 
- 
  
  
  
@@ -86,13 +83,16 @@
  Chapter 123 
  
  
- 
- 
- 
  Division 670 JOBS CREATION TAX CREDIT 
- 123-670-0050 
- Certification Process 
  
+ 
+ 
+ 
+ 
+ 
+ 123-670-0050 
+ 
+ Certification Process 
  (1) Overview. OBDD shall review all timely and complete applications submitted under OAR 123-670-0030 in accordance with this rule. OBDD will issue certifications after the close of the application period. 
 
  (2) Application Tracking Number. Upon acceptance of a complete application, OBDD will assign a unique application tracking number to the application. 
@@ -126,7 +126,6 @@
  (6) Downward Corrections. If a taxpayer notifies OBDD of a downward correction pursuant to OAR 123-670-0030(7) after a certification notice has been issued, OBDD shall issue a revised certification notice reflecting the corrected amount. 
 
  (7) Extension for Circumstances Outside OBDD's Control. The deadline in section (5) of this rule may be extended if circumstances outside OBDD's control prevent timely issuance of certification notices. OBDD shall notify affected applicants of any extension and the anticipated revised timeline as soon as practicable. OBDD shall make reasonable efforts to minimize any delay and to complete the certification process as soon as possible following resolution of the circumstances causing the delay. 
-
  
  
  
@@ -144,6 +143,21 @@
  
  
  
+ OBDD 23-2026, adopt filed 11/24/2026, effective 11/24/2026 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
  OBDD 9-2026, temporary adopt filed 06/02/2026, effective 06/05/2026 through 12/01/2026 
  
  
@@ -153,44 +167,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

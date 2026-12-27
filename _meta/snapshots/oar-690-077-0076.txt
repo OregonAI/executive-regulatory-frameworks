@@ -79,18 +79,20 @@
  
  
  
- 
  Water Resources Department 
  Chapter 690 
  
  
- 
- 
- 
  Division 77 INSTREAM WATER RIGHTS 
- 690-077-0076 
- Application for an Instream Lease
  
+ 
+ 
+ 
+ 
+ 
+ 690-077-0076 
+ 
+ Application for an Instream Lease
  
  (1) A holder of a water use subject to transfer that is for surface water, above-ground storage of surface water, or the use of stored surface water may enter into a lease to change all or a portion of the existing water right to an instream water right for a specified time period not to exceed five years. 
 
@@ -148,9 +150,9 @@
 
  (d) Identify the total volume or rate authorized under the above-ground storage right proposed for instream lease; 
 
- (e) If the combined total volume or rate of subsections (8)(c) and (d) of this rule exceeds the volume or rate identified under subsection (8)(b) of this rule, list the secondary water right(s) under which use of the stored water will be suspended for the term of the lease to ensure the authorized volume or rate of water under the above-ground storage right is not exceeded; and 
+ (e) If the combined total volume or rate of subsections (5)(c) and (d) of this rule exceeds the volume or rate identified under subsection (5)(b) of this rule, list the secondary water right(s) under which use of the stored water will be suspended for the term of the lease to ensure the authorized volume or rate of water under the above-ground storage right is not exceeded; and 
 
- (f) If secondary water right(s) are identified for suspension pursuant to the calculation described in subsection (8)(e) of this rule, provide sufficient documentation to demonstrate that the lessor(s) is authorized to suspend the use of stored water under the secondary water right(s) and pursue the instream lease. Such documentation shall include: 
+ (f) If secondary water right(s) are identified for suspension pursuant to the calculation described in subsection (5)(e) of this rule, provide sufficient documentation to demonstrate that the lessor(s) is authorized to suspend the use of stored water under the secondary water right(s) and pursue the instream lease. Such documentation shall include: 
 
  (A) A notarized statement from the landowner or water right holder of record consenting to the lease and a copy of the recorded deed; or copies of contracts or agreements for the use of a reservoir owned by a federal government; or 
 
@@ -163,7 +165,6 @@
  (6) Lease applications shall conform with applicable provisions of OAR 690-077-0015. 
 
  (7) If a final order was issued approving an existing instream lease, and the term of that lease has expired or is about to expire, and there are no changes to the instream use or to the water (or portion thereof) involved, an instream lease renewal application meeting the requirements set forth under OAR 690-077-0105 can be submitted. 
-
  
  
  
@@ -174,6 +175,21 @@
  Statutes/Other Implemented:  ORS 537.332 – 537.360 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ WRD 89-2026, minor correction filed 10/05/2026, effective 10/05/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -205,44 +221,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

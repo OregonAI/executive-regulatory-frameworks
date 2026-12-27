@@ -80,25 +80,52 @@
  
  
  
- 
  Oregon Health Authority 
  Equity and Inclusion Division - Chapter 950 
  
- 
- 
- 
  Division 60 TRADITIONAL HEALTH WORKERS 
+ 
+ 
+ 
+ 
+ 
+ 
  950-060-0110 
- Application and Renewal Process for Authority Training Program Approval
  
- 
- (1) Training program applications are available on the THW program webpage or by request from the Oregon Health Authority Office of Equity and Inclusion. 
+ Application Process for Authority Approved Training Programs 
+ (1) Training program applicants shall apply at least 90 days in advance of the first expected class day. 
 
- (2) Training program applicants shall submit an application at least 90 days in advance of the first expected class day. 
+ (2) Individuals or entities applying to become an Authority approved training program shall submit information to the Authority that includes at minimum: 
+
+ (a) Point of contact for the entity, including director name and contact information; 
+
+ (b) Syllabus, curriculum guide, and course materials that demonstrate the curriculum covers the required competencies; 
+
+ (c) Indication of the training type and curriculum, including specialized training to be offered for Community Health Workers, Peer Support Specialist in Adult Addictions, Adult Mental Health, Youth Support, and Family Support, Peer Wellness Specialist in Adult Addictions, Adult Mental Health, Youth Support, and Family Support, Personal Health Navigators, Tribal Traditional Health Workers, and Birth Doulas; 
+
+ (d) An overview of the teaching philosophy and methodology; 
+
+ (e) A description of the method of final examinations; 
+
+ (f) Description of the criteria for providing a certificate of attendance or a certificate of completion; 
+
+ (g) A list of instructors, including experienced THWs for that THW type; 
+
+ (h) A description of the geographic area served; 
+
+ (i) A signed agreement describing a CBO partnership, if the applicant is not a CBO; this requirement is not applicable to the Nine Federally Recognized Tribes in Oregon and the Urban Indian Health Program; 
+
+ (j) A description of the approach for recruiting and enrolling a diverse student population to meet the needs of the community, including any strategies for reducing barriers to enrollment; 
+
+ (k) An indication of whether academic credit may be given for successful completion of the training program; 
+
+ (l) A description of training and attendee recordkeeping; 
+
+ (m) All training must indicate whether oral health training will be provided in addition to core training hours or separately; 
 
  (3) If an application is incomplete, the Authority shall send notice requesting the additional materials required: 
 
- (a) The notice shall specify the date by which additional materials must be submitted; 
+ (a) The notice shall specify the date by which additional materials must be submitted. 
 
  (b) Unless an extension is granted, the Authority shall return the application and take no further action if the applicant does not respond within the specified time frame. 
 
@@ -106,29 +133,15 @@
 
  (5) Written notice of Authority approval shall be made available to any student or partnering organization upon request. 
 
- (6) The Authority shall maintain and make available to the public a list of approved training programs. 
+ (6) Submission of quarterly reports to the Authority is required after a training program is approved. 
 
- (7) Training programs shall apply for renewed approval status every three years: 
+ (7) The Authority shall maintain and make available to the public a list of approved training programs. 
 
- (a) Renewal applications are available on the THW program webpage or by request from the Oregon Health Authority Office of Equity and Inclusion; 
+ (8) The Authority may conduct site visits of training programs, either prior to approving or renewing a training program application or at any time during the three-year approval period. 
 
- (b) Training programs shall complete and submit the renewal application no less than six months prior to the expiration of the current approval period. 
+ (9) The Authority shall collect data about program evaluation by attendees. 
 
- (8) Training programs seeking renewal shall provide at a minimum: 
-
- (a) A summary of any proposed changes to the curriculum or its instructors; and 
-
- (b) The number of students trained in the three-year approval period. 
-
- (9) Training programs that fail to submit a renewal application at least six months before their renewal date shall be required to submit a new application rather than apply for renewal. 
-
- (10) The Authority may conduct site visits of training programs, either prior to approving or renewing a training program application or at any time during the three-year approval period. 
-
- (11) The Authority may collect data about program evaluation by attendees. 
-
- (12) The Authority may conduct investigations as a result of complaints about a training program. 
-
- (13) Any change made to an approved training program shall be reported to the Authority within 30 days of the decision, including changes to: 
+ (10) Any change made to an approved training program shall be reported to the Authority within 30 days of the decision, including changes to: 
 
  (a) The training program director or primary contact; 
 
@@ -142,15 +155,17 @@
 
  (f) Any change not consistent with or represented in the initial application for approval. 
 
- (14) If the Authority determines that the reported changes meet the training program requirements described in OAR 950-060-0100 , the Authority shall approve the change: 
+ (11) Failure to provide changes to the Authority within 30 days may result in the training program approval being revoked. 
 
- (a) The Authority may request additional information and justification for the reported change; 
+ (12) If the Authority determines that the reported changes meet the training program requirements described in OAR 950-060-0100, the Authority shall approve the change: 
 
- (b) If the Authority determines that the reported changes do not comply with the training program requirements described in OAR 950-060-0100 , the Authority may deny the change or revoke training program approval. 
+ (a) The Authority may request additional information and justification for the reported change. 
 
- (15) The Authority may survey individuals to determine the adequacy of the Authority approved training programs and approved continuing education units to achieve registry applicant minimal competency. 
+ (b) If the Authority determines that the reported changes do not comply with the training program requirements described in OAR 950-060-0100, the Authority may deny the change or revoke training program approval. 
 
- (16) A training program applicant or approved training program may request a temporary waiver from a requirement in these rules. A request for a waiver shall: 
+ (13) The Authority may survey trainees to determine the adequacy of the Authority approved training programs to achieve Registry applicant minimal competency. 
+
+ (14) A training program applicant or approved training program may request a temporary waiver from a requirement in these rules. A request for a waiver shall: 
 
  (a) Be submitted to the Authority in writing; 
 
@@ -164,10 +179,11 @@
 
  (f) Indicate the proposed duration of the waiver, not to exceed one year. 
 
- (17) If the Authority determines that the applicant or program satisfies the conditions of this rule, the Authority may grant a waiver. 
+ (15) If the Authority determines that the applicant or program satisfies the conditions of this rule, the Authority may grant a waiver. 
 
- (18) An applicant or an approved training program may not act on or implement a waiver until it receives written approval from the Authority. 
+ (16) An applicant or an approved training program may not act on or implement a waiver until it receives written approval from the Authority. 
 
+ (17) Continued education training hours are not regulated by the Authority. Therefore, continuing education training does not require submission for approval by the Authority. 
  
  
  
@@ -178,6 +194,21 @@
  Statutes/Other Implemented:  414.665 & ORS 414.635 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ EID 2-2026, amend filed 09/30/2026, effective 10/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -260,44 +291,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

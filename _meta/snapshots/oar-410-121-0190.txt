@@ -80,19 +80,20 @@
  
  
  
- 
  Oregon Health Authority 
  Health Systems Division: Medical Assistance Programs - Chapter 410 
  
- 
- 
- 
  Division 121 PHARMACEUTICAL SERVICES 
+ 
+ 
+ 
+ 
+ 
+ 
  410-121-0190 
+ 
  Medication Therapy Management Services and Clozapine Therapy Monitoring 
- 
- (1) Clozapine monitoring protocol requires enhanced record keeping and reporting to the drug manufacturer’s registry in order to dispense the medication. Dispensing pharmacy must meet all drug manufacturers requirements including data reporting.  (2) Clozapine monitoring includes documentation of client’s diagnosis, dosage, dosage changes, appropriate laboratory reports (e.g. white blood cell counts), evaluation intervals, and submission of appropriate information to drug manufacturer to allow dispensing of medication;  (3) Clozapine monitoring is to be billed using appropriate Medication Therapy Management Services (MTMS) Current Procedural Terminology (CPT) code with the modifier TC appended. This is limited to no more than 5 units in 30 day time period per client, including the 30 day period from the date of discontinuation of clozapine therapy;  (4) Clozapine monitoring must be billed by a pharmacy;  (5) MTMS rendered outside of clozapine management must be performed by a licensed pharmacist and must be billed to appropriately reflect the performing provider. These encounters must be billed using the appropriate MTMS CPT code without the TC modifier. 
- 
+ (1) Clozapine monitoring protocol requires enhanced record keeping and reporting to the drug manufacturer’s registry in order to dispense the medication. Dispensing pharmacy must meet all drug manufacturers requirements including data reporting.  (2) Clozapine monitoring includes documentation of client’s diagnosis, dosage, dosage changes, appropriate laboratory reports (e.g. white blood cell counts), evaluation intervals, and submission of appropriate information to drug manufacturer to allow dispensing of medication;  (3) Clozapine monitoring is to be billed using appropriate Medication Therapy Management Services (MTMS) Current Procedural Terminology (CPT) code with the modifier TC appended. This is limited to no more than 5 units in 30 day time period per client, including the 30 day period from the date of discontinuation of clozapine therapy;  (4) Clozapine monitoring must be billed by a pharmacy;  (5) MTMS rendered outside of clozapine management must be performed by a licensed pharmacist and must be billed to appropriately reflect the performing provider. These encounters must be billed using the appropriate MTMS CPT code without the TC modifier.  
  
  
  
@@ -102,6 +103,21 @@
  Statutes/Other Implemented:  ORS 414.065 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DMAP 54-2026, amend filed 12/15/2026, effective 01/01/2027 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -283,44 +299,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

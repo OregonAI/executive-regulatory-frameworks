@@ -79,18 +79,20 @@
  
  
  
- 
  Department of Public Safety Standards and Training 
  Chapter 259 
  
  
- 
- 
- 
  Division 8 CRIMINAL JUSTICE EMPLOYMENT, TRAINING AND CERTIFICATION 
- 259-008-0290 
- Denial of Public Safety Professional Certifications for Pre-employment Criminal Dispositions 
  
+ 
+ 
+ 
+ 
+ 
+ 259-008-0290 
+ 
+ Denial of Public Safety Professional Certifications for Pre-employment Criminal Dispositions 
  (1) The Board has established moral fitness standards that it has determined are critical to upholding the public’s trust in the public safety profession, protecting the public and ensuring that the conduct of a public safety professional or an applicant does not reflect adversely on the public safety profession. The Board finds by adopting this rule that a violation of these standards is substantially related to the duties performed by a certified public safety professional. 
 
  (2) This rule defines the grounds for denial and processes for review of professional standards cases where the public safety professional is a new applicant for DPSST training and certification and the professional standards case is based on a criminal disposition that occurred prior to employment in public safety. For the purposes of this rule: 
@@ -158,7 +160,6 @@
  (11) The moral fitness standards defined in administrative rule in effect on the date the Department or the Applicant Review Committee determined that the applicant was unfit for certification will continue to apply until the Final Order has been issued and all appeal rights have been exhausted, regardless of any subsequent amendment or repeal of the rules. 
 
  (12) Any Department action to deny an applicant’s public safety professional certification will be administered in accordance with OAR 259-008-0290 through OAR 259-008-0340 and the applicable provisions of the Attorney General’s Model Rules of Procedure adopted under OAR 259-005-0015. 
-
  
  
  
@@ -169,6 +170,21 @@
  Statutes/Other Implemented:  ORS 181A.410, ORS 183.341, ORS 181A.640, ORS 181A.630 & ORS 181A.650 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DPSST 9-2026, amend filed 10/27/2026, effective 02/01/2027 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -200,44 +216,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

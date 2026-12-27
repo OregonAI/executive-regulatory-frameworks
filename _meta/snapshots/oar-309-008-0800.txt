@@ -80,19 +80,23 @@
  
  
  
- 
  Oregon Health Authority 
- Health Systems Division: Behavioral Health Services - Chapter 309 
- 
- 
- 
+ Behavioral Health Services - Chapter 309 
  
  Division 8 CERTIFICATION OF BEHAVIORAL HEALTH TREATMENT SERVICES 
+ 
+ 
+ 
+ 
+ 
+ 
  309-008-0800 
+ 
+   Temporary rule language in effect until 06/01/2027. 
+ 
  Conduct of Certification Reviews
  
- 
- (1) The Division shall employ review procedures deemed adequate to determine applicant or provider compliance with applicable administrative rules, statutes, other applicable regulations, and as necessary, contractual obligations. These procedures may include but are not limited to: 
+ (1) The Division shall employ review procedures deemed adequate to determine applicant or provider compliance with applicable administrative rules, statutes, other applicable regulations. These procedures may include but are not limited to: 
 
  (a) Entry and inspection of any service delivery location; 
 
@@ -104,30 +108,35 @@
 
  (3) Within 30 days following the completion of each discretionary review, the Division may at its discretion issue a report and require a Plan of Correction (POC) congruent with section (4) of this rule. 
 
- (4) Within 30 days following the completion of each initial or renewal certification review, the Division shall issue a report that includes: 
+ (4) Within 30 days following the completion of each renewal certification review, the Division shall issue a report that includes:  A statement of any deficiency including a description of the review findings related to non-compliance with applicable administrative rules, statutes, other applicable regulations, and any required corrective actions where applicable; 
 
- (a) A statement of any deficiency including a description of the review findings related to non-compliance with applicable administrative rules, statutes, other applicable regulations, and any required corrective actions where applicable; 
+ (5) Pursuant to a certification review when the Division determines a provider or applicant is not operating in substantial compliance with all applicable statutes, administrative rules, and other regulations, the Division may require the provider or applicant to submit a Plan of Correction (POC). 
 
- (b) Pursuant to a certification review when the Division determines a provider or applicant is not operating in substantial compliance with all applicable statutes, administrative rules, and other regulations, and the POC process is appropriate, the Division may require the provider or applicant to submit a POC. The Division shall provide written notice of the requirement to submit a POC, and the provider or applicant shall prepare and submit a POC according to the following terms: 
+ (a)The Division shall provide written notice of the requirement to submit a POC within the report, and the provider or applicant shall prepare and submit a POC on the division approved form. 
 
- (A) The provider or applicant shall submit the POC to the Division within 30 days of receiving the statement of deficiency. The Division may issue up to a 90-day extension to the existing certification to allow the provider or applicant to complete the POC process; 
+ (b) The provider or applicant shall submit the POC to the Division within 30 days of receiving the statement of deficiency, unless a shorter deadline is identified within the report. 
 
- (B) The POC shall address each finding of non-compliance and shall include: 
+ (A) The POC shall address each finding of non-compliance and shall include: 
 
- (i) The planned action already taken or to be taken to correct each finding of non-compliance; 
+ (B) The planned action already taken or to be taken to correct each finding of non-compliance; 
 
- (ii) The anticipated or requested timeframe for the completion of each corrective action not yet complete at the time of POC submission to the Division; 
+ (C) The anticipated or requested timeframe for the completion of each corrective action not yet complete at the time of POC submission to the Division must include: 
 
- (iii) A description of and plan for quality assurance activities intended to ensure ongoing compliance; and 
+ (i) The reason for the delay; 
 
- (iv) The name of the individual responsible for ensuring the implementation of each corrective action within the POC. 
+ (ii) The expected timeline for completion; and 
 
- (c) If the Division finds that clarification or supplementation to the POC is required prior to approval, the Division shall contact the provider or applicant to provide notice of requested clarification or supplementation, and the provider or applicant shall submit an amended POC within 14 calendars days of notification; 
+ (iii) A detailed plan to reach compliance; 
+
+ (D) A description of and plan for quality assurance activities intended to ensure ongoing compliance; and 
+
+ (E) The name of the individual responsible for ensuring the implementation of each step of the corrective action within the POC. 
+
+ (c) The POC must be approved by the Division. If the Division finds that clarification or supplementation to the POC is required prior to approval, the Division shall contact the provider or applicant to provide notice of requested clarification or supplementation, and the provider or applicant shall submit an amended POC within 14 calendars days of notification; 
 
  (d) The provider shall submit a sufficient POC approved by the Division prior to receiving a certificate. Upon the Division’s approval of the POC, the Division shall issue the appropriate certification; 
 
  (e) The Division may deny, revoke, not renew, or place conditions on an applicant or provider’s certification if the provider fails to submit an adequate POC within the timeframes established in this rule. 
-
  
  
  
@@ -138,6 +147,21 @@
  Statutes/Other Implemented:  413.520, 426.060, 426.140, 430.010, 430.254, 430.335, 430.590, 430.620 & 430.637 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ BHS 32-2026, temporary amend filed 12/04/2026, effective 12/04/2026 through 06/01/2027 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -217,44 +241,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

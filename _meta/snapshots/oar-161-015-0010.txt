@@ -79,18 +79,20 @@
  
  
  
- 
  Appraiser Certification and Licensure Board 
  Chapter 161 
  
  
- 
- 
- 
  Division 15 APPLICATION AND EXAMINATION PROCESS 
- 161-015-0010 
- Form of Application
  
+ 
+ 
+ 
+ 
+ 
+ 161-015-0010 
+ 
+ Form of Application
  
  All appraiser and appraiser assistant applications must be submitted as prescribed in OAR 161-010-0080 or 161-015-0000. 
 
@@ -104,12 +106,11 @@
 
  (5) A first-time applicant will be required to provide fingerprints for completion of a criminal background check as provided in OAR chapter 161-030-0000. 
 
- (6) An application and the application fee shall be valid for six (6) months from receipt by the Board. After six (6) months, the applicant must submit a new application with the appropriate fee. 
+ (6) An application and the application fee shall be valid for twelve (12) months from receipt by the Board. After twelve (12) months, the applicant must submit a new application with the appropriate fee. 
 
- (7) An applicant for a license or certificate shall have 6 months from the date of written notification of application approval to successfully pass the examination or the application shall be denied. 
+ (7) An applicant for a license or certificate shall have 12 months from the date of written notification of application approval to successfully pass the examination or the application shall be denied. 
 
  (8) An applicant in the Reserve components of the US Armed Forces, who was pursuing an appraiser license or certification prior to December 1, 2011, and who was called to active duty between December 1, 2011 and December 31, 2014, may satisfy the qualifications required under the 2008 Criteria for an additional time period after January 1, 2015. The extension of time shall be equal to the applicant’s time of active duty, plus 12 months. 
-
  
  
  
@@ -120,6 +121,21 @@
  Statutes/Other Implemented:  ORS 674 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ ACLB 4-2026, amend filed 10/20/2026, effective 11/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -345,44 +361,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

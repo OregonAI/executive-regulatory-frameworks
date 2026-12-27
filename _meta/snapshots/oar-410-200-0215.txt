@@ -80,172 +80,157 @@
  
  
  
- 
  Oregon Health Authority 
  Health Systems Division: Medical Assistance Programs - Chapter 410 
  
- 
- 
- 
  Division 200 ELIGIBILITY FOR HEALTH SYSTEMS DIVISION MEDICAL PROGRAMS 
+ 
+ 
+ 
+ 
+ 
+ 
  410-200-0215 
+ 
  Citizenship and Non-Citizen Status Requirements 
  
- 
- (1) To meet the citizenship requirement for an HSD Medical Program, an individual must be:  
+ (1) To meet the citizenship requirement for an HSD Medical Program, an individual must be:   
 
- (a) A citizen of the United States; or  
+ (a) A citizen of the United States; or   
 
- (b) A citizen of Puerto Rico, Guam, the Virgin Islands or Saipan, Tinian, Rota or Pagan of the Northern Mariana Islands; or  
+ (b) A citizen of Puerto Rico, Guam, the Virgin Islands or Saipan, Tinian, Rota or Pagan of the Northern Mariana Islands; or   
 
- (c) A national from American Samoa or Swains Islands.  
+ (c) A national from American Samoa or Swains Islands.   
 
- (2) For the purposes of this rule, a Qualified Non-Citizen (QNC) is an individual who is:  
+ (2) For the purposes of this rule, a Qualified Non-Citizen (QNC) is an individual who is:   
 
- (a) A non-citizen lawfully admitted for permanent residence under the INA (8 U.S.C. 1101 et seq);  
+ (a) A non-citizen lawfully admitted for permanent residence under the INA (8 U.S.C. 1101 et seq);   
 
- (b) A non-citizen paroled into the United States under section 212(d)(5) of the INA (8 U.S.C. 1182(d)(5)) for a period of at least one (1) year;  
+ (b) A non-citizen paroled into the United States under section 212(d)(5) of the INA (8 U.S.C. 1182(d)(5)) for a period of at least one (1) year;   
 
- (c) A battered spouse or child who meets the requirements of 8 U.S.C. 1641(c) as determined by the U.S. Citizenship and Immigration Services;  
+ (c) A battered spouse or child who meets the requirements of 8 U.S.C. 1641(c) as determined by the U.S. Citizenship and Immigration Services;   
 
- (d) A non-citizen granted conditional entry pursuant to section 203(a)(7) of the INA (8 U.S.C. 1153(a)(7)) as such statute was in effect prior to April 1, 1980;  
+ (d) A non-citizen granted conditional entry pursuant to section 203(a)(7) of the INA (8 U.S.C. 1153(a)(7)) as such statute was in effect prior to April 1, 1980;   
 
- (e) A refugee admitted to the United States as a refugee under section 207 of the INA (8 U.S.C. 1157);  
+ (e) A refugee admitted to the United States as a refugee under section 207 of the INA (8 U.S.C. 1157);   
 
- (f) A non-citizen granted asylum under section 208 of the INA (8 U.S.C. 1158);  
+ (f) A non-citizen granted asylum under section 208 of the INA (8 U.S.C. 1158);   
 
- (g) A non-citizen whose deportation is being withheld under section 243(h) of the INA (8 U.S.C. 1253(h)) (as in effect immediately before April 1, 1997) or section 241(b)(3) of the INA (8 U.S.C. 1231(b)(3)) (as amended by section 305(a) of division C of the Omnibus Consolidated Appropriations Act of 1997, Pub. L. No. 104-208, 110 Stat. 3009-597 (1996));  
+ (g) A non-citizen whose deportation is being withheld under section 243(h) of the INA (8 U.S.C. 1253(h)) (as in effect immediately before April 1, 1997) or section 241(b)(3) of the INA (8 U.S.C. 1231(b)(3)) (as amended by section 305(a) of division C of the Omnibus Consolidated Appropriations Act of 1997, Pub. L. No. 104-208, 110 Stat. 3009-597 (1996));   
 
- (h) A non-citizen who is a Cuban and Haitian entrant (as defined in section 501(e) of the Refugee Education Assistance Act of 1980);  
+ (h) A non-citizen who is a Cuban and Haitian entrant (as defined in section 501(e) of the Refugee Education Assistance Act of 1980);   
 
- (i) An Afghan or Iraqi non-citizen granted Special Immigration Status (SIV) as defined in section 101(a)(27) of the INA;  
+ (i) An Afghan or Iraqi non-citizen granted Special Immigration Status (SIV) as defined in section 101(a)(27) of the INA;   
 
- (j) Effective December 28, 2020, an individual lawfully residing in the United States in accordance with the Compacts of Free Association (i.e., the governments of the Federated States of Micronesia, the Republic of the Marshall Islands, and the Republic of Palau);  
+ (j) Effective December 28, 2020, an individual lawfully residing in the United States in accordance with the Compacts of Free Association (i.e., the governments of the Federated States of Micronesia, the Republic of the Marshall Islands, and the Republic of Palau);   
 
- (k) An individual granted immigration status under section 584(a) of the Foreign Operations, Export Financing and Related Program Appropriations Act of 1988;  
+ (k) An individual granted immigration status under section 584(a) of the Foreign Operations, Export Financing and Related Program Appropriations Act of 1988;   
 
- (l) A "victim of a severe form of trafficking in persons" certified under the Victims of Trafficking and Violence Protection Act of 2000 (22 U.S.C. 7101 to 7112); or  
+ (l) A "victim of a severe form of trafficking in persons" certified under the Victims of Trafficking and Violence Protection Act of 2000 (22 U.S.C. 7101 to 7112); or   
 
- (m) A family member of a victim of a severe form of trafficking in persons who holds a visa for family members authorized by the Trafficking Victims Protection Reauthorization Act of 2003 (22 U.S.C. 7101 to 7112).  
+ (m) A family member of a victim of a severe form of trafficking in persons who holds a visa for family members authorized by the Trafficking Victims Protection Reauthorization Act of 2003 (22 U.S.C. 7101 to 7112).   
 
- (3) For the purposes of this rule, an individual is Lawfully Present as described below:  
+ (n) Certain Afghan parolees, in accordance with Section 2502 of Public Law 117-43, as amended; and  
 
- (a) For the MAGI Medicaid/CHIP programs:  
+ (o) Certain Ukrainian parolees, in accordance with Section 401 of Public Law 117-128, as amended.  
 
- (A) A QNC  
+ (3) For the purposes of this rule, an individual is Lawfully Present as described below:   
 
- (B) A non-citizen with a valid non-immigrant status, as defined in 8 USC 1101(a)(15) or as otherwise defined under other United States immigration laws (as defined in 8 USC 1101(a)(17));  
+ (a) For the MAGI Medicaid/CHIP programs:   
 
- (C) A non-citizen who has been paroled into the United States in accordance with 8 USC 1182(d)(5) for less than one (1) year, provided they have not been paroled for prosecution, for deferred inspection, or pending removal proceedings;  
+ (A) A QNC;  
 
- (D) A non-citizen who belongs to one of the following classes of non-citizens:  
+ (B) A non-citizen with a valid non-immigrant status, as defined in 8 USC 1101(a)(15) or as otherwise defined under other United States immigration laws (as defined in 8 USC 1101(a)(17));   
 
- (i) Granted temporary resident status in accordance with 8 USC 1160 or 1255a;  
+ (C) A non-citizen who has been paroled into the United States in accordance with 8 USC 1182(d)(5) for less than one (1) year, provided they have not been paroled for prosecution, for deferred inspection, or pending removal proceedings;   
 
- (ii) Granted temporary protected status (TPS) in accordance with 8 USC 1254a and individuals with a pending application for TPS who have been granted employment authorization; 
+ (D) A non-citizen who belongs to one of the following classes of non-citizens:   
 
- (iii) Family Unity beneficiaries pursuant to section 301 of Pub. L. 101–649, as amended;  
+ (i) Granted temporary resident status in accordance with 8 USC 1160 or 1255a;   
 
- (iv) Under Deferred Enforced Departure (DED) pursuant to a decision made by the President;  
+ (ii) Granted temporary protected status (TPS) in accordance with 8 USC 1254a and individuals with a pending application for TPS who have been granted employment authorization;  
 
- (v)  Granted Deferred Action status; or  
+ (iii) Family Unity beneficiaries pursuant to section 301 of Pub. L. 101–649, as amended;   
 
- (vi)  Beneficiary of approved visa petition who has a pending application for adjustment of status.  
+ (iv) Under Deferred Enforced Departure (DED) pursuant to a decision made by the President;   
 
- (E) An individual with a pending applicant for asylum under 8 U.S.C. 1158, or for withholding of removal under section 8 U.S.C.  1231, or under the Convention Against Torture who:  
+ (v) Granted Deferred Action status; or   
 
- (i) Has been granted employment authorization, or  
+ (vi) Beneficiary of approved visa petition who has a pending application for adjustment of status.   
 
- (ii) Is under the age of 14 and has had an application pending for at least 180 days;  
+ (E) An individual with a pending applicant for asylum under 8 U.S.C. 1158, or for withholding of removal under section 8 U.S.C.  1231, or under the Convention Against Torture who:   
 
- (F) Has been granted withholding of removal under the Convention Against Torture;  
+ (i) Has been granted employment authorization, or   
 
- (G) A child who has a pending application for Special Immigrant Juvenile status as described in 8 U.S.C.  1101(a)(27)(J);  
+ (ii) Is under the age of 14 and has had an application pending for at least 180 days;   
 
- (H) A non-citizen who is lawfully present in the Commonwealth of the Northern Mariana Islands under 48 U.S.C.  1806(e); or  
+ (F) Has been granted withholding of removal under the Convention Against Torture;   
 
- (I) A non-citizen who is lawfully present in American Samoa under the immigration laws of American Samoa.  
+ (G) A child who has a pending application for Special Immigrant Juvenile status as described in 8 U.S.C. 1101(a)(27)(J);   
 
- (b) For the OHP Bridge – Basic Health Program:  
+ (H) A non-citizen who is lawfully present in the Commonwealth of the Northern Mariana Islands under 48 U.S.C. 1806(e); or   
 
- (A) A QNC  
+ (I) A non-citizen who is lawfully present in American Samoa under the immigration laws of American Samoa.   
 
- (B) A non-citizen with a valid non-immigrant status, as defined in 8 USC 1101(a)(15) or as otherwise defined under other United States immigration laws (as defined in 8 USC 1101(a)(17));  
+ (b) For the OHP Bridge – Basic Health Program:   
 
- (C) A non-citizen who has been paroled into the United States in accordance with 8 USC 1182(d)(5) for less than one (1) year, provided they have not been paroled for prosecution, for deferred inspection, or pending removal proceedings;  
+ (A) A QNC;   
 
- (D) A non-citizen who belongs to one of the following classes of non-citizens:  
+ (B) A non-citizen with a valid non-immigrant status, as defined in 8 USC 1101(a)(15) or as otherwise defined under other United States immigration laws (as defined in 8 USC 1101(a)(17));   
 
- (i) Granted temporary resident status in accordance with 8 USC 1160 or 1255a;  
+ (C) A non-citizen who has been paroled into the United States in accordance with 8 USC 1182(d)(5) for less than one (1) year, provided they have not been paroled for prosecution, for deferred inspection, or pending removal proceedings;   
 
- (ii) Granted temporary protected status (TPS) in accordance with 8 USC 1254a  
+ (D) A non-citizen who belongs to one of the following classes of non-citizens:   
 
- (E) Family Unity beneficiaries pursuant to section 301 of Pub. L. 101–649, as amended; or section 1504 of the LIFE Act Amendments of 2000, title XV of H.R. 5666, enacted by reference in Pub. L. 106-554 (see section 1504 of App. D to Pub. L. 106-554);  
+ (i) Granted temporary resident status in accordance with 8 USC 1160 or 1255a;   
 
- (F) Under Deferred Enforced Departure (DED) pursuant to a decision made by the President;  
+ (ii) Granted temporary protected status (TPS) in accordance with 8 USC 1254a.   
 
- (G) Granted Deferred Action status, with the following exception:  
+ (E) Family Unity beneficiaries pursuant to section 301 of Pub. L. 101–649, as amended; or section 1504 of the LIFE Act Amendments of 2000, title XV of H.R. 5666, enacted by reference in Pub. L. 106-554 (see section 1504 of App. D to Pub. L. 106-554);   
 
- (i) Through August 24, 2025, individuals granted deferred action under 8 CFR 236.22 are considered Lawfully Present for the sake of eligibility for the OHP Bridge – Basic Health Program;  
+ (F) Under Deferred Enforced Departure (DED) pursuant to a decision made by the President;   
 
- (ii) Effective August 25, 2025, individuals granted deferred action under 8 CFR 236.22 are not considered Lawfully Present for the sake of eligibility for the OHP Bridge – Basic Health Program.   
+ (G) Granted Deferred Action status, with the following exception:   
 
- (H) Has a pending application for adjustment of status;  
+ (i) Through August 24, 2025, individuals granted deferred action under 8 CFR 236.22 are considered Lawfully Present for the sake of eligibility for the OHP Bridge – Basic Health Program;   
 
- (I) Is an individual under the age of 14 and has a pending application for asylum under 8 U.S.C. 1158, for withholding of removal under 8 U.S.C. 1231(b)(3)(A), or for protection under the regulations implementing the Convention Against Torture;  
+ (ii) Effective August 25, 2025, individuals granted deferred action under 8 CFR 236.22 are not considered Lawfully Present for the sake of eligibility for the OHP Bridge – Basic Health Program.    
 
- (J) Has been granted withholding of removal under the Convention Against Torture;  
+ (H) Has a pending application for adjustment of status;   
 
- (K) Has a pending or approved petition for Special Immigrant Juvenile classification as described in 8 U.S.C. 1101(a)(27)(J).  
+ (I) Is an individual under the age of 14 and has a pending application for asylum under 8 U.S.C. 1158, for withholding of removal under 8 U.S.C. 1231(b)(3)(A), or for protection under the regulations implementing the Convention Against Torture;   
 
- (L) A non-citizen who is lawfully present in the Commonwealth of the Northern Mariana Islands under 48 U.S.C.  1806(e); or  
+ (J) Has been granted withholding of removal under the Convention Against Torture;   
 
- (M) A non-citizen who is lawfully present in American Samoa under the immigration laws of American Samoa.  
+ (K) Has a pending or approved petition for Special Immigrant Juvenile classification as described in 8 U.S.C. 1101(a)(27)(J);   
 
- (4) To meet the non-citizen status requirements for MAGI Medicaid/CHIP programs, an individual must meet at least one of the following:  
+ (L) A non-citizen who is lawfully present in the Commonwealth of the Northern Mariana Islands under 48 U.S.C.  1806(e); or   
 
- (a) Is a QNC as described in (2)(d) - (2)(m) of this rule; or,  
+ (M) A non-citizen who is lawfully present in American Samoa under the immigration laws of American Samoa.   
 
- (b) For the period of July 31, 2021 through March 31, 2023, or through the end of the individual’s parole, whichever is later:  
+ (4) To meet the non-citizen status requirements for MAGI Medicaid/CHIP programs, an individual must meet at least one of the following:   
 
- (A) Be a citizen or national of Afghanistan who is paroled into the US between July 31, 2021 through September 30, 2023;  
+ (a) Is a QNC as described in (2)(h), (2)(i), and (2)(j) of this rule;    
 
- (B) Be a spouse of an individual described in (4)(b)(A); or  
+ (b) An individual who is under the age of 19 and who is Lawfully Present as described in section (3)(a) of this rule;    
 
- (C) Be an unmarried child under the age of 21 of an individual described in (4)(b)(A).  
+ (c) An individual who is 19 or older, and is described in section (2)(a) of this rule and who meets at least one of the following:   
 
- (c) Effective February 24, 2022, the individual is a citizen or national of Ukraine, or if not a citizen or national of Ukraine but had been habitually residing in Ukraine when they:  
+ (A) Was a QNC prior to August 22, 1996;   
 
- (A) Were paroled into the United States between February 24, 2022 and September 30, 2023 and their parole has not been terminated; or  
+ (B) Obtained the status described in section (2)(a) of this rule at least five (5) years before the request for benefits;   
 
- (B) Were paroled into the United States after September 30, 2023, their parole has not been terminated; and —  
+ (C) Physically entered the United States before August 22, 1996 and was continuously present in the United States between August 22, 1996 and the date qualified non-citizen status was obtained. An individual is not continuously present in the United States if the individual is absent from the United States for more than thirty (30) consecutive days or a total of more than ninety (90) days between August 22, 1996, and the date qualified non-citizen status was obtained;   
 
- (i) they are the spouse or child of an individual described in subsection (4)(c)(A); or  
+ (D) Is a member of the United States Armed Forces on active duty (other than active duty for training);   
 
- (ii) they are the parent, legal guardian, or primary caregiver of an individual described in section (4)(c)(A) who is determined to be an unaccompanied child under section 462(g)(2) of the Homeland Security Act of 2002 (6 USC 279(g)(2)) or section 412(d)(2)(B) of the Immigration and Nationality Act (8 USC 1522(d)(2)(B)).  
+ (E) Is a veteran of the United States Armed Forces who was honorably discharged for reasons other than noncitizen status and who fulfilled the minimum active-duty service requirements described in 38 USC 5303A(d);   
 
- (d) An individual who is under the age of 19 and who is Lawfully Present as described in section (3)(a) of this rule;   
+ (F) Is the child or spouse, including an un-remarried surviving spouse, of an individual described in paragraph (4)(c)(D) or (4)(c)(E) of this subsection; or   
 
- (e) An individual who is 19 or older, and is a QNC as described in (2)(a)-(c) of this rule and who meets at least one of the following:  
+ (G) Previously held a status as described in (2)(e)-(2)(i) and (2)(k)-(2)(o) of this rule.  
 
- (A) Was a QNC prior to August 22, 1996;  
-
- (B) Obtained the status described in section (2)(a)-(c) of this rule at least five (5) years before the request for benefits;  
-
- (C) Physically entered the United States before August 22, 1996 and was continuously present in the United States between August 22, 1996 and the date qualified non-citizen status was obtained. An individual is not continuously present in the United States if the individual is absent from the United States for more than thirty (30) consecutive days or a total of more than ninety (90) days between August 22, 1996, and the date qualified non-citizen status was obtained;  
-
- (D) Is a member of the United States Armed Forces on active duty (other than active duty for training);  
-
- (E) Is a veteran of the United States Armed Forces who was honorably discharged for reasons other than noncitizen status and who fulfilled the minimum active-duty service requirements described in 38 USC 5303A(d); or  
-
- (F) Is the child or spouse, including an un-remarried surviving spouse, of an individual described in section (4)(e)(D) or (4)(e)(E) of this subsection.  
-
- (5) To meet the non-citizen status requirements for OHP Bridge - Basic Health Program an individual must be:  
-
- (a) Lawfully Present as described in (3)(b) of this rule,   
-
- (b) An individual as described in (4)(b) or (4)(c) of this rule.  
-
+ (5) To meet the non-citizen status requirements for OHP Bridge - Basic Health Program an individual must be Lawfully Present as described in (3)(b) of this rule.    
  
  
  
@@ -256,6 +241,21 @@
  Statutes/Other Implemented:  ORS 411.402, 411.404, 414.534, 411.400, 411.406, 413.032, 414.025, 414.231, 414.536, 414.706, 411.439, 411.443, 413.038, 414.231 & 414.440 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DMAP 40-2026, amend filed 09/29/2026, effective 10/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -536,44 +536,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

@@ -80,28 +80,56 @@
  
  
  
- 
  Department of Energy 
  Energy Facility Siting Council - Chapter 345 
  
- 
- 
- 
  Division 60 TRANSPORTATION OF RADIOACTIVE MATERIAL 
+ 
+ 
+ 
+ 
+ 
+ 
  345-060-0003 
- Applicability and Scope 
  
- (1) These rules apply to the transportation of radioactive material by means other than railcars in the State of Oregon. The rules contained in OAR 345-060-0001 to 345-060-0055 are auxiliary to and supplemental to the rules of OAR 740-110-0060 to 740-110-0090 for highway transport.  (2) Transport by or under the direction of an agency of the federal government in federal vehicles is exempt. This section does not exempt other shipments:  (a) That are subject to federal physical security requirements;  (b) That originate from or are destined for a federal facility; or  (c) That include material owned by the federal government.  (3) In accordance with ORS 469.603 and 469.607, it is the intent of these rules to be consistent with the United States Department of Transportation and Nuclear Regulatory Commission rules. 
+ Applicability and Scope
+ 
+ (1) These rules apply to the transportation of radioactive material in the State of Oregon. The rules contained in OAR 345-060-0001 to 345-060-0055 are auxiliary to and supplemental to the rules of OAR 740-110-0060 to 740-110-0090. 
+
+ (2) Transport by or under the direction of an agency of the federal government in federal vehicles is exempt. This section does not exempt other shipments: 
+
+ (a) That are subject to federal physical security requirements; 
+
+ (b) That originate from or are destined for a federal facility; or 
+
+ (c) That include material owned by the federal government. 
+
+ (3) In accordance with ORS 469.603 and 469.607, it is the intent of these rules to be consistent with the United States Department of Transportation and Nuclear Regulatory Commission rules. 
  
  
  
  
- Statutory/Other Authority:  ORS 469.470, 469.605 & 469.607 
+ Statutory/Other Authority:  ORS 469.470, ORS 469.605 & ORS 469.607 
  
  
  Statutes/Other Implemented:  ORS 469.603 - 469.615 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ EFSC 9-2026, amend filed 08/25/2026, effective 08/25/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -195,44 +223,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

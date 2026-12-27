@@ -80,18 +80,23 @@
  
  
  
- 
  Department of Energy 
  Energy Facility Siting Council - Chapter 345 
  
- 
- 
- 
  Division 26 CONSTRUCTION AND OPERATION RULES FOR FACILITIES 
- 345-026-0015 
- Scope and Construction 
  
- (1) To the extent that any rules in this division conflict or are inconsistent with administrative rules lawfully adopted by other state agencies, these rules are controlling, except as prohibited by law. The Council shall resolve such conflicts in consultation with the affected agencies and in a manner consistent with the public interest.  (2) To the extent that any rules in this division conflict or are inconsistent with a condition contained in a site certificate (or amendment thereto), the latter is controlling.  (3) Certificate holders shall comply with all applicable lawful rules and requirements of federal agencies. 
+ 
+ 
+ 
+ 
+ 
+ 345-026-0015 
+ 
+ Applicability, Scope, and Construction
+ 
+ (1) To the extent that any rules in this division conflict or are inconsistent with administrative rules lawfully adopted by other state agencies, these rules are controlling, except as prohibited by law. The Council shall resolve such conflicts in consultation with the affected agencies and in a manner consistent with the public interest. 
+
+ (2) It is the intent of the Energy Facility Siting Council that these Division 26 rules, including the revisions filed on November 30, 2026, apply to site certificates and site certificate amendments issued thereafter and also apply retroactively to site certificates and site certificate amendments issued prior to November 30, 2026, except to the extent a rule in this division conflicts or is inconsistent with a condition  in a site certificate or amendment, the condition controls. 
  
  
  
@@ -102,6 +107,21 @@
  Statutes/Other Implemented:  ORS 469.401, 469.503 & 469.504 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ EFSC 12-2026, amend filed 11/30/2026, effective 11/30/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -175,44 +195,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

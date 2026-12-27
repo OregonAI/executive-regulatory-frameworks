@@ -79,18 +79,20 @@
  
  
  
- 
  Board of Optometry 
  Chapter 852 
  
  
- 
- 
- 
  Division 20 STANDARDS OF OPTOMETRIC PRACTICE 
- 852-020-0045 
- Requirements for Business Entity Organization
  
+ 
+ 
+ 
+ 
+ 
+ 852-020-0045 
+ 
+ Requirements for Business Entity Organization
  
  The following provisions apply to Oregon optometry practices, as defined in ORS 683.010, organizing or operating as a business entity and are in addition to the provisions for a professional corporation, limited liability company and partnership outlined in ORS Chapters 58, 63, 67, and 70. 
 
@@ -144,6 +146,7 @@
 
  (3) Licensee will report ownership in any Oregon optometry business per 852-050-0016 in the Board’s online licensing system. 
 
+ (4) Non-profit organizations formed under IRS 501(c)(3) may provide optometry services if the services are provided by licensed optometrists and the optometrists have ongoing access to patient records.  
  
  
  
@@ -154,6 +157,21 @@
  Statutes/Other Implemented:  ORS 58.367, 63.074 & 683.270(11) 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ OPT 3-2026, amend filed 11/12/2026, effective 11/12/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -230,44 +248,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

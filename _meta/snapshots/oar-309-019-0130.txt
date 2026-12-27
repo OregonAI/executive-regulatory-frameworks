@@ -80,21 +80,25 @@
  
  
  
- 
  Oregon Health Authority 
- Health Systems Division: Behavioral Health Services - Chapter 309 
- 
- 
- 
+ Behavioral Health Services - Chapter 309 
  
  Division 19 OUTPATIENT BEHAVIORAL HEALTH SERVICES 
- 309-019-0130 
- Personnel Documentation, Training, and Supervision
  
+ 
+ 
+ 
+ 
+ 
+ 309-019-0130 
+ 
+   Temporary rule language in effect until 06/01/2027. 
+ 
+ Personnel Documentation, Training, and Supervision
  
  (1) All program staff who render services and supports or bill for services and supports and all personnel who have access to protected health information that are associated with the Certificate must be identified on the provider’s organizational chart through a hierarchical chart or through a spreadsheet. If utilizing a spreadsheet, must also indicate reporting structure that demonstrates who is supervising the position. Information must include the individuals: 
 
- (a) Full legal name ; 
+ (a) Full legal name; 
 
  (b) Licensure and/or credential (based on their certification); 
 
@@ -102,7 +106,9 @@
 
  (d) Full-time or part-time status; 
 
- (e) Remote, Office, or Hybrid 
+ (e) Remote, Office, or Hybrid; and 
+
+ (f) Hire date. 
 
  (2) Providers must maintain personnel records for each program staff that contains all of the following documentation: 
 
@@ -116,7 +122,7 @@
 
  (c) Copies of relevant licensure or certification, registration for licensure or certification, diploma, or certified transcripts from an accredited college, indicating that the program staff meets applicable qualifications; 
 
- (d) Documentation of Employment Eligibility Verification, form I-9; 
+ (d) Documentation of Employment Eligibility Verification, form I-9 or equivalent form W-9 for 1099 contracted personnel; 
 
  (e) Documentation of a minimum of two hours every two years or three hours every three years of training in suicide risk screening suicide risk assessment, treatment and management; 
 
@@ -136,7 +142,7 @@
 
  (b) A review of emergency evacuation procedures; 
 
- (c) A review of program policies and procedures, including the procedures for each certified ASAM Level of Care for substance use disorder treatment program staff; 
+ (c) A review of service delivery program policies and procedures; 
 
  (d) A review of rights for individuals receiving services and supports; 
 
@@ -154,7 +160,7 @@
 
  (k) For Enhanced Care Services, positive behavior support training. 
 
- (4) Clinical Supervision is required for all program staff. providing direct services or supports and must receive documented clinical supervision by a qualified clinical supervisor related to the development, implementation, and outcome of services. Staff licensed by an Oregon Board must be clinically supervised by another individual licensed by an Oregon Board. Unlicensed staff must be clinically supervised by an individual who is licensed by an Oregon Board and who is is physically present in Oregon at the time of clinical supervision, or a QMHP that qualifies as a clinical supervisor and who is physically present in Oregon at the time the services and supports are provided, and while providing clinical supervision. Part time staff must receive supervision no less than, h alf the total supervision hours required for full time staff. Individual face-to face contact may include real time, two-way audio or audio-visual conferencing, and: 
+ (4) Clinical Supervision is required for all program staff. providing direct services or supports and must receive documented clinical supervision by a qualified clinical supervisor related to the development, implementation, and outcome of services. Unlicensed staff must be clinically supervised by an individual who is licensed by an Oregon Board, or a QMHP that qualifies as a clinical supervisor and who is physically present in Oregon at the time of providing clinical supervision. Part-time staff must receive supervision no less than half the total supervision hours required for full-time staff. Individual face-to-face contact may include real time, two-way audio or audio-visual conferencing, and: 
 
  (a) Documentation must include: 
 
@@ -174,16 +180,19 @@
 
  (c) Documentation must demonstrate the following minimum hours of clinical supervision for full-time staff per month: 
 
- (A) Non-licensed program staff , including Board Registered Associates, must receive at least two hours per month of clinical supervision. The two hours must include at minimum one hour of individual face-to-face supervision , and may include one hour of group supervision ; 
+ (A) Non-licensed program staff must receive at least two hours per month of clinical supervision. The two hours must include at minimum one hour of individual face-to-face supervision, and may include one hour of group supervision; 
 
- ( B ) Mental Health Interns and Student Interns must receive one-hour of individual clinical supervision per week; and 
+ (B) Mental Health Interns and Student Interns must receive one-hour of individual clinical supervision per week; and 
 
- ( C ) When available, a qualified Peer Delivered Services Supervisor must provide one of the two hours of required monthly supervision to program staff providing direct Peer Delivered Services. Remaining hours of supervision must be provided by a qualified clinical supervisor. 
+ (C) When available, a qualified Peer Delivered Services Supervisor must provide one of the two hours of required monthly supervision to program staff providing direct Peer Delivered Services. Remaining hours of supervision must be provided by a qualified clinical supervisor. 
 
  (d) Mental Health Interns and Student Interns must render services and supports under the active supervision of a qualified supervisor, as defined in these rules; and 
 
  (e) Individualized non-clinical supervision must be utilized as needed and documented. 
 
+ (f) Board Registered Associates shall receive documented clinical supervision in accordance with the respective Oregon Licensing Board. 
+
+ (g) The provider shall maintain record of the assigned board approved clinical supervisor for all registered associates. 
  
  
  
@@ -194,6 +203,21 @@
  Statutes/Other Implemented:  ORS 109.675, 428.205 - 428.270, 430.010, 430.205 - 430.210, 430.254 - 430.640, 430.850 - 430.955 & 743A.168 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ BHS 33-2026, temporary amend filed 12/04/2026, effective 12/04/2026 through 06/01/2027 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -372,44 +396,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 12/27/2026. 
- 
- 
  
  
  
@@ -86,13 +83,16 @@
  Department of Consumer and Business Services 
  Building Codes Division - Chapter 918 
  
- 
- 
- 
  Division 674 PREFABRICATED CONSTRUCTION 
- 918-674-0800 
- Prefabricated Third-Party Agency
  
+ 
+ 
+ 
+ 
+ 
+ 918-674-0800 
+ 
+ Prefabricated Third-Party Agency
  
  (1) A prefabricated third-party agency may contract with a manufacturer of prefabricated buildings for plan review and in-plant inspection services under ORS Chapter 455.705 and these rules. 
 
@@ -120,10 +120,9 @@
 
  (f) Records requirements in OAR 918-674-0660; and 
 
- (g) Insignia of compliance provisions in OAR 918-674-0130. 
+ (g) Insignia of compliance provisions in OAR 918-674-0670. 
 
  (8) A prefabricated third-party agency may not perform plan reviews or inspections of any prefabricated building associated with a reciprocity project authorized by ORS 455.430. 
-
  
  
  
@@ -134,6 +133,21 @@
  Statutes/Other Implemented:  ORS 455.705 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ BCD 15-2026, amend filed 09/30/2026, effective 10/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -189,44 +203,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

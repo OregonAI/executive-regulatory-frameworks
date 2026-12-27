@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 12/01/2026. 
- 
- 
  
  
  
@@ -86,19 +83,22 @@
  Chapter 123 
  
  
- 
- 
- 
  Division 656 TRIBALLY AND FEDERALLY BASED ZONE DESIGNATIONS 
- 123-656-1000 
- TRIBAL ZONES — Applicability of Regular Parameters
  
+ 
+ 
+ 
+ 
+ 
+ 123-656-1000 
+ 
+ TRIBAL ZONES — Applicability of Regular Parameters
  
  For purposes of RENZs and RPRZs: 
 
- (1) Their creation does not depend on any measure of local economic development need or on consultation with local taxing districts. 
+ (1) Their creation does not depend on any measure of local economic development need or on consultation with local taxing districts. 
 
- (2) They do not need to satisfy the following requirements in OAR 123-650, except pursuant to a boundary change under ORS 285C.115(3), including but not limited to: 
+ (2) They do not need to satisfy the following requirements in OAR Chapter 123, Division 650, except pursuant to a boundary change under ORS 285C.115(3), including but not limited to: 
 
  (a) Maximum distances overall or between an RENZ’s separate areas; or 
 
@@ -110,22 +110,21 @@
 
  (b) The cosponsors of an RPRZ shall determine how to define, map and describe the zone’s area, but it must be contiguous. 
 
- (4) Either may designate itself for electronic commerce status under ORS 285C.095 (see OAR 123-662). 
+ (4) Either may designate itself for electronic commerce status under ORS 285C.095 (see OAR Chapter 123, Division 662). 
 
- (5) The zone sponsor shall fulfill the duties incumbent on it under ORS 285C.105 or elsewhere in ORS chapter 285C, including but not limited to those addressed in OAR 123-668. 
+ (5) The zone sponsor shall fulfill the duties incumbent on it under ORS 285C.105 or elsewhere in ORS chapter 285C, including but not limited to those addressed in OAR Chapter 123, Division 668. 
 
- (6) They are invariably ‘rural’ enterprise zones: 
+ (6) They are invariably rural enterprise zones: 
 
  (a) Even if entirely or partially inside a regional or metropolitan urban growth boundary, notwithstanding OAR 123-650-0700. 
 
- (b) For purposes of the standard exemption under ORS 285C.175 (see OAR 123-674) and long-term tax incentives under ORS 285C.409 (see OAR 123-690), regardless of where any part of the zone exists, but: 
+ (b) For purposes of the standard exemption under ORS 285C.175 (see OAR Chapter 123, Division 674) and long-term tax incentives under ORS 285C.409 (see OAR Chapter 123, Division 690), regardless of where any part of the zone exists, but: 
 
  (A) The facility must nevertheless be in an applicable county for the long-term tax incentives; and 
 
  (B) Neither a RENZ (designated after 2003) nor an RPRZ sponsor may elect or allow a hotel, motel or destination resort business to be eligible for the standard exemption. 
 
  (7) They may set a support fee rate with a school district as described in OAR 123-668-4000. 
-
  
  
  
@@ -136,6 +135,21 @@
  Statutes/Other Implemented:  ORS 285C.050 – 285C.250, ORS 285C.255, ORS 285C.300 – 285C.320 & ORS 285C.400 – 285C.420 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ OBDD 22-2026, amend filed 11/24/2026, effective 11/24/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -206,44 +220,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

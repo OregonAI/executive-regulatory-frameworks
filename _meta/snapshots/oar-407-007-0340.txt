@@ -79,34 +79,40 @@
  
  
  
- 
  Department of Human Services 
  Chapter 407 
  
  
- 
- 
- 
  Division 7 CRIMINAL HISTORY AND ABUSE CHECKS 
+ 
+ 
+ 
+ 
+ 
+ 
  407-007-0340 
+ 
  Record Keeping, Confidentiality
  
- 
- (1) All LEDS reports are confidential and the Department and Authority shall maintain the reports in accordance with applicable OSP requirements in ORS chapter 181 and the rules adopted pursuant thereto (see OAR chapter 257, division 15).  
+ (1) All name-based criminal records checks are confidential and the Department and Authority shall maintain them in accordance with applicable OSP requirements in ORS chapter 181A and the rules adopted pursuant thereto (see OAR chapter 257, divisions 010 and 015).  
 
- (a) LEDS reports are confidential and may only be shared within BCU if there is a need to know consistent with these rules.  
+ (a) Name-based criminal records checks are confidential and may only be shared within BCU if there is a need to know consistent with these rules.  
 
- (b) The LEDS report and any photocopies may not be shown or given to the SI.  
+ (b) Name-based criminal records check results may not be shown or given to the SI.  
 
- (2) The results of a national criminal records check provided by the FBI or the OSP are confidential and may not be disseminated by BCU unless:  
+ (2) The results of a fingerprint-based criminal records check provided by the FBI or the OSP are confidential and may not be disseminated by BCU except:  
 
- (a) If an SI requests the results of a fingerprint-based criminal records check received by BCU, the SI shall be provided a copy of the results.  
+ (a) If an SI requests the results of their fingerprint-based criminal records check received by BCU, BCU shall provide a copy of the results to the SI.  
 
- (b) The state and national criminal offender information shall be provided as exhibits during the contested case hearing.  
+ (b) During the contested case hearing under these rules, the Department shall provide the information provided by the QED and the SI in the application, fingerprint-based state and national criminal offender information, any documents gathered for a weighing test, and notifications to the SI as exhibits .  
 
- (3) The results of an abuse check are confidential and may not be disseminated by the Department or the Authority except in compliance with confidentiality statutes and guidelines of the Department or the Authority. An SI may not have access to confidential information contained in abuse investigation reports or other records collected or developed during the abuse check process without an order of discovery limiting further disclosure of the information during the contested case hearing process.  
+ (3) The results of an abuse check are confidential and may not be disseminated by the Department or the Authority except in compliance with confidentiality statutes and guidelines of the Department or the Authority. An SI may not have access to confidential information contained in abuse investigation reports or other records collected or developed during the abuse check process without a protective order limiting further disclosure of the information during the contested case hearing process.  
 
- (4) All completed background check requests, other criminal history information, and other records collected or developed during the background check or contested case process shall be kept confidential and disseminated only on a need-to-know basis.  
+ (a) A protective order issued pursuant to this section must be issued by an administrative law judge as provided in OAR 137-003-0568(5) or by a court of law. 
+
+ (b) In conjunction with a protective order issued pursuant to this section, individually identifying information relating to clients, witnesses, and other persons identified in abuse investigation reports or other records collected, or developed during the abuse check process shall be redacted prior to disclosure, except for the information identifying the SI. 
+
+ (4) All submitted background check applications whether completed with a final fitness determination or closed without a final fitness determination, other criminal history information, and other records collected or developed during the background check or contested case process shall be kept confidential.  The Department and the Authority may only release de-identified, anonymized and aggregate data regarding background checks. 
 
  (5) The Department and Authority shall retain and destroy all criminal records check documents pursuant to federal law and records retention schedules published by Oregon State Archives.  
 
@@ -115,7 +121,6 @@
  (7) Documents retained by a QE may be requested and reviewed by the Department and the OSP for the purposes of determining and ensuring compliance with these rules.  
 
  (8) If an error is discovered on a notice of fitness determination, BCU may correct it by issuing an amended notice of fitness determination.  
-
  
  
  
@@ -126,6 +131,21 @@
  Statutes/Other Implemented:  ORS 181A.170, ORS 181A.200, ORS 409.027, ORS 181A.195, ORS 409.010 & ORS 443.004 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DHS 2-2026, amend filed 11/30/2026, effective 12/02/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -189,44 +209,6 @@ OMAP 8-2004, f. 2-26-04, cert. ef. 3-1-04
  
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

@@ -79,25 +79,27 @@
  
  
  
- 
  Land Conservation and Development Department 
  Chapter 660 
  
  
- 
- 
- 
  Division 46 Middle Housing in Medium and Large Cities 
- 660-046-0210 
- Provisions Applicable to Middle Housing in Large Cities 
  
+ 
+ 
+ 
+ 
+ 
+ 660-046-0210 
+ 
+ Provisions Applicable to Middle Housing in Large Cities 
  (1) Large Cities may regulate Middle Housing to comply with protective measures, including plans, policies and regulations, as provided in OAR 660-046-0010(3). 
 
  (2) Large Cities may regulate siting and design of Middle Housing, provided that the regulations: 
 
- (a) Are clear and objective standards, conditions, or procedures consistent with the requirements of ORS 197.307; and 
+ (a) Are clear and objective standards, conditions, or procedures consistent with the requirements of ORS 197A.400; and 
 
- (b) Do not, individually or cumulatively, discourage the development of Middle Housing through unreasonable costs or delay.  
+ (b) Do not, individually or cumulatively, discourage the development of Middle Housing through unreasonable costs or delay. 
 
  (3) Siting and design standards that do not, individually or cumulatively, discourage the development of Middle Housing through unreasonable cost and delay include only the following: 
 
@@ -114,7 +116,6 @@
  (f) Alternative siting or design standards provided in OAR 660-046-0235; and 
 
  (g) Any siting and design standards in the Model Code contained in OAR 660-046-0010(4)(b). 
-
  
  
  
@@ -122,9 +123,39 @@
  Statutory/Other Authority:  ORS 197.040 
  
  
- Statutes/Other Implemented:  ORS 197.758 
+ Statutes/Other Implemented:  ORS 197A.420 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ LCDD 17-2026, amend filed 12/23/2026, effective 12/31/2026 
+ 
+ 
+ 
+ 
+
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ LCDD 11-2026, amend filed 09/08/2026, effective 09/14/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -141,44 +172,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

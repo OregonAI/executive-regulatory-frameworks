@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 10/04/2026. 
- 
- 
  
  
  
@@ -86,13 +83,16 @@
  Department of Consumer and Business Services 
  Workers' Compensation Division - Chapter 436 
  
- 
- 
- 
  Division 15 MANAGED CARE ORGANIZATIONS 
- 436-015-0030 
- Applying for Certification
  
+ 
+ 
+ 
+ 
+ 
+ 436-015-0030 
+ 
+ Applying for Certification
  
  (1) General.  The MCO must establish one place of business in Oregon where it administers the plan and keeps membership and other records as required by OAR 436-015-0050. 
 
@@ -249,7 +249,6 @@
  (13) The director will not certify an MCO if the plan does not meet the requirements of these rules. 
 
  (14) Communication Liaison.  The MCO must designate an in-state communication liaison(s) to the director and the insurers at the MCO’s established in-state location. 
-
  
  
  
@@ -260,6 +259,21 @@
  Statutes/Other Implemented:  ORS 656.260 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ WCD 4-2026, amend filed 09/09/2026, effective 10/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -403,44 +417,6 @@ WCD 11-1990(Temp), f. 6-19-90, cert. ef. 7-1-90
  
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

@@ -80,17 +80,19 @@
  
  
  
- 
  Oregon Health Authority 
  Health Systems Division: Medical Assistance Programs - Chapter 410 
  
- 
- 
- 
  Division 120 MEDICAL ASSISTANCE PROGRAMS 
- 410-120-1860 
- Contested Case Hearing Procedures
  
+ 
+ 
+ 
+ 
+ 
+ 410-120-1860 
+ 
+ Contested Case Hearing Procedures
  
  (1) These rules apply to all contested case hearings provided by the Authority involving a client's health care benefits, except as otherwise provided in OAR 410-141-3890. The hearings are conducted in accordance with ORS 183.411 through 183.497 and the Attorney General's model rules, OAR 137-003-0501 through 137-003-0700. When the term "agency" is used in the Attorney General's model rules, it shall refer to the Authority for purposes of this rule except for OAR 137-003-0528(1)(a). The method described in OAR 137-003-0520(8)-(10) is used in computing any period of time prescribed in this division of rules (OAR 410 division 120) applicable to timely filing of client requests for hearing. Due to operational conflicts, the procedures needing revision and the expense of doing so, OAR 137-003-0528(1)(a), which allows hearing requests to be treated as timely based on the date of postmark, does not apply to Authority contested cases. 
 
@@ -211,7 +213,6 @@
  (12) All contested case hearing decisions are subject to judicial review under ORS 183.482 in the Court of Appeals. 
 
  [NOTE: Forms referenced are available from the agency.] 
-
  
  
  
@@ -222,6 +223,21 @@
  Statutes/Other Implemented:  ORS 183.411 - 183.471, 411.408, 414.025 & 414.065 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DMAP 56-2026, amend filed 12/16/2026, effective 01/01/2027 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -529,44 +545,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

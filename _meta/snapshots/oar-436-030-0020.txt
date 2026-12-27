@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 10/04/2026. 
- 
- 
  
  
  
@@ -86,13 +83,16 @@
  Department of Consumer and Business Services 
  Workers' Compensation Division - Chapter 436 
  
- 
- 
- 
  Division 30 CLAIM CLOSURE AND RECONSIDERATION 
- 436-030-0020 
- Requirements for Claim Closure
  
+ 
+ 
+ 
+ 
+ 
+ 436-030-0020 
+ 
+ Requirements for Claim Closure
  
  (1) Issuance of a Notice of Closure. Unless the worker is enrolled and actively engaged in an authorized training plan under OAR 436-120, the insurer must issue a Notice of Closure on an accepted disabling claim within 14 days when: 
 
@@ -327,7 +327,6 @@
  (B) For claims with dates of injury before January 1, 2005, the insurer must have sufficient information to determine unscheduled disability under OAR 436-035-0008(2). An evaluation of unscheduled disability must be based on a current (within 60 days before closure) medical determination. 
 
  (15) When, after a claim is closed, the insurer changes or is ordered to change the worker’s weekly wage upon which calculation of the work disability portion of a permanent disability award may be based, the insurer must notify the parties and the division of the change and the effect of the change on any permanent disability award. For purposes of this rule, the insurer must complete Form 1502 consistent with the instructions of the director and distribute it within 14 days of the change. 
-
  
  
  
@@ -338,6 +337,21 @@
  Statutes/Other Implemented:  ORS 656.268 (OL2022, ch. 73, sections 4 & 5), ORS 656.726, ORS 656.210, ORS 656.212, ORS 656.214 & ORS 656.745 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ WCD 4-2026, amend filed 09/09/2026, effective 10/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -642,44 +656,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

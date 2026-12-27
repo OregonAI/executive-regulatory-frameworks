@@ -79,18 +79,20 @@
  
  
  
- 
  Appraiser Certification and Licensure Board 
  Chapter 161 
  
  
- 
- 
- 
  Division 20 EDUCATIONAL COURSES, REQUIREMENTS AND PROVIDERS 
- 161-020-0150 
- Time Requirements for Qualifying Education and Continuing Education
  
+ 
+ 
+ 
+ 
+ 
+ 161-020-0150 
+ 
+ Time Requirements for Qualifying Education and Continuing Education
  
  (1) Qualifying Education: There is no time limit regarding when qualifying education credit must be obtained, with the following exceptions: 
 
@@ -104,7 +106,7 @@
 
  (b) “Carry over” of hours from past to future renewal periods will not be allowed; 
 
- (c) The same course cannot be repeated for use as continuing education within a licensing/certification  cycle, with the exception of USPAP; 
+ (c) The same course cannot be repeated for use as continuing education within a licensing/certification cycle, with the exception of USPAP; 
 
  (d) Qualifying Education courses taken to fulfill the qualifying education class hour requirements for a license or certificate may also be used to satisfy the continuing education requirements for renewal of a license or certificate, if taken during the current licensing/certification cycle. 
 
@@ -114,13 +116,13 @@
 
  (A) The 7-Hour National USPAP Continuing Education Course, or its equivalent, is required for renewal of all licensed and certified appraisers every two-year licensing/certification cycle. 
 
- (B) Registered Appraiser Assistants must successfully complete the 7-Hour National USPAP Continuing Education Course, or its equivalent, at a minimum of every two years. 
+ (B) Subsequent to initial registration with the Board, Registered Appraiser Assistants must successfully complete the 7-Hour National USPAP Continuing Education Course, or its equivalent, at a minimum of every two years. 
 
  (C) Individual appraisers who are credentialed in more than one jurisdiction shall not be required to complete more than one 7-Hour National USPAP Continuing Education Course within a two-year licensing/certification cycle for the purpose of meeting AQB criteria. 
 
  (D) AQB-certified USPAP Instructors who successfully completed a 7-Hour Instructor Recertification Course and exam, if required, within their current continuing education cycle have satisfied the 7-Hour National USPAP Continuing Education Course continuing education requirement. 
 
- (g) Twenty-eight hours of continuing education is required for renewal and must be taken between license/certificate issue and expiration dates. Credit towards the classroom hour requirements shall be granted only where the length of the educational offering is at least two hours. 
+ (g) Twenty-eight hours of continuing education is required for renewal of a license or certificate issued by the Board and must be taken after the issue date of the appraiser’s most recent license or certificate. Credit towards the classroom hour requirements shall be granted only where the length of the educational offering is at least two hours. 
 
  (h) Appraisers may receive continuing education credit for teaching, course development, authorship of textbooks, or similar activities that are determined to be equivalent to obtaining continuing education. Continuing education credit granted as a result of teaching, course development, authorship of textbooks, or similar activities may only account for a maximum of half the continuing education class hour requirements for renewal of a license or certificate. Credit for instructing any given course or seminar can only be awarded once during a continuing education cycle. 
 
@@ -129,7 +131,6 @@
  (A) The meeting must be open to the public and must be a minimum of 2 hours in length. Total credit cannot exceed 7 hours. 
 
  (B) The Board must ensure that the credential appraiser attends the meeting for the period of time claimed. Credit may be awarded for 1 meeting per continuing education cycle. 
-
  
  
  
@@ -140,6 +141,21 @@
  Statutes/Other Implemented:  ORS 674 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ ACLB 4-2026, amend filed 10/20/2026, effective 11/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -372,44 +388,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

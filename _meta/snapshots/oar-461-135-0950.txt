@@ -80,17 +80,19 @@
  
  
  
- 
  Department of Human Services 
  Self-Sufficiency Programs - Chapter 461 
  
- 
- 
- 
  Division 135 SPECIFIC PROGRAM REQUIREMENTS 
- 461-135-0950 
- Eligibility for Residents of Public Institutions
  
+ 
+ 
+ 
+ 
+ 
+ 461-135-0950 
+ 
+ Eligibility for Residents of Public Institutions
  
  (1) This rule sets out additional restrictions on the eligibility of residents of public institutions for programs covered by Chapter 461 of the Oregon Administrative Rules. 
 
@@ -185,7 +187,6 @@
  (B) The individual’s housing arrangement is still available. 
 
  (b) When the individual will no longer be a  resident of a public institution after the end of the calendar month following the month the individual became a resident of a public institution , or when the date the individual will no longer be a  resident of a public institution is not known, housing assistance payments will be closed effective the end of the notice period (see OAR 461-175-0050) for a timely continuing benefit decision notice (see OAR 461-001-0000). 
-
  
  
  
@@ -196,6 +197,21 @@
  Statutes/Other Implemented:  ORS 409.010, 411.060, 411.070, 411.404, 411.447, 411.816, 412.014, 412.049, 414.426 & 42 CFR 435.1009 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ SSP 46-2026, amend filed 12/18/2026, effective 01/01/2027 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -584,44 +600,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

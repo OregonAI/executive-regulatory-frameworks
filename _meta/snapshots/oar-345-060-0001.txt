@@ -80,28 +80,56 @@
  
  
  
- 
  Department of Energy 
  Energy Facility Siting Council - Chapter 345 
  
- 
- 
- 
  Division 60 TRANSPORTATION OF RADIOACTIVE MATERIAL 
+ 
+ 
+ 
+ 
+ 
+ 
  345-060-0001 
- Definitions 
  
- (1) The definitions set out in ORS 469.300 are the definitions to be used in interpreting the rules in this division, unless the context requires otherwise or unless a term is specifically defined in this rule. Terms not otherwise defined are defined as found in 10 CFR 71 and 49 CFR 171 through 178 in effect as of the date of this rule.  (2) “Radioactive material” is as defined in 49 CFR 173.403 in effect as of the date of this rule.  (3) "Radioactive material shipments" include but are not limited to any number of truck trailers, automobiles, vans or barges, moved by one or interconnected power sources.  (4) "Radiopharmaceuticals" are radioactive materials used in the medical testing or treatment of animals or humans.  (5) "Radiographic materials" include any sealed radioactive source fastened or contained in any instrument used for the examination of the macroscopic structure of materials by nondestructive methods using the source.  (6) "Well-logging radioactive materials" are radioactive sources used in measuring devices or tools used to obtain information about wells or the adjacent soil or geologic formations. 
+ Definitions
+ 
+ (1) The definitions set out in ORS 469.300 are the definitions to be used in interpreting the rules in this division, unless the context requires otherwise or unless a term is specifically defined in this rule. Terms not otherwise defined are defined as found in 10 CFR 71 and 49 CFR 171 through 178 in effect as of the date of this rule. 
+
+ (2) “Radioactive material” is as defined in 49 CFR 173.403 in effect as of the date of this rule. 
+
+ (3) "Radioactive material shipments" include but are not limited to any number of truck trailers, automobiles, vans, barges, railcar, railroad car, or other rolling stock moved by one or interconnected power sources. 
+
+ (4) "Radiopharmaceuticals" are radioactive materials used in the medical testing or treatment of animals or humans. 
+
+ (5) "Radiographic materials" include any sealed radioactive source fastened or contained in any instrument used for the examination of the macroscopic structure of materials by nondestructive methods using the source. 
+
+ (6) "Well-logging radioactive materials" are radioactive sources used in measuring devices or tools used to obtain information about wells or the adjacent soil or geologic formations. 
  
  
  
  
- Statutory/Other Authority:  ORS 469.470, 469.605 & 469.607 
+ Statutory/Other Authority:  ORS 469.470, ORS 469.605 & ORS 469.607 
  
  
- Statutes/Other Implemented:  ORS 469.603 - 469.615 
+ Statutes/Other Implemented:  ORS 469.603, ORS 469.615, ORS 469.605, ORS 469.606, ORS 469.607, ORS 469.609, ORS 469.611 & ORS 469.613 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ EFSC 9-2026, amend filed 08/25/2026, effective 08/25/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -207,44 +235,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

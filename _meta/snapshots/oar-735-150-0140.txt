@@ -80,18 +80,19 @@
  
  
  
- 
  Department of Transportation 
  Driver and Motor Vehicle Services Division - Chapter 735 
  
- 
- 
- 
  Division 150 VEHICLE DEALERS 
+ 
+ 
+ 
+ 
+ 
+ 
  735-150-0140 
- Schedule of Civil Penalties for Certified Dealers
  
- 
+ Schedule of Civil Penalties for Certified Dealers 
  (1) Failure to comply with any provision of OAR 735-150-0030(1), (2) and (4), concerning dealer location regulations: 
 
  (a) For the first violation: warning; 
@@ -148,7 +149,7 @@
 
  (d) For the fourth and subsequent violation(s): $250. 
 
- (7) Failure to comply with any provision of OAR 735-150-0080, concerning requirements for issuing light vehicle or recreational vehicle trip permits: 
+ (7) Failure to comply with any provision of OAR 735-150-0080, concerning requirements for issuing light vehicle, 10-day recreational vehicle, or 30-day recreational vehicle trip permits: 
 
  (a) For the first violation: warning; 
 
@@ -354,7 +355,7 @@
 
  (C) For the third and subsequent violation(s): $1,000. 
 
- (f) For failing to prominently display the location of the dealer’s service facility at a sales facility or RV show: 
+ (f) For failing to prominently display the location of the dealer's service facility at a sales facility or RV show: 
 
  (A) For the first violation: Warning; 
 
@@ -464,16 +465,40 @@
 
  (37) Violation of OAR 735-150-0110(21) and ORS 822.605 concerning false swearing relating to regulation of a vehicle dealer business: $1,000 for the first and subsequent violation(s). 
 
+ (38) Violation of OAR 735-150-0110(29) and ORS 822.043, concerning a dealer’s failure to complete a vehicle record search, verify the title information, or inform the customer of any brand, defect or irregularity: 
+
+ (a) For the first violation: $100; 
+
+ (b) For the second violation: $500; 
+
+ (c) For the third violation: $750; 
+
+ (d) For the fourth and subsequent violation(s): $1,000. 
  
  
  
  
- Statutory/Other Authority:  ORS 184.616, 184.619, 802.010, 822.009 & 822.035 
+ Statutory/Other Authority:  ORS 184.619, 802.010, 822.009 & 822.035 
  
  
  Statutes/Other Implemented:  ORS 822.009, 822.035 & 822.045 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DMV 36-2026, amend filed 12/10/2026, effective 12/10/2026 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -527,44 +552,6 @@ MV 22-1991, f. 9-27-91, cert. ef. 9-29-91
  
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

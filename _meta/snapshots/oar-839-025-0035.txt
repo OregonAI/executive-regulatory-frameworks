@@ -79,18 +79,20 @@
  
  
  
- 
  Bureau of Labor and Industries 
  Chapter 839 
  
  
- 
- 
- 
  Division 25 PREVAILING WAGE RATES ON PUBLIC WORKS 
- 839-025-0035 
- Payment of Prevailing Rate of Wage
  
+ 
+ 
+ 
+ 
+ 
+ 839-025-0035 
+ 
+ Payment of Prevailing Rate of Wage
  
  (1) Every contractor or subcontractor employing workers on a public works project must pay to such workers no less than the applicable prevailing rate of wage for each trade or occupation, as determined by the commissioner, in which the workers are employed. Additionally, all wages due and owing to the workers shall be paid on the regular payday established and maintained under ORS 652.120. 
 
@@ -112,12 +114,11 @@
 
  (e) Notwithstanding subsections (a) to (d) of this section, when a public works project is subject to the Davis-Bacon Act, a person transporting materials and supplies to or from the site of the project is entitled to be paid the prevailing wage in accordance with federal law, including any regulations adopted or guidelines issued in accordance with the Davis-Bacon Act. 
 
- (8) A person employed on a public works project for personal services, as that term is defined in ORS 279C.100, as opposed to construction work, is not a worker required to be paid the prevailing rate of wage. 
+ (7) A person employed on a public works project for personal services, as that term is defined in ORS 279C.100, as opposed to construction work, is not a worker required to be paid the prevailing rate of wage. 
 
- (9) Every apprentice, as defined in OAR 839-025-0004, must be paid not less than the appropriate percentage of the applicable journey worker’s wage rate and fringe benefits as determined pursuant to ORS 279C.800 to 279C.870. Any worker on a public works project who is not an apprentice as defined in OAR 839-025-0004, or who is not employed by a training agent, or who is not working pursuant to the standards of the apprentice’s apprenticeship program, must be paid not less than the applicable prevailing rate of wage for the classification of work actually performed. In addition, if the total number of apprentices employed exceeds the ratio permitted in the applicable standards, all apprentices so employed must be paid not less than the applicable journey worker’s prevailing wage rate for work actually performed. 
+ (8) Every apprentice, as defined in OAR 839-025-0004, must be paid not less than the appropriate percentage of the applicable journey worker’s wage rate and fringe benefits as determined pursuant to ORS 279C.800 to 279C.870. Any worker on a public works project who is not an apprentice as defined in OAR 839-025-0004, or who is not employed by a training agent, or who is not working pursuant to the standards of the apprentice’s apprenticeship program, must be paid not less than the applicable prevailing rate of wage for the classification of work actually performed. In addition, if the total number of apprentices employed exceeds the ratio permitted in the applicable standards, all apprentices so employed must be paid not less than the applicable journey worker’s prevailing wage rate for work actually performed. 
 
- (10) Every trainee must be paid not less than the appropriate percentage of the applicable journey worker’s wage rate and fringe benefits determined pursuant to ORS 279C.800 to 279C.870. Any worker on a public works project who is not a trainee, or who is not employed by a training agent, or who is not working pursuant to the standards of the trainee’s program, must be paid not less than the applicable prevailing rate of wage for the classification of work actually performed. In addition, if the total number of trainees employed exceeds the ratio permitted in the applicable standards, all trainees so employed must be paid not less than the applicable journey worker’s prevailing wage rate for work actually performed. 
-
+ (9) Every trainee must be paid not less than the appropriate percentage of the applicable journey worker’s wage rate and fringe benefits determined pursuant to ORS 279C.800 to 279C.870. Any worker on a public works project who is not a trainee, or who is not employed by a training agent, or who is not working pursuant to the standards of the trainee’s program, must be paid not less than the applicable prevailing rate of wage for the classification of work actually performed. In addition, if the total number of trainees employed exceeds the ratio permitted in the applicable standards, all trainees so employed must be paid not less than the applicable journey worker’s prevailing wage rate for work actually performed. 
  
  
  
@@ -128,6 +129,21 @@
  Statutes/Other Implemented:  ORS 279C.800-279C.870 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ BLI 11-2026, minor correction filed 10/13/2026, effective 10/13/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -411,44 +427,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

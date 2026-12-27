@@ -80,17 +80,19 @@
  
  
  
- 
  Oregon Health Authority 
  Health Systems Division: Medical Assistance Programs - Chapter 410 
  
- 
- 
- 
  Division 120 MEDICAL ASSISTANCE PROGRAMS 
- 410-120-1940 
- Interest Payments on Overdue Claims
  
+ 
+ 
+ 
+ 
+ 
+ 410-120-1940 
+ 
+ Interest Payments on Overdue Claims
  
  (1) Upon request by the provider, the Division will pay interest on an overdue claim: 
 
@@ -115,7 +117,6 @@
  (g) Division Internal Control Number (ICN) of claim; 
 
  (h) Certification, signed by the provider or the provider’s authorized agent, that the amount claimed does not exceed the usual overdue account charges assessed by the provider to the provider’s clientele. 
-
  
  
  
@@ -126,6 +127,21 @@
  Statutes/Other Implemented:  ORS 414.025 & 414.065 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DMAP 56-2026, amend filed 12/16/2026, effective 01/01/2027 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -238,44 +254,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

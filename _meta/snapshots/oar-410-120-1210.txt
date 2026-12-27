@@ -80,17 +80,19 @@
  
  
  
- 
  Oregon Health Authority 
  Health Systems Division: Medical Assistance Programs - Chapter 410 
  
- 
- 
- 
  Division 120 MEDICAL ASSISTANCE PROGRAMS 
- 410-120-1210 
- Medical Assistance Benefit Packages and Delivery System
  
+ 
+ 
+ 
+ 
+ 
+ 410-120-1210 
+ 
+ Medical Assistance Benefit Packages and Delivery System
  
  (1) The services clients are eligible to receive are based on their benefit package. Not all packages receive the same benefits. 
 
@@ -223,7 +225,6 @@
  (B) Subject to limitations and restrictions in the Division’s individual program rules, the client may receive health care from any Division-enrolled provider that accepts FFS clients. The provider shall bill the Division directly for any covered service and shall receive a fee for the service provided. 
 
  (C) Delivery of HRSN Services for members enrolled in FFS shall be provided as set forth in OAR 410-120-2000. 
-
  
  
  
@@ -234,6 +235,21 @@
  Statutes/Other Implemented:  ORS 413.042, ORS 414.025, 414.065, 414.329, 414.706, 414.710, 414.432, 414.312, 414.430, 414.690, 414.572, 414.605, 414.665, 414.719 & SB 269-b (2025) 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DMAP 56-2026, amend filed 12/16/2026, effective 01/01/2027 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -696,44 +712,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

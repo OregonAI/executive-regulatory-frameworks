@@ -319,7 +319,7 @@ def _what_the_command_prints(check):
     check("a text nobody noted the version of is not called older: its version is not known",
           code == 0 and f"  {C}  listed 9, ours not known, seen -" in lines and "older" not in text)
     check("the changed rules come with what to do", "src/reingest_oar.py --run" in text)
-    unlisted = text.find("a person decides: only the Bulletin changes a rule's status (ADR 0006)")
+    unlisted = text.find("for the others a person decides (ADR 0006)")
     missing = text.find("src/catalog_oar.py --discover`, then `src/ingest_oar.py --ingest <chapter>")
     check("after the changed rules come the ones no list names, then the ones without a document",
           0 <= text.find(f"  {A}") < unlisted < text.find(f"  {B}") < missing < text.find(many[0]))

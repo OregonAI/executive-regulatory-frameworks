@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 10/19/2026. 
- 
- 
  
  
  
@@ -86,13 +83,16 @@
  Chapter 736 
  
  
- 
- 
- 
  Division 149 GENERAL PROVISIONS RELATED TO PUBLIC CONTRACTS FOR CONSTRUCTION SERVICES 
- 736-149-0360 
- First-Tier Subcontractors; Disclosure and Substitution for Formal Procurements 
  
+ 
+ 
+ 
+ 
+ 
+ 736-149-0360 
+ 
+ First-Tier Subcontractors; Disclosure and Substitution for Formal Procurements 
  (1) Required Disclosure. Within two working hours after the bid closing on an ITB for a public improvement having a contract price anticipated by the department to exceed $500,000, all bidders shall submit to the department a disclosure form as described by in these Division 149 rules, identifying any first-tier subcontractors (those entities that would be contracting directly with the prime contractor) that will be furnishing labor or labor and materials on the contract, if awarded, whose subcontract value would be equal to or greater than: 
 
  (a) Five percent of the total contract price, but at least $25,000; or 
@@ -113,11 +113,11 @@
 
  (b) Provide instructions in a notice substantially similar to the following: 
 
- (A) Instructions for First-Tier Subcontractor Disclosure:  Bidders are required to disclose information about certain first-tier subcontractors. Specifically, when the contract amount of a first-tier subcontractor furnishing labor or labor and materials would be greater than or equal to: 
+ (A) Instructions for First-Tier Subcontractor Disclosure: Bidders are required to disclose information about certain first-tier subcontractors. Specifically, when the contract amount of a first-tier subcontractor furnishing labor or labor and materials would be greater than or equal to: 
 
  (i) 5% of the project bid, but at least $25,000; or 
 
- (ii) $350,000 regardless of the percentage.  
+ (ii) $350,000 regardless of the percentage. 
 
  (B) The bidder must disclose the following information about that subcontract either in its bid submission, or within two hours after bid closing: 
 
@@ -125,7 +125,7 @@
 
  (ii) The category of work that the subcontractor would be performing, and 
 
- (iii) The dollar value of the subcontract. If the bidder will not be using any subcontractors that are subject to the above disclosure requirements, the Bidder is required to indicate "NONE" on the accompanying form. The department must reject a bid if the bidder fails to submit the disclosure form with this information by the stated deadline. (see 736-149-0360).  
+ (iii) The dollar value of the subcontract. If the bidder will not be using any subcontractors that are subject to the above disclosure requirements, the bidder is required to indicate "NONE" on the accompanying form. The department must reject a bid if the bidder fails to submit the disclosure form with this information by the stated deadline. (see 736-149-0360). 
 
  (4) Submission. A bidder shall submit the disclosure form required by this rule either in its bid submission, or within two working hours after bid closing in the manner specified by the ITB. 
 
@@ -133,8 +133,7 @@
 
  (6) Department Role. The department shall obtain, and make available for public inspection, the disclosure forms required by this rule. The department are not required to determine the accuracy or completeness of the information provided on disclosure forms. 
 
- (7) Substitution. The contractor may substitute first-tier subcontractors by submitting the name of the new subcontractor to the department in writing. Substitutions are allowable under the following circumstances: failure to execute a written contract within reasonable time, bankruptcy or insolvency, failure to perform or meet the bond requirements, when the disclosure was an inadvertent clerical error, if subcontractor does not hold a license from the Construction Contractors Board and is required to be licensed by the board, performs unsatisfactory work, is ineligible to work on a public improvement contract under applicable statutory provisions. Substitutions may be permissible for additional reasons at the discretion of the department. Contracting agencies do not have a duty to review, approve or resolve disputes concerning such substitutions. 
-
+ (7) Substitution. The contractor may substitute first-tier subcontractors by submitting the name of the new subcontractor to the department in writing. Substitutions are allowable under the following circumstances: failure to execute a written contract within reasonable time, bankruptcy or insolvency, failure to perform or meet the bond requirements, when the disclosure was an inadvertent clerical error, if subcontractor does not hold a license from the Construction Contractors Board and is required to be licensed by the board, performs unsatisfactory work, is ineligible to work on a public improvement contract under applicable statutory provisions. Substitutions may be permissible for additional reasons at the discretion of the department. the department does not have a duty to review, approve or resolve disputes concerning such substitutions. 
  
  
  
@@ -152,6 +151,21 @@
  
  
  
+ PRD 8-2026, adopt filed 10/01/2026, effective 10/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
  PRD 2-2026, temporary adopt filed 04/23/2026, effective 04/24/2026 through 10/19/2026 
  
  
@@ -161,44 +175,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

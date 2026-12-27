@@ -80,23 +80,25 @@
  
  
  
- 
  Department of Human Services 
  Self-Sufficiency Programs - Chapter 461 
  
- 
- 
- 
  Division 120 GENERAL NONFINANCIAL ELIGIBILITY REQUIREMENTS 
+ 
+ 
+ 
+ 
+ 
+ 
  461-120-0110 
+ 
  Citizenship and Noncitizen Status Requirements
  
- 
- (1) Except as provided in sections (4) and (5) of this rule, in all programs except the OSIPM-Healthier Oregon, REF, and REFM programs, to be a member of a benefit group (see OAR 461-110-0750) an individual must meet the requirements of at least one of the following subsections: 
+ (1) Except as provided in sections (4) and (5) of this rule, in all programs except the Oregon Supplemental Income Program Medical (OSIPM)-Healthier Oregon, Refugee Assistance (REF), and Refugee Assistance Medical (REFM) programs, to be a member of a benefit group (see OAR 461-110-0750) an individual must meet the requirements of at least one of the following subsections: 
 
  (a) Be a citizen of the United States. Members or citizens of federally-recognized, sovereign American Indian and Alaska Native nations or tribes as defined in section (4)(e) of the Indian Self-Determination and Education Act (25 U.S.C. 450b(e)), are members or citizens of their sovereign nation or tribe and citizens of the United States. 
 
- (b) Meet the noncitizen status requirements in OAR 461-120-0125. 
+ (b) Meet the noncitizen status requirements in OAR 461-120-0125 or 461-120-0112. 
 
  (c) Be a citizen of Puerto Rico, Guam, the Virgin Islands or Saipan, Tinian, Rota or Pagan of the Northern Mariana Islands. 
 
@@ -106,10 +108,9 @@
 
  (3) In the REF and REFM programs, to be a member of the need group and the benefit group an individual must meet the noncitizen status requirements of OAR 461-120-0125. 
 
- (4) In the TA-DVS program, a survivor of domestic violence (see OAR 461-001-0000) is not subject to section (1) of this rule when OAR 461-135-1200 applies. 
+ (4) In the Temporary Assistance for Domestic Violence Survivors (TA-DVS) program, a survivor of domestic violence (see OAR 461-001-0000) is not subject to section (1) of this rule when OAR 461-135-1200 applies. 
 
- (5) In the TANF program, a survivor of domestic violence is not subject to section (1) of this rule when the individual is at risk of further or future domestic violence. 
-
+ (5) In the Temporary Assistance for Needy Families (TANF) program, a survivor of domestic violence is not subject to section (1) of this rule when the individual is at risk of further or future domestic violence. 
  
  
  
@@ -120,6 +121,21 @@
  Statutes/Other Implemented:  ORS 411.060, 411.070, 411.404, 411.706, 411.816, 412.006, 412.014, 412.049, 412.124, 409.050, 414.231 & 412.072 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ SSP 35-2026, amend filed 09/28/2026, effective 10/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -429,44 +445,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

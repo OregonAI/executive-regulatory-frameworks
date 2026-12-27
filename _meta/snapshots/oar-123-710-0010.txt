@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 02/21/2027. 
- 
- 
  
  
  
@@ -86,13 +83,18 @@
  Chapter 123 
  
  
- 
- 
- 
  Division 710 MICRO-ENTERPRISE TARIFF ADJUSTMENT GRANTS 
- 123-710-0010 
- Definitions 
  
+ 
+ 
+ 
+ 
+ 
+ 123-710-0010 
+ 
+   Temporary rule language in effect until 02/21/2027. 
+ 
+ Definitions 
  (1) “Additional Tariff Duties” means duties imposed on imported goods under Section 301 of the Trade Act of 1974, Section 232 of the Trade Expansion Act of 1962, International Emergency Economic Powers Act (“IEEPA”) fentanyl-related tariffs, IEEPA reciprocal tariffs, or related federal tariff actions effective on or after April 2, 2025, assessed in addition to base duty rates. Additional Tariff Duties do not include base duty rates, carrier fees, brokerage fees, or administrative fees. 
 
  (2) “Annual Sales” means total gross revenue from the sale of goods or services in the most recent tax year. 
@@ -128,7 +130,6 @@
  (11) “Principal Operations” means the primary physical location or locations where the Business conducts substantial business activities related to the goods or services that generate the Business’s Annual Sales. Substantial business activities may include, but are not limited to, producing, assembling, storing, shipping, importing, selling, or distributing goods; providing services; fulfilling customer orders; maintaining inventory, equipment, or operational records; or directing and managing the Business’s operations. A registered agent address, mailing address, mail forwarding service, commercial mail receiving agency, or virtual office alone is not sufficient to establish that a Business has Principal Operations in Oregon. 
 
  (12) “Qualifying Documentation” means customs entry documentation that itemizes Additional Tariff Duties paid by tariff type, including but not limited to CBP Form 7501 Entry Summary documents and carrier-issued customs invoices from express carriers. The Department may, in its discretion, accept other documentation that it determines provides equivalent evidence of Additional Tariff Duties assessed or paid. 
-
  
  
  
@@ -146,53 +147,15 @@
  
  
  
- 
  OBDD 18-2026, temporary adopt filed 08/26/2026, effective 08/26/2026 through 02/21/2027 
  
  
  
  
-
-
- 
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
  
 
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
 
+ 
  
  
  

@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 12/27/2026. 
- 
- 
  
  
  
@@ -86,13 +83,16 @@
  Department of Consumer and Business Services 
  Building Codes Division - Chapter 918 
  
- 
- 
- 
  Division 674 PREFABRICATED CONSTRUCTION 
- 918-674-0660 
- Division Records
  
+ 
+ 
+ 
+ 
+ 
+ 918-674-0660 
+ 
+ Division Records
  
  (1) The division maintains records according to division policies and procedures for records retention. Records in the division’s possession are subject to Oregon’s public records disclosure laws. Records applicable to the division’s prefabricated structures program are typically retained for two years following expiration of the record. Certain records are retained for longer periods of time. 
 
@@ -121,7 +121,6 @@
  (c) The manufacturer’s serial number(s) assigned to a prefabricated structure. 
 
  (d) Oregon insignia of compliance numbers issued by the division for a prefabricated structure. 
-
  
  
  
@@ -132,6 +131,21 @@
  Statutes/Other Implemented:  ORS 455.110 & ORS 455.705 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ BCD 15-2026, amend filed 09/30/2026, effective 10/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -184,44 +198,6 @@ DC 9-1982, f. & cert. ef. 3-1-82, Renumbered from 814-050-0125
  
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

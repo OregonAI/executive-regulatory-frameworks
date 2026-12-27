@@ -79,18 +79,20 @@
  
  
  
- 
  Department of Public Safety Standards and Training 
  Chapter 259 
  
  
- 
- 
- 
  Division 8 CRIMINAL JUSTICE EMPLOYMENT, TRAINING AND CERTIFICATION 
- 259-008-0310 
- Denial/Revocation - Initiation and Review of a Professional Standards Case 
  
+ 
+ 
+ 
+ 
+ 
+ 259-008-0310 
+ 
+ Denial/Revocation - Initiation and Review of a Professional Standards Case 
  (1) When the Department receives information from any source that a certifiable public safety professional or an applicant may not meet the established standards for public safety professionals, the Department will review the information to determine if substantial evidence exists to support denial, revocation or emergency suspension of certifications under the statutory and administrative rule requirements for public safety professional certification.   
 
  (2) In professional standards cases where the Department has determined that the conduct being reviewed violates the moral fitness standards established by the Board as mandatory grounds for denial or revocation as defined in OAR 259-008-0300(2), the Department will administratively process the denial or revocation. 
@@ -168,7 +170,6 @@
  (B) The Board may identify their own findings or adopt all or any part of the Policy Committee’s findings as the basis for the determination. 
 
  (C) If the Board review results in a determination to deny or revoke public safety professional certifications, the Department will issue a Notice of Intent pursuant to OAR 259-008-0340. Where the Board review results in no action to deny or revoke public safety professional certifications, the issued Notice of Intent will be withdrawn and the professional standards case will be closed. 
-
  
  
  
@@ -179,6 +180,21 @@
  Statutes/Other Implemented:  ORS 181A.410, ORS 181A.640, ORS 181A.630, ORS 181A.650 & ORS 183.341 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DPSST 9-2026, amend filed 10/27/2026, effective 02/01/2027 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -225,44 +241,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

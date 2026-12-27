@@ -80,20 +80,21 @@
  
  
  
- 
  Department of Energy 
  Energy Facility Siting Council - Chapter 345 
  
- 
- 
- 
  Division 24 SPECIFIC STANDARDS FOR SITING FACILITIES 
+ 
+ 
+ 
+ 
+ 
+ 
  345-024-0580 
+ 
  Monetary Offset Rate
  
- 
- The monetary offset rate is $6.40 per ton of carbon dioxide emissions. 
-
+ The monetary offset rate is $9.60 per ton of carbon dioxide emissions. 
  
  
  
@@ -104,6 +105,21 @@
  Statutes/Other Implemented:  ORS 469.503 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ EFSC 11-2026, amend filed 11/30/2026, effective 11/30/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -201,44 +217,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

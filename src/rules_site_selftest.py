@@ -293,6 +293,38 @@ def _the_bulletin_and_its_filings(check):
           not any(isinstance(filing(p), Exception) for _ in range(190)))
 
 
+def _a_filing_at_the_rules_site(check):
+    def filing(p):
+        try:
+            return p.site.filing("63876")
+        except (SittingOver, WrongPage) as e:
+            return e
+    p = Pretend(FILING)
+    check("a filing that the Bulletin links at the rules site is the file it sends, byte for byte, for one request",
+          filing(p) == PDF and [str(r.url) for r in p.seen] == [
+              "https://secure.sos.state.or.us/oard/viewReceiptPDF.action?filingRsn=63876"])
+
+
+    p = Pretend(SITE_ERROR, SITE_ERROR, FILING)
+    got = filing(p)
+    check("...and the site's own error page instead of it, twice, is a wrong page and no filing",
+          isinstance(got, WrongPage) and len(p.seen) == 2)
+    check("...and the next address still gets its turn", filing(p) == PDF and not p.site.over)
+    p = Pretend(REFUSAL, FILING)
+    got = filing(p)
+    check("...while the firewall's refusal there ends the sitting",
+          isinstance(got, SittingOver) and "11674731153916359614" in str(got) and str(filing(p)) == str(got)
+          and len(p.seen) == 1)
+
+
+    p = Pretend(FILING, CHAPTER_101)
+    check("...and a PDF at any other address of the site is still no page of its own",
+          isinstance(p.ask(), SittingOver) and len(p.seen) == 1)
+    p = Pretend(_redirect("https://files.example.net/x.pdf"), FILING)
+    check("...nor is a PDF that a redirect leads to from the filing's address: it is not the filing",
+          isinstance(filing(p), SittingOver) and len(p.seen) == 2)
+
+
 def _another_page_of_the_site(check):
     unreadable = CHAPTER_101.replace("ruleVrsnRsn=10'", 'ruleVrsnRsn=10"')
     for name, answer, ask, right in (
@@ -417,7 +449,8 @@ def _manners(check):
 
 def selftest() -> int:
     check = Checks()
-    for proof in (_listings, _whole_divisions, _rule_pages, _the_bulletin_and_its_filings, _another_page_of_the_site,
+    for proof in (_listings, _whole_divisions, _rule_pages, _the_bulletin_and_its_filings, _a_filing_at_the_rules_site,
+                  _another_page_of_the_site,
                   _wrong_pages_end_it, _no_answer, _manners):
         proof(check)
     return check.report("rules_site selftest")

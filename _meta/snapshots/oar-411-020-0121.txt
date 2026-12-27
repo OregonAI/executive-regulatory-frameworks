@@ -80,85 +80,58 @@
  
  
  
- 
  Department of Human Services 
  Aging and People with Disabilities and Developmental Disabilities - Chapter 411 
  
- 
- 
- 
  Division 20 ADULT PROTECTIVE SERVICES — GENERAL 
- 411-020-0121 
- Administrative Closure 
  
- (1) Administrative closure is a mechanism by which a DHS supervisor or designee may close an assigned investigation without the investigation reaching a conclusion as to if abuse or self-neglect occurred. 
+ 
+ 
+ 
+ 
+ 
+ 411-020-0121 
+ 
+ Administrative Closure 
+ (1) After an abuse or self-neglect report has been assigned for APS investigation, Administrative Closure (AC) is one of the (4) possible conclusions provided by these rules. Administrative Closure is a closure used in certain situations, including when the basis for assigning the investigation is found to be invalid, or when the assigned investigation cannot reach an evidentiary conclusion of substantiated, not substantiated, or inconclusive. 
 
- (2) Administrative closure is applicable only for specific administrative purposes when it is not feasible to reach an evidentiary conclusion. It is not intended to replace "inconclusive" or "unsubstantiated" findings, which are evidence-based conclusions. As appropriate, protective services of assessment and intervention must be provided. 
+ (2) Prior to administratively closing an assigned case, the APS worker must contact and assess the alleged victim for safety and offer protective services and intervention as appropriate. 
 
  (3) To qualify for administrative closure, an investigation must be completed to the extent necessary to determine that one or more of the following situations exist: 
 
- (a) The basis for assigning and conducting the investigation is discovered to be invalid, because: 
+ (a) INVALID: The basis for assigning and conducting the investigation is discovered to be invalid, because: 
 
- (A) The alleged victim does not meet eligibility criteria under these rules. 
+ (A) The alleged victim does not meet eligibility criteria under OAR 411-020-0015. 
 
- (B) Additional information is discovered that clearly indicates the report of abuse or self-neglect does not meet criteria for an abuse investigation. 
+ (B) The Department does not have jurisdiction as described in OAR 411-020-0055 to conduct an APS investigation. 
 
- (C) The alleged perpetrator is deceased or a minor. 
+ (C) The reported abuse or self-neglect would clearly lead to a repeat investigation. To qualify, the situation must be the same abuse type, substantially the same allegations, and involve the same alleged victim and perpetrators as a currently open or previous investigation. A new assessment of the alleged victim must also indicate that there has been no significant negative change in the alleged victim’s capacity or risk level since the previous investigation. 
 
- (D) The reported abuse or self-neglect would clearly lead to a repeat investigation. To qualify, the situation must be the same abuse type, substantially the same allegations and involve the same alleged victim and perpetrators as a currently open or a previous investigation. A new assessment of the alleged victim must also indicate that there has been no significant change in the alleged victim’s capacity or risk level since the previous investigation. 
+ (b) UNABLE TO DETERMINE because: 
 
- (b) Unable to determine because: 
+ (A) Necessary material evidence exceeds the Department’s scope, expertise, and authority to investigate and come to an evidence-based conclusion. 
 
- (A) Necessary material evidence exceeds the Department’s scope of services and its expertise and authority to reasonably investigate the allegation, including, but not limited to: 
+ (B) After due diligence is done, significant, substantial or essential material witnesses and evidence are verified to be unavailable to such an extent that an evidence-based conclusion may not be reached. 
 
- (i) Complex legal matters customarily requiring an attorney. 
+ (C) Safety concerns prevent gathering relevant evidence to determine an evidence-based conclusion. 
 
- (ii) Court findings. 
+ (D) The investigation has been open more than one year and is not being acted upon or there is no pending action by the Department, and the investigation is unlikely to proceed to an evidence-based conclusion. 
 
- (iii) Commercial business deals. 
-
- (iv) Professional standards and performance. 
-
- (v) Medical malpractice. 
-
- (vi) The Federal Government or the Oregon Legislature has authorized other entities to respond to the reported concerns, including, but not limited to: 
-
- (I) Investigative agencies (e.g. Oregon Department of Justice, Federal Bureau of Investigations, and Inspector General’s Offices); 
-
- (II) Licensing bodies (e.g. Medical Board, State Bar, and the Construction Contractors Board); and 
-
- (III) The legal system (e.g. attorneys and courts). 
-
- (B) Substantial or essential material witnesses and evidence are verified to be unavailable to such an extent that an evidence-based conclusion may not be reached. 
-
- (C) Verifiable safety concerns relating to deviations under OAR 411-020-0040(4) extensively prevent adequate gathering of necessary material evidence to determine an evidence-based conclusion. 
-
- (D) The investigation has been open more than one year and is not being acted upon or there is no pending action by the Department. The local and central offices must both determine that the investigation may not reasonably proceed to an evidenced-based conclusion. 
+ (E) Before using Administrative Closure under (D), the local office must receive Central Office agreement that the investigation cannot reasonably proceed to an evidence-based conclusion and assure that the provisions of (2) of this rule will be met and documented. 
 
  (4) Before closing an investigation administratively, the following conditions must be met: 
 
- (a) A recent assessment of the alleged victim was completed and, as appropriate, protective services provided. 
+ (a) A recent face-to-face assessment of the alleged victim was completed. There may be exceptions based on the Department’s jurisdiction. 
 
- (b) Reasonable diligence was applied to compete the investigation to the extent circumstances allowed or were warranted. 
+ (b) Due diligence, as described in OAR 411-020-0100 and 0120, was applied to complete the investigation to the extent circumstances allowed or warranted. 
 
  (c) As appropriate, subject matter experts were consulted, including, but not limited to law enforcement, domestic violence service providers, health providers, or attorneys representing the alleged victim. 
 
  (d) If there is a reasonable cause to believe a crime has been committed, law enforcement was notified. 
 
- (e) As appropriate, referrals were made to other investigation and regulatory entities and advocacy resources. 
+ (e) Appropriate interventions were provided, and notifications and referrals were made to other investigative and regulatory entities and advocacy resources. 
 
- (5) Administrative closure shall be documented in the Centralized Abuse Management (CAM) system including, but not limited to the following information: 
-
- (a) Documentation of interview statements and evidence gathered. 
-
- (b) Explanation of any deviations from these rules and the reasonable diligence taken to comply with rules. 
-
- (c) Justification for the administrative closure with supporting evidence and consultation. 
-
- (d) Identification of protective services provided to the alleged victim and referrals made to others in response to the situation. 
-
- (e) Identification of the supervisors who approved the administrative closure, and date of approval. 
-
+ (5) Administrative Closure must be documented in the Centralized Abuse Management (CAM) system in a way that clearly explains the reasons and justification for the Administrative Closure, citing the applicable rule section. 
  
  
  
@@ -169,6 +142,21 @@
  Statutes/Other Implemented:  ORS 124.050 - 124.095, 409.010, 410.020, 410.040, 410.070, 411.060, 411.116, 443.500 & 443.767 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ APD 25-2026, amend filed 09/30/2026, effective 10/15/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -200,44 +188,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

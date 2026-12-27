@@ -80,17 +80,19 @@
  
  
  
- 
  Department of Human Services 
  Child Welfare Programs - Chapter 413 
  
- 
- 
- 
  Division 80 SUBSTITUTE CARE — TYPES OF SERVICES 
- 413-080-0054 
- Monthly Face-to-Face Contact Requirements
  
+ 
+ 
+ 
+ 
+ 
+ 413-080-0054 
+ 
+ Monthly Face-to-Face Contact Requirements
  
  (1) A child or young adult in a child welfare case. 
 
@@ -124,11 +126,11 @@
 
  (H) Comply with OAR 413-080-0062 when information is gathered or observations made that indicate a child or young adult may be a victim of sex trafficking. 
 
- (I) Comply with OAR 413-080-0065 when a healthcare provider involved in the delivery or care of an infant identifies the child as a substance affected infant. 
+ (I) Comply with OAR 413-080-0065 when a healthcare provider involved in the delivery or care of an infant identifies the child as an infant with prenatal substance exposure. 
 
  (c) Department staff making face-to-face contact must document in the Department's electronic information system: 
 
- (A) The date, type, and location of each contact with the child, young adult, parent, guardian, or Indian Custodian ; and 
+ (A) The date, type, and location of each contact with the child, young adult, parent, guardian, or Indian custodian ; and 
 
  (B) The issues addressed during the contact. 
 
@@ -144,21 +146,23 @@
 
  (f) When face-to face contact with a child or young adult in substitute care is not possible because the child or young adult is missing, the caseworker must comply with OAR 413-080-0053. 
 
- (2) A parent, guardian , or Indian Custodian on a child welfare case. 
+ (g) If the Department is not permitted in the home because the child is residing in a confidential shelter home or a safe house, the monthly face-to-face requirement must be met in another location. 
 
- (a) Department staff must have monthly face-to-face contact with the parents, guardians, or Indian Custodians. 
+ (2) A parent, guardian , or Indian custodian on a child welfare case. 
 
- (b) When there is an in-home ongoing safety plan, Department staff must have monthly face-to-face contact in the home with the parents, guardians , or Indian Custodian  living in the home with the child. 
+ (a) Department staff must have monthly face-to-face contact with the parents, guardians, or Indian custodians. 
 
- (c) A caseworker must have face-to-face contact with the child and the child's parent, guardian, or Indian Custodian within five working days of learning any of the following: 
+ (b) When there is an in-home ongoing safety plan, Department staff must have monthly face-to-face contact in the home with the parents, guardians , or Indian custodian  living in the home with the child. If the Department is not permitted in the home because the parent, guardian, or Indian custodian is residing in a confidential shelter home or a safe house, the monthly face-to-face requirement must be met in another location. 
+
+ (c) A caseworker must have face-to-face contact with the child and the child's parent, guardian, or Indian custodian within five working days of learning any of the following: 
 
  (A) The plan to manage child safety within the current ongoing safety plan no longer sufficiently manages child safety, including for an in-home ongoing safety plan, a change resulting in any of the four in-home criteria no longer being met. 
 
- (B) A change in the protective capacity, the family circumstances, or the composition of the household of a parent, guardian, or Indian Custodian may negatively impact the ongoing safety plan. 
+ (B) A change in the protective capacity, the family circumstances, or the composition of the household of a parent, guardian, or Indian custodian may negatively impact the ongoing safety plan. 
 
  (C) The caseworker is assigned a case that had been assigned to another caseworker (case transfer). 
 
- (d) During face-to-face contact in the home of a parent,   guardian, or Indian Custodian  with an infant , as defined in 413-015-0115, the Department must: 
+ (d) During face-to-face contact in the home of a parent,   guardian, or Indian custodian  with an infant , as defined in 413-015-0115, the Department must: 
 
  (A) Observe and assess the sleep environment of the infant , as defined in 413-015-0115; 
 
@@ -169,6 +173,8 @@
  (D) Support the family in problem solving to reduce sleep related risk; and 
 
  (E) Document observations of the sleep environment, any information gathered on sleep practices, whether written information on safe sleep was provided and any efforts to reduce risk in the Department’s electronic information system. 
+
+ (F) If the Department is not permitted to observe the sleep environment of the infant because the home is a confidential shelter home or a safe house, the information described in (A) must be gathered from collateral sources. 
 
  (3) The substitute caregiver. 
 
@@ -195,7 +201,6 @@
  (c) The caseworker must document in the case file the type and level of contact the receiving state or country will provide and how the contact is sufficient to confirm the safety and well-being of the child. 
 
  (d) The documentation received from the receiving state or country must be filed in the Department's electronic information system. 
-
  
  
  
@@ -206,6 +211,21 @@
  Statutes/Other Implemented:  ORS 418.005 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ CWP 67-2026, amend filed 08/19/2026, effective 09/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -414,44 +434,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

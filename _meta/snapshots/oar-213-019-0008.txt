@@ -79,18 +79,20 @@
  
  
  
- 
  Oregon Criminal Justice Commission 
  Chapter 213 
  
  
- 
- 
- 
  Division 19 DRUG OFFENSE SUBCATEGORIES 
- 213-019-0008 
- Crime Category 8 — Controlled Substance and Aggravated Drug Offenses 
  
+ 
+ 
+ 
+ 
+ 
+ 213-019-0008 
+ 
+ Crime Category 8 — Controlled Substance and Aggravated Drug Offenses 
  
  (1) ORS 164.342 – ARSON INCIDENT TO THE MANUFACTURE OF A CONTROLLED SUBSTANCE I – (A): If the offense did not represent a threat of serious physical injury (CC 10) and economic loss is $25,000 or more but less than $50,000; otherwise CC 9 or CC 7. 
 
@@ -112,21 +114,38 @@
 
  (10) DISTRIBUTION OF EQUIPMENT, SOLVENT, REAGENT, OR PRECURSOR SUBSTANCE WITH THE INTENT TO FACILITATE THE MANUFACTURE OF A CONTROLLED SUBSTANCE: Violation of ORS 475.962 shall be classified at Crime Category 8. 
 
+ (11) UNLAWFUL POSSESSION BY PERSON 21 YEARS OR OLDER – 475C.337(3)(d): As specified in ORS 475C.353(6)(a). 
+
+ (12) UNLAWFUL POSSESSION BY PERSON UNDER 21 YEARS OF AGE – 475C.341(4): As specified in ORS 475C.353(6)(a). 
+
+ (13) UNLAWFUL MANUFACTURE OF MARIJUANA ITEM – 475C.349(3)(c)(B): As specified in ORS 475C.353(6)(a). 
+
+ (14) UNLAWFUL MANUFACTURE OF MARIJUANA ITEM – 475C.349(3)(c)(C): As specified in ORS 475C.353(6)(a). 
  
  
  
  
- 
- [ED. NOTE: To view attachments referenced in rule text, click here for PDF copy.] 
- 
+ Statutory/Other Authority:  ORS 137.667, 475.986, 475.998, HB 3194 (2013) & 2003 OL Ch 453 
  
  
- Statutory/Other Authority:  ORS 137.667, 475.986, 475.998 & 2003 OL, Ch. 453 & HB 3194 (2013) 
- 
- 
- Statutes/Other Implemented:  ORS 137.667 - 137.669, 475.986, 475.998, 2003 OL, Ch. 453, 2005 OL, Ch. 706 (HB 2485), 2005 OL, Ch. 708 (SB 907), HB 3194 (2013), HB 3400 (2015), HB 4014 (2016), SB 302 (2017), SB 323 (2017) & HB 2355 (2017) 
+ Statutes/Other Implemented:  ORS 137.667 - 137.669, 475.986, 475.998, 2003 OL Ch 453, 2005 OL Ch 706 (HB 2485), 2005 OL Ch 708 (SB 907), HB 3194 (2013), HB 3400 (2015), HB 4014 (2016), SB 302 (2017), SB 323 (2017), HB 2355 (2017) & SB 326 (2023 Regular Session) 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ CJC 3-2026, amend filed 10/02/2026, effective 10/02/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -239,44 +258,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

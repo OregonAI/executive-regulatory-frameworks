@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 10/19/2026. 
- 
- 
  
  
  
@@ -86,29 +83,29 @@
  Chapter 736 
  
  
- 
- 
- 
  Division 149 GENERAL PROVISIONS RELATED TO PUBLIC CONTRACTS FOR CONSTRUCTION SERVICES 
- 736-149-0380 
- Offer Evaluation; Clarification of Offers; Award 
  
+ 
+ 
+ 
+ 
+ 
+ 736-149-0380 
+ 
+ Offer Evaluation; Clarification of Offers; Award 
  (1) The department will evaluate offers using the process and criteria specified in the solicitation document. 
 
- (2) Evaluation of Bids. The Department shall use only objective criteria to evaluate Bids as set forth in the ITB. The Department shall evaluate Bids to determine which Responsible Offeror offers the lowest Responsive Bid. 
+ (2) Evaluation of bids. The department shall use only objective criteria to evaluate bids as set forth in the ITB. The department shall evaluate bids to determine which responsible offeror offers the lowest responsive bid. 
 
- (3) Clarification of Offers: The department may contact offerors after closing for clarification of offers to facilitate the department’s full understanding of the offers. The department will document in the procurement file all offer clarifications obtained. 
+ (3) Clarification of offers: The department may contact offerors after closing for clarification of offers to facilitate the department’s full understanding of the offers. The department will document in the procurement file all offer clarifications obtained. 
 
- (4) Award Based on Bids : 
+ (4) Award Based on Bids: 
 
- (a) Unless otherwise specified in the Invitation to Bid , the department will issue an award to the responsible bidder who has submitted a responsive bid that includes the lowest contract cost to the department and that otherwise complies with these rules. 
+ (a) Unless otherwise specified in the Invitation to Bid, the department will issue an award to the responsible bidder who has submitted a responsive bid that includes the lowest contract cost to the department and that otherwise complies with these rules. 
 
  (b) The department may issue multiple awards from one Invitation to bid according to the criteria specified in the solicitation document. 
 
  (c) Partial Awards: The department may issue an award for only a portion of the services specified in a solicitation document according to the criteria specified in the solicitation document. 
-
-   
-
  
  
  
@@ -126,6 +123,21 @@
  
  
  
+ PRD 8-2026, adopt filed 10/01/2026, effective 10/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
  PRD 2-2026, temporary adopt filed 04/23/2026, effective 04/24/2026 through 10/19/2026 
  
  
@@ -135,44 +147,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

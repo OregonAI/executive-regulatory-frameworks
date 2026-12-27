@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 10/04/2026. 
- 
- 
  
  
  
@@ -86,13 +83,16 @@
  Department of Consumer and Business Services 
  Workers' Compensation Division - Chapter 436 
  
- 
- 
- 
  Division 30 CLAIM CLOSURE AND RECONSIDERATION 
- 436-030-0115 
- Reconsideration of Notices of Closure
  
+ 
+ 
+ 
+ 
+ 
+ 436-030-0115 
+ 
+ Reconsideration of Notices of Closure
  
  (1) A worker, insurer, or beneficiary may request reconsideration of a Notice of Closure as provided in ORS 656.268. 
 
@@ -115,7 +115,6 @@
  (d) If the transcript is not completed and presented to the department prior to the deadline for issuing an Order on Reconsideration, the Order on Reconsideration may not be postponed to receive a deposition under this rule and the order will be issued based on the evidence in the record. However, the transcript may be received as evidence at a hearing for an appeal of the Order on Reconsideration. 
 
  (7) Only one reconsideration proceeding may be completed on each Notice of Closure and the director will review those issues raised by the parties and the requirements under ORS 656.268(1). Once the reconsideration proceeding is initiated, issues must be raised and further evidence submitted within the time frames allowed for processing the reconsideration request. When the director requires additional information to complete the record, the reconsideration proceeding may be postponed under ORS 656.268(6). 
-
  
  
  
@@ -126,6 +125,21 @@
  Statutes/Other Implemented:  ORS 656.218 & 656.268 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ WCD 4-2026, amend filed 09/09/2026, effective 10/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -192,44 +206,6 @@ WCD 12-1994, f. 11-18-94, cert. ef. 1-1-95
  
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

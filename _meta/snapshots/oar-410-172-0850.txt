@@ -80,17 +80,19 @@
  
  
  
- 
  Oregon Health Authority 
  Health Systems Division: Medical Assistance Programs - Chapter 410 
  
- 
- 
- 
  Division 172 MEDICAID PAYMENT FOR BEHAVIORAL  HEALTH SERVICES 
- 410-172-0850 
- Telemedicine for Behavioral Health
  
+ 
+ 
+ 
+ 
+ 
+ 410-172-0850 
+ 
+ Telemedicine for Behavioral Health
  
  (1) Telemedicine encompasses different types of programs, services, and delivery mechanisms for medically appropriate covered services within the recipient’s benefit package: 
 
@@ -119,7 +121,6 @@
  (e) Maintain clinical and financial documentation related to telemedicine services as required in OAR 410-120-1360. 
 
  (5) For purposes of behavioral health services, the Authority shall provide coverage for telemedicine services to the same extent that the services would be covered if they were provided in person. 
-
  
  
  
@@ -130,6 +131,21 @@
  Statutes/Other Implemented:  ORS 413.042, 414.025, 414.065, 430.640, 430.705 & 430.715 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DMAP 52-2026, amend filed 12/14/2026, effective 01/01/2027 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -176,44 +192,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

@@ -79,18 +79,22 @@
  
  
  
- 
  Oregon State Treasury 
  Chapter 170 
  
  
- 
- 
- 
  Division 140 UNCLAIMED PROPERTY CLAIMS 
- 170-140-0020 
- Finder's List of Unclaimed and Escheat Property 
  
+ 
+ 
+ 
+ 
+ 
+ 170-140-0020 
+ 
+   Temporarily suspended until 06/18/2027. This rule language is not currently in effect. 
+ 
+ Finder's List of Unclaimed and Escheat Property 
  (1) Any Person may request a Finder’s List of Unclaimed and Escheat Property. 
 
  (2) To complete the request, the Person must: 
@@ -113,7 +117,6 @@ Salem, OR 97301-5241
  (4) No Person who purchases a Finder’s List of Unclaimed and Escheat Property from the Treasurer may publicly publish any detail from the lists that is not available on the Treasurer’s unclaimed property website. 
 
  [You may order a Finder's List from Treasurer’s website at https://www.oregon.gov/treasury/electronic-payment-gateway/Pages/default.aspx] 
-
  
  
  
@@ -124,6 +127,21 @@ Salem, OR 97301-5241
  Statutes/Other Implemented:  ORS 98.050 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ OST 6-2026, temporary suspend filed 12/19/2026, effective 12/21/2026 through 06/18/2027 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -185,44 +203,6 @@ Salem, OR 97301-5241
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

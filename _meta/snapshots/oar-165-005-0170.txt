@@ -80,17 +80,19 @@
  
  
  
- 
  Secretary of State 
  Elections Division - Chapter 165 
  
- 
- 
- 
  Division 5 VOTER REGISTRATION 
- 165-005-0170 
- Oregon Motor Voter Program 
  
+ 
+ 
+ 
+ 
+ 
+ 165-005-0170 
+ 
+ Oregon Motor Voter Program 
  (1) Oregon Motor Voter (OMV) Registration During Covered Transactions at the Driver and Motor Vehicle Services Division (DMV) 
 
  (a) Qualified Individuals Included in OMV Registration at the DMV 
@@ -113,9 +115,9 @@
 
  (v) The training curriculum shall include reference materials supporting the categories identified in section 1(a)(A)(ii), and both the curriculum and reference materials shall be reviewed, evaluated, and formally approved by the DMV for continued use at least once every twelve (12) months. 
 
- (vi) Upon completing of its annual review, the DMV shall provide the training curriculum and the reference materials supporting the categories identified in section 1(a)(A)(ii) to the Secretary of State (SoS). 
+ (vi) Upon completion of its annual review, the DMV shall provide the training curriculum and the reference materials supporting the categories identified in section 1(a)(A)(ii) to the Secretary of State (SoS). 
 
- (vii)The business logic and automated system process used to route records based on the documentation provided by customers, including how each category of evidence affects whether data is included or excluded from OMV process, shall be included in the interagency agreement between the DMV and the SoS. 
+ (vii) The business logic and automated system process used to route records based on the documentation provided by customers, including how each category of evidence affects whether data is included or excluded from OMV process, shall be included in the interagency agreement between the DMV and the SoS. 
 
  (B) Must be at least 16 years old, pursuant to ORS 247.016; and 
 
@@ -149,13 +151,13 @@
 
  (3) OMV Registration Process for Qualified Individuals at the DMV 
 
- (a) During a covered transaction, DMV employees shall provide verbal or written notice (the Voter Registration Notification) to all apparently qualified individuals that their information will be used to register them to vote and that at the conclusion of the transaction, they will receive important voter information, including eligibility requirements, the consequences of registering when not qualified, and instructions on how to opt out through their county elections office. 
+ (a) During a covered transaction, DMV employees shall provide verbal or written notice (the Voter Registration Notification) to all apparently qualified individuals that their information will be used to register them to vote and that, by the conclusion of the transaction, they will receive important voter information, including eligibility requirements, the consequences of registering when not qualified, and instructions on how to opt out of Oregon Motor Voter Registration. 
 
  (b) When delivering the Voter Registration Notification, DMV employees shall ensure that each apparently qualified individual receives the notice in that individual’s preferred language. 
 
- (c) At the conclusion of a covered transaction, DMV employees shall provide apparently qualified individuals with an OMV Explainer document, which shall include the items referenced above. 
+ (c) By the conclusion of a covered transaction, DMV employees shall provide apparently qualified individuals with an OMV Explainer document, which shall include the items referenced above. 
 
- (d) When delivering the OMV Explainer, DMV employees shall ensure that each apparently qualified individual receives the document in that individuals preferred language. 
+ (d) When delivering the OMV Explainer, DMV employees shall ensure that each apparently qualified individual receives the document in that individual's preferred language. 
 
  (e) The SoS shall review, update, and provide the DMV with an electronic copy of the Voter Registration Notification and OMV Explainer at least once every twelve (12) months, and shall facilitate their translation into each language required under Oregon law, in accordance with ORS 251.167 
 
@@ -164,8 +166,6 @@
  (A) Standard statewide voter registration deadlines include those for the May Primary election held in an even-numbered year, the May Special District election held in an odd-numbered year, and the November General election held in an even-numbered year. 
 
  (B) Not later than August 31 of each year, the SoS will provide the DMV with a document that identifies voter registration EDVR deadlines. 
-
- (C) The requirement in section 3(f) is effective immediately, and the SoS will immediately provide the DMV with a document that identifies voter registration EDVR deadlines for 2026. 
 
  (4) Signature Collection During Covered Transactions at the DMV 
 
@@ -195,9 +195,9 @@
 
  (6) Voter Registration When Updating an Address Through DMV Programs 
 
- (a) The DMV shall create and maintain an Address Change Transaction Report that identifies, for each address change transmitted to the SoS, sufficient detail for county election officials to determine the source of the transaction information. 
+ (a) The DMV, SoS, and the Oregon Association of County Clerks’ Executive Board (OACC) shall jointly develop a comprehensive list of all address change transaction sources. Each transaction type must have a standardized transaction source code. The DMV, SoS, and OACC shall codify these sources and codes in an Address Change Transaction Report, finalized no later than January 31, 2028. The report shall include sufficient detail for county election officials to identify the source of each voter registration address change. 
 
- (b) The DMV, SoS, and representatives of the Oregon Association of County Clerks’ Executive Board shall jointly review the Address Change Transaction Report at least once every twelve (12) months to ensure a shared understanding of how and where address change data is collected and is being transmitted for voter registration purposes. 
+ (b) The DMV, SoS, and OACC shall jointly review the Address Change Transaction Report at least once every twelve (12) months to ensure a shared understanding of how and where address change data is collected and is being transmitted for voter registration purposes. 
 
  (c) The DMV shall revise all forms used by the DMV or its affiliates to collect address information that is transmitted to the SoS, with revisions made as part of the DMV’s normal course of business. As revised, each form must include a notice, placed in a manner that reasonably ensures the customer will see it, stating that the address provided may be used for other official purposes, including voter registration. 
 
@@ -223,7 +223,7 @@
 
  (ii) Online Voter Registration Data. 
 
- (iii) Electronic DMV Voter Registration (EDVR). 
+ (iii) EDVR. 
 
  (iv) Change of address. 
 
@@ -271,7 +271,7 @@
 
  (d) The notification shall be sent by forwardable mail, with a postage-paid, pre-addressed return envelope. 
 
- (e) The SoS shall facilitate the delivery of returned notices to county election officials. 
+ (e) The SoS shall facilitate the delivery of completed notifications returned by OMV participants to county election officials. 
 
  (f) An OMV notification returned undeliverable will be processed as a declination. 
 
@@ -291,9 +291,9 @@
 
  (a) Upon receipt of OMV file data from the SoS, county election officials shall create a “Pending” OMV voter registration record for each record in the file. 
 
- (b) All records in OMV Pending status are exempt from public disclosure under ORS 247.940 or ORS 247.945, as OMV individuals are not considered added to the registration list until at least 21 calendar days after the OMV notification is provided pursuant to ORS 247.017(4). 
+ (b) All records in OMV Pending status are not included on any list of statewide or county electors under ORS 247.940 or ORS 247.945, as OMV individuals are not considered added to the registration list until at least 21 calendar days after the OMV notification is provided pursuant to ORS 247.017(4). 
 
- (c) If an OMV elector returns a voter registration form within the 21-day notification period, the county shall process it following the standard voter registration application process. 
+ (c) If an OMV elector returns a voter registration form within the 21-day notification period, county election officials shall process it following the standard voter registration application process. 
 
  (d) County election officials shall process returned OMV declinations as follows: 
 
@@ -301,17 +301,17 @@
 
  (i) Change status from Pending to Not Registered. 
 
- (ii) Records in a Not Registered status are exempt from public disclosure under ORS 247.940 or ORS 247.945. 
+ (ii) Records in a Not Registered status are not included on any list of statewide or county electors under ORS 247.940 or ORS 247.945. 
 
  (B) Declination on or after the 22nd day: change status to Cancelled. 
 
- (C) If the County receives an incomplete or ambiguous OMV declination, the County shall contact the voter, by the voter’s preferred contact method if provided, to obtain clarifying information. 
+ (C) If county election officials receive an incomplete or ambiguous OMV declination, the county shall contact the voter, by the voter’s preferred contact method if provided, to obtain clarifying information. 
 
  (e) Upon the OMV maturation deadline, OMV electors shall be added to the registration list. 
 
  (f) The SoS shall provide OMV processing instructions to county election officials. 
 
- (11) OMV List Maintenance, Audits, and Escalation Methods 
+ (11) OMV List Maintenance, Audits, Testing, and Escalation Methods 
 
  (a) The DMV and SoS shall enter into an Interagency Agreement, which covers items referenced elsewhere in this rule and: 
 
@@ -323,20 +323,17 @@
 
  (D) Defined escalation path for DMV to notify SoS of errors with OMV records. 
 
- (E) SoS-initiated list maintenance procedures. 
+ (E) Defined data testing protocols between the DMV and SoS. 
+
+ (F) SoS-initiated list maintenance procedures. 
 
  (b) The DMV and SoS shall ensure that any information regarding citizenship and immigration status contained in OMV files remains confidential in compliance with ORS 180.805 to ORS 180.810 and any applicable policies. 
 
  (12) Effective Dates 
 
- (a) Except as otherwise provided in section 3(f), the provisions of this OAR 165-005-0170 shall become effective on January 1, 2027. 
+ (a) Except as otherwise provided in section 12(b), the provisions of this OAR 165-005-0170 shall become effective on January 1, 2027. 
 
- (b) Section 3(f) shall immediately supersede any contrary provisions of the Oregon Motor Voter Registration Manual. 
-
- (c) On January 1, 2027, the provisions of this OAR 165-005-0170 shall supersede the Oregon Motor Voter Registration Manual in full. 
-
-   
-
+ (b) The provisions in sections 6, 8(c), 8(f), and 10 shall become effective on January 31, 2028. 
  
  
  
@@ -344,9 +341,24 @@
  Statutory/Other Authority:  ORS 246.150 & ORS 247.017 
  
  
- Statutes/Other Implemented:  ORS 247.012, ORS 247.002, ORS 247.016, ORS 247.171, ORS 247.292, ORS 247.302, ORS 247.208, ORS 247.125, OAR 165-007-0030 & OAR 165-005-0055 
+ Statutes/Other Implemented:  ORS 247.002, ORS 247.012, ORS 247.016, ORS 247.125, ORS 247.171, ORS 247.208, ORS 247.292, ORS 247.302, OAR 165-007-0030 & OAR 165-005-0055 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ ELECT 22-2026, amend filed 12/01/2026, effective 12/01/2026 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -449,42 +461,6 @@
  
  
  
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

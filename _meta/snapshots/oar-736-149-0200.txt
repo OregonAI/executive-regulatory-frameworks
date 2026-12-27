@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 10/19/2026. 
- 
- 
  
  
  
@@ -86,20 +83,23 @@
  Chapter 736 
  
  
- 
- 
- 
  Division 149 GENERAL PROVISIONS RELATED TO PUBLIC CONTRACTS FOR CONSTRUCTION SERVICES 
- 736-149-0200 
- Solicitation Documents; Required Provisions; Assignment or Transfer 
  
- (1) Solicitation Document. The Solicitation Document shall include the following: 
+ 
+ 
+ 
+ 
+ 
+ 736-149-0200 
+ 
+ Solicitation Documents; Required Provisions; Assignment or Transfer 
+ (1) Solicitation Document. The solicitation document shall include the following: 
 
  (a) General information: 
 
  (A) Identification of the project, including the character of the work, and applicable plans, specifications and other contract documents. 
 
- (B) Identification of whether solicitation is for a public improvement contract or an ordinary construction contract. 
+ (B) The deadline for submitting mandatory prequalification applications and the class or classes of work for which offerors must be prequalified if prequalification is a requirement; 
 
  (C) Notice of any pre-offer conference as follows: 
 
@@ -111,7 +111,7 @@
 
  (D) The name and title of the authorized designated procurement officer (DPO) designated for receipt of offers and contact person (if different); 
 
- (E) Instructions and information concerning the form and submission of offers, including the location to which offers must be delivered, any bid or proposal security requirements, and any other required information or special information, e.g., whether offers may be submitted by electronic or other means (See OAR 736-149-0310 regarding electronic Procurement); 
+ (E) Instructions and information concerning the form and submission of offers, including the location to which offers must be delivered, any bid or proposal security requirements, and any other required information or special information, e.g., whether offers may be submitted by electronic or other means (See OAR 736-149-0310 regarding electronic procurement); 
 
  (F) The time, date and place of opening, if public; 
 
@@ -119,19 +119,15 @@
 
  (H) The location where the specifications for the work may be reviewed; 
 
- (I) A statement that each bidder to an ITB must identify whether the bidder is a "resident bidder," as defined in ORS 279A.120; 
+ (I) If the contract resulting from a solicitation will be a contract for a public work subject to the Davis-Bacon Act (40 U.S.C. 3141 to 3148), a statement that no offer will be received or considered by the department unless the offer contains a statement by the offeror as a part of its offer that "contractor agrees to be bound by and will comply with the provisions of 40 U.S.C. 3141 to 3148." 
 
- (J) If the contract resulting from a solicitation will be a contract for a public work subject to the Davis-Bacon Act (40 U.S.C. 3141 to 3148), a statement that no offer will be received or considered by the department unless the offer contains a statement by the offeror as a part of its offer that "contractor agrees to be bound by and will comply with the provisions of 40 U.S.C. 3141 to 3148." 
+ (J) A statement that the department will not receive or consider an offer for a construction contract unless the offeror is registered with the Construction Contractors Board, or is licensed by the State Landscape Contractors Board, as specified in OAR 736-149-0230; 
 
- (K) A statement that the department will not receive or consider an offer for a construction contract unless the offeror is registered with the Construction Contractors Board, or is licensed by the State Landscape Contractors Board, as specified in OAR 736-149-0230; 
+ (K) Whether a contractor or a subcontractor under the contract must be licensed under ORS 468A.720 regarding asbestos abatement projects; 
 
- (L) Whether a contractor or a subcontractor under the contract must be licensed under ORS 468A.720 regarding asbestos abatement projects; 
+ (L) How the contracting agency will notify offerors of addenda and how the department will make addenda available (See OAR 736-149-0250); and 
 
- (M) Contractor's certification of nondiscrimination in obtaining required subcontractors. (See OAR 736-149-0440); 
-
- (N) How the contracting agency will notify offerors of addenda and how the department will make addenda available (See OAR 736-149-0250); and 
-
- (O) When applicable, instructions and forms regarding first-tier subcontractor disclosure requirements, as set forth in OAR 736-149-0360. 
+ (M) When applicable, instructions and forms regarding first-tier subcontractor disclosure requirements, as set forth in OAR 736-149-0360. 
 
  (b) Evaluation Process: 
 
@@ -161,32 +157,29 @@
 
  (I) Payment for medical care and attention to employees; 
 
- (J) A Contract provision substantially as follows: "All employers, including contractor, that employ subject workers who work under this contract in the state of Oregon shall comply with ORS 656.017 and provide the required Workers' Compensation coverage, unless such employers are exempt under ORS 656.126. Contractor shall ensure that each of its subcontractors complies with these requirements."; 
+ (J) A contract provision substantially as follows: "All employers, including contractor, that employ subject workers who work under this contract in the state of Oregon shall comply with ORS 656.017 and provide the required Workers' Compensation coverage, unless such employers are exempt under ORS 656.126. Contractor shall ensure that each of its subcontractors complies with these requirements."; 
 
- (L) Maximum hours, holidays and overtime; 
+ (K) Maximum hours, holidays and overtime; 
 
- (M) Time limitation on claims for overtime; 
+ (L) Time limitation on claims for overtime; 
 
- (N) Prevailing wage rates, when applicable; 
+ (M) Prevailing wage rates, when applicable; 
 
- (O) Retainage; 
+ (N) Retainage; 
 
- (P) Prompt payment policy, progress payments, rate of interest; 
+ (O) Prompt payment policy, progress payments, rate of interest; 
 
- (Q) Contractor's relations with subcontractors; 
+ (P) Contractor's relations with subcontractors; 
 
- (R) Notice of claim; 
+ (Q) Notice of claim; 
 
- (S) Contractor's certification of compliance with the Oregon tax laws in accordance with ORS 305.385; and 
+ (R) Contractor's certification of compliance with the Oregon tax laws in accordance with ORS 305.385; and 
 
- (T) Contractor's certification that all subcontractors performing work described in ORS 701.005(2) (i.e., construction Work) will be registered with the Construction Contractors Board or licensed by the State Landscape Contractors Board in accordance with ORS 701.035 to 701.055 before the subcontractors commence Work under the contract. 
+ (S) Contractor's certification that all subcontractors performing work described in ORS 701.005(2) (i.e., construction work) will be registered with the Construction Contractors Board or licensed by the State Landscape Contractors Board in accordance with ORS 701.035 to 701.050 before the subcontractors commence work under the contract. 
 
- (U) Contractor and subcontractor licensure and certification related to the installation of electric vehicle charging systems under ORS 283.410. 
+ (T) Contractor and subcontractor licensure and certification related to the installation of electric vehicle charging systems under ORS 283.410. 
 
  (2) Assignment or Transfer Restricted. Unless otherwise provided in the contract, the contractor shall not assign, sell, dispose of, or transfer rights, or delegate duties under the contract, either in whole or in part, without the department's prior written consent. Unless otherwise agreed by the department in writing, such consent shall not relieve the contractor of any obligations under the contract. Any assignee or transferee shall be considered the agent of the contractor and be bound to abide by all provisions of the contract. If the department consents in writing to an assignment, sale, disposal or transfer of the contractor's rights or delegation of contractor's duties, the contractor and its surety, if any, shall remain liable to the department for complete performance of the contract as if no such assignment, sale, disposal, transfer or delegation had occurred unless the department otherwise agrees in writing. 
-
-   
-
  
  
  
@@ -204,6 +197,21 @@
  
  
  
+ PRD 8-2026, adopt filed 10/01/2026, effective 10/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
  PRD 2-2026, temporary adopt filed 04/23/2026, effective 04/24/2026 through 10/19/2026 
  
  
@@ -213,44 +221,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

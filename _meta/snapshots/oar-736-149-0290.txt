@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 10/19/2026. 
- 
- 
  
  
  
@@ -86,13 +83,16 @@
  Chapter 736 
  
  
- 
- 
- 
  Division 149 GENERAL PROVISIONS RELATED TO PUBLIC CONTRACTS FOR CONSTRUCTION SERVICES 
- 736-149-0290 
- Bid Security 
  
+ 
+ 
+ 
+ 
+ 
+ 736-149-0290 
+ 
+ Bid Security 
  (1) Security Amount. If the department requires bid security, it shall be not more than 10% or less than 5% of the offeror's bid, consisting of the base bid together with all additive alternates. The department shall not use bid security to discourage competition. The department shall clearly state any bid security requirements in its solicitation document. The offeror shall forfeit bid security after award if the offeror fails to execute the contract and promptly return it with any required performance bond, payment bond and any required proof of insurance. 
 
  (2) Requirement for Bid Security. The department shall require bid security for all solicitations of bids for public improvements with an estimated contract value of more than $500,000. The department may require bid security on any solicitation at its discretion. When required, it will be included in the solicitation document. 
@@ -106,7 +106,6 @@
  (c) A cashier's check or offeror's certified check. 
 
  (4) Return of Security. A department shall return or release the bid security of all unsuccessful offerors after a contract has been fully executed and all required bonds and insurance have been provided, or after all offers have been rejected. The department may return the bid or proposal security of unsuccessful offerors prior to award if the return does not prejudice contract award and the security of at least the bidders with the three lowest bids, is retained pending execution of a contract. 
-
  
  
  
@@ -124,6 +123,21 @@
  
  
  
+ PRD 8-2026, adopt filed 10/01/2026, effective 10/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
  PRD 2-2026, temporary adopt filed 04/23/2026, effective 04/24/2026 through 10/19/2026 
  
  
@@ -133,44 +147,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

@@ -80,24 +80,26 @@
  
  
  
- 
  Department of Transportation 
  Public Transportation Division - Chapter 732 
  
- 
- 
- 
  Division 42 STATEWIDE TRANSPORTATION IMPROVEMENT FUND - FORMULA 
- 732-042-0010 
- STIF Formula Fund Calculation and Disbursement 
  
+ 
+ 
+ 
+ 
+ 
+ 732-042-0010 
+ 
+ STIF Formula Fund Calculation and Disbursement 
  (1) STIF Plan Agreements 
 
  (a) The Agency may not disburse STIF Formula Fund moneys to a Qualified Entity until the Commission has approved the Qualified Entity’s STIF Plan and the Legislative Fiscal Office and the State’s Chief Financial Officer have determined that there is sufficient revenue in the Statewide Transportation Improvement Fund to fund the STIF Formula Fund disbursements. 
 
  (b) Upon Commission approval of the Qualified Entity's STIF Plan, the Agency will enter into a STIF Plan Agreement with the Qualified Entity. 
 
- (c) The STIF Plan Agreement shall contain a remedy provision. For STIF Plans with an effective date on or after July 1, 2027, that remedy provision shall provide for escalating corrective actions for violations of the STIF Plan Agreement. 
+ (c) The STIF Plan Agreement shall contain a remedy provision. For STIF Plans with an effective date on or after July 1, 2027, that remedy provision shall provide for escalating corrective actions for violations of the STIF Plan Agreement. 
 
  (2) The Statewide Transportation Improvement Fund Formula program shall be distributed pursuant to ORS 184.758 to a Qualified Entity with an approved STIF Plan and an executed STIF Plan Agreement as follows: 
 
@@ -135,6 +137,10 @@
 
  (C) The Agency shall exclude from the calculation of proportionate shares any Qualified Entity that is entitled to the Indexed Minimum under subsection (3)(a) of this rule. 
 
+ (D) A Qualified Intergovernmental Entity that provides public transportation services on behalf of an Indian Tribe will receive the share of STIF moneys that would have passed to the Indian Tribe. 
+
+ (E) A Qualified Intergovernmental Entity that provides public transportation services on behalf of a county will receive the share of STIF moneys that would have passed to the county. 
+
  (b) The Agency shall calculate the proportionate share for each Qualified Entity under subsection (2)(b) of this rule by dividing the amount of wages paid by employers located within the boundary of the Qualified Entities’ areas of responsibility, by the total amount of the wages paid by employers statewide. 
 
  (A) The Agency shall use the final wage data collected by the Oregon Employment Department for the prior Calendar Year and reported to the Agency. 
@@ -145,7 +151,7 @@
 
  (A) For the Population-Based Formula: 
 
- (i) The product of the amount of revenue collected in the preceding fiscal quarter attributed to the STIF Formula Fund for the portion described in section (2)(a), as reduced by the Indexed Minimum distributions required under subsection (3)(a) of this rule and funds held under OAR 732-042-0030, multiplied by the Qualified Entity’s proportionate share calculated in subsection (5)(a) of this rule; or 
+ (i) The product of the amount of revenue collected in the preceding fiscal quarter attributed to the STIF Formula Fund for the portion described in section (2)(a), as reduced by the Indexed Minimum distributions required under subsection (3)(a) of this rule and funds held under OAR 732-042-0030, multiplied by the Qualified Entity’s proportionate share calculated in subsection (5)(a) of this rule; or 
 
  (ii) The Indexed Minimum as determined under subsection (3)(a) of this rule. 
 
@@ -169,9 +175,9 @@
 
  (f) If a Qualified Entity’s proportionate share of STIF Formula funds calculated under section (5) of this rule is more than the Qualified Entity’s STIF Plan Maximum, the Agency will retain and hold excess moneys for distribution to the Qualified Entity at the beginning of the next STIF Plan period for which the Qualified Entity has a STIF Plan approved by the Commission, unless: 
 
- (A) The Qualified Entity amends its STIF Plan in accordance with the procedures described in OAR 732-042-0045 ; or 
+ (A) The Qualified Entity amends its STIF Plan in accordance with the procedures described in OAR 732-042-0045; or 
 
- (B) The Qualified Entity does not have an approved STIF Plan for two consecutive biennia because the Qualified Entity did not submit a STIF Plan or the Commission rejected its STIF Plan. In either case, the Agency shall release any excess STIF Formula Funds in the manner described in OAR 732-042-0030(2) and (3) . 
+ (B) The Qualified Entity does not have an approved STIF Plan for two consecutive biennia because the Qualified Entity did not submit a STIF Plan or the Commission rejected its STIF Plan. In either case, the Agency shall release any excess STIF Formula Funds in the manner described in OAR 732-042-0030(2) and (3). 
 
  (7) Distribution of STIF Funds from Qualified Entity to Sub-Recipient. 
 
@@ -189,15 +195,17 @@
 
  (F) The Mass Transit District and Transportation District will report the distribution of STIF Formula Fund moneys in its application to the Agency. 
 
+ (G) A Qualified Intergovernmental Entity that provides services on behalf of more than one county or Indian Tribe is responsible for funding projects benefiting older adults and individuals with disabilities within the boundaries of each county and benefiting older adults and individuals with disabilities who are members of each Indian Tribe. Projects benefiting older adults and people with disabilities for each county or Indian Tribe shall receive at least the same amount of population formula funds that would have passed to the county or Indian Tribe, as calculated under subsection (5) of this rule. 
+
  (b) For the portion of funds described in subsection (2)(b) of this rule: 
 
  (A) Qualified Entities shall work collaboratively with Public Transportation Service Providers and other potential Sub-Recipients, as relevant, to develop a method for sub-allocating STIF Formula Fund moneys to Public Transportation Service Providers. The Qualified Entity and Public Transportation Service Providers may collaboratively develop factors used to formulate the sub-allocation method. 
 
- (B) If the Qualified Entity and Public Transportation Service Providers do not collaboratively develop factors used to formulate the sub-allocation method, the sub-allocation method shall be based solely on the proportionate amount of payroll tax revenue generated within the geographic territory of each Public Transportation Service Provider based on data provided by the Agency. 
+ (B) If the Qualified Entity and Public Transportation Service Providers do not collaboratively develop factors used to formulate the sub-allocation method, the sub-allocation method shall be based on the proportionate amount of payroll tax revenue generated within the geographic territory of each Public Transportation Service Provider based on data provided by the Agency. 
 
  (C) A Qualified Entity shall share all data used to develop the sub-allocation method with each Public Transportation Service Provider and other potential Sub-Recipients, as relevant, included in its STIF Plan. 
 
- (D) A Qualified Entity that is a Mass Transit or Transportation District which does not share contiguous jurisdictional boundaries with a county shall work collaboratively with Public Transportation Service Providers and other potential Sub-Recipients to develop an estimate of STIF Formula Fund disbursements for those areas of the county(ies) in which the District is located that are outside the District’s own jurisdictional boundaries. 
+ (D) A Qualified Entity that sub-allocates STIF formula funds using the method described in sub-section 7(b)(B) shall provide an estimate of STIF Formula Fund disbursements to Public Transportation Providers and other potential Sub-Recipients pursuant to the sub-allocation method. 
 
  (c) The sub-allocation method is not an entitlement to the Public Transportation Service Provider and decision criteria may affect the prioritization of Projects. 
 
@@ -206,7 +214,6 @@
  (9) A Qualified Entity shall carry forward all Prior STIF Plan Period funds either by an amendment to a STIF Plan made pursuant to OAR 734-042-0045 or by identifying the funds in a future STIF Plan in a manner consistent with OAR 734-042-0015. 
 
  (10) Each Qualified Entity is required to spend at least one percent of STIF Formula Fund moneys received each year on Student Transit Services for students in grades 9 through 12, if practicable. 
-
  
  
  
@@ -214,9 +221,24 @@
  Statutory/Other Authority:  ORS 184.619, 184.758, 184.761 & 184.766 
  
  
- Statutes/Other Implemented:  ORS 184.642, 184.751-184.766 & 323.457 
+ Statutes/Other Implemented:  ORS 184.642, 184.751-184.766, 323.457 & 2026 Oregon, Ch 84, Section 3 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ PTD 4-2026, amend filed 10/08/2026, effective 10/08/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -293,44 +315,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

@@ -80,17 +80,19 @@
  
  
  
- 
  Oregon Health Authority 
  Public Health Division - Chapter 333 
  
- 
- 
- 
  Division 61 DRINKING WATER 
- 333-061-0050 
- Construction Standards
  
+ 
+ 
+ 
+ 
+ 
+ 333-061-0050 
+ 
+ Construction Standards
  
  (1) General: 
 
@@ -378,7 +380,7 @@
 
  (G) Additional requirements for membrane filtration. Each membrane filter system must have a turbidimeter installed after each filter unit for continuous indirect integrity monitoring. Once operating, direct and indirect integrity testing must be conducted on each unit as described in OAR 333-061-0036(5)(d). The operation and maintenance manual must include a diagnosis and repair plan such that the ability to remove pathogens is not compromised. 
 
- (H) Challenge Study criteria for Membrane Filtration. Water systems receive Cryptosporidium treatment credit for membrane filtration, as defined in OAR 333-061-0020(59)(f), that meets the criteria of this paragraph. The level of treatment credit a water system receives is equal to the lower of the values determined in this paragraph. 
+ (H) Challenge Study criteria for Membrane Filtration. Water systems receive Cryptosporidium treatment credit for membrane filtration, as defined in OAR 333-061-0020(60)(f), that meets the criteria of this paragraph. The level of treatment credit a water system receives is equal to the lower of the values determined in this paragraph. 
 
  (i) The removal efficiency demonstrated during challenge testing conducted under the conditions in accordance with paragraph (4)(c)(I) of this rule. 
 
@@ -390,27 +392,11 @@
 
  (ii) Challenge testing must be conducted using Cryptosporidium oocysts or a surrogate that is removed no more efficiently than Cryptosporidium oocysts. Cryptosporidium or the surrogate used during challenge testing is referred to as the challenge particulate. The concentration of the challenge particulate, in both the feed and filtrate water, must be determined using a method capable of discretely quantifying the specific challenge particulate used in the test; gross measurements such as turbidity may not be used. 
 
- (iii) The maximum feed water concentration that can be used during a challenge test is based on the detection limit of the challenge particulate in the filtrate and must be determined according to the following equation: 
-
- 
- Maximum Feed Concentration = 3.16 x 106 x (Filtrate Detection Limit). 
- 
+ (iii) The maximum feed water concentration that can be used during a challenge test is based on the detection limit of the challenge particulate in the filtrate and must be determined according to the following equation: Maximum Feed Concentration = 3.16 x 106 x (Filtrate Detection Limit). 
 
  (iv) Challenge testing must be conducted according to representative hydraulic conditions at the maximum design flux and maximum design process recovery specified by the manufacturer for the membrane module. Flux is defined as the throughput of a pressure driven membrane process expressed as flow per unit of membrane area. Recovery is defined as the volumetric percent of feed water that is converted to filtrate over the course of an operating cycle uninterrupted by events such as chemical cleaning or a solids removal process (that is, backwashing). 
 
- (v) Removal efficiency of a membrane module must be calculated from the challenge test results and expressed as a log removal value according to the following equation: 
-
- 
- LRV = LOG10(Cf) - LOG10(Cp) 
-
- Where: 
-
- LRV = log removal value demonstrated during the challenge test; 
-
- Cf = the feed concentration measured during the challenge test; and 
-
- Cp = the filtrate concentration measured during the challenge test. Equivalent units must be used for the feed and filtrate concentrations. If the challenge particulate is not detected in the filtrate, the term Cp is set equal to the detection limit for the purpose of calculating the LRV. An LRV must be calculated for each membrane module evaluated during the challenge test. 
- 
+ (v) Removal efficiency of a membrane module must be calculated from the challenge test results and expressed as a log removal value according to the following equation: LRV = LOG10(Cf) - LOG10(Cp) Where: LRV = log removal value demonstrated during the challenge test; Cf = the feed concentration measured during the challenge test; and Cp = the filtrate concentration measured during the challenge test. Equivalent units must be used for the feed and filtrate concentrations. If the challenge particulate is not detected in the filtrate, the term Cp is set equal to the detection limit for the purpose of calculating the LRV. An LRV must be calculated for each membrane module evaluated during the challenge test. 
 
  (vi) The removal efficiency of a membrane filtration process demonstrated during challenge testing must be expressed as a log removal value (LRVC-Test). If fewer than 20 modules are tested, then LRVC-Test is equal to the lowest of the representative LRVs among the modules tested. If 20 or more modules are tested, then LRVC-Test is equal to the 10th percentile of the representative LRVs among the modules tested. The percentile is defined by (i/(n+1)) where i is the rank of n individual data points ordered lowest to highest. If necessary, the 10th percentile may be calculated using linear interpolation. 
 
@@ -426,29 +412,13 @@
 
  (iii) Challenge testing must be conducted using Cryptosporidium or a surrogate that is removed no more efficiently than Cryptosporidium . The microorganism or surrogate used during challenge testing is referred to as the challenge particulate. The concentration of the challenge particulate must be determined using a method capable of discreetly quantifying the specific microorganism or surrogate used in the test; gross measurements such as turbidity may not be used. 
 
- (iv) The maximum feed water concentration that can be used during a challenge test must be based on the detection limit of the challenge particulate in the filtrate (that is, filtrate detection limit) and must be calculated using the following equation: 
-
- 
- Maximum Feed Concentration = 1 x 104 x (Filtrate Detection Limit). 
- 
+ (iv) The maximum feed water concentration that can be used during a challenge test must be based on the detection limit of the challenge particulate in the filtrate (that is, filtrate detection limit) and must be calculated using the following equation: Maximum Feed Concentration = 1 x 104 x (Filtrate Detection Limit). 
 
  (v) Challenge testing must be conducted at the maximum design flow rate for the filter as specified by the manufacturer. 
 
  (vi) Each filter evaluated must be tested for a duration sufficient to reach 100 percent of the terminal pressure drop, which establishes the maximum pressure drop under which the filter may be used to comply with the requirements of this paragraph. 
 
- (vii) Removal efficiency of a filter must be determined from the results of the challenge test and expressed in terms of log removal values using the following equation: 
-
- 
- LRV = LOG10(Cf)-LOG10(Cp). 
-
- Where: 
-
- LRV = log removal value demonstrated during challenge testing; 
-
- Cf = the feed concentration measured during the challenge test; and 
-
- Cp = the filtrate concentration measured during the challenge test. In applying this equation, the same units must be used for the feed and filtrate concentrations. If the challenge particulate is not detected in the filtrate, then the term Cp must be set equal to the detection limit. 
- 
+ (vii) Removal efficiency of a filter must be determined from the results of the challenge test and expressed in terms of log removal values using the following equation: LRV = LOG10(Cf)-LOG10(Cp).Where: LRV = log removal value demonstrated during challenge testing; Cf = the feed concentration measured during the challenge test; and Cp = the filtrate concentration measured during the challenge test. In applying this equation, the same units must be used for the feed and filtrate concentrations. If the challenge particulate is not detected in the filtrate, then the term Cp must be set equal to the detection limit. 
 
  (viii) Each filter tested must be challenged with the challenge particulate during three periods over the filtration cycle: within two hours of start-up of a new filter; when the pressure drop is between 45 and 55 percent of the terminal pressure drop; and at the end of the cycle after the pressure drop has reached 100 percent of the terminal pressure drop. An LRV must be calculated for each of these challenge periods for each filter tested. The LRV for the filter (LRVfilter) must be assigned the value of the minimum LRV observed during the three challenge periods for that filter. 
 
@@ -709,13 +679,9 @@
  (i) Underwater divers used for routine maintenance, inspection, or repair of reservoirs shall use a full body dry suit with hardhat scuba and an external air supply. The diver shall be disinfected by spraying a 200 mg/l solution of chlorine on all surfaces that will come into contact with drinking water. 
 
    
-
  
  
- 
- 
- 
- [ED. NOTE: To view attachments referenced in rule text, click here for PDF copy.] 
+ [ED. NOTE: To view attachments referenced in rule text, click here to view rule.] 
  
  
  
@@ -725,6 +691,21 @@
  Statutes/Other Implemented:  ORS 448.131, 448.150, 448.273 & 448.279 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ PH 37-2026, minor correction filed 10/26/2026, effective 10/26/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -806,44 +787,6 @@
  
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

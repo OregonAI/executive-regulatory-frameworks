@@ -80,17 +80,19 @@
  
  
  
- 
  Department of Human Services 
  Aging and People with Disabilities and Developmental Disabilities - Chapter 411 
  
- 
- 
- 
  Division 375 INDEPENDENT PROVIDERS DELIVERING DEVELOPMENTAL DISABILITIES SERVICES 
- 411-375-0020 
- Qualifications, Exclusions, and Enrollment Responsibilities for Independent Providers 
  
+ 
+ 
+ 
+ 
+ 
+ 411-375-0020 
+ 
+ Qualifications, Exclusions, and Enrollment Responsibilities for Independent Providers 
  (1) QUALIFICATIONS. An independent provider who is qualified to provide services must meet the following requirements: 
 
  (a) Be at least 18 years of age. 
@@ -115,7 +117,7 @@
 
  (g) Not be on the list of excluded or debarred providers maintained by the Office of the Inspector General (http://exclusions.oig.hhs.gov/). 
 
- (h) Complete and submit a Provider Enrollment Agreement to the Department and possess a current provider number issued by the Department. A Provider Enrollment Agreement must be renewed 70 calendar days prior to the end date of the current Provider Enrollment Agreement unless the provider enrollment is terminated or inactivated by the Department. 
+ (h) Complete and submit a Provider Enrollment Agreement to the Department and possess a current provider number issued by the Department. A Provider Enrollment Agreement must be renewed 70 calendar days prior to the end date of the current Provider Enrollment Agreement unless the provider enrollment is terminated or inactivated by the Department.  
 
  (i) Have a Taxpayer Identification Number or Social Security number that matches the legal name of the independent provider as verified by the Internal Revenue Service or Social Security Administration. 
 
@@ -127,11 +129,11 @@
 
  (m) Personal support workers must complete mandatory training and competency evaluation requirements outlined in OAR chapter 418, division 020. 
 
- (2) EXCLUSIONS. An independent provider may not be authorized to deliver services to an individual in any of the following circumstances: 
+ (2) EXCLUSIONS. An independent provider may not be authorized to deliver services to an individual in any of the following circumstances:  
 
- (a) The independent provider is an employee of ODDS, the Office of Administrative Hearings, or the Oregon Home Care Commission. 
+ (a) The independent provider is an employee of ODDS, the Office of Administrative Hearings, or the Oregon Home Care Commission.  
 
- (b) The independent provider is an employee of the case management entity that delivers services to the individual unless the following apply: 
+ (b) The independent provider is an employee of the case management entity that delivers services to the individual unless the following apply:  
 
  (A) The independent provider was authorized to deliver services as a personal support worker before July 1, 2022; and 
 
@@ -165,15 +167,21 @@
 
  (b) When an independent provider is approved without restrictions following a background check final fitness determination, the approval must meet the provider enrollment requirements for the employment role of the independent provider. 
 
- (c) Background check approval is effective for two years from the date of fitness determination to provide services except in one or more of the following circumstances: 
+ (c) The approval for a background check completed before June 5, 2026, is effective for two years from the date of fitness determination to provide services, except in one or more of the following circumstances: 
 
  (A) A new fitness determination is conducted resulting in a change in approval status. 
 
  (B) The Department has terminated the provider enrollment for the independent provider. 
 
- (d) A case management entity may conduct a background recheck if additional information about an independent provider, such as possible criminal activity or other allegations, is discovered or reported to the case management entity or the Department. 
+ (d) The approval for a background check completed on or after June 5, 2026, is effective for three years from the date of fitness determination to provide services, except in one or more of the following circumstances: 
 
- (e) An independent provider must self-report any potentially disqualifying crimes under OAR 407-007-0281 and potentially disqualifying conditions under OAR 407-007-0290 to the case management entity within 24 hours. 
+ (A) A new fitness determination is conducted resulting in a change in approval status. 
+
+ (B) The provider number is terminated. 
+
+ (e) A case management entity may conduct a background recheck if additional information about an independent provider, such as possible criminal activity or other allegations, is discovered or reported to the case management entity or the Department. 
+
+ (f) An independent provider must self-report any potentially disqualifying crimes under OAR 407-007-0281 and potentially disqualifying conditions under OAR 407-007-0290 to the case management entity within 24 hours. 
 
  (4) ENROLLMENT RESPONSIBILITIES. 
 
@@ -187,7 +195,7 @@
 
  (D) The applicant has demonstrated a lack of skills, knowledge, or ability to adequately or safely provide services. 
 
- (E) The applicant has an unacceptable background check or the background check results in a closed case pursuant to OAR 407-007-0320. 
+ (E) The applicant has an unacceptable background check, or the background check results in a closed case pursuant to OAR 407-007-0320. 
 
  (F) The applicant is on the list of excluded or debarred providers maintained by the Office of the Inspector General (http://exclusions.oig.hhs.gov/). 
 
@@ -252,17 +260,31 @@
  (II) The outcome of the functional needs assessment for an individual indicates the need for assistance with extensive medically-driven services and supports or behaviorally-driven services and supports, and at least 20 hours per day of attendant care support excluding 2:1 support hours. 
 
  (C) A personal support worker who has been certified by the Oregon Home Care Commission to provide enhanced or exceptional supports may not receive the enhanced or exceptional rate when providing services to an individual whose functional needs assessment does not indicate the need for assistance with advanced or extensive medically-driven services and supports or behaviorally-driven services and supports, except as required by the Collective Bargaining Agreement. 
-
  
  
  
  
- Statutory/Other Authority:  ORS 409.050 & 410.598 
+ Statutory/Other Authority:  ORS 409.050, 410.598, 430.662 & 443.004 
  
  
- Statutes/Other Implemented:  ORS 409.010, 410.598, 410.600, 410.606-410.619 & 427.007 
+ Statutes/Other Implemented:  ORS 409.010, 410.598, 410.600, 410.606-410.619, 427.007, 427.101, 430.215, 430.610, 430.662 & 443.004 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ APD 24-2026, amend filed 08/25/2026, effective 09/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -444,44 +466,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

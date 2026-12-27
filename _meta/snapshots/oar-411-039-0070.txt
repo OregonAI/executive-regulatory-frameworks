@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 12/01/2026. 
- 
- 
  
  
  
@@ -86,13 +83,16 @@
  Department of Human Services 
  Aging and People with Disabilities and Developmental Disabilities - Chapter 411 
  
- 
- 
- 
  Division 39 AGENCY WITH CHOICE 
- 411-039-0070 
- Background Checks for Subject Individuals 
  
+ 
+ 
+ 
+ 
+ 
+ 411-039-0070 
+ 
+ Background Checks for Subject Individuals 
  (1) An Agency with Choice must submit a Background Check request for each Subject Individual to the Background Check Unit (BCU), prior to allowing the Subject Individual to work. A Subject Individual must not begin work on a preliminary basis. Preliminary approval is not permitted under these rules. 
 
  (2) The Agency with Choice must comply with OAR 407-007-0200 through 407-007-0370 for all Subject Individuals, as applicable. 
@@ -106,7 +106,6 @@
  (6) Any cost for a Background Check shall be the responsibility of the Agency with Choice and must not exceed the cost charged to the Department. 
 
  (7) The Agency with Choice must notify the BCU, and the Department within 24 hours if any Subject Individual is involved in a potentially disqualifying crime under OAR 407-007-0281 or potentially disqualifying condition under OAR 407-007-0290, ORS 409.025, and 409.027. 
-
  
  
  
@@ -117,6 +116,21 @@
  Statutes/Other Implemented:  ORS 124.050, 443.004, Or Laws 2024, ch. 37 & Or Laws 2026, ch. 59 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ APD 27-2026, amend filed 11/19/2026, effective 11/25/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -148,44 +162,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

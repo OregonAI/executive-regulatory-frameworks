@@ -80,80 +80,135 @@
  
  
  
- 
  Oregon Health Authority 
  Equity and Inclusion Division - Chapter 950 
  
- 
- 
- 
  Division 60 TRADITIONAL HEALTH WORKERS 
+ 
+ 
+ 
+ 
+ 
+ 
  950-060-0010 
+ 
  Definitions
  
- 
- The following definitions apply to OAR 950-060-0000 through 950-060-0160: 
+ For the purposes of these rules, the following definitions apply to OAR 950-060-0000 through 950-060-0160: 
 
- (1) "Authority" means the Oregon Health Authority. 
+ (1) “Applicant” means an individual who applies to the Authority for Traditional Health Worker certification. 
 
- (2) "Authority Approved Training Program" means an organization that provides an education in the core curriculum that meets Authority standards for one or more types of traditional health workers and is approved by the Authority to train those types of traditional health workers. 
+ (2) "Authority" means the Oregon Health Authority (OHA). 
 
- (3) "Birth Doula" means a birth companion who provides personal, nonmedical support to birthing person and their families throughout a birthing person's pregnancy, childbirth, and post-partum experience. 
+ (3) "Authority Approved Training Program" means an entity that has applied for and has received Authority approval to deliver THW education and competency assessment. 
 
- (4) "Birth Doula Certification Organization" is an entity recognized and approved by the Authority for training birth doulas whose educational requirements includes the core curriculum topics described in these rules. 
+ (4) Adult Addictions: A person in addiction recovery who provides support services to people seeking recovery from addiction. 
 
- (5) "Community-Based Organization (CBO)" means a public or private nonprofit organization that is representative of a community or significant segments of a community and engaged in meeting that community's needs in the areas of social, human, or health services. 
+ (5) Adult Mental Health: A person with lived experience of mental health who provide support services to other people with similar experiences. 
 
- (6) "Community Health Worker" has the meaning given that term in ORS 414.025. 
+ (6) "Birth Doula" means a trained, non-clinical birth companion who provides physical, emotional, and informational support to birthing persons and their families throughout pregnancy, childbirth, and the post-partum period. 
 
- (7) "Contact Hour" means an hour of classroom, group, or distance learning training. Contact hour does not include homework time, preparatory reading, or practicum. 
+ (7) “Certification” means a formal recognition issued by the Authority that an applicant has met the competencies and requirements established under these rules. 
 
- (8) “Competencies” mean key skills and applied knowledge necessary for THWs to be effective in the work field and carry out their roles. 
+ (8) "Community-Based Organization (CBO)" means a public or private nonprofit organization that is representative of a community or significant segments of a community and engaged in meeting that community's needs in the areas of social, human, or health services. 
 
- (9) “Equivalent Credit” means an individual fulfills the requirements of a course or combination of courses by completing a relatively comparable course or combination of courses. 
+ (9) "Community Health Worker" means a frontline public health worker who is a trusted member of and/or has a close connection with the communities they serve. Application of term is in ORS 414.025: 
 
- (10) “Family Support Specialist” means an individual who meets qualification criteria adopted under ORS 414.665 and may be either a peer support specialist or a peer wellness specialist who, based on similar life experiences, provides support services to and has experience parenting a child who: 
+ (a) Has expertise or experience in public health; 
+
+ (b) Works in an urban or rural community, either for pay or as a volunteer in association with a local health care system; 
+
+ (c) To the extent practicable, shares ethnicity, language, socioeconomic status and life experiences with the residents of the community the worker serves; 
+
+ (d) Assists members of the community to improve their health and increases the capacity of the community to meet the health care needs of its residents and achieve wellness; 
+
+ (e) Provides health education and information that is culturally appropriate to the individuals being served; 
+
+ (f) Assists community residents in receiving the care they need; 
+
+ (g) May give peer counseling and guidance on health behaviors; and 
+
+ (h) May provide direct services such as first aid or blood pressure screening. 
+
+ (10) “Competency Skills Test” means an assessment of core curriculum standards for Traditional Health Workers evaluating knowledge and skills to practice as a provider. Competency Skills Tests are offered by Authority-approved training programs. 
+
+ (11) "Contact Hour" means an hour of foundational training in a classroom, group, or distance learning training (not pre-recorded). Contact hours do not include homework time, preparatory reading, or practicum. 
+
+ (12) “Continuing Education” means formally recognized units of time spent in structured learning activities that support professional growth and maintain or enhance job ‑ related knowledge and skills. These hours may include participation in a recognized trainings, workshops, courses, webinars, conferences, or certification programs. One hour of documented learning equals one Continued Education Hour. 
+
+ (13) “Doula” means a trained, non-clinical support person who provides continuous physical, emotional, informational support to their client and who meets the qualification criteria adopted by the Oregon Health Authority in accordance with ORS 414.665, which shall include, but not be limited to, the distinct perinatal doula categories of birth doula and postpartum doula. 
+
+ (14) “Equivalent Credit” means an applicant fulfills the requirements of a course or combination of courses by completing a relatively comparable course or combination of courses. 
+
+ (15) “Family Support Specialist” means an individual who meets qualification criteria adopted under ORS 414.025 providing peer delivered services to a family with similar lived experience. A Family Support Specialist is either a Peer Support Specialist or a Peer Wellness Specialist, based on training received.  A Family Support Specialist provides supportive services to and has lived experience parenting a child or youth who: 
 
  (a) Is a current or former consumer of mental health or addiction treatment; or 
 
- (b) Is facing or has faced difficulties in accessing education, health, and wellness services due to mental health or behavioral health barriers. 
+ (b) Is facing or has faced difficulties in accessing education, health, and wellness services 
 
- (11) “Legacy Clause for Traditional Health Workers" means an individual who has never been certified with the Authority before and gets recognition for Certification as a result of their prior training and work experience and fulfillment of all additional requirements for the Legacy clause as set forth in these rules. 
+ due to mental health or behavioral health barriers. 
 
- (12) “Means Counseling” means the use of individual or family, in case of a child, strategies designed to reduce the access, by an individual who is at an elevated risk for suicide, to lethal means, including but not limited to firearms. Application of terms is in ORS 743A.168 and OAR 836-053-1403. 
+ (16) “Indian Health Care Provider (IHCP)” means a health care program operated by the Indian Health Service (IHS) or by an Indian Tribe, Tribal Organization, or Urban Indian Organization (otherwise known as an I/T/U) as those terms are defined in section 4 of the Indian Health Care Improvement Act (25 U.S.C. § 1603). 
 
- (13) “Peer Support Specialist” means an individual providing services to another individual who shares a similar life experience with the peer support specialist (addiction to addiction, mental health condition to mental health condition, family member of an individual with a mental health condition to family member of an individual with a mental health condition. A peer support specialist shall be: 
+ (17) “Legacy Clause" means an individual who has never been certified with the Authority for the worker type they are applying for and may receive recognition for the certification because of their prior training, work experience, volunteer work, and fulfillment of all additional requirements for the Legacy Clause as set forth in these rules. 
 
- (a) A self-identified individual currently or formerly receiving addictions or mental health services; 
+ (18) “Medical Assistance Program” means a program for payment of health services provided to eligible Oregonians, including Medicaid and CHIP services under the OHP Medicaid Demonstration Project and Medicaid and CHIP services under the State Plan, or Healthier Oregon, or Bridge Program, or any other programs that may be prescribed by the Oregon Health Authority from time to time, in accordance with ORS 414.025(17). 
 
- (b) A self-identified individual in recovery from an addiction disorder who meets the abstinence requirements for recovering staff in alcohol or other drug treatment programs; 
+ (19) “Oral Health” has the meaning provided for in OAR 410-123-1060. 
 
- (c) A self-identified individual in recovery from problem gambling. 
+ (20) “Peer Support Specialist” means a certified person as defined in ORS 414.025 providing peer delivered services to an individual or family member with similar lived experience. A Peer Support Specialist may be an individual who self-identifies as currently or formerly receiving addictions or mental health services; or who meets the requirements of a recovered lifestyle from a substance use disorder or other process addictions.  A Peer Support Specialist specializes in Adult Mental Health, Adult Addictions, Family Support or Youth Support.   
 
- (14) "Peer Wellness Specialist" has the meaning given that term in ORS 414.025. 
+ (21) “Peer Wellness Specialist” means certified person as defined in ORS 414.665  providing peer delivered services to an individual or family member with similar lived experience. A Peer Wellness Specialist may be an individual who self-identifies as currently or formerly receiving addictions or mental health services; or who meets the requirements of a recovered lifestyle from a substance use disorder or other process addictions. A Peer Wellness Specialist specializes in Mental Health, Adult Addictions, Family Support or Youth Support. A Peer Wellness Specialist is responsible for: 
 
- (15) “Personal Health Navigator” has the meaning given that term in ORS 414.025. 
+ (a) Supporting an individual in identifying behavioral health service and support needs through community outreach; 
 
- (16) “Registry” means a list maintained by the Authority of traditional health workers certified under these rules. 
+ (b) Assisting individuals with access to available services and resources and addressing barriers to services; 
 
- (17) “Safety Planning” means a process of implementation of a document developed through a collaborative process in which the provider assisted the individual and family, in case of a child, that identified strategies to prevent suicide, overdose, or psychiatric emergency when the risk is elevated or following a period of crisis. Application of terms is in ORS 743A.168 and OAR 836-053-1403. 
+ (c) Providing education and information on health and wellness, including managing chronic health conditions, and mental health and addictions to promote health literacy, self-determination, and choice; promotes advocacy to reduce stigma and discrimination toward consumers of mental health and addictions services; 
 
- (18) “THW Applicant” means an individual who applies to the Authority for traditional health worker certification. 
+ (d) Engaging in other direct services as determined by their scope of practice and professional role to assist individuals in creating and maintaining a self-directed path for recovery, health, and wellness. 
 
- (19) “Traditional Health Worker (THW)” means a community health worker, peer wellness specialist, personal health navigator, peer support specialist, or birth doula not otherwise regulated or certified by the State of Oregon. 
+ (22) “Personal Health Navigator” means an individual who meets qualification criteria adopted by the authority under ORS 414.665 and who provides information, assistance, tools and support to enable a patient to make the best health care decisions in the patient’s particular circumstances and in light of the patient’s needs, lifestyle, combination of conditions and desired outcomes. 
 
- (20) “Training Program Applicant” means an organization or entity that applies for Authority approval of its training program and curricula for any of the traditional health worker types. 
+ (23) “Prior Authorization” means payment authorization for specified medical services or items given by Authority staff or its contracted agencies prior to provision of the service. A physician referral is not a Prior Authorization. OAR 410-120-0000. 
 
- (21) “Verifiable Evidence” means a pay statement, services contract, student practicum, volunteer time log, or other documentation reflecting hours worked or volunteered. 
+ (24) “Registry” means a list maintained by the Authority of Traditional Health Workers certified under these rules and recognized by the state of Oregon. The Registry is the official list of THWs who have met certification and enrollment requirements and under these rules and who are in good standing. 
 
- (22) “Youth Support Specialist” means an individual who meets qualification criteria adopted under ORS 414.665 and may be either a peer support specialist or a peer wellness specialist and who, based on a similar life experience, provides supportive services to an individual who: 
+ (25) “Reciprocity” means formal recognition granted by the Authority allowing practice rights to applicants licensed or certified outside of Oregon. 
 
- (a) Is not older than 30 years old, and 
+ (26) “Safety Planning” means a collaborative and person-centered process used to identify coping strategies, supportive relationships, resources and individualized supports during periods of elevated distress, crisis, or increased risk. Safety planning conducted by THWs shall be non-clinical, strength based and developed in partnership with the family or individual receiving support. Application of terms is in OAR 836-053-1403 (13). 
+
+ (27) “Traditional Health Worker (THW)” means an applicant who is at least 18 years old who has been approved by the Authority to provide community-based health, clinic-based, or social support services. THWs include Community Health Worker; Peer Wellness Specialists in Adult Addictions, Adult Mental Health, Youth Support or Family Support; Peer Support Specialists in Adult Addictions, Adult Mental Health, Youth Support or Family Support; Personal Health Navigators; Tribal Traditional Health Workers; and Doulas. 
+
+ (28) “Training Program Applicant” means an organization or entity that applies for Authority approval of its training program and curricula for any of the Traditional Health Worker types. 
+
+ (29) “Tribal Traditional Health Worker” means an individual who meets qualification criteria adopted by the authority under ORS 414.665 and who: 
+
+ (a) Has expertise or experience in public health; 
+
+ (b) Works in an Indian Health Care Provider (IHCP) clinic, either for pay or as a volunteer in association with a local health care system; 
+
+ (c) To the extent practicable, shares ethnicity, language, socioeconomic status and life experiences with the residents of the community the worker serves; 
+
+ (d) Assists individuals of the community to improve their health, including physical, behavioral and oral health, and increases the capacity of the community to meet the health care needs of its residents and achieve wellness; 
+
+ (e) Provides health education and information that is culturally appropriate to the individuals being served; 
+
+ (f) Assists community residents in receiving the care they need; 
+
+ (g) May give peer counseling and guidance on health behaviors; and 
+
+ (h) May provide direct services, such as Tribal-Based Practices 
+
+ (30) “Verifiable Evidence” means a pay statement, services contract, student practicum, volunteer time log, or other documentation reflecting hours worked or volunteered. Verifiable evidence will not include college credits as qualification hours. 
+
+ (31) “Youth Support Specialist” means certified person as defined in ORS 414.665 providing peer delivered services to an individual or family member with similar lived experience. A Youth Support Specialist is either a Peer Support Specialist or a Peer Wellness Specialist, based on training received. Youth Support Specialists do not provide childcare or primary behavioral management services.  A Youth Support Specialist provides developmentally appropriate, non-clinical support services rooted in mutuality, shared lived experience, and positive youth development principles to an individual who: 
+
+ (a) Is not older than 30 years old; and 
 
  (b) Is a current or former consumer of mental health or addiction treatment; or 
 
- (c) Is facing or has faced difficulties in accessing education, health, and wellness services due to mental health or behavioral health barriers; 
-
+ (c) Is facing or has faced difficulties in accessing education, health, and wellness services due to mental health or behavioral health barriers. 
  
  
  
@@ -164,6 +219,21 @@
  Statutes/Other Implemented:  181.537, 414.665 & ORS 414.635 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ EID 2-2026, amend filed 09/30/2026, effective 10/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -276,44 +346,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

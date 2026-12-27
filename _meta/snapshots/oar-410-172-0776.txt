@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 02/15/2027. 
- 
- 
  
  
  
@@ -86,13 +83,18 @@
  Oregon Health Authority 
  Health Systems Division: Medical Assistance Programs - Chapter 410 
  
- 
- 
- 
  Division 172 MEDICAID PAYMENT FOR BEHAVIORAL  HEALTH SERVICES 
- 410-172-0776 
- State Plan Personal Care Program Definitions 
  
+ 
+ 
+ 
+ 
+ 
+ 410-172-0776 
+ 
+   Temporary rule language in effect until 02/15/2027. 
+ 
+ State Plan Personal Care Program Definitions 
  In addition to the defined words in OAR 410-172-0600, the definitions in this rule apply to OARs 410-172-0775 through OAR 410-172-0840, which apply to SPPC Program. If a word defined in this rule conflicts with a word defined in 410-172-0600, the word defined in this rule will apply.  
 
  (1) “Agency with Choice” means an organization licensed by the Oregon Health Authority in accordance with OAR chapter 309, division 045 that provides the Agency with Choice services.   
@@ -234,7 +236,6 @@
  (31) “Termination” means a sanction prohibiting a provider’s participation in the Authority’s programs by cancelling the Authority-assigned billing number and agreement for a personal care attendant or Agency with Choice. No payments, Title XIX, or state funds will be made for services provided on and after the date of termination. An Agency with Choice may also have their license denied, suspended, or revoked as outlined in OAR 309-045-0320.  
 
  (32) "Unwelcome Nuisance to the Workplace" includes, but is not limited to, unwelcome guests or pets invited by a personal care attendant or a direct support worker into an individual’s home, unwelcome behaviors, or unwelcome items resulting in the individual’s dissatisfaction or a personal care attendant’s or a direct support worker's inattention to the individual's required service needs.  
-
  
  
  
@@ -252,8 +253,8 @@
  
  
  
- 
  DMAP 36-2026, temporary amend filed 08/20/2026, effective 08/20/2026 through 02/15/2027 
+ 
  
  
  
@@ -276,44 +277,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

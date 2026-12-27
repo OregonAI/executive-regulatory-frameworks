@@ -80,17 +80,19 @@
  
  
  
- 
  Oregon Health Authority 
  Health Systems Division: Medical Assistance Programs - Chapter 410 
  
- 
- 
- 
  Division 123 DENTAL/DENTURIST SERVICES 
- 410-123-1620 
- Coding and Documentation 
  
+ 
+ 
+ 
+ 
+ 
+ 410-123-1620 
+ 
+ Coding and Documentation 
  (1) Providers must use the standardized code sets adopted by the Health Insurance Portability and Accountability Act (HIPAA) and the Centers for Medicare and Medicaid Services (CMS), and by the Chapter 410 Division 120 rules. 
 
  (2) Unless otherwise directed in this Chapter 410, Division 123 rule, providers must accurately code claims according to the national standards in effect for the date the service(s) was provided. National Code Set issuance alone may not be construed as coverage or a covered service by the Authority. 
@@ -132,7 +134,6 @@
  (c) Providers must keep records for seven (7) years. Providers contracted with a CCO must meet the record retention requirements in OAR 410-141-3520; and 
 
  (d) Providers must have in each client’s medical record a detailed description of the clinical indications and dental necessity of the dental service(s), including, but not limited to, the tooth number(s), surface(s), pocket depth(s), and radiographs. The provider must annotate the clinical record each time a service is provided and sign and date the record prior to submitting a claim for payment. 
-
  
  
  
@@ -143,6 +144,21 @@
  Statutes/Other Implemented:  ORS 414.065 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DMAP 59-2026, amend filed 12/17/2026, effective 01/01/2027 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -233,42 +249,6 @@ OMAP 23-1999, f. & cert. ef. 4-30-99
  
  
  
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

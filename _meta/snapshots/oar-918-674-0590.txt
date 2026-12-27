@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 12/27/2026. 
- 
- 
  
  
  
@@ -86,13 +83,16 @@
  Department of Consumer and Business Services 
  Building Codes Division - Chapter 918 
  
- 
- 
- 
  Division 674 PREFABRICATED CONSTRUCTION 
- 918-674-0590 
- Plan Requirements
  
+ 
+ 
+ 
+ 
+ 
+ 918-674-0590 
+ 
+ Plan Requirements
  
  (1) General plan requirements. 
 
@@ -104,7 +104,7 @@
 
  (2) Plan review application. 
 
- (a) Plans must be submitted with a completed division-approved application form along with applicable fees required in OAR 918-674-0730. 
+ (a) Plans must be submitted with a completed division-approved application form along with applicable fees required in OAR 918-674-0740. 
 
  (b) Plans must include, but are not limited to, applicable requirements for structural and architectural designs, engineering calculations, specifications, electrical designs, plumbing designs, mechanical designs, and other data necessary to demonstrate compliance with division requirements. 
 
@@ -124,7 +124,7 @@
 
  (a) Design options to a base plan are allowed. See definition of design option in OAR 918-674-0510. 
 
- (b) A maximum of six design options is allowed for each base plan. A design option may not change the base plan in any of the following ways: 
+ (b) A maximum of six design options are allowed for each base plan. A design option may not change the base plan in any of the following ways: 
 
  (A) Change a building’s occupancy classification or use; 
 
@@ -134,7 +134,7 @@
 
  (D) Change the approved engineering of the base plan. 
 
- (c) Design options must be submitted using a division-approved application form along with fees as specified in OAR 918-674-0730. Design options may be submitted at the same time as a base plan submittal or may be submitted later. A design option may not be included on the same plan review application as the base plan review application; it must be submitted separately. 
+ (c) Design options must be submitted using a division-approved application form along with fees as specified in OAR 918-674-0740. Design options may be submitted at the same time as a base plan submittal or may be submitted later. A design option may not be included on the same plan review application as the base plan review application; it must be submitted separately. 
 
  (d) Plans for a design option must be prepared according to the same requirements as a base plan. Plans for a design option need only be for the specific variation to which the design option applies. Plans must clearly indicate the location, nature and extent of the work proposed. The plans must show in detail that they conform to the applicable provisions of Oregon adopted specialty codes. 
 
@@ -144,9 +144,9 @@
 
  (a) The division’s policy is that prefabricated buildings must be substantially completed by the manufacturer at the manufacturing facility with minimal elements to be completed at the building site. The division may allow certain factory construction to be completed and inspected at the building site. Plans for a prefabricated building intending to have factory construction completed at the building site must be identified as an “incomplete structure” as defined in OAR 918-674-0510. 
 
- (b) The procedure to communicate construction elements intended to be completed at the building site may only be those items listed on a division-approved Notice to Local Enforcement Agency form. This form contains typical elements intended for a local building department to inspect. The division may allow additional construction items to be included on a Notice to Local Enforcement Agency, provided that the manufacturer provides reasonable justification and need for the construction to be completed at the building site. These additional elements may only be inspected by the division. The division reserves the right to deny any additional construction elements submitted on a Notice to Local Enforcement Agency form that exceeds reasonable division limitations or is outside the scope of the division’s authority. 
+ (b) The procedure to communicate construction elements intended to be completed at the building site may only be those items listed on a division-approved Notice to Local Enforcement Agency form. This form contains typical elements intended for a local building department to inspect. The division may allow additional construction items to be included on a Notice to Local Enforcement Agency provided the manufacturer provides reasonable justification and need for the construction to be completed at the building site. These additional elements may only be inspected by the division. The division reserves the right to deny any additional construction elements submitted on a Notice to Local Enforcement Agency form that exceeds reasonable division limitations or is outside the scope of the division’s authority. 
 
- (c) A Notice to Local Enforcement Agency form must be submitted with the base plan submittal package along with the fee required in OAR 918-674-0730. The Notice to Local Enforcement Agency form may not be altered or modified by the applicant and may not contain any of the site inspection items identified in OAR 918-674-00540. A division approved form altered or modified by the applicant will not be accepted. 
+ (c) A Notice to Local Enforcement Agency form must be submitted with the base plan submittal package along with the fee required in OAR 918-674-0740. The Notice to Local Enforcement Agency form may not be altered or modified by the applicant and may not contain any of the site inspection items identified in OAR 918-674-0540. A division approved form altered or modified by the applicant will not be accepted. 
 
  (d) A Notice to Local Enforcement Agency form submitted after plans have been approved by the division must be reviewed and approved by the division. Division approval is required prior to final inspection by the division where applicable, or prior to any final approval and issuance of a certificate of occupancy by a local building department. Manufacturers are responsible for providing a copy of division-approved plans identifying the work to be completed at the building site for each incomplete structure. 
 
@@ -174,16 +174,15 @@
 
  (b) Approved plans will also include a division-issued Notice of Plan Review document. The Notice of Plan Review document is part of the approved plans and must be available for the purposes of completing required inspections either at the manufacturing facility or at the building site. 
 
- (c) One set of approved plans is retained by the division, and one set of approved plans is returned to the applicant. The applicant’s set of plans must be kept at the place of manufacture and must be made available during inspection. 
+ (c) One set of approved plans is retained by the division and one set of approved plans is returned to the applicant. The applicant’s set of plans must be kept at the place of manufacture and must be made available during inspection. 
 
  (8) Records required. The manufacturer must maintain a permanent record of construction documents, by serial number, of all units manufactured. The division retains approved plans according to the division’s records retention policy. 
 
- (9) If a manufacturer fails to renew its registration with the division, all division approvals of plans and manuals and unused insignia become invalid. 
+ (9) If a manufacturer fails to renew its registration with the division , all division approvals of plans and manuals and unused insignia become invalid. 
 
  (10) In addition to the plans described in this rule, the division may, when deemed necessary, require the manufacturer of prefabricated components and prefabricated component buildings to submit an installation manual or installation instructions for division approval. 
 
  [Publications: Publications referenced are available from the agency.] 
-
  
  
  
@@ -194,6 +193,21 @@
  Statutes/Other Implemented:  ORS 455.110 & ORS 455.705 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ BCD 15-2026, amend filed 09/30/2026, effective 10/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -247,44 +261,6 @@ DC 9-1982, f. & cert. ef. 3-1-82, Renumbered from 814-050-0065
  
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

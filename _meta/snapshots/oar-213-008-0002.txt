@@ -79,18 +79,20 @@
  
  
  
- 
  Oregon Criminal Justice Commission 
  Chapter 213 
  
  
- 
- 
- 
  Division 8 DEPARTURES 
- 213-008-0002 
- Departure Factors
  
+ 
+ 
+ 
+ 
+ 
+ 213-008-0002 
+ 
+ Departure Factors
  
  (1) Subject to the provisions of sections (2) and (3) of this rule, the following nonexclusive list of mitigating and aggravating factors may be considered in determining whether substantial and compelling reasons for a departure exist: 
 
@@ -142,6 +144,8 @@
 
  (L) Disproportionate impact (for Theft I under ORS 164.055, and Aggravated Theft I under ORS 164.057). 
 
+ (M) The person was wearing body armor in the course of and in furtherance of the crime, or to facilitate the immediate flight therefrom. 
+
  (2) If a factual aspect of a crime is a statutory element of the crime or is used to subclassify the crime on the Crime Seriousness Scale, that aspect of the current crime of conviction may be used as an aggravating or mitigating factor only if the criminal conduct constituting that aspect of the current crime of conviction is significantly different from the usual criminal conduct captured by the aspect of the crime. 
 
  (3) Any aspect of the current crime of conviction which serves as a necessary element of a statutory mandatory sentence may not be used as an aggravating factor if that aspect is also used to impose the mandatory sentence. 
@@ -151,7 +155,6 @@
  (a) The offender caused damage to property during the commission of the theft and the cost to restore the damaged property to the condition the property was in immediately before the theft is more than three times the value of the property that was the subject of the theft; or 
 
  (b) The theft of the property creates a hazard to public health or safety or the environment. 
-
  
  
  
@@ -159,9 +162,24 @@
  Statutory/Other Authority:  ORS 137.667 
  
  
- Statutes/Other Implemented:  ORS 137.667 - 137.669, SB 570 (2009), SB 124 (2013) & SB 577 (2019) 
+ Statutes/Other Implemented:  ORS 137.667 - 137.669, SB 570 (2009), SB 124 (2013), SB 577 (2019) & SB 610 (2023 Regular Session) 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ CJC 3-2026, amend filed 10/02/2026, effective 10/02/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -274,44 +292,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

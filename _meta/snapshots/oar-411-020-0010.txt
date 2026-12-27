@@ -80,19 +80,21 @@
  
  
  
- 
  Department of Human Services 
  Aging and People with Disabilities and Developmental Disabilities - Chapter 411 
  
- 
- 
- 
  Division 20 ADULT PROTECTIVE SERVICES — GENERAL 
+ 
+ 
+ 
+ 
+ 
+ 
  411-020-0010 
+ 
  Authority and Responsibility
  
- 
- The Department is granted with the statutory authority and responsibility for the delivery and administration of programs and services relating to older adults and adults with physical disabilities, including adult protective services. These rules detail the components of the Adult Protective Services process. Specific authorizing statutes include: 
+ The Department is granted statutory authority and responsibility for the delivery and administration of programs and services for older adults and adults with physical disabilities, including Adult Protective Services (APS). The Department has the authority to interpret APS-related statutes, rules, and policies, and set standardized work procedures. These rules detail the APS process. Specific authorizing statutes include: 
 
  (1) GENERAL ADULT PROTECTIVE SERVICES. 
 
@@ -106,40 +108,62 @@
 
  (2) ADULT FOSTER HOMES. 
 
- (a) ORS 443.767 requires the Department to promptly investigate any complaint that a resident of an adult foster home has been injured, abused, or neglected and is in imminent danger, or has died or been hospitalized, and any complaint alleging the existence of any circumstances that may result in injury, abuse, or neglect of a resident and may place the resident's health or safety in imminent danger. 
+ (a) ORS 443.767 requires the Department to promptly investigate any complaint alleging that a resident of an adult foster home has been injured, abused, neglected, is in imminent danger, has died or been hospitalized; and to investigate any complaint alleging circumstances that may result in injury, abuse, or neglect and may place the resident’s health or safety in imminent danger. 
 
- (b) OAR 411-050-0665 details the steps for filing, investigating, and documenting complaints in Adult Foster Homes. 
+ (b) OAR 411-052-0005 details the steps for filing, investigating, and documenting complaints in Adult Foster Homes. 
 
  (3) RESIDENTIAL CARE AND ASSISTED LIVING FACILITIES. 
 
- (a) ORS 443.435 allows the Department access to a facility to determine whether it is maintained and operated in accordance with ORS 443.400 to 443.455 and 443.991(2) and the rules in OAR chapter 411, division 054. 
+ (a) ORS 443.416 allows the Department access to a facility to determine whether it is maintained and operated in accordance with ORS 443.400 to 443.455 and 443.991(2) and the rules in OAR chapter 411, division 054. 
 
  (b) OAR 411-054-0105 details methods for conducting inspections and investigations in residential care and assisted living facilities. 
 
  (4) ELDER ABUSE. 
 
- (a) ORS 124.050 to 124.095 mandates reports and investigations of reportedly abused older adults. 
+ (a) ORS 124.050 to 124.095 mandates reports and investigations of alleged abuse of older adults. 
 
- (b) These rules detail the procedures for reporting, investigating, and documenting alleged abuse or self-neglect of older adults. 
+ (b) These rules detail the procedures for reporting, investigating, and documenting alleged abuse of older adults. 
 
- (5) ADULTS WHO RECEIVE MEDICAID SERVICES. 
+ (5) ADULTS WITH PHYSICAL DISABILITIES. 
 
- (a) Section 1915(c) of the Social Security Act, Home and Community-Based Services (HCBS) Waiver (see Waiver Survey, Appendix Item G-1-a) mandates the Department to take reports of and investigate critical incidents (e.g., abuse, neglect, and exploitation) that reportedly occur to Medicaid recipients, and develop strategies to reduce or prevent future incidents. 
+ (a) ORS 409.010, ORS 410.020, ORS 410.040, and ORS 410.070 mandate the Department to provide Adult Protective Services and investigation to adults with physical disabilities. 
+
+ (b) ORS 124.050 (4) and (13) mandates reports and investigations of reportedly abused adults with physical disabilities for Financial Exploitation and Verbal Abuse. 
+
+ (c) These rules detail the procedures for reporting, investigating, and documenting alleged abuse or self-neglect of adults with physical disabilities. 
+
+ (6) APS-ELIGIBLE ADULTS WHO RECEIVE MEDICAID SERVICES. 
+
+ (a) Section 1915(c) of the Social Security Act, Home and Community-Based Services (HCBS) Waiver (see Waiver Survey, Appendix Item G-1-a) mandates the Department to take reports of and investigate critical incidents, including abuse, that reportedly occur to Medicaid recipients, and develop strategies to reduce or prevent future incidents. 
 
  (b) ORS 124.070, 409.010, 410.020, 410.040, 410.070, and 443.767 provide the Department with authority to designate Adult Protective Services as under these rules. 
 
  (c) OAR 411-065-0000 to 411-065-0050 details APD contracted services for recipients of Medicaid services. 
-
  
  
  
  
- Statutory/Other Authority:  ORS 124.055, 124.065, 124.070, 409.010, 410.020, 410.040, 410.070, 411.060, 411.116, 443.450 & 443.765, 443.767 
+ Statutory/Other Authority:  ORS 124.055, 124.065, 124.070, 409.010, 410.020, 410.040, 410.070, 411.060, 411.116, 443.450, 443.765 & 443.767 
  
  
- Statutes/Other Implemented:  ORS 124.050 - 124.095, 179.040, 409.010, 410.020, 410.040 & 410.070, 411.060, 411.116 
+ Statutes/Other Implemented:  ORS 124.050 - 124.095, 179.040, 409.010, 410.020, 410.040, 410.070, 411.060 & 411.116 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ APD 25-2026, amend filed 09/30/2026, effective 10/15/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -199,44 +223,6 @@ AFS 5-1980, f. & cert. ef. 1-25-80
  
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

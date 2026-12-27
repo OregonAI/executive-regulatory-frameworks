@@ -79,24 +79,26 @@
  
  
  
- 
  Department of Environmental Quality 
  Chapter 340 
  
  
- 
- 
- 
  Division 209 PUBLIC PARTICIPATION 
- 340-209-0080 
- Issuance or Denial of a Permit
  
+ 
+ 
+ 
+ 
+ 
+ 340-209-0080 
+ 
+ Issuance or Denial of a Permit
  
  (1) Following the public comment period and public hearing, if one is held, DEQ will take action upon the matter as expeditiously as possible. Before taking such action, DEQ will prepare a written response to address each relevant, distinct issue raised during the comment period and raised during the hearing on the record. 
 
  (2) DEQ will make a record of the public comments, including the names and affiliation of persons who commented, and the issues raised during the public participation process. The public comment records may be in summary form rather than a verbatim transcript. The public comment records are available to the public at the DEQ office processing the permit. 
 
- (3) The applicant may submit a written response to any comments submitted by the public within 10 working days after DEQ provides the applicant with a copy of the written comments received by DEQ. DEQ will consider the applicant's response in making a final decision. 
+ (3) The applicant may submit a written request to provide their own response to public comments. A request to provide a response to public comments must be received by DEQ no later than 10 calendar days after the close of the public comment period. When a timely request is received by DEQ, the applicant may submit a written response to any comments submitted by the public within 10 working days after DEQ provides the applicant with a copy of the written comments received by DEQ. DEQ will consider the applicant's response in making a final decision. 
 
  (4) After considering the comments, DEQ may adopt or modify the provisions requested in the permit application. 
 
@@ -107,7 +109,6 @@
  (7) A request for a hearing to challenge a DEQ decision under section (5) or (6) must be in writing and state the grounds for the request. The hearing will be conducted as a contested case hearing in accordance with ORS 183.413 through 183.470 and OAR chapter 340, division 11. 
 
  [NOTE: This rule is included in the State of Oregon Clean Air Act Implementation Plan that EQC adopted under OAR 340-200-0040.] 
-
  
  
  
@@ -118,6 +119,21 @@
  Statutes/Other Implemented:  ORS 183.413, 183.415, 468.065, 468A.035, 468A.040 & 468A.310 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DEQ 12-2026, amend filed 10/13/2026, effective 10/14/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -156,42 +172,6 @@
  
  
  
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

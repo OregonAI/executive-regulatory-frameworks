@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 09/28/2026. 
- 
- 
  
  
  
@@ -86,13 +83,16 @@
  Department of Human Services 
  Child Welfare Programs - Chapter 413 
  
- 
- 
- 
  Division 200 RESOURCE HOME CERTIFICATION 
- 413-200-0292 
- Responsibilities When a Certified Family Moves
  
+ 
+ 
+ 
+ 
+ 
+ 413-200-0292 
+ 
+ Responsibilities When a Certified Family Moves
  
  (1) When the resource parent moves to another residence in the State of Oregon, the Department terminates the certification. The Department may issue a new certification for the new residence after the activities described in this section have been completed. Within 10 business days, the Department must complete the following actions: 
 
@@ -121,7 +121,6 @@
  (b) A certifier must complete the actions described in section (6) of this rule. 
 
  (3) When a resource parent intends to move outside the State of Oregon and the child placed in the home by the Department has been approved to remain with the resource parent , OAR 413-040-0200 to 413-040-0330 applies. 
-
  
  
  
@@ -132,6 +131,21 @@
  Statutes/Other Implemented:  ORS 418.015, ORS 418.016, ORS 418.315, ORS 418.625, ORS 418.005, ORS 409.010, ORS 418.627, ORS 418.630, ORS 418.635, ORS 418.640, ORS 418.642, ORS 418.643, ORS 418.644, ORS 418.645, ORS 418.647 & ORS 418.648 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ CWP 64-2026, amend filed 08/19/2026, effective 09/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -352,44 +366,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

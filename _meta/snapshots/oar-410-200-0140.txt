@@ -80,17 +80,19 @@
  
  
  
- 
  Oregon Health Authority 
  Health Systems Division: Medical Assistance Programs - Chapter 410 
  
- 
- 
- 
  Division 200 ELIGIBILITY FOR HEALTH SYSTEMS DIVISION MEDICAL PROGRAMS 
- 410-200-0140 
- Eligibility for Residents of a Public Institution
  
+ 
+ 
+ 
+ 
+ 
+ 410-200-0140 
+ 
+ Eligibility for Residents of a Public Institution
  
  (1) A resident of a public institution is not eligible for Health System Division (HSD) Medical Program benefits, except as follows: 
 
@@ -119,7 +121,6 @@
  (d) Once benefits are reinstated as described in subsection (2)(b) of this rule, a redetermination of eligibility shall be processed unless benefits are restored on a case where the existing renewal date is more than two (2) calendar months beyond the month in which the action is being taken. 
 
  (3) For individuals enrolled in OHP Bridge – Basic Health Program who become a resident of a public institution, benefits shall be terminated effective the day following the day on which they became a resident of a public institution except that coverage shall be maintained while the individual’s charges are pending disposition. In order to regain eligibility for OHP Bridge-Basic Health Program following release from the public institution, the individual must reapply. 
-
  
  
  
@@ -130,6 +131,21 @@
  Statutes/Other Implemented:  ORS 411.070, 411.404, 411.439, 411.443, 411.445, 411.816, 412.014, 412.049 & 414.426 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DMAP 69-2026, amend filed 12/24/2026, effective 01/01/2027 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -320,44 +336,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

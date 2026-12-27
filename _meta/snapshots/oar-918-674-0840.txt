@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 12/27/2026. 
- 
- 
  
  
  
@@ -86,13 +83,16 @@
  Department of Consumer and Business Services 
  Building Codes Division - Chapter 918 
  
- 
- 
- 
  Division 674 PREFABRICATED CONSTRUCTION 
- 918-674-0840 
- Conflict of Interest and Collusion
  
+ 
+ 
+ 
+ 
+ 
+ 918-674-0840 
+ 
+ Conflict of Interest and Collusion
  
  (1) A prefabricated third-party agency and its agents must be free of any conflicts of interest, affiliation, influence, collusion, control or fraud involving any supplier or manufacturer of prefabricated buildings with whom it has contracted to perform plan review or inspection services. This prohibition must include, but not be limited to, the following: 
 
@@ -115,7 +115,6 @@
  (b) The employment status of any supplier or manufacturing personnel must be free of influence or control by any prefabricated third-party agency; 
 
  (c) No employee or officer of a supplier or manufacturer may perform consulting or engineering services for the same prefabricated third-party agency with whom it has contracted to perform plan review or inspection services. 
-
  
  
  
@@ -126,6 +125,21 @@
  Statutes/Other Implemented:  ORS 455.705 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ BCD 15-2026, amend filed 09/30/2026, effective 10/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -181,44 +195,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

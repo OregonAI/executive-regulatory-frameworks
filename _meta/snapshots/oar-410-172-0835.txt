@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 02/15/2027. 
- 
- 
  
  
  
@@ -86,13 +83,18 @@
  Oregon Health Authority 
  Health Systems Division: Medical Assistance Programs - Chapter 410 
  
- 
- 
- 
  Division 172 MEDICAID PAYMENT FOR BEHAVIORAL  HEALTH SERVICES 
- 410-172-0835 
- Person-centered Service Planning, Coordinating and Monitoring 
  
+ 
+ 
+ 
+ 
+ 
+ 410-172-0835 
+ 
+   Temporary rule language in effect until 02/15/2027. 
+ 
+ Person-centered Service Planning, Coordinating and Monitoring 
  (1) When the needs-based assessment demonstrates that personal care services are medically necessary and appropriate, the service coordinator will develop a person-centered service plan (PCSP). The individual has the right, but is not required to, participate in the development of the PCSP.  
 
  (2)  A completed PCSP must identify the tasks for which an individual requires assistance and the number of authorized service hours, and individual’s natural supports who currently meet some or all the individual’s service needs.  
@@ -150,7 +152,6 @@
  (d) The individual is unable to fulfill employer or co-employer responsibilities, as applicable, and does not have an authorized representative to perform those responsibilities.  
 
  (6) The service coordinator shall provide the individual or the individual’s representative with information on service alternatives and assist with exploring other options when a PCA or a DSW employed by an AWC is not authorized. Eligible individuals have free choice of qualified providers of in-home care services.  
-
  
  
  
@@ -168,53 +169,15 @@
  
  
  
- 
  DMAP 36-2026, temporary adopt filed 08/20/2026, effective 08/20/2026 through 02/15/2027 
  
  
  
  
-
-
- 
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
  
 
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
 
+ 
  
  
  

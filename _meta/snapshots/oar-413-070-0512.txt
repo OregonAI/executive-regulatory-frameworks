@@ -80,17 +80,19 @@
  
  
  
- 
  Department of Human Services 
  Child Welfare Programs - Chapter 413 
  
- 
- 
- 
  Division 70 SUBSTITUTE CARE 
- 413-070-0512 
- Development and Review of the Permanency Plan and Concurrent Permanent Plan
  
+ 
+ 
+ 
+ 
+ 
+ 413-070-0512 
+ 
+ Development and Review of the Permanency Plan and Concurrent Permanent Plan
  
  (1) When developing the permanency plan and concurrent permanent plan, the caseworker must complete all of the following actions: 
 
@@ -98,7 +100,7 @@
 
  (b) Review the plan every 90 days, pursuant to OAR 413-040-0005 to 413-040-0032. 
 
- (c) Involve a team of individuals knowledgeable about the needs of the child or young adult in the development and ongoing assessment of the most appropriate permanency plan and concurrent permanent plan for the child or young adult. The team must include all of the following: 
+ (c) Involve a team of individuals knowledgeable about the needs of the child or young adult in the development and ongoing assessment of the most appropriate permanency plan and concurrent permanent plan for the child or young adult. The team must include those listed below in (A-G) and may include those listed in (H): 
 
  (A) The parents, unless a supervisor approves not including a specified parent because the contact may compromise the safety of a child or young adult or another individual; parental rights have been terminated; or the parent has signed a release and surrender agreement. 
 
@@ -110,7 +112,7 @@
 
  (E) The attorney of the child or young adult. 
 
- (F) A representative of the Indian child's tribe , if there is reason to know the child is an Indian child pursuant to OAR 413-115-0060 . 
+ (F) A representative of the Indian child's   Tribe , if the Department knows or has  reason to know the child is an Indian child pursuant to OAR 413-115-0060 . 
 
  (G) A member of the RCWAC, if the child is a refugee child. 
 
@@ -142,7 +144,7 @@
 
  (E) Identify and consider which concurrent permanent plan best meets the current and lifelong safety, permanency, and well-being needs of the child or young adult in the following preferential order: 
 
- (i) Tribal customary adoption, if the Department knows or has reason to know that the child is an Indian child and when the Indian child’s tribe consents to the tribal customary adoption . 
+ (i) Tribal customary adoption, if the Department knows or has reason to know that the child is an Indian child and when the Indian child’s Tribe consents to the tribal customary adoption . 
 
  (ii) Adoption. 
 
@@ -156,26 +158,25 @@
 
  (f) Determine which permanency plan best meets the safety, permanency, and well-being needs of the child or young adult and provides the child or young adult with support and connection in adulthood, and document the basis for the determination. 
 
- (g) Submit a recommendation to the permanency committee as required in OAR 413-070-0516 , unless the proposed permanency plan is tribal customary adoption , which does not require the review of the permanency committee , or the Central Office Guardianship Committee as required in OAR 413-070-0668. 
+ (g) Submit a recommendation to the  permanency committee  as required in OAR 413-070-0516, unless the proposed  permanency plan  is adoption, guardianship, or Tribal customary adoption , which does not require the review of the  permanency committee . 
 
- (h) Obtain the approval of a legal assistance specialist before recommending to the court a change of the permanency plan to adoption . 
+ (h) Obtain the approval of a legal assistance specialist before recommending to the court a change of the permanency plan to adoption or guardianship  pursuant to OAR 413-110-0330 or 413-070-0670 . 
 
- (i) Consult with the Indian child’s tribe about their preferred permanency plan and, if the tribe’s preferred permanency plan is tribal customary adoption , obtain the approval of the Indian child’s tribe before recommending to the court a change of the permanency plan to tribal customary adoption . 
+ (i) Consult with the Indian child’s   Tribe about their preferred permanency plan and, if the Tribe’s preferred permanency plan is tribal customary adoption , obtain the approval of the Indian child’s   Tribe before recommending to the court a change of the permanency plan to tribal customary adoption . 
 
- (2) Participants in the development and review process must be informed of all of the following: 
+ (2) The child’s team as described in subsection (1)(c) of this rule must be informed of all of the following: 
 
  (a) The purpose of permanency and concurrent planning. 
 
  (b) The timelines under which the Department pursues permanency pursuant to federal and state law. 
 
- (c) The resources which may be available to relatives when adoption or guardianship is a permanency plan. 
+ (c) The resources which may be available to the potential guardian or potential adoptive resource when adoption or guardianship is the permanency plan. 
 
- (3) If the court approves tribal customary adoption as the permanency plan of the Indian child and the Indian child’s tribe consents to the tribal customary adoption , the Department must provide the Indian child’s tribe and proposed tribal customary adoptive parents with a written report regarding the Indian child, including, to the extent not otherwise prohibited by federal or state law: 
+ (3) If the court approves tribal customary adoption as the permanency plan of the Indian child and the Indian child’s   Tribe consents to the tribal customary adoption , the Department must provide the Indian child’s   Tribe and proposed tribal customary adoptive parents with a written report regarding the Indian child, including, to the extent not otherwise prohibited by federal or state law: 
 
  (a) The medical background, if known, of the child’s parents; and 
 
  (b) The child’s educational information, developmental history and medical background, including all known diagnostic information, current medical reports and any psychological evaluations. 
-
  
  
  
@@ -186,6 +187,21 @@
  Statutes/Other Implemented:  ORS 418.005 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ CWP 70-2026, amend filed 09/24/2026, effective 09/25/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -358,44 +374,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

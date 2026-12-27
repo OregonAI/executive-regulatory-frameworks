@@ -79,18 +79,20 @@
  
  
  
- 
  Oregon Criminal Justice Commission 
  Chapter 213 
  
  
- 
- 
- 
  Division 17 CRIME SERIOUSNESS SCALE 
- 213-017-0011 
- Crime Category 1
  
+ 
+ 
+ 
+ 
+ 
+ 213-017-0011 
+ 
+ Crime Category 1
  
  The following offenses are classified at crime category 1 on the Crime Seriousness Scale: 
 
@@ -122,49 +124,60 @@
 
  (14) ORS 475.993(2)(a) — FAILURE TO MAINTAIN RECORDS OF CONTROLLED SUBSTANCES — (C). 
 
- (15) ORS 702.032 — INDUCING AN ATHLETE/CONTRACT — (C). 
+ (15) ORS 658.991(7)(b) — VIOLATION OF LABOR CONTRACTOR LICENSE REQUIREMENTS (prior conviction) ─ (C). 
 
- (16) ORS 702.042 — ATHLETIC AGENT NOTICE REQUIREMENT — (C). 
+ (16) ORS 702.032 — INDUCING AN ATHLETE/CONTRACT — (C). 
 
- (17) ORS 717.905(2) — FALSE STATEMENT MONEY TRANSMISSION — (C). 
+ (17) ORS 702.042 — ATHLETIC AGENT NOTICE REQUIREMENT — (C). 
 
- (18) ORS 717.905(3) — ENGAGE MONEY TRANSMISSION W/OUT LICENSE — (C). 
+ (18) ORS 717.905(2) — FALSE STATEMENT MONEY TRANSMISSION — (C). 
 
- (19) ORS 803.080 — UNLAWFULLY PUBLISHING CERTIFICATE OF TITLE — (C). 
+ (19) ORS 717.905(3) — ENGAGE MONEY TRANSMISSION W/OUT LICENSE — (C). 
 
- (20) ORS 803.230 — FORGE/ALTER VEHICLE TITLE/REG. — (C). 
+ (20) ORS 803.080 — UNLAWFULLY PUBLISHING CERTIFICATE OF TITLE — (C). 
 
- (21) ORS 822.605 — FALSE SWEARING VEHICLE BUSINESS — (C). 
+ (21) ORS 803.230 — FORGE/ALTER VEHICLE TITLE/REG. — (C). 
 
- (22) 2003 Oregon Laws Ch 484 — FORCIBLE RECOVERY OF FIGHTING BIRD — (C). 
+ (22) ORS 822.605 — FALSE SWEARING VEHICLE BUSINESS — (C). 
 
- (23) 2003 Oregon Laws Ch 804 — FALSE RECEIPT/INVOICE CIGARETTE SALES — (C). 
+ (23) 2003 Oregon Laws Ch 484 — FORCIBLE RECOVERY OF FIGHTING BIRD — (C). 
 
- (24) 2003 Oregon Laws Ch 804 — DISTRIBUTE TOBACCO PRODUCTS W/OUT — (C). 
+ (24) 2003 Oregon Laws Ch 804 — FALSE RECEIPT/INVOICE CIGARETTE SALES — (C). 
 
- (25) 2003 Oregon Laws Ch 804 — LICENSE FALSE REPORT/TOBACCO PRODUCTS TAX — (C). 
+ (25) 2003 Oregon Laws Ch 804 — DISTRIBUTE TOBACCO PRODUCTS W/OUT — (C). 
 
- (26) 2003 Oregon Laws Ch 804 — UNLAWFUL TRANSPORT UNTAXED — (C). 
+ (26) 2003 Oregon Laws Ch 804 — LICENSE FALSE REPORT/TOBACCO PRODUCTS TAX — (C). 
 
- (27) 2003 Oregon Laws Ch 804 — TOBACCO PRODUCTS FALSE RECEIPT/INVOICE TOBACCO — (C). 
+ (27) 2003 Oregon Laws Ch 804 — UNLAWFUL TRANSPORT UNTAXED — (C). 
 
- (28) 2003 Oregon Laws Ch 804 — PRODUCTS SALES UNLAWFUL TOBACCO DELIVERY SALES — (U). 
+ (28) 2003 Oregon Laws Ch 804 — TOBACCO PRODUCTS FALSE RECEIPT/INVOICE TOBACCO — (C). 
 
+ (29) 2003 Oregon Laws Ch 804 — PRODUCTS SALES UNLAWFUL TOBACCO DELIVERY SALES — (U). 
  
- 
- 
- 
- 
- [ED. NOTE: To view attachments referenced in rule text, click here for PDF copy.] 
  
  
  
  Statutory/Other Authority:  ORS 137.667 & 2003 OL Ch. 453 
  
  
- Statutes/Other Implemented:  ORS 137.667 - 137.669, 332.480 & 2003 OL Ch. 453, 484, 804, HB 3400 (2015), HB 4014 (2016), SB 302 (2017) & HB 2355 (2017) 
+ Statutes/Other Implemented:  ORS 137.667 - 137.669, 332.480, 484, 804, HB 3400 (2015), HB 4014 (2016), SB 302 (2017), HB 2355 (2017) & HB 4089 (2026) 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ CJC 4-2026, amend filed 12/08/2026, effective 12/09/2026 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -231,42 +244,6 @@
  
  
  
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

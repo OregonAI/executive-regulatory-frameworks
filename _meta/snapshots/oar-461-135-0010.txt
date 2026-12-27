@@ -80,29 +80,41 @@
  
  
  
- 
  Department of Human Services 
  Self-Sufficiency Programs - Chapter 461 
  
- 
- 
- 
  Division 135 SPECIFIC PROGRAM REQUIREMENTS 
- 461-135-0010 
- Assumed, Continuous, and Protected Eligibility; Medicare Savings Programs, OSIPM
  
+ 
+ 
+ 
+ 
+ 
+ 461-135-0010 
+ 
+ Assumed, Continuous, and Protected Eligibility; Medicare Savings Programs, OSIPM
  
  (1) This rule sets out when medical program eligibility (see OAR 461-001-0000) of an individual is assumed, continuous, or protected. An individual may be granted any combination of assumed, continuous, or protected eligibility at the same time. 
 
  (2) Assumed eligibility. Assumed eligibility means an individual is assumed eligible for certain medical programs because the individual receives or is deemed to receive benefits of another program. 
 
- (a) An individual described in paragraphs (A) or (B) of this subsection who meets the residency requirements in OAR 461-120-0010, the requirements in section (1) of OAR 461-120-0345, and the medical assignment requirements in OAR 461-120-0315, is assumed eligible for Oregon Supplemental Income Program Medical (OSIPM). 
+ (a) To be assumed eligible for a medical program, an individual must meet: 
+
+ (A) Residency requirements in OAR 461-120-0010; 
+
+ (B) Child Support Program cooperation requirements in section (1) of OAR 461-120-0345; 
+
+ (C) Medical assignment requirements in OAR 461-120-0315; and 
+
+ (D) Citizenship requirements in OAR 461-120-0110 or noncitizen status requirements in OAR 461-120-0112. 
+
+ (b) An individual described in paragraphs (A) or (B) of this subsection who meets the requirements in subsection subsection (2)(a) of this rule is assumed eligible for Oregon Supplemental Income Program Medical (OSIPM). 
 
  (A) A recipient of Supplemental Security Income (SSI) benefits. 
 
  (B) An individual deemed eligible for SSI under Sections 1619(a) or (b) of the Social Security Act (42 U.S.C. 1382h(a) or (b), which cover individuals with disabilities whose impairments have not changed but who have become gainfully employed and have continuing need for OSIPM. 
 
- (b) An individual who receives benefits under both Part A of Medicare and SSI is assumed eligible for the Qualified Medicare Beneficiary (QMB) program unless the individual does not meet the residency requirements in OAR 461-120-0010, the requirements in section (1) of OAR 461-120-0345, and the medical assignment requirements in OAR 461-120-0315. 
+ (c) An individual who receives benefits under both Part A of Medicare and SSI and who meets the requirements in subsection (2)(a) of this rule is assumed eligible for the Qualified Medicare Beneficiary (QMB) program. 
 
  (3) Continuous eligibility. The provisions in this section are effective July 1, 2023. Continuous eligibility (CE) means a period during which medical benefits are not reduced or closed, except for as provided in paragraphs (c)(F) and (c)(G) of this section. The period during which medical benefits are not reduced or closed is called a CE period. Eligibility for a CE period and exceptions to CE are covered in this section. 
 
@@ -174,7 +186,7 @@
 
  (4) Protected eligibility. Protected eligibility means an individual determined eligible for an Oregon Health Plan (OHP) Plus benefit shall have that eligibility protected, despite changes in circumstance that would otherwise close or reduce benefits. Protected eligibility and exceptions to protected eligibility are covered in this section. 
 
- (a) In the OSIPM programs, an individual who is eligible for and receiving OSIPM for any portion of their pregnancy is entitled to protected eligibility for the duration of the pregnancy and the postpartum eligibility period.          
+ (a) An individual who is eligible for and receiving OSIPM for any portion of their pregnancy is entitled to protected eligibility for the duration of the pregnancy and the postpartum eligibility period.          
 
  (b) The postpartum eligibility period is 12 calendar months following the month in which the pregnancy ends. 
 
@@ -187,7 +199,6 @@
  (C) The individual or someone authorized to act on their behalf voluntarily closes medical benefits. 
 
  (D) Benefits were approved in error at the most recent determination or renewal of eligibility because of administrative error, or because of fraud, abuse, or perjury attributed to the individual or someone authorized to act on their behalf. 
-
  
  
  
@@ -195,9 +206,39 @@
  Statutory/Other Authority:  ORS 409.050, ORS 411.060, 411.070, 411.404, 413.085, 414.685 & 42 CFR 435.926 
  
  
- Statutes/Other Implemented:  ORS 411.060, 411.070, 411.404, ORS 409.010, 42 CFR 435.926, 42 CFR 435.120, 42 CFR 435.123, 42 CFR 435.170, American Rescue Plan Act of 2021 (PL 117-2) & Consolidated Appropriations Act, 2023 (H.R. 2617) 
+ Statutes/Other Implemented:  ORS 411.060, 411.070, 411.404, ORS 409.010, 42 CFR 435.926, 42 CFR 435.120, 42 CFR 435.123, 42 CFR 435.170, American Rescue Plan Act of 2021 (PL 117-2), Consolidated Appropriations Act, 2023 (H.R. 2617) & Pub. L. No. 119-21 (2025) 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ SSP 46-2026, amend filed 12/18/2026, effective 01/01/2027 
+ 
+ 
+ 
+ 
+
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ SSP 35-2026, amend filed 09/28/2026, effective 10/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -928,44 +969,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

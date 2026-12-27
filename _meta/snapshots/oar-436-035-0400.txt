@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 10/04/2026. 
- 
- 
  
  
  
@@ -86,13 +83,16 @@
  Department of Consumer and Business Services 
  Workers' Compensation Division - Chapter 436 
  
- 
- 
- 
  Division 35 DISABILITY RATING STANDARDS 
- 436-035-0400 
- Mental Illness
  
+ 
+ 
+ 
+ 
+ 
+ 436-035-0400 
+ 
+ Mental Illness
  
  (1) Accepted mental disorders resulting in impairment must be diagnosed by a psychiatrist or other mental health professional as provided for in a managed care organization certified under OAR chapter 436, Division 015. 
 
@@ -185,7 +185,6 @@
  (D) Emotional control: The worker may have either a severe emotional disturbance in which the worker is delirious and uncontrolled or extreme depression in which the worker is silent, hostile, and self-destructive. In either case, lack of control over anger and rage might result in homicidal behavior. 
 
  [Publications: Publications referenced are available from the agency.] 
-
  
  
  
@@ -196,6 +195,21 @@
  Statutes/Other Implemented:  ORS 656.005, 656.214, 656.268 & 656.726 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ WCD 4-2026, amend filed 09/09/2026, effective 10/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -244,44 +258,6 @@ WCD 4-1980, f. 3-20-80, cert. ef. 4-1-80
  
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

@@ -80,17 +80,19 @@
  
  
  
- 
  Higher Education Coordinating Commission 
  Office of Community Colleges and Workforce Development - Chapter 589 
  
- 
- 
- 
  Division 6 COMMUNITY COLLEGE COURSE AND PROGRAM APPROVAL 
- 589-006-0050 
- Definitions
  
+ 
+ 
+ 
+ 
+ 
+ 589-006-0050 
+ 
+ Definitions
  
  For the purposes of division 6 of chapter 589, the following definitions apply: 
 
@@ -180,7 +182,7 @@
 
  (40) "Non-credit course" means a course that does not offer college credit for completion and generally cannot be used as part of a credit-based degree or certificate program. 
 
- (41) “Non-credit Training Certificate” (NCTC) is a certificate that is made up of either a single noncredit course or a group of noncredit courses. The NCTC must be between 18 and 210 hours in length and requires at least one assessment of measurable outcomes or mastery of learning or knowledge. The NCTC must also be transcripted. 
+ (41) “Non-credit Training Certificate” (NCTC) is a certificate that is made up of either a single non-credit course or a group of non-credit courses. The NCTC must be between 18 and 599 hours in length and requires at least one assessment of measurable outcomes or mastery of learning or knowledge. The NCTC must also be transcripted. 
 
  (42) "Occupational preparatory program" means a state-approved Career and Technical Education program that is designed to prepare persons for employment in a specified occupation or cluster of closely related occupations. The program is approved by the community college board and the Commission or its designee. 
 
@@ -192,7 +194,7 @@
 
  (46) "Program" means any organized teaching and learning activity in which successful completion qualifies a student for a degree, a certificate of substantial academic or career and technical learning short of a degree, a certificate of preparation related to new or modified occupational licensure, or another academic or Career and Technical Education certificate that represents a shorter period of activity but has value as a public credential. 
 
- (47) "Program amendment" means a change in a state-approved program submitted to the Commission or its designee by a college to receive approval to revise the program. Revisions include minor changes in curriculum content, courses, program outcomes, or titles. 
+ (47) "Program amendment" means a change in a state-approved program submitted to the Commission or its designee by a college to receive approval 
 
  (48) "Program approval" means the process by which the local community college Board of Education and the Commission determine that a program has met the applicable program standards and requirements of the board and Commission or its designee. 
 
@@ -223,7 +225,7 @@
  (56) "Suspended program" means the temporary removal of a state-approved program from the overall curriculum of a community college by the local community college board of education or their designee. 
 
  (57) “Upper Division” courses refer to collegiate-level work usually taken in the third and fourth year of a four-year undergraduate program. These upper-division courses build upon the lower-division framework to build a deeper level of knowledge and understanding. 
-
+  
  
  
  
@@ -234,6 +236,21 @@
  Statutes/Other Implemented:  ORS 348.910, ORS 341.013 & ORS 341.465 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ CCWD 2-2026, amend filed 12/11/2026, effective 12/11/2026 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -421,44 +438,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 11/27/2026. 
- 
- 
  
  
  
@@ -86,13 +83,16 @@
  Department of Human Services 
  Self-Sufficiency Programs - Chapter 461 
  
- 
- 
- 
  Division 115 APPLICATION, REDETERMINATION, AND VERIFICATION 
- 461-115-0230 
- Interviews
  
+ 
+ 
+ 
+ 
+ 
+ 461-115-0230 
+ 
+ Interviews
  
  (1) In the Refugee Assistance (REF), Refugee Assistance Medical (REFM), and Temporary Assistance for Needy Families (TANF) programs, 
 
@@ -147,7 +147,6 @@
  (a) Nursing facility services (see division 070 of OAR chapter 411). 
 
  (b) Home and community-based care (see OAR 461-001-0030(4)), including 1915(k) Community First Choice services (see OAR 411-004-0010(6)(a)(C)). 
-
  
  
  
@@ -158,6 +157,21 @@
  Statutes/Other Implemented:  ORS 411.060, 411.404, 411.706, 411.816, 412.049, 414.826, 414.839, ORS 409.050, ORS 409.010, 411.070, 414.025, 414.231, 412.072, 42 CFR 435.909, 7 CFR 273.2 & 45 CFR 400 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ SSP 36-2026, amend filed 09/28/2026, effective 10/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -672,44 +686,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

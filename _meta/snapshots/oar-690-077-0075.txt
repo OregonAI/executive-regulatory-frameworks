@@ -79,18 +79,20 @@
  
  
  
- 
  Water Resources Department 
  Chapter 690 
  
  
- 
- 
- 
  Division 77 INSTREAM WATER RIGHTS 
- 690-077-0075 
- Processing an Instream Transfer Application
  
+ 
+ 
+ 
+ 
+ 
+ 690-077-0075 
+ 
+ Processing an Instream Transfer Application
  
  (1) A proposed instream transfer application, including a time-limited instream transfer application, shall be processed pursuant to the water right transfer rules in OAR 690-380-4000 through OAR 690-380-5000. 
 
@@ -143,7 +145,6 @@
  (a) For a permanent instream transfer, mail a copy of the instream water right certificate and the final approval order to the applicant and as appropriate, to affected Indian Tribes, ODFW, DEQ, and Parks; or 
 
  (b) For a time-limited instream transfer, mail a copy of the final approval order to the applicant and as appropriate, to affected Indian Tribes, ODFW, DEQ, and Parks. 
-
  
  
  
@@ -151,9 +152,24 @@
  Statutory/Other Authority:  ORS 197, ORS 536.025, ORS 536.027, ORS 536.220, ORS 536.300, ORS 536.310, ORS 537.338, ORS 537.356 - 537.358 & ORS 537.348 
  
  
- Statutes/Other Implemented:  ORS 197, ORS 536.025, ORS 536.027, ORS 536.220, ORS 536.300, ORS 536.310, ORS 537.338, ORS 537.356 - 537.358, ORS 537.348, ORS 540.520, ORS 540.530 & Or Laws 2025, ch 282 
+ Statutes/Other Implemented:  ORS 197, ORS 536.025, ORS 536.027, ORS 536.220, ORS 536.300, ORS 536.310, ORS 537.338, ORS 537.356 - 537.358, ORS 537.348, ORS 540.520, ORS 540.530 & ORS 537.150 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ WRD 68-2026, minor correction filed 08/11/2026, effective 08/11/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -245,44 +261,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

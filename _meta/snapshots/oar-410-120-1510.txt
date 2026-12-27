@@ -80,17 +80,19 @@
  
  
  
- 
  Oregon Health Authority 
  Health Systems Division: Medical Assistance Programs - Chapter 410 
  
- 
- 
- 
  Division 120 MEDICAL ASSISTANCE PROGRAMS 
- 410-120-1510 
- Fraud and Abuse
  
+ 
+ 
+ 
+ 
+ 
+ 410-120-1510 
+ 
+ Fraud and Abuse
  
  (1) This rule sets forth requirements for reporting, detecting and investigating fraud and abuse. The terms fraud and abuse are defined in OAR 410-120-0000. For the purpose of these rules, the following definitions apply: 
 
@@ -133,7 +135,6 @@
  (9) The Authority or Department may take the actions necessary to investigate and respond to credible allegations of fraud and abuse, including but not limited to suspending or terminating the provider from participation in the medical assistance programs, withholding payments or seeking recovery of payments made to the provider, or imposing other sanctions provided under state law or regulations. These actions by the Authority or Department may be reported to CMS, or other federal or state entities as appropriate. 
 
  (10) The Authority or Department shall not pay for covered services provided by persons who are currently suspended, debarred, or otherwise excluded from participating in Medicaid, Medicare, CHIP, or who have been convicted of a felony or misdemeanor related to a crime or violation of Title XVIII, XIX, XXI, or XX of the Social Security Act or related laws. 
-
  
  
  
@@ -144,6 +145,21 @@
  Statutes/Other Implemented:  ORS 414.025 & 414.065 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DMAP 56-2026, amend filed 12/16/2026, effective 01/01/2027 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -196,44 +212,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

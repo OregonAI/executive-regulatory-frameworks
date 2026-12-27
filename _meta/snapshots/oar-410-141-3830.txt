@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 07/30/2026. 
- 
- 
  
  
  
@@ -86,17 +83,19 @@
  Oregon Health Authority 
  Health Systems Division: Medical Assistance Programs - Chapter 410 
  
- 
- 
- 
  Division 141 OREGON HEALTH PLAN 
- 410-141-3830 
- Prioritized List of Health Services 
  
- (1) The Health Evidence Review Commission (HERC) Prioritized List of Health Services (Prioritized List) is the listing of physical and behavioral health services generated and maintained by HERC. The Authority may apply criteria listed in Statements of Intent and Practice Guidelines (Guideline Notes, Ancillary Guideline Notes, Diagnostic Guideline Notes and Excluded Services Guideline Notes) from the Prioritized List to codes and lines not explicitly specified in that guideline note and to services such as diagnostic, ancillary and excluded irrespective of their inclusion on the lines of the Prioritized List. The HERC maintains the most current list on their website: https://www.oregon.gov/OHA/HPA/DSI-HERC/Pages/Prioritized-List.aspx . For a hard copy, contact the Division within the Oregon Health Authority (Authority). 
+ 
+ 
+ 
+ 
+ 
+ 410-141-3830 
+ 
+ Prioritized List of Health Services 
+ (1) The Health Evidence Review Commission (HERC) Prioritized List of Health Services (Prioritized List) is the listing of physical and behavioral health services generated and maintained by HERC. The Authority may apply criteria listed in Statements of Intent and Practice Guidelines (Guideline Notes, Ancillary Guideline Notes, Diagnostic Guideline Notes and Excluded Services Guideline Notes) from the Prioritized List to codes and lines not explicitly specified in that guideline note and to services such as diagnostic, ancillary and excluded irrespective of their inclusion on the lines of the Prioritized List. The HERC maintains the most current list on their website: https://www.oregon.gov/OHA/HPA/DSI-HERC/Pages/Prioritized-List.aspx. For a hard copy, contact the Division within the Oregon Health Authority (Authority). 
 
- (2) This rule, effective February 1, 2026, incorporates by reference the February 1, 2026 Prioritized List, funded through line 470 and including all line items, diagnosis and treatment codes, guideline notes, statements of intent, coding specifications and annotations. This Prioritized List dated February 1, 2026 supersedes the January 1, 2026 Prioritized List for services provided after February 1, 2026, and includes interim modifications reported as required under ORS 414.690(7) and (8). 
-
+ (2) This rule, effective October 1, 2026, incorporates by reference the October 1, 2026 Prioritized List, funded through line 470 and including all line items, diagnosis and treatment codes, guideline notes, statements of intent, coding specifications and annotations. This Prioritized List dated October 1, 2026 supersedes the February 1, 2026 Prioritized List for services provided after October 1, 2026, and includes interim modifications reported as required under ORS 414.690(7) and (8). 
  
  
  
@@ -107,6 +106,51 @@
  Statutes/Other Implemented:  ORS 414.065 & 414.727 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DMAP 52-2026, amend filed 12/14/2026, effective 01/01/2027 
+ 
+ 
+ 
+ 
+
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DMAP 39-2026, amend filed 09/29/2026, effective 10/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DMAP 32-2026, amend filed 07/27/2026, effective 07/27/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -483,44 +527,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

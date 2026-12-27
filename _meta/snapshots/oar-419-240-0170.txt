@@ -80,17 +80,21 @@
  
  
  
- Office of Training, Investigations and Safety 
- Chapter 419 
- 
- 
- 
- 
+ Department of Human Services 
+ Office of Training, Investigations and Safety - Chapter 419 
  
  Division 240 CHILD ABUSE INVESTIGATIONS BY THIRD-PARTY 
- 419-240-0170 
- Abuse Determination 
  
+ 
+ 
+ 
+ 
+ 
+ 419-240-0170 
+ 
+   Temporary rule language in effect until 04/13/2027. 
+ 
+ Abuse Determination 
  (1) Abuse Determination Requirements. 
 
  (a) Except as provided in OAR 419-240-0160  (Exception to Completing an Investigation), an abuse determination must be made for all reports of abuse that are determined to require an investigation. 
@@ -115,23 +119,11 @@
 
  (b) Mental injury which shall include only cruel or unconscionable acts or statements made, or threatened to be made, to a child if the acts, statements or threats result in severe harm to the child’s psychological, cognitive, emotional or social well-being and functioning. 
 
- (c) Neglect, including failure, through action or omission, to provide and maintain adequate food, clothing, shelter, medical care, supervision, protection, or nurturing that is likely to endanger the health or welfare of the child . Neglect may include but is not limited to the following: 
+ (c) Neglect is the negligent treatment or maltreatment of a child, including but not limited to the  failure, through action or omission, to provide and maintain adequate food, clothing, shelter or medical care  that is likely to endanger the health or welfare of the child . Neglect may include but is not limited to the following: 
 
- (A) Physical neglect, which includes each of the following: 
-
- (i) Failing to provide for the child's basic physical needs including adequate shelter, food, and clothing. 
-
- (ii) Permitting a child to enter or remain in or upon premises where methamphetamines are being manufactured. 
-
- (iii) Unlawful exposure of a child to a controlled substance , as defined in ORS 475.005, or unlawful manufacturing of a cannabinoid extract, as defined in ORS 475C.009, that subjects a child to a substantial risk of  harm to the child's health or safety. When the OTIS investigator is making a determination of physical neglect based on a substantial risk of  harm to the child's health due to unlawful exposure to a substance, this determination must be consistent with medical findings. 
+ (A) Physical neglect, which includes failing to provide for the child's basic physical needs including adequate shelter, food, and clothing. 
 
  (B) Medical neglect is a refusal or failure to seek, obtain, or maintain necessary medical, dental, or mental health care. Medical neglect includes withholding medically indicated treatment from infants who have disabilities and life-threatening conditions. However, failure to provide a child with immunizations or routine care alone does not constitute medical neglect. When the OTIS investigator is making a determination of medical neglect, this determination must be consistent with medical findings. 
-
- (C) Lack of supervision and protection, including failure to provide supervision and protection appropriate to the child's age, mental ability, and physical condition. 
-
- (D) Desertion, which includes the respondent leaving the child with another person and failing to reclaim the child, or respondent failure to provide information about their whereabouts, providing false information about their whereabouts, or failing to establish a legal guardian or custodian for the child. 
-
- (E) Psychological neglect, which includes serious inattention to the child's need for affection, support, nurturing, or emotional development. The respondent’s behavior must be related to the observable and severe harm of the child's psychological, cognitive, emotional, or social well-being and functioning. 
 
  (d) Physical abuse, including an injury to a child that is inflicted or allowed to be inflicted by non-accidental means that results in harm. Physical abuse may include injury that could not reasonably be the result of the explanation given. Physical abuse may also include injury that is a result of discipline or punishment. Examples of injuries that may result from physical abuse include, but are not limited to: 
 
@@ -159,10 +151,13 @@
 
  (C) Sex trafficking. 
 
- (f) Threat of harm, including all activities, conditions, and circumstances that place the child at threat of severe harm of physical abuse, sexual abuse, neglect, mental injury, or other abuse. 
+ (f)  Threatened harm to a child, which means subjecting a child to a substantial risk of harm to the child’s health or welfare. 
+
+ (g)  Permitting a child to enter or remain in or upon premises where methamphetamines are being manufactured. 
+
+ (h) Unlawful exposure of a child to a controlled substance , as defined in ORS 475.005, or unlawful manufacturing of a cannabinoid extract, as defined in ORS 475C.009, that subjects a child to a substantial risk of  harm to the child's health or safety. When the OTIS investigator is making a determination based on a substantial risk of  harm to the child's health due to unlawful exposure to a substance, this determination must be consistent with medical findings. 
 
  (3) Abuse does not include reasonable discipline unless the discipline results in one of the conditions described in section (2) of this rule. 
-
  
  
  
@@ -170,9 +165,24 @@
  Statutory/Other Authority:  ORS 409.050 
  
  
- Statutes/Other Implemented:  ORS 419B.005 to 419B.050 
+ Statutes/Other Implemented:  ORS 419B.005 - 419B.050 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ OTIS 7-2026, temporary amend filed 10/15/2026, effective 10/16/2026 through 04/13/2027 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -279,44 +289,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

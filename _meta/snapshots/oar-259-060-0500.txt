@@ -79,18 +79,20 @@
  
  
  
- 
  Department of Public Safety Standards and Training 
  Chapter 259 
  
  
- 
- 
- 
  Division 60 PRIVATE SECURITY SERVICES PROVIDERS RULES 
- 259-060-0500 
- Fees and Payments
  
+ 
+ 
+ 
+ 
+ 
+ 259-060-0500 
+ 
+ Fees and Payments
  
  (1) Payments. 
 
@@ -104,37 +106,37 @@
 
  (2) The application fees charged by the Department for each 2-year private security provider certification and license are: 
 
- (a) Alarm Monitor Private Security Professional Certification - $94; 
+ (a) Alarm Monitor Private Security Professional Certification - $104; 
 
- (b) Armed Private Security Professional Certification - $110; 
+ (b) Armed Private Security Professional Certification - $121; 
 
- (c) Event and Entertainment Private Security Professional Certification - $94; 
+ (c) Event and Entertainment Private Security Professional Certification - $104; 
 
- (d) Unarmed Private Security Professional Certification - $94; 
+ (d) Unarmed Private Security Professional Certification - $104; 
 
- (e) Alarm Monitor Private Security Instructor Certification - $130; 
+ (e) Alarm Monitor Private Security Instructor Certification - $143; 
 
- (f) Unarmed Private Security Instructor Certification - $312; 
+ (f) Unarmed Private Security Instructor Certification - $344; 
 
- (g) Private Security Firearms Instructor Certification - $153; 
+ (g) Private Security Firearms Instructor Certification - $169; 
 
- (h) Supervisory Manager License - $120; 
+ (h) Supervisory Manager License - $132; 
 
- (i) Executive Manager License - $400; and 
+ (i) Executive Manager License - $440; and 
 
  (j) Fingerprint Criminal History Check Fee – The current fee for processing a fingerprint criminal history check may be obtained from the Department. This fee is to recover the costs of administering the fingerprint check through the Oregon State Police and the Federal Bureau of Investigation. This fee is separate from and does not apply to any fees charged by a fingerprinting services vendor. An additional fee will be charged for the third submittal of fingerprint cards when rejected for filing by the FBI. 
 
  (3) Other administrative fees charged by the Department include: 
 
- (a) Late Renewal Fee - $35. A late fee is required when the Department receives an application for renewal after the expiration date; 
+ (a) Late Renewal Fee - $40. A late fee is required when the Department receives an application for renewal after the expiration date; 
 
  (b) Non-sufficient Funds (NSF) Penalty Fee - $25; 
 
- (c) Duplicate or Replacement Certification or License Fee - $24; 
+ (c) Duplicate or Replacement Certification or License Fee - $27; 
 
- (d) Armed Upgrade Fee - $45. An armed upgrade adds the armed private security professional certification to the applicant’s existing two-year certification period for the unarmed private security professional certification. The armed upgrade fee applies to applications for armed private security professional certification received by the Department within 18 months of the issuance of the unarmed private security professional certification; 
+ (d) Armed Upgrade Fee - $50. An armed upgrade adds the armed private security professional certification to the applicant’s existing two-year certification period for the unarmed private security professional certification. The armed upgrade fee applies to applications for armed private security professional certification received by the Department within 18 months of the issuance of the unarmed private security professional certification; 
 
- (e) Certification Reinstatement Fee - $25. A reinstatement fee is required after an Armed Private Security Professional or Private Security Firearms Instructor Certification has been suspended by an Emergency Suspension Order under OAR 259-060-0120 (8) or 259-060-0135 (7); 
+ (e) Certification Reinstatement Fee - $28. A reinstatement fee is required after an Armed Private Security Professional or Private Security Firearms Instructor Certification has been suspended by an Emergency Suspension Order under OAR 259-060-0120 (8) or 259-060-0135 (7); 
 
  (f) DPSST Private Security Firearms Instructor Course Fee - The current course fee may be obtained from the Department; 
 
@@ -151,7 +153,6 @@
  (b) The Department may accept payments that include an overpayment of the amount due when the overpaid amount is $10.00 or less. 
 
  (c) Overpayment amounts that are $10.00 or less will only be refunded upon receipt of a written request from the person who made the overpayment, or the person's legal representative. The written request must be received by the Department within three years of the overpayment. 
-
  
  
  
@@ -162,6 +163,21 @@
  Statutes/Other Implemented:  ORS 181A.870 & ORS 293.445 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DPSST 8-2026, amend filed 08/19/2026, effective 09/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -295,44 +311,6 @@ PS 1-1997(Temp), f. 2-21-97, cert. ef. 2-24-97
  
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

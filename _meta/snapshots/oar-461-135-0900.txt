@@ -80,17 +80,21 @@
  
  
  
- 
  Department of Human Services 
  Self-Sufficiency Programs - Chapter 461 
  
- 
- 
- 
  Division 135 SPECIFIC PROGRAM REQUIREMENTS 
- 461-135-0900 
- Specific Requirements; REF, REFM
  
+ 
+ 
+ 
+ 
+ 
+ 461-135-0900 
+ 
+   Temporary rule language in effect until 12/31/2026. 
+ 
+ Specific Requirements; REF, REFM
  
  (1) In addition to the eligibility (see OAR 461-001-0000) requirements in other rules in OAR chapter 461, an individual must meet all of the requirements in this rule to be eligible for the Refugee Assistance (REF) and Refugee Assistance Medical (REFM) programs. 
 
@@ -112,10 +116,11 @@
 
  (B) The twelve-month period begins May 21, 2022, for an individual who is a citizen or national of Ukraine, or an individual who last habitually resided in Ukraine, who was paroled into the United States between February 24, 2022, and May 21, 2022. 
 
- (c) For  individuals whose date of eligibility is on or after May 5, 2025, is limited to the first four months from the date the immigration status was granted. Months in the United States are counted as whole months. There is no prorating of months. 
+ (c) For  individuals whose date of eligibility is from May 5, 2025, through December 31, 2025, is limited to the first four months from the date the immigration status was granted. Months in the United States are counted as whole months. There is no prorating of months. 
+
+ (d) For individuals whose date of eligibility is on or after January 1, 2026, is limited to the first 12 months from the date the immigration status was granted. Months in the United States are counted as whole months. There is no prorating of months. 
 
  (5) In the REF and REFM programs, if an individual was originally resettled in Oregon through the federal refugee resettlement process, then the individual must provide the name of the local resettlement agency that resettled them. 
-
  
  
  
@@ -126,6 +131,51 @@
  Statutes/Other Implemented:  ORS 409.010, 411.060, 411.070, 411.116, 411.121, 411.404, 411.878, 412.049, 414.685, 45 CFR 400 & H.R. 7691, 117th Cong. (2021-2022) 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ SSP 45-2026, amend filed 12/17/2026, effective 01/01/2027 
+ 
+ 
+ 
+ 
+
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ SSP 39-2026, temporary amend filed 10/13/2026, effective 10/16/2026 through 02/07/2027 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ SSP 34-2026, temporary amend filed 08/11/2026, effective 08/12/2026 through 02/07/2027 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -619,44 +669,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

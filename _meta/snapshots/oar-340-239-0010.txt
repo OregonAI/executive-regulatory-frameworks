@@ -79,23 +79,25 @@
  
  
  
- 
  Department of Environmental Quality 
  Chapter 340 
  
  
- 
- 
- 
  Division 239 LANDFILL GAS EMISSIONS 
- 340-239-0010 
- Applicability 
  
+ 
+ 
+ 
+ 
+ 
+ 340-239-0010 
+ 
+ Applicability 
  (1) This division applies in all areas of the state and to all new landfills and all landfills that have received solid waste after November 8, 1987, excluding those sources located on either tribal or federal lands that are not subject to regulation by DEQ and except as provided in OAR 340-239-0010(2). 
 
  (2) Subject to the requirements in this division and OAR 340-200-0010(3), LRAPA is designated by the EQC to implement the rules in this division within its area of jurisdiction. 
 
- (3) Exemptions. This division does not apply to the following landfills. Landfills claiming exemption undersubsection (b) or (c), below, must maintain records showing how the exemption is met and provide the records to DEQ upon request not later than a reasonable date established by DEQ. 
+ (3) Exemptions. This division does not apply to owners or operators of landfills meeting the requirements in subsection (3)(a), (b) or (c), except as provided in section (4). Landfills claiming exemption under subsection (b) or (c), below, must maintain records showing how the exemption is met and provide the records to DEQ upon request, not later than a reasonable date established by DEQ. 
 
  (a) Landfills that are regulated under the Resource Conservation and Recovery Act (RCRA) Subtitle C or the Comprehensive Environmental Response, Compensation and Liability Act 42, U.S.C, Chapter 103 (Promulgated 12/11/80; Amended 10/17/86). 
 
@@ -104,7 +106,6 @@
  (c) Landfills with less than 200,000 tons of waste-in-place except that they must comply with section (4). 
 
  (4) Landfills with less than 200,000 tons of waste-in-place must maintain the landfill cover in all areas of the landfill so as to minimize landfill gas emissions. 
-
  
  
  
@@ -122,6 +123,21 @@
  
  
  
+ DEQ 12-2026, amend filed 10/13/2026, effective 10/14/2026 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
  DEQ 16-2021, adopt filed 10/04/2021, effective 10/04/2021 
  
  
@@ -131,44 +147,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

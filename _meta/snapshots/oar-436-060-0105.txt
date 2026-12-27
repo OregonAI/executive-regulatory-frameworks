@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 10/04/2026. 
- 
- 
  
  
  
@@ -86,13 +83,16 @@
  Department of Consumer and Business Services 
  Workers' Compensation Division - Chapter 436 
  
- 
- 
- 
  Division 60 CLAIMS ADMINISTRATION 
- 436-060-0105 
- Suspension of Compensation for Insanitary or Injurious Practices, Refusal of Treatment or Failure to Participate in Rehabilitation; Reduction of Benefits
  
+ 
+ 
+ 
+ 
+ 
+ 436-060-0105 
+ 
+ Suspension of Compensation for Insanitary or Injurious Practices, Refusal of Treatment or Failure to Participate in Rehabilitation; Reduction of Benefits
  
  (1) General. The director may suspend compensation by order when the worker commits insanitary or injurious acts that imperil or delay recovery; refuses to submit to medical or surgical treatment reasonably required to promote recovery; or fails or refuses to participate in a physical rehabilitation program. 
 
@@ -108,17 +108,7 @@
 
  (c) The date by which the inappropriate actions must stop, or the date by which compliance is expected, including what the worker must specifically do to comply; and 
 
- (d) The following notice of the consequences should the worker fail to correct the problem in bold and formatted as follows: 
-
- 
- If you continue this inappropriate conduct after the above date: 
-
-   
-
-           - We will ask that your workers’ compensation benefits be suspended, and 
-
-           - Your permanent disability award, if any, may be reduced under ORS 656.325 and OAR 436-060. 
- 
+ (d) The following notice of the consequences should the worker fail to correct the problem in bold and formatted as follows: [SEE ATTACHMENT.] 
 
  (3) Failure or refusal to accept medical treatment. For the purposes of this rule, failure or refusal to accept medical treatment means the worker fails or refuses to remain under the care of a medical service provider as defined under OAR 436-010-0005 or abide by a treatment regimen. A treatment regimen includes, but is not limited to a prescribed diet, exercise program, medication or other activity prescribed by the medical service provider that is designed to help the worker reach maximum recovery and become medically stationary. 
 
@@ -140,41 +130,7 @@
 
  (F) Any other relevant information including, but not limited to; chart notes, surgical or physical therapy recommendations/prescriptions, and all recommendations from the attending physician; and 
 
- (G) The following notice in bold and formatted as follows: 
-
- 
- Notice to worker: 
-
-   
-
- If the Workers’ Compensation Division decides to suspend your benefits and you do not correct your unacceptable actions, or show us a good reason why they are acceptable, we will close your claim. 
-
-   
-
- If you think this request to suspend your benefits is wrong, write to the Workers’ Compensation Division immediately. 
-
-   
-
-           - Your letter must be mailed within 10 days of the date this request was mailed or personally                     served on you. 
-
-   
-
-           - Address your letter to: 
-
-   
-
-           Workers’ Compensation Division 
-
-           350 Winter Street NE 
-
-           PO Box 14480 
-
-           Salem OR 97309-0405 
-
-   
-
- If you have any questions, you may call the Workers’ Compensation Division at 800-452-0288 (toll-free) or 503-947-7585. 
- 
+ (G) The following notice in bold and formatted as follows: [SEE ATTACHMENT.] 
 
  (c) Any delay in obtaining confirmation or in requesting the suspension of compensation may result in authorization being denied or the date of authorization being modified by the date of actual confirmation or the date the request is received by the division. 
 
@@ -210,45 +166,12 @@
 
  (C) Send a copy of the request, including the supporting documentation, to the worker and the worker’s attorney, if any, by certified mail; and 
 
- (D) Include the following notice in bold and formatted as follows: 
-
- 
- Notice to worker: 
-
-   
-
- If the Workers’ Compensation Division grants this request, you may lose all or part of your benefits. 
-
-   
-
- If you think this request to reduce your benefits is wrong, write to the Workers’ Compensation Division immediately. 
-
-   
-
-           - Your letter must be mailed within 10 days of the date this request was mailed or personally served on you. 
-
-   
-
-           - Address your letter to: 
-
-   
-
-           Workers’ Compensation Division 
-
-           350 Winter Street NE 
-
-           PO Box 14480 
-
-           Salem OR 97309-0405 
-
-   
-
- If you have any questions, you may call the Workers’ Compensation Division at 800-452-0288 (toll-free) or 503-947-7585. 
- 
+ (D) Include the following notice in bold and formatted as follows: [SEE ATTACHMENT.] 
 
  (b) The director will make a decision on a request to reduce benefits and notify the parties of the decision. The insurer’s failure to comply with one or more of the requirements addressed in this rule may be grounds for denial of the request to reduce benefits. 
-
  
+ 
+ [ED. NOTE: To view attachments referenced in rule text, click here to view rule.] 
  
  
  
@@ -258,6 +181,21 @@
  Statutes/Other Implemented:  ORS 656.325, ORS 656.704 & ORS 656.726(4) 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ WCD 4-2026, amend filed 09/09/2026, effective 10/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -368,44 +306,6 @@ WCD 6-1989, f. 12-22-89, cert. ef. 1-1-90
  
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

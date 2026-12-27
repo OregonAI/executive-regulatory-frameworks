@@ -79,18 +79,20 @@
  
  
  
- 
  Oregon Public Employees Retirement System 
  Chapter 459 
  
  
- 
- 
- 
  Division 9 PUBLIC EMPLOYER 
- 459-009-0100 
- Employer Reporting and Remittance of Contributions
  
+ 
+ 
+ 
+ 
+ 
+ 459-009-0100 
+ 
+ Employer Reporting and Remittance of Contributions
  
  (1) Definitions. 
 
@@ -108,7 +110,7 @@
 
  (c) PERS will permit an employer to submit or modify a report subject to the limitation of subsection (b) of this section if PERS determines the report is necessary for accurate benefit administration. 
 
- (3) The report required under section (2) of this rule must be acceptable to PERS and transmitted on forms furnished by the agency or in an equivalent format. The report must be transmitted electronically, faxed, or postmarked, as applicable, no later than three business days after the end of the pay period assigned to the employer under section (4) of this rule. 
+ (3) The report required under section (2) of this rule must be acceptable to PERS and transmitted on forms furnished by the agency or in an equivalent format. The report must be transmitted electronically, faxed, or postmarked, as applicable, no later than three business days after the end of the pay period assigned to the employer under section (4) of this rule , unless otherwise authorized in writing by PERS . 
 
  (4) PERS will assign an employer a pay period which most closely matches the employer’s pay cycle: 
 
@@ -133,7 +135,6 @@
  (8) When PERS issues a statement, unless otherwise agreed upon by PERS and the employer, an employer must pay to PERS the total amount due on the statement no later than five business days from the statement date. Payment must be made pursuant to OAR 459-005-0225. 
 
  (9) An employer that fails to pay the total amount due on the statement within the time specified in section (8) of this rule must pay a penalty equal to one percent of the total amount of contributions due on that statement for each month the employer is delinquent. 
-
  
  
  
@@ -144,6 +145,21 @@
  Statutes/Other Implemented:  ORS 238 & OL 2003 Ch. 733 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ PERS 20-2026, amend filed 12/04/2026, effective 12/04/2026 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -208,44 +224,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

@@ -80,42 +80,40 @@
  
  
  
- 
  Oregon Health Authority 
  Public Health Division - Chapter 333 
  
- 
- 
- 
  Division 4 OREGON REPRODUCTIVE HEALTH PROGRAM 
- 333-004-3080 
- Reproductive Health Access Fund Excluded Services by Funding Source 
  
+ 
+ 
+ 
+ 
+ 
+ 333-004-3080 
+ 
+ Reproductive Health Access Fund Excluded Services by Funding Source 
  (1) Title X does not cover: 
 
  (a) Sterilizations for enrollees assigned female at birth; 
 
- (b) Treatment for sexually transmitted infections (STIs) not pursuant to a family planning visit; 
+ (b) Hysterectomies or abortions; 
 
- (c) Stand-alone visits for repeat Pap tests not pursuant to a family planning visit; 
+ (c) Procedures performed for medical reasons, whether or not the procedure results in preventing or delaying pregnancy or restoring fertility; 
 
- (d) Hysterectomies or abortions; 
+ (d) Human papillomavirus (HPV) vaccinations; or 
 
- (e) Procedures performed for medical reasons, whether or not the procedure results in preventing or delaying pregnancy or restoring fertility; 
-
- (f) Human papillomavirus (HPV) vaccinations; or 
-
- (g) Any other medical service or laboratory test that is not described in OAR 333-004-3070(2) (Reproductive Health Access Fund Covered Services by Funding Source) and whose primary purpose is other than preventing or achieving pregnancy. 
+ (e) Any other medical service or laboratory test that is not described in OAR 333-004-3070(2) (Reproductive Health Access Fund Covered Services by Funding Source) and whose primary purpose is other than preventing or achieving pregnancy. 
 
  (2) CCare does not cover: 
 
  (a) Sterilizations for enrollees assigned female at birth; 
 
- (b) Treatment for STIs; 
+ (b) Treatment for sexually transmitted infections (STIs); 
 
  (c) Preconception or prenatal care, including pregnancy confirmations; 
 
- (d) Stand-alone visits for repeat Pap tests; 
+ (d) Stand-alone visits for repeat cervical cancer screening; 
 
  (e) Hysterectomies or abortions; 
 
@@ -127,22 +125,17 @@
 
  (3) Reproductive Health Equity Act (RHEA) does not cover: 
 
- (a) Treatment for STIs; 
+ (a) Hysterectomies; 
 
- (b) Stand-alone visits for repeat Pap tests; 
+ (b) Human papillomavirus (HPV) vaccinations; 
 
- (c) Hysterectomies; 
+ (c) Any other medical service or laboratory test that is not described in ORS 743A.067; 
 
- (d) Human papillomavirus (HPV) vaccinations; 
+ (d) Mammography services. These services are available through the ScreenWise program (OAR 333-010-0120(2)(a) (Covered Services)); 
 
- (e) Any other medical service or laboratory test that is not described in ORS 743A.067; 
+ (e) Abortion services not occurring in clinics certified by the Reproductive Health Program (RH Program). These services, for individuals with a household income and size at or below 185 percent of the federal poverty level (FPL), are available under the benefit package for this population in OAR 410-134-0003(a) (Healthier Oregon and Healthier Oregon Cover All Kids Coverage); or 
 
- (f) Mammography services. These services are available through the ScreenWise program (OAR 333-010-0120(2)(a) (Covered Services)); 
-
- (g) Abortion services not occurring in clinics certified by the Reproductive Health Program (RH Program). These services, for individuals with a household income and size at or below 185 percent of the federal poverty level (FPL), are available under the benefit package for this population in OAR 410-134-0003(2)(c) (Healthier Oregon and Healthier Oregon Cover All Kids Coverage); or 
-
- (h) Sterilization procedures. These services, for individuals with a household income and size at or below 138 percent of the FPL, are available under the benefit package for this population in OAR 410-134-0003(2)(c) (Healthier Oregon and Healthier Oregon Cover All Kids Coverage). 
-
+ (f) Sterilization procedures. These services, for individuals with a household income and size at or below 138 percent of the FPL, are available under the benefit package for this population in OAR 410-134-0003(b) (Healthier Oregon and Healthier Oregon Cover All Kids Coverage). 
  
  
  
@@ -160,8 +153,8 @@
  
  
  
- 
  PH 31-2026, amend filed 09/01/2026, effective 09/14/2026 
+ 
  
  
  
@@ -259,44 +252,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

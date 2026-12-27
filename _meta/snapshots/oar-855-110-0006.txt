@@ -79,18 +79,20 @@
  
  
  
- 
  Board of Pharmacy 
  Chapter 855 
  
  
- 
- 
- 
  Division 110 FEES 
- 855-110-0006 
- Pharmacist Examination Fees Paid to NABP 
  
+ 
+ 
+ 
+ 
+ 
+ 855-110-0006 
+ 
+ Pharmacist Examination Fees Paid to NABP 
  (1) Pharmacist examination fees to be paid to the National Association of Boards of Pharmacy (NABP) for NAPLEX exam: 
 
  (a) NAPLEX Examination fee - $520 
@@ -101,12 +103,15 @@
 
  (2) Pharmacist jurisprudence examination fees to be paid to NABP for MPJE exam: 
 
- (a) MPJE Examination fee - $170  
+ (a) MPJE Examination fee - $170 (effective until 3/31/2027) 
 
- (b) MPJE Reexamination fee - $170 
+ (b) MPJE Reexamination fee - $170 (effective until 3/31/2027) 
 
- (c) All other associated fees see NABP website. 
+ (c) Effective 4/01/2027 MPJE Exam fee - $350 
 
+ (d) Effective 4/01/2027 MPJE Reexamination fee - $350  
+
+ (e) All other associated fees see NABP website. 
  
  
  
@@ -117,6 +122,21 @@
  Statutes/Other Implemented:  ORS 689.135 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ BP 24-2026, amend filed 12/16/2026, effective 12/16/2026 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -148,44 +168,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

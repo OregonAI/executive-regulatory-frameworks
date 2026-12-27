@@ -79,18 +79,20 @@
  
  
  
- 
  Appraiser Certification and Licensure Board 
  Chapter 161 
  
  
- 
- 
- 
  Division 10 LICENSURE AND CERTIFICATION AND ENDORSEMENT REQUIREMENTS 
- 161-010-0085 
- Pre-Requisite Experience and Education for Supervising Appraiser
  
+ 
+ 
+ 
+ 
+ 
+ 161-010-0085 
+ 
+ Pre-Requisite Experience and Education for Supervising Appraiser
  
  Any licensee wishing to supervise a new appraiser assistant must first apply for and receive a Supervising Appraiser Endorsement. 
 
@@ -98,7 +100,7 @@
 
  (a) Be state certified for a minimum of three (3) years prior to being eligible to become a Supervisory Appraiser. 
 
- (b) Be in good standing and not subject to any disciplinary action that affects the Supervisory Appraiser's legal eligibility to engage in appraisal practice within any jurisdiction for a period of at least 3 years prior to being eligible to bcome a supervising appraiser. 
+ (b) Be in good standing and not subject to any disciplinary action that affects the Supervisory Appraiser's legal eligibility to engage in appraisal practice within any jurisdiction for a period of at least 3 years prior to being eligible to become a supervising appraiser. 
 
  (c) Complete a minimum of four (4) hours of an AQB approved Supervising Appraiser/Appraiser Assistant Training Course and successfully pass the final exam prior to making application. A prior Supervising Appraiser/Appraiser Assistant Training Course and exam completed for purposes of registering as an appraiser assistant will not count toward obtaining a Supervising Appraiser Endorsement. Supervising Appraisers who have taken a non-AQB approved course prior to January 1, 2015 must complete an approved AQB course before supervising any new appraiser assistants. 
 
@@ -115,7 +117,6 @@
  (3) Any applicant may submit a written request to withdraw their application at any time prior to an official action being taken by the Board. 
 
  (4) A Supervising Appraiser Endorsement may be suspended or revoked if the Board determines that the applicant has failed to directly supervise an Appraiser Assistant as required by OAR 161-025-0025. 
-
  
  
  
@@ -126,6 +127,21 @@
  Statutes/Other Implemented:  ORS 674.305(7) & 674.310(2) 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ ACLB 3-2026, minor correction filed 09/15/2026, effective 09/15/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -294,42 +310,6 @@
  
  
  
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

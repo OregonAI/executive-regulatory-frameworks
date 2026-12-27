@@ -80,17 +80,19 @@
  
  
  
- 
  Department of Consumer and Business Services 
  Workers' Compensation Division - Chapter 436 
  
- 
- 
- 
  Division 60 CLAIMS ADMINISTRATION 
- 436-060-0025 
- Worker’s Weekly Wage Calculation and Rate of Temporary Disability Compensation
  
+ 
+ 
+ 
+ 
+ 
+ 436-060-0025 
+ 
+ Worker’s Weekly Wage Calculation and Rate of Temporary Disability Compensation
  
  (1) Continuation of wages, insured employers. An employer may not continue to pay wages in place of temporary disability benefits. However, with the worker’s consent, the employer may pay the worker amounts in addition to the temporary disability benefits due to the worker, if the employer: 
 
@@ -159,7 +161,6 @@
  (9) One-time bonus.  A one-time bonus (for example, a sign-on bonus or relocation bonus) paid to the worker for accepting a job offer may not be included in the wages used to calculate the worker’s weekly wage. 
 
  (10) Wage disputes. If the worker disputes the wage used to calculate the rate of compensation, the insurer must attempt to resolve the dispute by reviewing its records and mathematical calculations, or by contacting the employer to confirm the correct wage. The insurer must then contact the worker with the results of its review and, if the wage was corrected, the new calculation. If the worker does not agree with the wage calculated by the insurer, the worker may request a hearing under OAR 436-060-0008. 
-
  
  
  
@@ -170,6 +171,21 @@
  Statutes/Other Implemented:  ORS 656.704 & ORS 656.210 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ WCD 6-2026, amend filed 10/15/2026, effective 07/01/2027 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -377,44 +393,6 @@ WCB 12-1970, f. 9-21-70, cert. ef. 10-25-70
  
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

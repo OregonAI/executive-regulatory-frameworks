@@ -79,19 +79,32 @@
  
  
  
- 
  Oregon Business Development Department 
  Chapter 123 
  
  
- 
- 
- 
  Division 25 PORT PLANNING AND MARKETING FUND 
- 123-025-0010 
- Definitions 
  
- For the purposes of these rules additional definitions may be found in Procedural Rules, OAR 123-001. The following terms will have the following definitions, unless the context clearly indicates otherwise:  (1) "Fund" means Port Planning and Marketing Fund.  (2) "Peer Review Committee" means a committee of Oregon port representatives, as determined by the authority. The Peer Review Committee shall:  (a) Recommend standards and priorities for typical Port Planning and Marketing Fund projects;  (b) Review and evaluate Port Planning and Marketing Fund proposals submitted to the authority for possible funding; and  (c) Review and evaluate project deliverables as described in the grant contract prior to disbursal of final payment.  (3) "Project" means any activity that is eligible for assistance from the Port Planning and Marketing Fund. 
+ 
+ 
+ 
+ 
+ 
+ 123-025-0010 
+ 
+ Definitions
+ 
+ For the purposes of these rules additional definitions may be found in Procedural Rules, OAR 123-001-0050. As used in this division of administrative rules, the following terms will have the following meanings, unless the context clearly indicates otherwise: 
+
+ (1) “Authority” means the Infrastructure Finance Authority within the Oregon Business Development Department. 
+
+ (2) “Award” means the selection of an application for Program funding. 
+
+ (3) “Business Oregon” means the Oregon Business Development Department. 
+
+ (4) "Fund" means Port Planning and Marketing Fund established by ORS 285A.657. 
+
+ (5) "Project" means a planning project conducted under ORS 285A.627 or any other planning project necessary for improving the port’s capability to carry out its authorized functions and activities relating to trade and commerce or a marketing project necessary for improving the port’s capability to carry out its authorized functions and activities relating to trade and commerce. 
  
  
  
@@ -102,6 +115,21 @@
  Statutes/Other Implemented:  ORS 285A.654 - 285A.660 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ OBDD 19-2026, amend filed 09/11/2026, effective 09/11/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -251,44 +279,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

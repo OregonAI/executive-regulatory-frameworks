@@ -80,17 +80,19 @@
  
  
  
- 
  Department of Human Services 
  Self-Sufficiency Programs - Chapter 461 
  
- 
- 
- 
  Division 160 DETERMINING FINANCIAL ELIGIBILITY AND CALCULATING BENEFIT LEVEL 
- 461-160-0620 
- Income Deductions and Patient Liability; Long-Term Care Services or Home and Community-Based Care; OSIPM
  
+ 
+ 
+ 
+ 
+ 
+ 461-160-0620 
+ 
+ Income Deductions and Patient Liability; Long-Term Care Services or Home and Community-Based Care; OSIPM
  
  In the Oregon Supplemental Income Program Medical (OSIPM): 
 
@@ -149,7 +151,6 @@
  (A) For an individual receiving home and community-based care (except individuals identified in section (2) of this rule), the liability is the actual cost of the home and community-based care or the adjusted income of the individual, whichever is less. This amount must be paid to the Department or the home and community-based care facility each month as a condition of being eligible for home and community-based care . 
 
  (B) For an individual who resides in a nursing facility, the liability is the actual cost of services or the adjusted income of the individual, whichever is less.  This amount must be paid to the facility each month as a condition of being eligible for nursing facility services. 
-
  
  
  
@@ -160,6 +161,21 @@
  Statutes/Other Implemented:  ORS 409.010, 413.085, 411.060, 411.070, 411.404, 414.065, 414.685, 42 USC 1396r-5, 411.706 & 42 CFR 435.725 - 435.735 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ SSP 46-2026, amend filed 12/18/2026, effective 01/01/2027 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -1340,44 +1356,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

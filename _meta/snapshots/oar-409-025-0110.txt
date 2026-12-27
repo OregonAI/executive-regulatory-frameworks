@@ -80,39 +80,42 @@
  
  
  
- 
  Oregon Health Authority 
  Health Policy and Analytics - Chapter 409 
  
- 
- 
- 
  Division 25 ALL PAYER ALL CLAIMS DATA REPORTING PROGRAM 
+ 
+ 
+ 
+ 
+ 
+ 
  409-025-0110 
+ 
  General Reporting Requirements
  
- 
- (1) Determination of “mandatory reporter”: 
-(a) For carriers, dental carriers and licensed third-party administrators, the Authority shall identify mandatory reporters using information collected by DCBS including, but not limited to, data from the Health Insurance Member Enrollment Report. 
-(A) The Authority shall aggregate the most recent four quarters of data. 
-(B) The Authority shall calculate the mean total lives for each carrier and licensed third-party administrator. Mean total lives shall be calculated by using the total covered lives in the following lines of business for each carrier, dental carrier and licensed third-party administrator: 
-(i) Large group; 
-(ii) Small group; 
-(iii) Individual market; 
-(iv) dental; 
-(v) Medicare Advantage; and 
-(vi) Self-insured. 
-(C) All carriers, dental carriers and licensed third-party administrators with calculated mean total lives of 5,000 or higher shall be mandatory reporters. 
-(b) All PBMs shall be mandatory reporters. 
-(c) All CCOs shall be mandatory reporters. 
-(d) All reporting entities with Dual Eligible Special Needs Plans in Oregon shall be mandatory reporters. 
-(e) All insurers providing coverage funded under Part D of Medicare shall be mandatory reporters. 
-(f) All insurers offering a health benefits plan in Oregon’s health insurance exchange shall be mandatory reporters. 
-(g) All insurers providing group health insurance plans to PEBB and OEBB members shall be mandatory reporters. 
-(2) If an organization believes a determination by the Authority of its mandatory status to be in error, the organization must contact the Authority to contest the determination as described in the notice no later than 90 days prior to the first scheduled date of submission of production files. 
-(3) Any carrier or licensed third-party administrator who has been identified as a mandatory reporter and believes their entity has fewer than 5,000 mean total lives due to ERISA self-insured shall notify the Authority by filing a request for waiver under OAR 409-025-0140. 
-(4) An organization may elect to participate as a voluntary reporter by notifying the Authority in writing. 
-(5) Mandatory and voluntary reporters shall submit data files for all required lines of business. They may submit data files for the voluntary lines of business and may not submit data files for any excluded lines of business. 
+ (1) Determination of “mandatory reporter”: The Authority shall identify mandatory reporters for carriers, dental carriers, and third party administrators using information collected by DCBS including, but not limited to, data from the Health Insurance Member Enrollment Report. 
+(a) The Authority shall aggregate the most recent four quarters of data. 
+(b) The Authority shall calculate the mean total lives for each carrier and licensed third-party administrator. Mean total lives shall be calculated by using the total covered lives in the following lines of business for each carrier, dental carrier and licensed third-party administrator: 
+(A) Large group; 
+(B) Small group; 
+(C) Individual market; 
+(D) dental; 
+(E) Medicare Advantage; and 
+(F) Self-insured. 
+(2) Mandatory reporters:  
+(a) All carriers, dental carriers and licensed third-party administrators with calculated mean total lives of 5,000 or higher are mandatory reporters. 
+(b) All carriers with Medicare Advantage members totaling 2,000 or more covered lives are mandatory reporters. 
+(c) All PBMs with calculated mean total of lives of 2,000 or higher are mandatory reporters, except PBMs with OEBB and PEBB lines of business. 
+(d) All CCOs are mandatory reporters. 
+(e) All reporting entities with Dual Eligible Special Needs Plans with calculated mean total lives of 2,000 or higher in Oregon are mandatory reporters. 
+(f) All insurers providing coverage funded under Part D of Medicare are mandatory reporters. 
+(g) All insurers offering a health benefits plan in Oregon’s health insurance exchange are mandatory reporters. 
+(h) All insurers providing group health insurance plans to PEBB and OEBB members are mandatory reporters. 
+(3) If an organization believes a determination by the Authority of its mandatory status to be in error, the organization must contact the Authority to contest the determination as described in the notice no later than 90 days prior to the first scheduled date of submission of production files. 
+(4) Any carrier or licensed third-party administrator who has been identified as a mandatory reporter and believes their entity has fewer than 5,000 mean total lives due to ERISA self-insured shall notify the Authority by filing a request for waiver under OAR 409-025-0140. 
+(5) An organization may elect to participate as a voluntary reporter by notifying the Authority in writing. 
+(6) Mandatory and voluntary reporters shall submit data files for all required lines of business. They may submit data files for the voluntary lines of business and may not submit data files for any excluded lines of business. 
 (a) Required lines of business include: 
 (A) Medicare Advantage Part C and Medicare Part D; 
 (B) Medicaid; 
@@ -137,13 +140,11 @@
 (J) Vision-only insurance; and 
 (K) Workers compensation. 
 (d) A mandatory reporter that contracts with another entity remains responsible for reporting all required lines of business. If the mandatory reporter elects to have the data reported by a contracted entity, the mandatory reporter shall notify the Authority and provide contact information for the contracted entity. 
-(6) Mandatory and voluntary reporters shall comply with data file layout, format, and coding requirements in OAR 409-025-0120. 
-(7) Mandatory and voluntary reporters shall comply with data submission requirements in OAR 409-025-0130. 
-(8) A mandatory reporter who plans to withhold data must submit a waiver of reporting in compliance with OAR 409-025-0140. If the mandatory reporter believes that the data are prohibited from disclosure under state or federal statutes, regulations or rules, then the waiver request must state the data prohibited from disclosure and the statute, regulation or rule that requires withholding the data. 
-(9) The Authority shall provide written notification by July 1 of each year to all mandatory reporter’s subject to the reporting requirements of OAR 409-025-0100 to 409-025-0150 for the following calendar year. 
-(10) New mandatory reporters submitting for the first time, or mandatory reporters that did not submit data in the previous year, shall submit test files before production files are due. The mandatory reporters shall submit test files no later than 60 days before the first scheduled date of submission of production files. 
-  
-
+(7) Mandatory and voluntary reporters shall comply with data file layout, format, and coding requirements in OAR 409-025-0120. 
+(8) Mandatory and voluntary reporters shall comply with data submission requirements in OAR 409-025-0130. 
+(9) A mandatory reporter who plans to withhold data must submit a waiver of reporting in compliance with OAR 409-025-0140. If the mandatory reporter believes that the data are prohibited from disclosure under state or federal statutes, regulations or rules, then the waiver request must state the data prohibited from disclosure and the statute, regulation or rule that requires withholding the data. 
+(10) The Authority shall provide written notification by July 1 of each year to all mandatory reporter’s subject to the reporting requirements of OAR 409-025-0100 to 409-025-0150 for the following calendar year. 
+(11) New mandatory reporters submitting for the first time, or mandatory reporters that did not submit data in the previous year, shall submit test files. The mandatory reporter shall submit test files no later than 60 days before the first quarter of the reporting year following the data submission schedule. 
  
  
  
@@ -154,6 +155,21 @@
  Statutes/Other Implemented:  ORS 442.464 & 442.466 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ OHP 6-2026, amend filed 10/21/2026, effective 12/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -299,44 +315,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 12/01/2026. 
- 
- 
  
  
  
@@ -86,13 +83,16 @@
  Chapter 407 
  
  
- 
- 
- 
  Division 7 CRIMINAL HISTORY AND ABUSE CHECKS 
- 407-007-0281 
- Potentially Disqualifying Convictions 
  
+ 
+ 
+ 
+ 
+ 
+ 407-007-0281 
+ 
+ Potentially Disqualifying Convictions 
  A conviction of any of the following crimes is potentially disqualifying. However, offenses or convictions that are classified as less than a misdemeanor, such as violations or infractions, are not potentially disqualifying (see ORS 161.505 to 161.565). 
 
  (1) Pursuant to OAR 125-007-0270, any conviction of a misdemeanor or felony in any jurisdiction, a U.S. military crime, or an international crime is a permanent review crime for the following: 
@@ -355,7 +355,7 @@
 
  (IIIII) ORS 475C.373, Unlawful sale or delivery of marijuana paraphernalia 
 
- (JJJJJJ ) Or Law 2021 Ch. 542 Sec. 41, Unlawful production of marijuana (to be repealed 1/1/2024) 
+ (JJJJJJ ) ORS 475C.379, Unlawful production of marijuana 
 
  (KKKKK)  Any crime of attempt, solicitation, or conspiracy to commit a crime listed in this section pursuant to ORS 161.405, 161.435, or 161.450 
 
@@ -366,6 +366,8 @@
  (A) Any misdemeanor or felony not listed in section (3)(a) or (3)(c) of this rule in Oregon or any other jurisdiction. This includes U.S. military crimes not considered to be the substantial equivalent of crimes listed in section (3)(a) of this rule. 
 
  (B) Any crime of attempt, solicitation, or conspiracy to commit a crime pursuant to ORS 161.405 or 161.435, or 161.450 included in section (3)(b). 
+
+ (C) Any crime that is no longer codified in Oregon, but which is the substantial equivalent of any of the crimes listed in this section. 
 
  (c) Two or more convictions of ORS 813.010 (Driving under the Influence of Intoxicants (DUII)) or 830.325 (Operating Boat while under Influence of Intoxicants) or a misdemeanor conviction under a law in any jurisdiction that imposes criminal penalties for operating a vehicle or boat while under the influences of intoxicants , are potentially disqualifying if they have occurred within five years of the date of the background check submission. 
 
@@ -406,7 +408,6 @@
  (b) Part of a juvenile record that has been expunged pursuant to ORS 419A.260 to 419A.262. 
 
  (c) Part of an adult record that has been set aside pursuant to ORS 137.225. 
-
  
  
  
@@ -417,6 +418,21 @@
  Statutes/Other Implemented:  ORS 181A.195, 475A.250, 475A.483 & 443.004 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DHS 2-2026, amend filed 11/30/2026, effective 12/02/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -538,44 +554,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

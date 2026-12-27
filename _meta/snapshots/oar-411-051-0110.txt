@@ -80,17 +80,19 @@
  
  
  
- 
  Department of Human Services 
  Aging and People with Disabilities and Developmental Disabilities - Chapter 411 
  
- 
- 
- 
  Division 51 ADULT FOSTER HOMES FOR OLDER ADULTS OR ADULTS WITH PHYSICAL DISABILITIES - STANDARDS OF CARE 
- 411-051-0110 
- Pre-Admission 
  
+ 
+ 
+ 
+ 
+ 
+ 411-051-0110 
+ 
+ Pre-Admission 
  (1) PRE-ADMISSION SCREENING AND ASSESSMENT. 
 
  (a) Before admission, the licensee or administrator must conduct and document a screening using the Department’s current Adult Foster Home Screening and Assessment and General Information form (SDS 0902) to determine if a prospective resident's care needs exceed the license classification of the home. The screening must: 
@@ -99,7 +101,7 @@
 
  (B) Determine if the licensee and caregivers can meet the prospective resident's needs in addition to meeting the needs of the other residents of the home. 
 
- (C) Include medical diagnoses, medications, personal care needs, nursing care needs, cognitive needs, communication needs, night care needs, nutritional needs, activities, lifestyle preferences, and other information, as needed, to assure the prospective resident's care needs shall be met. 
+ (C) Include medical diagnoses, medications, personal care needs, nursing care needs, cognitive needs, communication needs, night care needs, nutritional needs, elopement risk or elopement history, activities, lifestyle preferences, and other information, as needed, to assure the prospective resident's care needs shall be met. 
 
  (b) The screening process must include interviews with the prospective resident and the prospective resident's family, prior care providers, and case manager, as appropriate. The licensee or administrator must also interview, as necessary, any physician, nurse practitioner, physician assistant, registered nurse, pharmacist, therapist, or mental health or other licensed health care professional involved in the care of the prospective resident. A copy of the screening document must be: 
 
@@ -131,7 +133,7 @@
 
  (B) Prescribing practitioner or pharmacist review of the resident's preferences for over-the-counter medications and home remedies. 
 
- (C) Any medical information available, including the resident's history of accidents, illnesses, impairments, or mental status that may be pertinent to the resident's care. 
+ (C) Any medical information available, including the resident's history of accidents, elopement risk or elopement history, illnesses, impairments, or mental status that may be pertinent to the resident's care. 
 
  (D) Legal name for billing purposes 
 
@@ -158,7 +160,6 @@
  (c) Demonstrate compliance with these rules. 
 
  (d) If applicable, demonstrate the basis for refusing the resident's re-admission to the home according to reasons identified in OAR 411-050-0760(3). 
-
  
  
  
@@ -169,6 +170,21 @@
  Statutes/Other Implemented:  ORS 409.050, 410.070, 413.085, 441.112, 441.114, 441.373, 443.001 - 443.004, 443.705 - 443.825, 443.875 & 443.991 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ APD 29-2026, amend filed 11/20/2026, effective 12/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -260,44 +276,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

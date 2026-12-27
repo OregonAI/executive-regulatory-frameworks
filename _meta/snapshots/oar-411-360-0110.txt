@@ -80,17 +80,19 @@
  
  
  
- 
  Department of Human Services 
  Aging and People with Disabilities and Developmental Disabilities - Chapter 411 
  
- 
- 
- 
  Division 360 ADULT FOSTER HOMES FOR INDIVIDUALS WITH INTELLECTUAL OR DEVELOPMENTAL DISABILITIES 
- 411-360-0110 
- Qualifications for Providers, Resident Managers, and Caregivers of Adult Foster Homes for Individuals with Intellectual or Developmental Disabilities (AFH-DD) 
  
+ 
+ 
+ 
+ 
+ 
+ 411-360-0110 
+ 
+ Qualifications for Providers, Resident Managers, and Caregivers of Adult Foster Homes for Individuals with Intellectual or Developmental Disabilities (AFH-DD) 
  (1) PROVIDER QUALIFICATIONS. A provider must: 
 (a) Meet and maintain the level requirements of the AFH-DD license in accordance with OAR 411-360-0070. 
 (b) Be at least 21 years of age. 
@@ -124,13 +126,17 @@
 (m) Have a clear understanding of the job responsibilities, knowledge of the individuals' ISPs or Service Agreements, and the ability to provide the care and services specified for each individual. 
 (n) Not be listed on the Exclusion Lists of the Office of Inspector General or General Services Administration. 
 (2) BACKGROUND CHECKS. 
-(a) An AFH-DD provider must initiate and act on the processing and results of a background check on each subject individual as defined in OAR 411-360-0020  in accordance with OAR 407-007-0200 through 407-007-0370, ORS 181A.200, and ORS 409.027, prior to the subject individual operating, working, training, or residing in an AFH-DD. A preliminary determination may be made in accordance with subsection (b) of this section.  
+(a) An AFH-DD provider must initiate and act on the processing and results of a background check on each subject individual, as defined in OAR 411-360-0020, in accordance with OAR 407-007-0200 through 407-007-0370, ORS 181A.200, ORS 409.027, and ORS 443.004, prior to the subject individual operating, working, training, or residing in an AFH-DD. A preliminary determination may be made in accordance with subsection (b) of this section.  
 (A) An AFH-DD provider licensed after January 1, 2026, must: 
 (i) Follow all requirements in OAR 407-007-0240 or designate one or more employees to do so. 
-(ii) Perform a background check   on each subject individual every two years once a subject individual has passed an initial background check and their fitness determination has been entered into the Long-Term Background Check Registry, in accordance with OAR 407-007-0600 through 407-007-0640. 
+(ii) Perform a background check on each subject individual: 
+(I) Every two years when a subject individual has passed an initial background check before June 5, 2026, and the Department has placed the subject individual on the background check registry in accordance with OAR 407-007-0600 through 407-007-0640. 
+(II) At least every three years once a subject individual has passed an initial background check on or after June 5, 2026, and the Department has placed the subject individual on the background check registry in accordance with OAR 407-007-0600 through 407-007-0640. 
 (B) As of January 1, 2027, all AFH-DD providers must:  
 (i) Follow all requirements in OAR 407-007-0240 or designate one or more employees to do so. 
-(ii) Perform a new background check on each subject individual every two years once a subject individual has passed an initial background check and their fitness determination has been entered into the Long-Term Background Check Registry, in accordance with OAR 407-007-0600 through 407-007-0640. 
+(ii) Perform a new background check on each subject individual: 
+(I) After two years when a subject individual has passed an initial background check before June 5, 2026, and the Department has placed the subject individual on the background check registry in accordance with OAR 407-007-0600 through 407-007-0640. 
+(II) At least every three years once a subject individual has passed an initial background check on or after June 5, 2026, and the Department has placed the subject individual on the background check registry in accordance with OAR 407-007-0600 through 407-007-0640. 
 (C) A new background check must be completed prior to the following: 
 (i) A change in the employment or volunteer position of a subject individual, such as changing from a caregiver to resident manager. 
 (ii) A subject individual working in another AFH-DD regardless of whether the employer is the same or not, unless subsection (c) of this section applies. 
@@ -160,7 +166,6 @@
 (6) A licensee is responsible for the operation of the AFH-DD and the quality of care and services delivered in the AFH-DD. 
 (7) A licensee is responsible for the supervision and training of resident managers and substitute caregivers and their general conduct when acting within the scope of their employment or duties. 
 (8) A licensee, resident manager, caregiver, volunteer, or other subject individual must self-report any potentially disqualifying condition as described in OAR 407-007-0281 and OAR 407-007-0290. The person must notify the Department within 24 hours. 
-
  
  
  
@@ -171,6 +176,21 @@
  Statutes/Other Implemented:  ORS 409.010, 427.007, 427.101, 427.104, 430.662, 441.993, 443.001-443.004, 443.705-443.825, 443.875 & 443.991 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ APD 24-2026, amend filed 08/25/2026, effective 09/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -304,44 +324,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

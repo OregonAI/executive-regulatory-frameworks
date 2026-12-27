@@ -80,17 +80,19 @@
  
  
  
- 
  Oregon Health Authority 
  Health Systems Division: Medical Assistance Programs - Chapter 410 
  
- 
- 
- 
  Division 120 MEDICAL ASSISTANCE PROGRAMS 
- 410-120-1160 
- Medical Assistance Benefits and Provider Rules
  
+ 
+ 
+ 
+ 
+ 
+ 410-120-1160 
+ 
+ Medical Assistance Benefits and Provider Rules
  
  (1) Providers enrolled with and seeking reimbursement for services through the Health Systems Division (Division) are responsible for compliance with current federal and state laws and regulations governing Medicaid services and reimbursement, including familiarity with periodic law and rule changes. The Division’s administrative rules are posted on the Oregon Health Authority (Authority) website for the Division and its medical assistance programs. It is the provider's responsibility to become familiar with and abide by these rules. 
 
@@ -223,7 +225,6 @@
  (3) Other Authority or Department, divisions, units, or offices, including Vocational Rehabilitation, AMH, and APD may offer services to Medicaid eligible clients, that are not reimbursed by or available through the Division of Medical Assistance Programs. 
 
  [Publications: Publications referenced are available from the agency.] 
-
  
  
  
@@ -234,6 +235,21 @@
  Statutes/Other Implemented:  ORS 414.025, 414.065 & SB 269-b (2025) 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DMAP 52-2026, amend filed 12/14/2026, effective 01/01/2027 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -1005,44 +1021,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

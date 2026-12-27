@@ -80,18 +80,19 @@
  
  
  
- 
  Department of Transportation 
  Driver and Motor Vehicle Services Division - Chapter 735 
  
- 
- 
- 
  Division 1 PROCEDURAL RULES 
+ 
+ 
+ 
+ 
+ 
+ 
  735-001-0050 
- Administrative Review
  
- 
+ Administrative Review 
  (1) A person who is entitled to an administrative review by DMV under ORS chapter 809 or section (4) of this rule may request an administrative review. An administrative review may be requested by: 
 
  (a) Completing a request on-line at https://DMV2U.oregon.gov; 
@@ -124,12 +125,13 @@
 
  (g) A request by a school superintendent or a school district board under ORS 339.254; 
 
- (h) Notice received by DMV that a vehicle is totaled, wrecked, dismantled, disassembled or substantially altered under ORS 819.030. 
+ (h) Notice received by DMV that a vehicle is totaled, wrecked, dismantled, or disassembled under ORS 819.030. 
 
  (i) Cancellation of commercial driving privileges due to failure to complete entry-level driver training as required by rules adopted pursuant to ORS 807.085. 
 
- (j) Instances when the federal Drug and Alcohol Clearinghouse indicates the driver is prohibited from operating a commercial motor vehicle under ORS 807.166 and OAR 735-063-0315. 
+ (j) Instances when the federal Drug and Alcohol Clearinghouse indicates the driver is prohibited from operating a commercial motor vehicle under ORS 807.166 and OAR 735-063-0315; or 
 
+ (k) Instances when DMV received notice prior to January 1, 2026, that a vehicle was substantially altered under ORS 819.030. 
  
  
  
@@ -140,6 +142,21 @@
  Statutes/Other Implemented:  ORS 809.440 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DMV 35-2026, amend filed 12/10/2026, effective 12/10/2026 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -276,44 +293,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

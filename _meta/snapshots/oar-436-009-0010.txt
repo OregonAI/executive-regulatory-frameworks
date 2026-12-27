@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 10/04/2026. 
- 
- 
  
  
  
@@ -86,13 +83,16 @@
  Department of Consumer and Business Services 
  Workers' Compensation Division - Chapter 436 
  
- 
- 
- 
  Division 9 OREGON MEDICAL FEE AND PAYMENT 
- 436-009-0010 
- Medical Billing and Payment 
  
+ 
+ 
+ 
+ 
+ 
+ 436-009-0010 
+ 
+ Medical Billing and Payment 
  
  (1) General. 
 
@@ -275,13 +275,9 @@
  (D) The patient has signed the missed-appointment policy. 
 
  (c) The implementation and enforcement of subsection (b) of this section is a matter between the provider and the patient. The division is not responsible for the implementation or enforcement of the provider’s policy. 
-
  
  
- 
- 
- 
- [ED. NOTE: To view attachments referenced in rule text, click here for PDF copy.] 
+ [ED. NOTE: To view attachments referenced in rule text, click here to view rule.] 
  
  
  
@@ -291,6 +287,21 @@
  Statutes/Other Implemented:  ORS 656.245, ORS 656.248, ORS 656.252 & ORS 656.254 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ WCD 4-2026, amend filed 09/09/2026, effective 10/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -1054,44 +1065,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

@@ -80,17 +80,19 @@
  
  
  
- 
  Oregon Health Authority 
  Health Systems Division: Medical Assistance Programs - Chapter 410 
  
- 
- 
- 
  Division 120 MEDICAL ASSISTANCE PROGRAMS 
- 410-120-1570 
- Claim Re-Determinations
  
+ 
+ 
+ 
+ 
+ 
+ 410-120-1570 
+ 
+ Claim Re-Determinations
  
  (1) If a provider disagrees with an initial claim determination made by the Division of Medical Assistance Program (Division), the provider may request a review for re-determination of the denied claim payment. 
 
@@ -165,7 +167,6 @@
  (C) The provider fails to submit any additional requested information within 14 business days of request. 
 
  (6) The Division’s final decision under this rule is the final decision on appeal. Under ORS 183.484, this decision is an order in other than a contested case. ORS 183.484 and the procedures in OAR 137-004-0080 to 137-004-0092 apply to the Division’s final decision under this rule. 
-
  
  
  
@@ -176,6 +177,21 @@
  Statutes/Other Implemented:  ORS 414.065 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DMAP 52-2026, amend filed 12/14/2026, effective 01/01/2027 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -250,44 +266,6 @@ OMAP 19-2003, f. 3-26-03, cert. ef. 4-1-03
  
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

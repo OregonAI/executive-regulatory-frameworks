@@ -80,17 +80,19 @@
  
  
  
- 
  Public Utility Commission 
  Oregon Board of Maritime Pilots - Chapter 856 
  
- 
- 
- 
  Division 19 Incidents, Complaints and Discipline 
- 856-019-0010 
- Incident Investigation Procedures
  
+ 
+ 
+ 
+ 
+ 
+ 856-019-0010 
+ 
+ Incident Investigation Procedures
  
  (1) Upon receiving notice that an incident has occurred, the Board member who is a licensee for the pilotage ground where the incident occurred will commence a preliminary investigation as soon as practicable. If the incident involves that Board member, or if that Board member is not available to commence a timely preliminary investigation, then the Board Chair will appoint another Board member to commence the preliminary investigation, in which case the Board Chair will also seek a volunteer from among those who are or have been licensees for the pilotage ground where the incident occurred, to serve as an advisor to the Board member conducting the preliminary investigation. 
 
@@ -112,7 +114,7 @@
 
  (b) Category II Incident:  Any incident reportable under Board regulations that does not satisfy any of the criteria in OAR 856-019-0010(2)(a). 
 
- (3) As soon as possible after completing the preliminary investigation, the investigating Board member will contact the Board’s Chair to make a preliminary report and recommendation regarding classification of the incident as Category I or Category II. Based on the preliminary report, the investigating Board member’s recommendation, and such other factors as the Board Chair deems appropriate under the circumstances, the Board Chair will, in his or her discretion, determine whether to classify the incident as Category I or Category II. 
+ (3) As soon as possible after completing the preliminary investigation, the investigating Board member will contact the Executive Director to make a preliminary report and discuss a recommendation regarding classification of the incident as Category I or Category II. The investigating Board member and Executive Director will contact the Board Chair and make a preliminary report and recommendation regarding classification of the incident. Based on the preliminary report and recommendation, and such other factors as the Board Chair deems appropriate under the circumstances, the Board Chair will, in his or her discretion, determine whether to classify the incident as Category I or Category II. 
 
  (4) Upon the Chair’s classification of an incident as Category I, an investigating team will be promptly appointed by the Chair. The investigating team will include: 
 
@@ -130,18 +132,19 @@
 
  (b) In any Category II incident, upon agreement of the Chair and the Board member conducting the investigation. 
 
+ (c) If a qualified independent investigator cannot be retained or cannot reach the incident location within 24 hours of the incident occurring, the Chair will promptly designate a qualified member of the investigating team, member of the Board, or the Executive Director to coordinate with the US Coast Guard and assist in gathering and preserving documentation of the incident until the independent investigator arrives. 
+
  (7) In order to qualify as an expert for purposes of OAR 856-019-0010(6), a person must have a postgraduate degree, professional training or substantial practical experience in a discipline or subject matter that the Board investigators determine is relevant and necessary for determining the cause of an incident. 
 
- (8) The Board will keep and periodically update a list of qualified independent investigators who may be available to provide services. In order to qualify as an independent investigator for the Board, a person must: 
+ (8) The Board will endeavor to keep and periodically update a list of qualified independent investigators who may be available to provide services. In order to qualify as an independent investigator for the Board, a person must: 
 
  (a) Have had at least four years previous experience investigating maritime casualties; or 
 
- (b) have served at least two years as pilot or master of vessels greater than 1600 GRT, and had formal training in investigations procedures or extensive actual experience investigating maritime casualties. 
+ (b) have served at least two years as pilot or master of vessels greater than 1600 GRT and had formal training in investigations procedures or extensive actual experience investigating maritime casualties. 
 
  (9) The role of an independent investigator is that of an advisor to the investigating team in a Category I incident, or to the investigating Board member in a Category II incident. An independent investigator is to serve as a fact gatherer at the direction of the Board investigators, delivering information to the Board members investigating the incident. Information gathered by an independent investigator may be used by the investigating Board members for their analysis and for use in their preparation of a written report with their recommendations to the Board as a whole. 
 
- (10) When the investigation is complete, the investigating Board member or members will prepare a written report for consideration by the Board. The report shall describe the scope of the investigation, the information gathered, and include an assessment of the probable causes of the incident, and recommendations for any further Board action that should be considered. The written report shall also make a recommendation concerning the scope of distribution of the report. 
-
+ (10) When the investigation is complete, the investigating Board member or members will prepare a written report for consideration by the Board. The report shall describe the scope of the investigation, the information gathered and include an assessment of the probable causes of the incident, and recommendations for any further Board action that should be considered. The written report shall also make a recommendation concerning the scope of distribution of the report. 
  
  
  
@@ -152,6 +155,21 @@
  Statutes/Other Implemented:  ORS 776.115 & 670.310 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ BMP 9-2026, amend filed 08/31/2026, effective 08/31/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -237,44 +255,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

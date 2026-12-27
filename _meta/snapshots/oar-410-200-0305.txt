@@ -80,17 +80,19 @@
  
  
  
- 
  Oregon Health Authority 
  Health Systems Division: Medical Assistance Programs - Chapter 410 
  
- 
- 
- 
  Division 200 ELIGIBILITY FOR HEALTH SYSTEMS DIVISION MEDICAL PROGRAMS 
- 410-200-0305 
- Eligibility Determination Group — Health System Division Medical Programs.
  
+ 
+ 
+ 
+ 
+ 
+ 410-200-0305 
+ 
+ Eligibility Determination Group — Health System Division Medical Programs.
  
  (1) When establishing eligibility for MAGI Medicaid/CHIP, each applicant or beneficiary shall have their own Eligibility Determination Group (EDG) determined individually based on the following EDG rules: 
 
@@ -195,7 +197,6 @@
  (d) Incarceration; or 
 
  (e) Hospitalization. 
-
  
  
  
@@ -206,6 +207,21 @@
  Statutes/Other Implemented:  ORS 411.400, 411.402, 411.404, 411.406, 411.439, 411.443, 413.032, 414.025, 414.231, 414.447 & 414.706 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DMAP 69-2026, amend filed 12/24/2026, effective 01/01/2027 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -297,44 +313,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 12/01/2026. 
- 
- 
  
  
  
@@ -86,15 +83,18 @@
  Department of Human Services 
  Aging and People with Disabilities and Developmental Disabilities - Chapter 411 
  
- 
- 
- 
  Division 31 HOMECARE WORKERS ENROLLED IN THE CONSUMER-EMPLOYED PROVIDER PROGRAM 
+ 
+ 
+ 
+ 
+ 
+ 
  411-031-0040 
+ 
  Consumer-Employed Provider Program
  
- 
- The Consumer-Employed Provider Program contains systems and payment structure for consumers to employ care providers to meet their assessed ADL and IADL needs. The structure assumes a provider is required for ADLs and IADLs during specific periods of time. Except as indicated, the criteria in this rule apply to workers called Homecare Workers: 
+ The Consumer-Employed Provider Program contains systems and a payment structure for consumers to employ care providers to meet their assessed ADL and IADL needs. The structure assumes a provider is required for ADLs and IADLs during specific periods of time. Except as indicated, the criteria in this rule apply to workers called Homecare Workers. 
 
  (1) EMPLOYMENT RELATIONSHIP. The relationship between a provider and a consumer-employer is that of employee and employer. A homecare worker is not permitted to be a representative (see OAR 411-031-0020) or make service plan related decisions for a consumer-employer for whom the homecare worker currently provides paid services. 
 
@@ -128,17 +128,17 @@
 
  (G) Complete Core Training and pass a competency evaluation per OAR 418-020-0035(6); 
 
- (H) Complete continuing education training requirements as established by the Oregon Home Care Commission and participate in trainings by deadlines established per OAR 418-020-0035; 
+ (H) Complete continuing education training requirements as established by the Oregon Home Care Commission and participate in trainings by deadlines established by OAR 418-020-0035; 
 
  (I) Must be free of CMS or OIG exclusions; 
 
  (J) Maintain an active Provider Enrollment Application and Agreement; 
 
- (K) Is not an employee of Aging and People with Disabilities, Area Agency on Aging, the Office of Administrative Hearings, Oregon Health Authority Health Systems Division, Oregon Department of Human Services Background Check Unit, Oregon Eligibility Partnership (OEP), Oregon Department of Human Services Self Sufficiency Program (SSP), the Oregon Home Care Commission, or a provider to a participant of the independent choices program, as defined in OAR 411-030-0100. 
+ (K) Is not an employee of Aging and People with Disabilities, Area Agency on Aging, the Office of Administrative Hearings, Oregon Health Authority Health Systems Division, Oregon Department of Human Services Background Check Unit, Oregon Eligibility Partnership (OEP), Oregon Department of Human Services Self Sufficiency Program (SSP), the Oregon Home Care Commission, or a provider to a participant of the Independent Choices Program, as defined in OAR 411-030-0100 ; and 
 
  (L) Have a social security number or tax identification number that matches the homecare worker's legal name, as verified by the Internal Revenue Service or Social Security Administration. 
 
- (b) DENIAL OF INITITAL APPLICATION OF PROVIDER ENROLLMENT. The Department or AAA may deny an application for provider enrollment in the Consumer-Employed Provider Program when the applicant -- 
+ (b) DENIAL OF INITITAL APPLICATION OF PROVIDER ENROLLMENT. The Department or AAA may deny an application for provider enrollment in the Consumer-Employed Provider Program when the applicant: 
 
  (A) Has violated the requirement to maintain a drug-free workplace; 
 
@@ -160,9 +160,9 @@
 
  (J) Has been sanctioned or convicted of a criminal offense related to a public assistance program; 
 
- (K) Fails to perform the duties of a mandatory reporter per ORS 419B.005(s); 
+ (K) Fails to perform the duties of a mandatory reporter per ORS 419B.005(6)(s); 
 
- (L) Has been excluded by the Health and Human Services, Office of Inspector General, from participation in Medicaid, Medicare, and all other Federal Health Care Programs; 
+ (L) Has been excluded by the U.S. Department of Health and Human Services, Office of Inspector General, from participation in Medicaid, Medicare, or any other Federal Health Care Programs; 
 
  (M) Fails to provide a tax identification number or social security number that matches the homecare worker's legal name, as verified by the Internal Revenue Service or Social Security Administration; 
 
@@ -170,13 +170,13 @@
 
  (O) Previously had a provider number terminated by the Oregon Department of Human Services; Oregon Health Authority or similar agencies of another state within the United States; 
 
- (P) Has been excluded by Centers for Medicaid Services to work as a Medicaid provider; 
+ (P) Has been excluded by the Centers for Medicare and Medicaid Services to work as a Medicaid provider; 
 
- (Q) Fails to meet the orientation and competency evaluation requirements described in chapter 418, division 20 rules; or 
+ (Q) Fails to meet the orientation and competency evaluation requirements described in OAR chapter 418, division 20; or 
 
- (R) Fails to meet the Provider Enrollment Standards in OAR 411-031-0040(8)(a)(A-L). 
+ (R) Fails to meet the Provider Enrollment Standards in OAR 411-031-0040(8)(a)(A-L) of this rule. 
 
- (c) INACTIVATED PROVIDER. An Inactivated homecare worker must re-apply to become activated as a homecare worker. This new application means that the homecare worker must complete all initial steps to become a homecare worker. A homecare worker may become inactive when – 
+ (c) INACTIVATED PROVIDER. An inactivated homecare worker must re-apply to become activated as a homecare worker. This new application means that the homecare worker must complete all initial steps to become a homecare worker. A homecare worker may become inactive when – 
 
  (A) The homecare worker has not provided any paid services to any APD or AAA consumer in the last 12 months; 
 
@@ -190,13 +190,13 @@
 
  (B) Background check approval is effective for three years unless: 
 
- (i) One of the provisions in section (E) of this rule applies; or 
+ (i) One of the provisions in subsection (E) of this section applies; or 
 
  (ii) Approval has ended because the Department has inactivated or terminated a homecare worker’s provider enrollment for one or more reasons described in this rule or OAR 411-031-0050. 
 
- (C) If an individual has a valid approved background check for another Department provider type as outlined in ORS 443.004(1), (2), or (3), and is seeking to work in any of the care settings listed in these same sections, then the individual’s existing background check is portable to the new employer or care setting and the Department will not require a new criminal records check to be completed solely because the individual is moving between these employers or care settings. 
+ (C) If a subject individual has a valid approved background check for another Department provider type as outlined in ORS 443.004(1), (2), or (3), and is seeking to work in any of the care settings listed in these same sections, then the subject individual’s existing background check is portable to the new employer or care setting and the Department will not require a new criminal records check to be completed solely because the individual is moving between these employers or care settings. 
 
- (D) The approval of a background check application for an individual to this section lasts for three years, effective as of the completion of the individual’s first or renewing background check approval after the implementation of ORS 443.004(2)(b) on June 5, 2026. 
+ (D) The approval of a background check application for a subject individual lasts for three years, effective as of the completion of the subject individual’s first or renewing background check approval after the implementation of ORS 443.004(2)(b) on June 5, 2026. 
 
  (E) A criminal records check, as part of a new background check, may be completed more often only if the Department: 
 
@@ -208,11 +208,11 @@
 
  (iv) Is notified that a subject individual has changed positions or duties for which there are different criminal records check requirements; or 
 
- (v) Determines, under criteria set forth in rules adopted by the department or the authority, that it would be burdensome for a subject individual to wait for a new criminal records check. 
+ (v) Determines, under criteria set forth in rules adopted by the Department or the Oregon Health Authority, that it would be burdensome for a subject individual to wait for a new criminal records check, including but not limited to: 
 
- (I) The Department receives credible evidence of a change in circumstances that could positively impact a previous fitness determination; 
+ (I) The Department receives credible evidence of a change in circumstances that could positively impact a previous fitness determination. 
 
- (II) The Provider is seeking certification, licensure, or some other qualification associated with a position that requires a background check; 
+ (II) The subject individual is seeking certification, licensure, or some other qualification associated with a position that requires a background check. 
 
  (III) The provider needs a recheck for recredentialing which must be submitted and completed before or by the 36-month expiration date of the background check approval. 
 
@@ -238,23 +238,23 @@
 
  (D) The homecare worker has successfully completed training requirements for enhanced homecare worker certification as outlined in the Collective Bargaining Agreement and OAR 418-020-0030(3)(c). 
 
- (g) EFFECTIVE DATE OF ENHANCED HOMECARE WORKER RATE PAYMENT. A homecare worker may receive the enhanced rate the beginning of the pay cycle after the Oregon Home Care Commission and Oregon Department of Human Services ensures all criteria is met which includes: 
+ (g) EFFECTIVE DATE OF ENHANCED HOMECARE WORKER RATE PAYMENT. A homecare worker may receive the enhanced rate at the beginning of the pay cycle after the Oregon Home Care Commission and Oregon Department of Human Services ensures all criteria are met which includes: 
 
- (A) Meeting the enhanced homecare worker certification criteria identified in section (8)(f)(A) through (D) of this rule, and 
+ (A) Meeting the enhanced homecare worker certification criteria identified in section (8)(f)(A) through (D) of this rule; and 
 
  (B) Working for a consumer-employer who requires medically driven services and supports. 
 
  (h) EXCEPTIONAL HOMECARE WORKER ELIGIBLITY. A homecare worker who is certified by the Oregon Home Care Commission to meet the exceptional homecare worker criteria in OAR 411-031-0020(27) may receive payment at the exceptional hourly rate for providing ADL and IADL services as set forth in the Collective Bargaining Agreement when: 
 
- (A) The homecare worker is employed by a consumer-employer whose service plan indicates the need for services and supports defined in service rules, OAR 411-015-0006 and 0007; 
+ (A) The homecare worker is employed by a consumer-employer whose service plan indicates the need for services and supports described in OARs 411-015-0006 and 411-015-0007; 
 
  (B) The consumer-employer’s service plan specifically authorizes the homecare worker to provide the necessary services and supports; 
 
  (C) The homecare worker provides the necessary services and supports as set forth in the service plan; and 
 
- (D) The homecare worker has successfully completed training requirements for exceptional homecare worker certification as outlined in the Collective Bargaining Agreement and OAR 418-020-0030(3)(c). 
+ (D) The homecare worker has successfully completed training requirements for exceptional homecare worker certification as outlined in the Collective Bargaining Agreement and OAR 418-020-0030(3)(e). 
 
- (i) EFFECTIVE DATE OF EXCEPTIONAL HOMECARE WORKER RATE PAYMENT. A homecare worker may receive the exceptional rate at the beginning of the pay cycle after the Oregon Home Care Commission and Oregon Department of Human Services ensures all criteria is met which includes: 
+ (i) EFFECTIVE DATE OF EXCEPTIONAL HOMECARE WORKER RATE PAYMENT. A homecare worker may receive the exceptional rate at the beginning of the pay cycle after the Oregon Home Care Commission and Oregon Department of Human Services ensures all criteria are met which includes: 
 
  (A) Meeting the exceptional homecare worker certification criteria identified in section (8)(f)(A) through (D) of this rule; and 
 
@@ -302,7 +302,7 @@
 
  (ii) Submits the consumer-employer contribution and the amounts withheld from the homecare worker-employee to the Social Security Administration. 
 
- (B) BENEFIT FUND ASSESSMENT. The Workers' Benefit Fund pays for programs that provide direct benefits to injured workers and the workers' beneficiaries and assist employers in helping injured workers return to work. The Department of Consumer and Business Services sets the Workers' Benefit Fund assessment rate for each calendar year. The Department calculates the hours rounded up to the nearest whole hour and deducts an amount rounded up to the nearest cent. Acting on behalf of the consumer-employer, the Department -- 
+ (B) BENEFIT FUND ASSESSMENT. The Workers' Benefit Fund pays for programs that provide direct benefits to injured workers and the workers' beneficiaries and assist employers in helping injured workers return to work. The Department of Consumer and Business Services sets the Workers' Benefit Fund assessment rate for each calendar year. The Department calculates the hours rounded up to the nearest whole hour and deducts an amount rounded up to the nearest cent. Acting on behalf of the consumer-employer, the Department: 
 
  (i) Deducts a homecare worker-employees' share of the Benefit Fund assessment rate for each hour or partial hour worked by each paid homecare worker; 
 
@@ -356,7 +356,7 @@
 
  (d) When a homecare worker uses public transportation to travel directly between two consumer-employers, payment for travel time shall be based on the homecare workers actual time in transit or the public transportation providers’ scheduled pick-up and drop-off times for the stops nearest the consumer-employers’ homes or care settings. 
 
- (e) When a homecare worker uses non-motorized transportation to travel directly, payment for travel time shall be based on a time estimate published in a common, publicly-available, web-based mapping program. 
+ (e) When a homecare worker uses non-motorized transportation to travel directly, payment for travel time shall be based on a time estimate published in a common, publicly available, web-based mapping program. 
 
  (f) Claims for travel time exceeding the Department's time estimates may require a written explanation from the homecare worker before the Department pays the claim. Time claimed in excess of the Department's time estimate may not be paid. 
 
@@ -376,7 +376,7 @@
 
  (B) PROVIDER ERROR OVERPAYMENT. The Department overpays the homecare worker due to a misunderstanding or unintentional error. 
 
- (C) FRAUD OVERPAYMENT. For this rule, "Fraud" means taking actions that may result in receiving a benefit in excess of the correct amount, whether by intentional deception, misrepresentation, or failure to account for payments or money received. "Fraud" also means spending payments or money the homecare worker was not entitled to and any act that constitutes fraud under applicable federal or state law (including 42 CFR 455.2). The Department determines, based on a preponderance of the evidence, when fraud has resulted in an overpayment. The Department of Justice, Medicaid Fraud Control Unit determines when to pursue a Medicaid fraud allegation for prosecution. 
+ (C) FRAUD OVERPAYMENT. For this rule, "Fraud" means taking actions that may result in receiving a benefit in excess of the correct amount, whether by intentional deception, misrepresentation, or failure to account for payments or money received. "Fraud" also means spending payments or money the homecare worker was not entitled to and any act that constitutes fraud under applicable federal or state law (including 42 CFR 455.2). The Department determines, based on a preponderance of the evidence, when fraud has resulted in overpayment. The Department of Justice, Medicaid Fraud Control Unit determines when to pursue a Medicaid fraud allegation for prosecution. 
 
  (b) Overpayments are recovered as follows: 
 
@@ -387,7 +387,6 @@
  (C) The Department determines when a fraud overpayment has occurred and the manner and amount to be recovered; or 
 
  (D) When a person is no longer employed as a homecare worker, any remaining overpayment is deducted from the person's final check. The person is responsible for repaying an overpayment in full when the person's final check is insufficient to cover the remaining overpayment. 
-
  
  
  
@@ -398,6 +397,21 @@
  Statutes/Other Implemented:  ORS 410.010, 410.020, 410.070, 410.612 & 410.614 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ APD 28-2026, amend filed 11/19/2026, effective 11/25/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -777,44 +791,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

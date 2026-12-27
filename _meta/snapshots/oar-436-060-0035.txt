@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 10/04/2026. 
- 
- 
  
  
  
@@ -86,13 +83,16 @@
  Department of Consumer and Business Services 
  Workers' Compensation Division - Chapter 436 
  
- 
- 
- 
  Division 60 CLAIMS ADMINISTRATION 
- 436-060-0035 
- Supplemental Disability for Workers with Multiple Jobs at the Time of Injury
  
+ 
+ 
+ 
+ 
+ 
+ 436-060-0035 
+ 
+ Supplemental Disability for Workers with Multiple Jobs at the Time of Injury
  
  (1) For the purpose of this rule: 
 
@@ -219,7 +219,6 @@
  (a) Previously reimbursed supplemental disability benefits are a portion of the paying agency’s lien; and 
 
  (b) Remittance on recovered benefits must be made to the department in the quarter following the recovery in amounts determined in accordance with ORS 656.591 and ORS 656.593. 
-
  
  
  
@@ -230,6 +229,21 @@
  Statutes/Other Implemented:  ORS 656.210, ORS 656.726(4), ORS 656.212, ORS 656.325(5) & ORS 656.704 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ WCD 4-2026, amend filed 09/09/2026, effective 10/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -340,44 +354,6 @@ WCD 11-2001, f. 11-30-01, cert. ef. 1-1-02
  
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 10/04/2026. 
- 
- 
  
  
  
@@ -86,13 +83,16 @@
  Department of Consumer and Business Services 
  Workers' Compensation Division - Chapter 436 
  
- 
- 
- 
  Division 30 CLAIM CLOSURE AND RECONSIDERATION 
- 436-030-0034 
- Administrative Claim Closure
  
+ 
+ 
+ 
+ 
+ 
+ 436-030-0034 
+ 
+ Administrative Claim Closure
  
  (1) The insurer must close a claim when the worker is not medically stationary and the worker fails to seek treatment for more than 30 days without the instruction or approval of the attending physician and for reasons within the worker’s control. In order to close a claim under this section, the insurer must: 
 
@@ -116,7 +116,7 @@
 
  (e) Use 30 days from the last treatment provided or any additional time period authorized by the attending physician as the date the claim qualifies for closure on the Notice of Closure. 
 
- (2) Regardless of whether the worker is medically stationary, the insurer must close a claim when a worker has not sought treatment for more than 30 days with a health care provider authorized under ORS 656.005 and ORS 656.245 (e.g., a worker enrolled in a managed care organization (MCO) who treats with a health care provider outside the MCO is not treating with an authorized health care provider). To close a claim under this section, the insurer must follow the requirements in section (1) of this rule and inform the worker that the reason for the impending closure is because the worker failed to treat with an authorized health care provider. 
+ (2) Regardless of whether the worker is medically stationary, the insurer must close a claim when a worker has not sought treatment for more than 30 days with a health care provider authorized under ORS 656.005 and ORS 656.245 (e.g., a worker enrolled in a managed care organization (MCO) who treats with a provider outside the MCO is not treating with an authorized health care provider). To close a claim under this section, the insurer must follow the requirements in section (1) of this rule and inform the worker that the reason for the impending closure is because the worker failed to treat with an authorized health care provider. 
 
  (3) A claim must be closed, regardless of whether the worker is medically stationary, when the worker fails to attend a mandatory closing examination for reasons within the worker’s control. To close a claim under this section, the insurer must: 
 
@@ -149,7 +149,6 @@
  (7) The attending physician, if the worker has one, must be copied on all notification and denial letters applicable to this rule. 
 
  (8) When the director has issued a suspension order under OAR 436-060-0095 or OAR 436-060-0105, the date the claim qualifies for closure is the date of the suspension order. 
-
  
  
  
@@ -160,6 +159,21 @@
  Statutes/Other Implemented:  ORS 656.268 & 656.726 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ WCD 4-2026, amend filed 09/09/2026, effective 10/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -225,44 +239,6 @@ WCD 5-1990(Temp), f. 6-18-90, cert. ef. 7-1-90
  
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

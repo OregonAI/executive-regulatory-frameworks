@@ -80,24 +80,93 @@
  
  
  
- 
  Oregon Health Authority 
  Health Licensing Office, Behavior Analysis Regulatory Board - Chapter 824 
  
- 
- 
- 
  Division 60 STANDARDS OF PRACTICE, PROFESSIONAL METHODS AND PROCEDURES 
+ 
+ 
+ 
+ 
+ 
+ 
  824-060-0010 
- Standards of Practice
  
+ Standards of Practice for Behavior Analysts and Assistant Behavior Analysts
  
- (1) In Oregon, the statutory definition of applied behavior analysis is stated in 676.802 (1)(a)-(b). 
+ (1) In Oregon, the statutory definition of applied behavior analysis is stated in ORS 676.802 (1)(a)-(b). 
 
- (2) For both behavior analysts and assistant behavior analysts, the Board adopts sections 1-9 of the 2016 “BACB Professional and Ethical Compliance Code for Behavior Analysts.” 
+ (2) For the purposes of this rule, in addition to the definitions stated in OAR 824-010-0005, the following definitions apply: 
 
- (3) Licensed behavior analysts and licensed assistant behavior analysts must have a policy in place regarding the use of restraints. A copy of the policy must be given to the client’s parent or guardian at the beginning of the service agreement. The policy will be one piece of information considered by the Board or Office in determining whether a restraint used on a client constitutes unprofessional conduct, negligence, incompetence, or a failure to conform to standards of practice under ORS 676.612(2)(j). 
+ (a) “Behavioral services” and “services” mean “applied behavior analysis” as that term is defined in ORS 676.802. 
 
+ (b) “Behavior analyst” means behavior analysts and assistant behavior analysts licensed by the State of Oregon. 
+
+ (c) “Code” and “guidelines” mean the guidelines established in this rule. 
+
+ (d) “Nonbehavior services” means services that are not “applied behavior analysis” as that term is defined in ORS 676.802. 
+
+ (e) “Research participant” means a behavior analyst’s client who is participating in the behavior analyst’s research and who has provided informed consent. 
+
+ (f) “Stakeholder” means a parent or legally authorized representative who has the legal authority to make decisions for the client. 
+
+ (g) “Supervisee” means: 
+
+ (A) An Oregon licensed assistant behavior analyst or declarant supervised by an Oregon licensed behavior analyst. 
+
+ (B) A behavior analysis interventionist who provides services to a behavior analyst’s client and who is supervised by that behavior analyst. 
+
+ (h) The Board adopts the definitions of the following words as they are defined in the Glossary Section of the Behavior Analyst Certification Board ’s Ethics Code for Behavior Analysts (2020) : Client, behavior-change intervention, informed consent, legally authorized representative, multiple relationship, research, scope of competence, and third party. 
+
+ (3) The Board adopts the following as guidelines for the professional methods and procedures to be used by behavior analysts: 
+
+ (a) Behavior analysts shall follow applicable laws and regulations. 
+
+ (b) Sections 1.03-1.14, 2.01-2.03, 2.07-2.14, 2.16-3.01, 3.03, 3.09-3.10, 3.12-3.16, 4.02, 4.04, 4.07-4.08, 4.10-4.12, 6.03 of the Behavior Analyst Certification Board’s Ethics Code for Behavior Analysts (2020). The Board adopts these sections without the words “trainee,” “trainees,” and “public statements.” Where there is a conflict between the adopted sections and Oregon laws or regulations, Oregon laws and regulations prevail. 
+
+ (c) The Behavior Analyst Certification Board’s Ethics Code for Behavior Analysts (2020), Copyright the Behavior Analyst Certification Board, all rights reserved to the original source document, and adaptation authorized as follows: 
+
+ (A) 1.01 Being Truthful. Behavior analysts must be truthful and arrange the professional environment to promote truthful behavior in other Behavior analysts and Supervisees. They must not create professional situations that result in other Behavior analysts or Supervisees engaging in behavior that is fraudulent or illegal or that violates the guidelines. They also must provide truthful and accurate information to HLO and the Board and individuals (e.g., clients, stakeholders, supervisees), and correct instances of untruthful or inaccurate submissions as soon as they become aware of them. 
+
+ (B) 1.15 Responding to Requests. Behavior analysts must make appropriate efforts to respond to requests for information from and comply with deadlines. 
+
+ (C) 2.03 Protecting Confidential Information. Behavior analysts must take appropriate steps to protect the confidentiality of clients, stakeholders, supervisees, and research participants and prevent the accidental or inadvertent sharing of confidential information. The scope of confidentiality includes service delivery (e.g., live, teleservices, recorded sessions); documentation and data; and verbal, written, or electronic communication. 
+
+ (D) 2.06 Accuracy in Service Billing and Reporting. Behavior analysts must identify their services accurately and include all required information on reports, bills, invoices, requests for reimbursement, and receipts. They must not implement or bill nonbehavioral services under an authorization or contract for behavioral services. If inaccuracies in reporting or billing are discovered, they must correct the inaccuracy in a timely manner, and document all actions taken in this circumstance and the eventual outcomes. 
+
+ (E) 2.15 Minimizing Risk of Behavior-Change Interventions. Behavior analysts must select, design, and implement behavior-change interventions (including the selection and use of consequences) with a focus on minimizing risk of harm to the client and stakeholders. They recommend and implement restrictive or punishment-based procedures only after demonstrating that desired results have not been obtained using less intrusive means, or when it is determined by an existing intervention team that the risk of harm to the client outweighs the risk associated with the behavior-change intervention. Behavior analysts must continually evaluate and document the effectiveness of restrictive or punishment-based procedures and modify or discontinue the behavior-change intervention in a timely manner if it is ineffective. 
+
+ (F) 3.02 Identifying Stakeholders. Behavior analysts identify stakeholders when providing services. The behavior analyst identifies their relative obligations to each stakeholder. They document and communicate those obligations to stakeholders at the outset of the professional relationship. 
+
+ (G) 3.04 Service Agreement. Before implementing services, behavior analysts must ensure that there is a signed service agreement with the client or relevant stakeholders, or both, outlining the responsibilities of all parties, the scope of behavioral services to be provided, the behavior analyst’s obligations under the guidelines, and procedures for submitting complaints about a behavior analyst’s professional practices. They must update service agreements as needed. Updated service agreements must be reviewed with and signed by the client or relevant stakeholders, or both. 
+
+ (H) 3.05 Financial Agreements. Before beginning services, behavior analysts document agreed-upon compensation and billing practices with their clients or relevant stakeholders, or both. When funding circumstances change, they must be revisited with these parties. Pro bono and bartered services are only provided under a specific service agreement and in compliance with the guidelines. 
+
+ (I) 3.06 Consulting with Other Providers. Behavior analysts arrange for appropriate consultation with and referrals to other providers in the best interests of their clients, with appropriate informed consent, and in compliance with applicable laws. 
+
+ (J) 3.08 Responsibility to the Client with Third-Party Contracts for Services. Behavior analysts place the client’s care and welfare above all others. 
+
+ (K) 3.11 Documenting Professional Activity. Throughout the service relationship, behavior analysts create and maintain detailed and high-quality documentation of their professional activities to facilitate provision of services by them or by other professionals and to ensure accountability. Documentation must be created and maintained in a manner that allows for timely communication and transition of services, should the need arise. 
+
+ (L) 4.03 Supervisory Volume. Behavior analysts take on only the number of supervisees that allows them to provide effective supervision and training. They consider relevant factors (e.g., their current client demands, their current supervisee caseload, time and logistical resources) on an ongoing basis and when deciding to add a supervisee. When behavior analysts determine that they have met their threshold volume for providing effective supervision, they document this self-assessment and communicate the results to their employer or other relevant parties. 
+
+ (M) 4.05 Maintaining Supervision Documentation. Behavior analysts must ensure that their documentation, and the documentation of their supervisees, is accurate and complete. They must maintain documentation in a manner that allows for the effective transition of supervisory oversight if necessary. 
+
+ (N) 4.06 Providing Supervision and Training. Behavior analysts must design and implement supervision and training procedures that are evidence based, focus on positive reinforcement, and are individualized for each supervisee and their circumstances. 
+
+ (O) 4.09 Delegation of Tasks. Behavior analysts delegate tasks to their supervisees only after confirming that they can competently perform the tasks. 
+
+ (P) 6.04 Informed Consent in Research – Past or Current Clients. When behavior analysts become aware that data obtained in the context of service delivery from past or current clients, stakeholders, or supervisees, or any combination thereof, might be disseminated to the scientific community, they must obtain informed consent for use of the data before dissemination, specify that services will not be impacted by providing or withholding consent, and make available the right to withdraw consent at any time without penalty. 
+
+ (Q) 6.06 Competence in Conducting Research. Regarding research done in the context of service delivery, behavior analysts perform only those research activities for which they are appropriately trained and prepared. Before engaging in research activities for which a behavior analyst has not received training, they must seek the appropriate training and become demonstrably competent, or they must collaborate with other professionals who have the required competence. 
+
+ (R) 6.07 Conflict of Interest in Research. Regarding research done in the context of service delivery, behavior analysts identify, disclose, and address conflicts of interest (e.g., personal, financial, organization related, service related). 
+
+ (4) Licensed behavior analysts and licensed assistant behavior analysts must have a policy in place regarding the use of restraints. A copy of the policy must be given to the client’s parent or guardian at the beginning of the service agreement. The policy will be one piece of information considered by the Board or Office in determining whether a restraint used on a client constitutes unprofessional conduct, negligence, incompetence, or a failure to conform to standards of practice under ORS 676.612(2)(j). 
+
+ (5) Nothing in this rule should be interpreted to modify or supersede the continuing education requirements in OAR 824-070-0005 and OAR 824-070-0010. 
+
+   
  
  
  
@@ -108,6 +177,21 @@
  Statutes/Other Implemented:  ORS 676.802-676.830, ORS 676.990 & ORS 676.992 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ BARB 1-2026, amend filed 09/04/2026, effective 10/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -169,44 +253,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

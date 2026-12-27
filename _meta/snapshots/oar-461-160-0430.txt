@@ -80,17 +80,21 @@
  
  
  
- 
  Department of Human Services 
  Self-Sufficiency Programs - Chapter 461 
  
- 
- 
- 
  Division 160 DETERMINING FINANCIAL ELIGIBILITY AND CALCULATING BENEFIT LEVEL 
- 461-160-0430 
- Income Deductions; SNAP
  
+ 
+ 
+ 
+ 
+ 
+ 461-160-0430 
+ 
+   Temporary rule language in effect until 03/28/2027. 
+ 
+ Income Deductions; SNAP
  
  In the Supplemental Nutrition Assistance Program (SNAP): 
 
@@ -104,13 +108,13 @@
 
  (b) A standard deduction of: 
 
- (A) $ 209 per month for a benefit group (see OAR 461-110-0750) of one, two, or three individuals. 
+ (A) $ 217 per month for a benefit group (see OAR 461-110-0750) of one, two, or three individuals. 
 
- (B) $ 223 per month for a benefit group of four individuals. 
+ (B) $ 229 per month for a benefit group of four individuals. 
 
- (C) $ 261 per month for a benefit group of five individuals. 
+ (C) $ 268 per month for a benefit group of five individuals. 
 
- (D) $ 299 per month for a benefit group of six or more individuals. 
+ (D) $ 308 per month for a benefit group of six or more individuals. 
 
  (c) A dependent care deduction for dependent care costs billed to a member of the filing group (see OAR 461-110-0370) and not paid for through any other program of the Department. For the cost to be deductible under this section, the care must be necessary to enable a member of the filing group to-- 
 
@@ -138,12 +142,11 @@
 
  (ii) Fifty percent of the remainder is subtracted from the shelter cost calculated in accordance with OAR 461-160-0420. 
 
- (iii) The rounded balance is the deduction, except the deduction is limited if the filing group has no member who has a disability or is elderly . The limit is $744 per month. 
+ (iii) The rounded balance is the deduction, except the deduction is limited if the filing group has no member who has a disability or is elderly . The limit is $769 per month. 
 
- (C) The Homeless Shelter Deduction is $198.99 for a filing group  experiencing homelessness whose living circumstances meet the definition of  homeless (see OAR 461-001-0015). 
+ (C) The Homeless Shelter Deduction is $205.66 for a filing group  experiencing homelessness whose living circumstances meet the definition of  homeless (see OAR 461-001-0015). 
 
  (2) If an individual cannot verify a medical expense or cannot verify any other expense when asked to do so, the unverified expense is not used to calculate the deduction. If the individual provides verification, the deduction is applied when calculating the next month's benefits. If verification is provided within the period authorized for processing applications (see OAR 461-115-0210), the benefits for the initial month (see OAR 461-001-0000) are recalculated using the deduction. 
-
  
  
  
@@ -154,6 +157,21 @@
  Statutes/Other Implemented:  ORS 409.010, 409.050, 411.060, 411.070, 411.816, 411.825, 411.837, 7 CFR 273.5, 7 CFR 273.9, 7 CFR 273.10 & 7 CFR 273.11 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ SSP 38-2026, temporary amend filed 10/01/2026, effective 10/01/2026 through 03/28/2027 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -422,44 +440,6 @@ AFS 80-1989, f. 12-21-89, cert. ef. 2-1-90
  
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

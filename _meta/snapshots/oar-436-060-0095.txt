@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 10/04/2026. 
- 
- 
  
  
  
@@ -86,13 +83,16 @@
  Department of Consumer and Business Services 
  Workers' Compensation Division - Chapter 436 
  
- 
- 
- 
  Division 60 CLAIMS ADMINISTRATION 
- 436-060-0095 
- Medical Examinations; Suspension of Compensation; and Independent Medical Examination Notice
  
+ 
+ 
+ 
+ 
+ 
+ 436-060-0095 
+ 
+ Medical Examinations; Suspension of Compensation; and Independent Medical Examination Notice
  
  (1) General. A worker must submit to independent medical examinations reasonably requested by the insurer or the director. 
 
@@ -144,45 +144,7 @@
 
  (H) A statement that the worker has the right to have an observer present at the examination, but the observer may not be compensated in any way for attending the exam; however, for a psychological examination, the notice must explain that an observer is allowed to be present only if the examination provider approves the presence of an observer; and 
 
- (I) The following notice in bold and formatted as follows: 
-
- 
- You must attend this examination. If there is any reason you cannot attend, you must tell us as soon as possible before the date of the examination. 
-
-   
-
- If you disagree with the location of this appointment, you must contact the Workers’ Compensation Division at 800-452-0288 or 503-947-7585 within six business days of the mailing date of this notice. 
-
-   
-
- Your workers’ compensation benefits may be suspended under Oregon laws and rules* if you: 
-
-   
-
-           - Do not attend the examination, 
-
-           - Do not have a good reason for not attending the examination, or 
-
-           - Do not cooperate with the examination. 
-
-   
-
- You may be charged a $100 penalty if you do not attend the examination without good reason or if you do not notify the insurer before the examination. The penalty is taken out of future benefits. 
-
-   
-
- If you have any questions you may call: 
-
-           - [Insurer] at [Insurer phone number] 
-
-           - Workers’ Compensation Division at 800-452-0288 (toll-free) or 503-947-7585 
-
-           - Ombuds Office for Oregon Workers at 800-927-1271 (toll-free) 
-
-   
-
- *Oregon Revised Statute 656.325 and Oregon Administrative Rules, Chapter 436, division 60 
- 
+ (I) The following notice in bold and formatted as follows: [SEE ATTACHMENT.] 
 
  (4) Reimbursement of costs. When a worker attends an independent medical examination the insurer must reimburse the worker for reasonable costs in accordance with OAR 436-009-0025 regardless of claim acceptance, deferral, or denial. 
 
@@ -208,41 +170,7 @@
 
  (i) Any other information that supports the request; and 
 
- (j) The following notice in bold and formatted as follows: 
-
- 
- Notice to worker: 
-
-   
-
- If the Workers' Compensation Division grants this request, you may lose all or part of current or future benefits. 
-
-   
-
- If you think this request to suspend your compensation is wrong, write to the Workers’ Compensation Division immediately. 
-
-   
-
-           - Your letter must be mailed within 10 days of the date this request was mailed or personally served on you. 
-
-   
-
-           - Address your letter to: 
-
-   
-
-           Workers’ Compensation Division 
-
-           350 Winter Street NE 
-
-           PO Box 14480 
-
-           Salem OR 97309-0405 
-
-   
-
- If you have any questions, you may call the Workers’ Compensation Division at 800-452-0288 (toll-free) or 503-947-7585. 
- 
+ (j) The following notice in bold and formatted as follows: [SEE ATTACHMENT.] 
 
  (7) Effective date of suspension. If the director authorizes the suspension of compensation, the suspension will be effective from the date the worker fails to attend an examination or such other date the director deems appropriate until the date the worker undergoes an examination scheduled by the insurer or director. Any delay in requesting consent for suspension may result in authorization being denied or the date of authorization being modified. 
 
@@ -261,8 +189,9 @@
  (c) Reevaluate the necessity of continuing a suspension. 
 
  (12) Final orders. An order becomes final unless, within 60 days after the date of mailing of the order, a party files a request for hearing on the order with the board. 
-
  
+ 
+ [ED. NOTE: To view attachments referenced in rule text, click here to view rule.] 
  
  
  
@@ -272,6 +201,21 @@
  Statutes/Other Implemented:  ORS 656.325, ORS 656.704 & ORS 656.726(4) 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ WCD 4-2026, amend filed 09/09/2026, effective 10/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -414,44 +358,6 @@ WCD 6-1989, f. 12-22-89, cert. ef. 1-1-90
  
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

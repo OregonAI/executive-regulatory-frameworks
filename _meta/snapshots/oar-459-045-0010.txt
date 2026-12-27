@@ -79,18 +79,20 @@
  
  
  
- 
  Oregon Public Employees Retirement System 
  Chapter 459 
  
  
- 
- 
- 
  Division 45 DOMESTIC RELATIONS ORDERS 
- 459-045-0010 
- Tier One/Tier Two Division of Benefits
  
+ 
+ 
+ 
+ 
+ 
+ 459-045-0010 
+ 
+ Tier One/Tier Two Division of Benefits
  
  (1) A final court order that provides for a division of benefits must use a method described in this rule. The PERS divorce forms provide all available benefit division options, conditions, and restrictions and may not be altered. 
 
@@ -170,7 +172,7 @@
 
  (d) Whether the member may change their beneficiary designation. If the member’s beneficiary designation is changed, the member’s monthly benefit must be recalculated. 
 
- (e) Whether a member who elected Option 2A or 3A under ORS 238.305(1) is [allowed to receive] restricted from receiving the Option 1 benefit under ORS 238.305(6). 
+ (e) Whether a member who elected Option 2A or 3A under ORS 238.305(1) is restricted from receiving the Option 1 benefit under ORS 238.305(6). 
 
  (f) Whether the alternate payee will be the sole beneficiary or any remaining share not awarded to the alternate payee shall be paid to the member’s secondary beneficiary if the member dies before the alternate payee and the alternate payee was the member’s beneficiary. 
 
@@ -179,7 +181,6 @@
  (A) The member; or 
 
  (B) The alternate payee. 
-
  
  
  
@@ -190,6 +191,21 @@
  Statutes/Other Implemented:  ORS 238.465 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ PERS 22-2026, minor correction filed 12/18/2026, effective 12/18/2026 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -254,44 +270,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

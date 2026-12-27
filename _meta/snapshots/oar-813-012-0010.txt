@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 01/08/2027. 
- 
- 
  
  
  
@@ -86,16 +83,18 @@
  Chapter 813 
  
  
- 
- 
- 
  Division 12 MULTI-FAMILY RENTAL FINANCING PROGRAM 
+ 
+ 
+ 
+ 
+ 
+ 
  813-012-0010 
+ 
  Purpose and Objectives
  
- 
  The rules of OAR chapter 813, division 12, are promulgated to carry out the provisions of ORS 456.515 through 456.720, as they pertain to the administration by the Housing and Community Services Department (Department) of the Multifamily Rental Financing: Permanent Loan program (the “program”). These rules and the related determinations and orders of the Department constitute the program. The purpose of the program is to provide funds to finance the construction, rehabilitation, and acquisition of multi-unit rental housing in the State of Oregon, while providing sufficient safeguards to protect the financial interests of the state. 
-
  
  
  
@@ -106,6 +105,21 @@
  Statutes/Other Implemented:  ORS 456.625 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ OHCS 37-2026, amend filed 12/17/2026, effective 12/17/2026 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -158,44 +172,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

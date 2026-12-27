@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 10/16/2026. 
- 
- 
  
  
  
@@ -86,19 +83,22 @@
  Chapter 581 
  
  
- 
- 
- 
  Division 2 ACCOUNTABILITY REPORTING ADVISORY COMMITTEE 
- 581-002-0035 
- Waivers
  
+ 
+ 
+ 
+ 
+ 
+ 581-002-0035 
+ 
+ Waivers
  
  The Director of the Department of Education may grant waivers as follows: 
 
- (1)(a) Waiver of a specific standard: To address an immediate concern or need, a school district may petition the Director for a waiver of a specific standard. A petition shall specify the reason(s) the district is seeking the waiver and other relevant information. If it is determined  that the request conforms with the intent of the standards, the Director shall recommend the waiver to the State Board. Waivers under this provision may be granted for up to one year. 
+ (1)(a) Waiver of a specific standard: To address an immediate concern or need, a school district may petition the Director for a waiver of a specific standard. A petition shall specify the reason(s) the district is seeking the waiver and other relevant information. If it is determined that the request conforms with the intent of the standards, the Director shall recommend the waiver to the State Board. Waivers under this provision may be granted for up to one year. 
 
- (b) Waiver of Required Instructional Time: Notwithstanding section (1)(a) of this rule, the State Board of Education may not grant waivers for the instructional time requirement set forth in OAR 581-022-2320, except in the case of declared national or state disaster or public health emergency. 
+ (b) Waiver of Required Instructional Time: Notwithstanding section (1)(a) of this rule, the State Board of Education may not grant waivers for the instructional time requirement set forth in OAR 581-022-2320, except in the case of a declared national or state disaster or a public health emergency. 
 
  (2) Educational Flexibility Partnership Demonstration Act (Ed-Flex) Waiver: 
 
@@ -123,7 +123,6 @@
  (a) “ADM” means average daily membership as defined in ORS 327.006(3). 
 
  (b) If a state of emergency is declared pursuant to ORS 401.165 et. seq., and all public schools are closed by order of the Governor, the Director may waive a report of ADM that is otherwise required under ORS 327.133. 
-
  
  
  
@@ -131,9 +130,24 @@
  Statutory/Other Authority:  ORS 326.051 & ORS 327.133 
  
  
- Statutes/Other Implemented:  ORS 326.051, ORS 329.077, ORS 329.555 & ORS 327.133 
+ Statutes/Other Implemented:  ORS 326.051, ORS 329.077, ORS 329.555, ORS 327.133 & Executive Order 26-06 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ ODE 49-2026, amend filed 10/15/2026, effective 10/16/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -266,44 +280,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 12/01/2026. 
- 
- 
  
  
  
@@ -86,17 +83,20 @@
  Chapter 123 
  
  
- 
- 
- 
  Division 674 STANDARD EXEMPTION ON TAXABLE ENTERPRISE ZONE PROPERTY 
- 123-674-1100 
- Basic Eligibility of Firms and Operations
  
+ 
+ 
+ 
+ 
+ 
+ 123-674-1100 
+ 
+ Basic Eligibility of Firms and Operations
  
  For purposes of establishing a business firm’s eligibility under ORS 285C.135(1) in an enterprise zone: 
 
- (1) The Firm/applicant (when qualified) must: 
+ (1) The firm/applicant (when qualified) must: 
 
  (a) Be a business firm under ORS 285C.050 consistent with OAR 123-674-1000(3); and 
 
@@ -118,7 +118,7 @@
 
  (d) Undertaken to create or add value to goods, products or services for ultimate exchange with persons or entities residing beyond the local economy. 
 
- (3) As used in this rule, “eligible activities” under (1)(b) include but are not limited to: 
+ (3) As used in this rule, eligible activities under (1)(b), include but are not limited to: 
 
  (a) Manufacturing, assembly, fabrication, processing, shipping or storage, in an industrial sense; 
 
@@ -130,13 +130,13 @@
 
  (e) Nonretail, in-shop refurbishment or restoration of equipment or machinery; 
 
- (f) Maintenance service or repair work on vehicles, products, parts or devices, performed on a nonretail ( e.g. , contract) basis at a permanent location, facility or shop, including but not limited to warranty service contracted or paid for by the manufacturer; 
+ (f) Maintenance service or repair work on vehicles, products, parts or devices, performed on a nonretail (e.g., contract) basis at a permanent location, facility or shop, including but not limited to warranty service contracted or paid for by the manufacturer; 
 
  (g) Technical/customer support performed for internal purposes of the firm, or contracted or paid for by a nonretail third party such as a product’s distributor or manufacturer; 
 
  (h) Standardized product testing, quality control or laboratory work, including but not limited to services provided to healthcare businesses or organizations that themselves treat patients; 
 
- (i)Bulk clerical processing or data center operation for internal or external business services; 
+ (i) Bulk clerical processing or data center operation for internal or external business services; 
 
  (j) Development of standardized computer software products or customized products for business users; 
 
@@ -144,7 +144,7 @@
 
  (l) General production of molds, forms, models, prototypes or similar items for other businesses that does not, in and of itself, merely fulfill an architectural, design or similarly advanced professional service; 
 
- (m) Distribution, including shipping, storage and warehouse functions that entail deliveries generally beyond the local area or enterprise zone region, to recipients who are variously businesses, organizations, or households for which the delivery is not a direct consequence of a retail purchase—i.e., not a fulfillment center; 
+ (m) Distribution, including shipping, storage and warehouse functions that entail deliveries generally beyond the Local Area or enterprise zone region, to recipients who are variously businesses, organizations, or households for which the delivery is not a direct consequence of a retail purchase—i.e., not a fulfillment center; 
 
  (n) Wholesaling, which may include complex transactions for single-item purchases by other businesses of large equipment involving contracts, factory-ordered specifications or other attributes distinguishing the sale from normal retail; 
 
@@ -152,10 +152,9 @@
 
  (p) Similar types of business operations. 
 
- (4) As used in this rule, priority industry sector means a segment of the economy comprising various related industries, business firms, and business activities that share similar characteristics recognized for its substantial contributions to employment, investment, or overall economic output, as well as its potential for future growth or strategic importance . 
+ (4) As used in this rule, priority industry sector means a segment of the economy comprising various related industries, business firms, and business activities that share similar characteristics recognized for its substantial contributions to employment, investment, or overall economic output, as well as its potential for future growth or strategic importance. 
 
  (5) A business firm that is part of a priority industry sector, nonetheless, does not qualify as an eligible business firm under ORS 285C.135(1)(b) if the business firm is engaged in a business activity described in ORS 285C.135(2). To qualify under ORS 285C.135(1)(b), the business firm must be engaged in a business activity that (a) is not otherwise eligible under 285C.135(1)(a); (b) is not a business activity described in ORS 285C.135(2); and (c) is within a priority industry sector identified by resolution of the governing body of the zone sponsor under a local or regional economic development strategy. 
-
  
  
  
@@ -166,6 +165,21 @@
  Statutes/Other Implemented:  ORS 285C.135 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ OBDD 22-2026, amend filed 11/24/2026, effective 11/24/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -236,44 +250,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

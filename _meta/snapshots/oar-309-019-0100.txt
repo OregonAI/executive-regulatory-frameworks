@@ -80,18 +80,39 @@
  
  
  
- 
  Oregon Health Authority 
- Health Systems Division: Behavioral Health Services - Chapter 309 
- 
- 
- 
+ Behavioral Health Services - Chapter 309 
  
  Division 19 OUTPATIENT BEHAVIORAL HEALTH SERVICES 
- 309-019-0100 
- Purpose and Scope 
  
- (1) These rules prescribe minimum service delivery standards for services and supports provided by providers certified by the Health Systems Division (Division) of the Oregon Health Authority (Authority).  (2) In addition to applicable requirements in OAR 410-120-0000 through 410-120-1980 and 943-120-0000 through 943-120-1550, these rules specify standards for behavioral health treatment services and supports provided in:  (a) Outpatient Community Mental Health Services and Supports for Children and Adults;  (b) Outpatient Substance Use Disorders Treatment Services; and  (c) Outpatient Problem Gambling Treatment Services. 
+ 
+ 
+ 
+ 
+ 
+ 309-019-0100 
+ 
+   Temporary rule language in effect until 06/01/2027. 
+ 
+ Purpose and Scope
+ 
+ (1) These rules prescribe minimum certification and service delivery standards for services and supports provided by a certified entity issued by the Behavioral Health Division (Division) of the Oregon Health Authority (Authority). 
+
+ (2) A provider is eligible for a certificate under this rule only if they provide behavioral health treatment services and supports in: 
+
+ (a) Outpatient Mental Health Services and Supports for Children and Adults; 
+
+ (b) Outpatient Substance Use Disorders Treatment Services; 
+
+ (c) Outpatient Problem Gambling Treatment Services; 
+
+ (d) Community Mental Health Programs (CMHP); and 
+
+ (e) Utilize the program staff described in OAR 309-019-0125(20) to render treatment services and supports under this rule. 
+
+ (3) The provider must maintain a physical service delivery location in the state of Oregon that meets OAR 309-019-0205 and maintains minimum staffing of two clinical program staff, of which who cannot solely consist of just Board licensed Therapists. 
+
+ (4) These rules apply to services delivered in person and, when otherwise permitted by law, by telehealth or in the community. The availability of telehealth or community-based services does not remove the requirement for a physical service delivery location in the State of Oregon that is accessible to all clients. 
  
  
  
@@ -102,6 +123,21 @@
  Statutes/Other Implemented:  ORS 109.675, 161.390 - 161.400, 428.205 - 428.270, 430.010, 430.205 - 430.210, 430.640, 430.850 - 430.955, 461.549 & 743A.168 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ BHS 33-2026, temporary amend filed 12/04/2026, effective 12/04/2026 through 06/01/2027 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -166,44 +202,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 12/01/2026. 
- 
- 
  
  
  
@@ -86,31 +83,25 @@
  Chapter 123 
  
  
- 
- 
- 
  Division 674 STANDARD EXEMPTION ON TAXABLE ENTERPRISE ZONE PROPERTY 
- 123-674-0300 
- Satisfaction of ORS 285C.200 Requirements 
  
+ 
+ 
+ 
+ 
+ 
+ 123-674-0300 
+ 
+ Satisfaction of ORS 285C.200 Requirements 
  (1) An authorized business firm must meet the eligibility qualifications provided for in ORS 285C.200 for qualified property of the firm to be exempt from property taxation under ORS 285C.175. 
 
- (2) Notwithstanding (1) above, the authorized business firm may maintain eligibility by satisfying the employment requirements provided for in ORS 285C.200(1)(c) by alternatives provided for in: 
+ (2) Notwithstanding (1) above, the authorized business firm and zone sponsor may agree to alternative employment requirements in lieu of those provided for in ORS 285C.200(1)(c).  Such alternatives authorized by ORS 285C.200(2), require approval of the business firm and zone sponsor and must be set forth in a written agreement between the zone sponsor and the business firm. Such alternatives are provided for in: 
 
- (a) ORS 285C.200(2) (requires agreement with zone sponsor); 
+ (a) ORS 285C.200(2)(a) (providing alternative timelines for meeting the requirements of ORS 285C.200(1)(c).  Alternative timelines are further defined and implemented by OAR 123-674-0400; and 
 
- (b) ORS 285C.200(2) (requires agreement with zone sponsor); or 
+ (b) ORS 285C.200(2)(b) (providing alternative performance criteria to those provided for in ORS 285C.200(1)(c)). Alternative performance criteria are further defined and implemented by OAR 123-674-0350. 
 
- (c) ORS 285C.200(3). 
-
- (3) Notwithstanding (1) above, the authorized business firm may maintain eligibility by satisfying the employment requirements provided for in ORS 285C.200(1)9d) by the alternatives provided for i: 
-
- (a) ORS 285C.200(2) (requires agreement with zone sponsor); or 
-
- (b) ORS 285C.200(2) (requires agreement with zone sponsor). 
-
- (4) Notwithstanding (1) above, the authorized business firm may maintain eligibility by satisfying the qualification provided for in ORS 285C.200(1)(e) by the alternative provided for in ORS 285C.200(3). 
-
+ (3) Notwithstanding (1) above, an eligible business firm may meet the qualifications provided for in ORS 285C.200(1)(c) and (e), if the firm satisfies the requirements of ORS 285C.200(3). 
  
  
  
@@ -128,6 +119,21 @@
  
  
  
+ OBDD 22-2026, adopt filed 11/24/2026, effective 11/24/2026 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
  OBDD 10-2026, temporary adopt filed 06/05/2026, effective 06/05/2026 through 12/01/2026 
  
  
@@ -137,44 +143,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

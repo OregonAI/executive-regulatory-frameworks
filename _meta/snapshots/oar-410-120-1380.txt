@@ -80,17 +80,19 @@
  
  
  
- 
  Oregon Health Authority 
  Health Systems Division: Medical Assistance Programs - Chapter 410 
  
- 
- 
- 
  Division 120 MEDICAL ASSISTANCE PROGRAMS 
- 410-120-1380 
- Compliance with Federal and State Statutes
  
+ 
+ 
+ 
+ 
+ 
+ 410-120-1380 
+ 
+ Compliance with Federal and State Statutes
  
  (1) When a Provider submits a claim for medical services or supplies provided to a Division of Medical Assistance Programs (Division) client, Division shall deem the submission as a representation by the medical Provider to the Medical Assistance Program of the medical Provider's compliance with the applicable sections of the federal and state statutes referenced in this rule: 
 
@@ -199,7 +201,6 @@
  (4) The Clinical Laboratory Improvement Act (CLIA), requires all entities that perform even one laboratory test, including waived tests on, "materials derived from the human body for the purpose of providing information for the diagnosis, prevention or treatment of any disease or impairment of, or the assessment of the health of, human beings" to meet certain federal requirements. If an entity performs tests for these purposes, it is considered, under CLIA to be a laboratory. 
 
  [Publications: Publications referenced are available from the agency.] 
-
  
  
  
@@ -210,6 +211,21 @@
  Statutes/Other Implemented:  ORS 414.025 & 414.065 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DMAP 65-2026, amend filed 12/18/2026, effective 01/01/2027 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -275,44 +291,6 @@ PWC 683, f. 7-19-74, cert. ef. 8-11-74
  
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

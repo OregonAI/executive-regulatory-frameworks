@@ -79,22 +79,24 @@
  
  
  
- 
  Department of Environmental Quality 
  Chapter 340 
  
  
- 
- 
- 
  Division 200 GENERAL AIR POLLUTION PROCEDURES AND DEFINITIONS 
- 340-200-0040 
- State of Oregon Clean Air Act Implementation Plan
  
+ 
+ 
+ 
+ 
+ 
+ 340-200-0040 
+ 
+ State of Oregon Clean Air Act Implementation Plan
  
  (1) This implementation plan, consisting of Volumes 2 and 3 of the State of Oregon Air Quality Control Program, contains control strategies, rules and standards prepared by DEQ and is adopted as the State Implementation Plan (SIP) of the State of Oregon under the FCAA, 42 U.S.C.A 7401 to 7671q. 
 
- (2) Except as provided in section (3), revisions to the SIP will be made under the EQC’s rulemaking procedures in OAR chapter 340, division 11 of this chapter and any other requirements contained in the SIP and will be submitted to the EPA for approval. The SIP was last modified by the EQC on July 15, 2025. 
+ (2) Except as provided in section (3), revisions to the SIP will be made under the EQC’s rulemaking procedures in OAR chapter 340, division 11 of this chapter and any other requirements contained in the SIP and will be submitted to the EPA for approval. The SIP was last modified on October 12, 2026. 
 
  (3) Notwithstanding any other requirement contained in the SIP, DEQ may: 
 
@@ -103,7 +105,6 @@
  (b) Approve the standards submitted by LRAPA if LRAPA adopts verbatim, other than non-substantive differences, any standard that the EQC has adopted, and submit the standards to EPA for approval as a SIP revision. 
 
  (4) Revisions to the State of Oregon Clean Air Act Implementation Plan become federally enforceable upon approval by the EPA. If any provision of the federally approved State Implementation Plan conflicts with any provision adopted by the EQC, DEQ must enforce the more stringent provision. 
-
  
  
  
@@ -114,6 +115,21 @@
  Statutes/Other Implemented:  ORS 468A.035 & 468A.135 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DEQ 12-2026, amend filed 10/13/2026, effective 10/14/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -616,44 +632,6 @@ DEQ 35, f. 2-3-72, cert. ef. 2-15-72
  
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

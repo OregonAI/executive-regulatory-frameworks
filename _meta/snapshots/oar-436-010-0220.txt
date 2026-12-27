@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 10/04/2026. 
- 
- 
  
  
  
@@ -86,13 +83,16 @@
  Department of Consumer and Business Services 
  Workers' Compensation Division - Chapter 436 
  
- 
- 
- 
  Division 10 MEDICAL SERVICES 
- 436-010-0220 
- Choosing and Changing Medical Providers
  
+ 
+ 
+ 
+ 
+ 
+ 436-010-0220 
+ 
+ Choosing and Changing Medical Providers
  
  (1) The worker may have only one attending physician at a time. Concurrent treatment or services by other medical providers, including specialist physicians, must be sufficiently different that separate medical skills are needed for proper care, and must be based on a written referral by the attending physician. The referral must specify any limitations and a copy must be sent to the insurer. A specialist physician is authorized to provide or order all compensable medical services and treatment the physician considers appropriate, unless the referral is for a consultation only. The attending physician continues to be responsible for authorizing temporary disability even if the specialist physician is providing or authorizing medical services and treatment. Physicians who provide the following services are not considered attending physicians: 
 
@@ -106,7 +106,7 @@
 
  (e) Diagnostic studies provided by radiologists and pathologists upon referral. 
 
- (2) Changing Attending Physician. The worker may choose to change attending physician only twice after the initial choice. When the worker requests a referral by the attending physician to another attending physician or authorized nurse practitioner, the change will count as one of the worker’s choices. The limitation of the worker’s right to choose attending physicians begins with the date of injury and extends through the life of the claim. The following are not considered changes of attending physician initiated by the worker and do not count toward the worker’s two changes: 
+ (2) Changing Attending Physician. The worker may choose to change attending physician only twice after the initial choice. When the worker requests a referral by the attending physician to another attending physician, the change will count as one of the worker’s choices. The limitation of the worker’s right to choose attending physicians begins with the date of injury and extends through the life of the claim. The following are not considered changes of attending physician initiated by the worker and do not count toward the worker’s two changes: 
 
  (a) When the worker has an attending physician who works in a group setting/facility and the worker sees another group member due to team practice, coverage, or on-call routines; 
 
@@ -161,13 +161,7 @@
  (b) Notwithstanding subsection (a) of this section, if a worker is unable to find three providers that are willing to treat the worker in a category of providers listed in OAR 436-015-0030(6)(a) and (b) in the worker’s geographic service area (GSA), the worker may contact the MCO for a list of three providers who are willing to treat the worker. If the MCO, within 14 days, is unable to provide a list of three providers who are willing to treat the worker within a reasonable period of time, the worker may choose a non-panel provider in that category. 
 
  (c) Notwithstanding subsection (a) of this section, if the MCO has fewer than three providers in a category of providers listed in OAR 436-015-0030(6)(a) and (b) in the worker’s GSA, the worker may choose a non-panel provider in that category. 
-
  
- 
- 
- 
- 
- [ED. NOTE: To view attachments referenced in rule text, click here for PDF copy.] 
  
  
  
@@ -177,6 +171,21 @@
  Statutes/Other Implemented:  ORS 656.245, ORS 656.252 & ORS 656.260 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ WCD 4-2026, amend filed 09/09/2026, effective 10/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -311,44 +320,6 @@ WCD 5-1982, f. 2-23-82, cert. ef. 3-1-82
  
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

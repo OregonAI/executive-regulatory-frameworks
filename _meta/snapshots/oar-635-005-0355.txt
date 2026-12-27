@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 12/27/2026. 
- 
- 
  
  
  
@@ -86,23 +83,25 @@
  Chapter 635 
  
  
- 
- 
- 
  Division 5 COMMERCIAL SHELLFISH AND MARINE INVERTEBRATE FISHERIES 
- 635-005-0355 
- Catch Limits 
  
- (1) In Tillamook Bay, the annual commercial landing caps for clams harvested by the bay clam dive fishery are as follows: 
+ 
+ 
+ 
+ 
+ 
+ 635-005-0355 
+ 
+ Catch Limits 
+ (1) In Tillamook Bay, the annual commercial landing caps for clams harvested by the bay clam dive fishery are as follows: 
 
- (a) 110,000 pounds for cockles; 
+ (a) 110,000 pounds for cockles; 
 
- (b) 260,000 pounds for gaper clams; and 
+ (b) 260,000 pounds for gaper clams; and 
 
- (c) 260,000 pounds for butter clams. 
+ (c) 260,000 pounds for butter clams. 
 
  (2) When any of the annual commercial clam landing caps specified in section (1) of this rule are reached, the commercial clam fishery for that species in that particular estuary will close for the remainder of the calendar year. 
-
  
  
  
@@ -113,6 +112,21 @@
  Statutes/Other Implemented:  ORS 506.109 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DFW 116-2026, amend filed 12/14/2026, effective 12/14/2026 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -708,44 +722,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

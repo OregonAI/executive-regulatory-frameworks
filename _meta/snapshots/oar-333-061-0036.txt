@@ -80,17 +80,19 @@
  
  
  
- 
  Oregon Health Authority 
  Public Health Division - Chapter 333 
  
- 
- 
- 
  Division 61 DRINKING WATER 
- 333-061-0036 
- Sampling and Analytical Requirements
  
+ 
+ 
+ 
+ 
+ 
+ 333-061-0036 
+ 
+ Sampling and Analytical Requirements
  
  (1) General : 
 
@@ -266,7 +268,7 @@
 
  (3) Organic chemicals: 
 
- (a) At community and NTNC water systems, water suppliers must monitor according to this section for the following regulated synthetic organic chemicals (SOC): alachlor, atrazine, benzo(a)pyrene, carbofuran, chlordane, dalapon, dibromochloropropane, dinoseb, dioxin(2,3,7,8-TCDD), diquat, di(2-ethylhexyl)adipate, di(2-ethylhexyl)phthalate, dndothall, endrin, ethylene dibromide, glyphosate, heptachlor, heptachlor epoxide, hexachlorobenzene, hexachlorocyclopentadiene, lindane(BHC-g), methoxychlor, oxamyl(Vydate), picloram, polychlorinated biphenyls, pentachlorophenol, simazine, toxaphene, 2,4-D and 2,4,5-TP silvex. 
+ (a) At community and NTNC water systems, water suppliers must monitor according to this section for the following regulated synthetic organic chemicals (SOC): alachlor, atrazine, benzo(a)pyrene, carbofuran, chlordane, dalapon, dibromochloropropane, dinoseb, dioxin(2,3,7,8-TCDD), diquat, di(2-ethylhexyl)adipate, di(2-ethylhexyl)phthalate, endothall, endrin, ethylene dibromide, glyphosate, heptachlor, heptachlor epoxide, hexachlorobenzene, hexachlorocyclopentadiene, lindane(BHC-g), methoxychlor, oxamyl(Vydate), picloram, polychlorinated biphenyls, pentachlorophenol, simazine, toxaphene, 2,4-D and 2,4,5-TP silvex. 
 
  (A) Initial sampling. 
 
@@ -880,7 +882,7 @@
 
  (ii) Unfiltered water systems are not required to conduct source water monitoring as prescribed by this subsection if the system will provide a total of at least 3-log Cryptosporidium inactivation, equivalent to meeting the treatment requirements for unfiltered systems with a mean Cryptosporidium concentration of greater than 0.01 oocysts/L in OAR 333-061-0032(3)(e). 
 
- (iii) If a water system chooses to provide the level of treatment specified in subparagraph (5)(e)(D)(i) or (ii) of this rule, rather than conducting source water monitoring, the water system must notify the Authority in writing no later than the date the system is otherwise required to submit a sampling schedule for monitoring as prescribed by OAR 333-061-0036(5)(f)(A). A water system may choose to cease source water monitoring at any point after it has initiated monitoring if it notifies the Authority in writing that it will provide this level of treatment. Water systems must install and operate technologies to provide this level of treatment by the applicable treatment compliance date in OAR 333-061-0032(1)(a)(F). 
+ (iii) If a water system chooses to provide the level of treatment specified in subparagraph (5)(e)(D)(i) or (ii) of this rule, rather than conducting source water monitoring, the water system must notify the Authority in writing no later than the date the system is otherwise required to submit a sampling schedule for monitoring as prescribed by OAR 333-061-0036(5)(f)(A). A water system may choose to cease source water monitoring at any point after it has initiated monitoring if it notifies the Authority in writing that it will provide this level of treatment. Water systems must install and operate technologies to provide this level of treatment by the applicable treatment compliance date in OAR 333-061-0032(1)(a)(C). 
 
  (E) Seasonal plants. Systems with surface water or GWUDI treatment plants that operate for only part of the year must conduct source water monitoring in accordance with this subsection, but with the following modifications: 
 
@@ -1627,13 +1629,9 @@
  (B) Operate the alternative treatment according to all compliance requirements that the Authority determines necessary to verify at least 4-log treatment of viruses. 
 
  (f) It is a violation of this rule if a water supplier fails to correct any disruption in treatment within four hours of determining the disruption is occurring at a groundwater system subject to the requirements of subsection (11)(b) of this rule where at least 4-log treatment of viruses (using inactivation, removal, or an Authority approved combination of 4-log virus inactivation and removal) is required before or at the first customer. 
-
  
  
- 
- 
- 
- [ED. NOTE: To view attachments referenced in rule text, click here for PDF copy.] 
+ [ED. NOTE: To view attachments referenced in rule text, click here to view rule.] 
  
  
  
@@ -1643,6 +1641,21 @@
  Statutes/Other Implemented:  ORS 448.131, 448.150 & 448.273 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ PH 36-2026, minor correction filed 10/26/2026, effective 10/26/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -1773,44 +1786,6 @@ HD 9-1989, f. & cert. ef. 11-13-89
  
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

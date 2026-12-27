@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 10/07/2026. 
- 
- 
  
  
  
@@ -86,13 +83,16 @@
  Department of Transportation 
  Driver and Motor Vehicle Services Division - Chapter 735 
  
- 
- 
- 
  Division 63 COMMERCIAL DRIVING PRIVILEGE PROVISIONS 
- 735-063-0250 
- Knowledge Testing and Requirements for Issuance of CLP 
  
+ 
+ 
+ 
+ 
+ 
+ 735-063-0250 
+ 
+ Knowledge Testing and Requirements for Issuance of CLP 
  (1) An applicant for commercial driving privileges must first apply for a CLP, except as specified in OAR 735-063-0260(1). 
 
  (2) The class of CLP that DMV will issue, and the endorsements and restrictions that DMV will place on the CLP, are dependent on the knowledge tests that the applicant takes and passes and current CDL that the applicant possesses, or, if the applicant is applying for a replacement CLP, on the current CLP that the applicant possesses. 
@@ -121,7 +121,7 @@
 
  (a) Provide the applicant's Social Security number on the application. DMV will verify the Social Security number as described in OAR 735-062-0005; 
 
- (b) Except as provided in section (9) of this rule, provide proof of United States citizenship or lawful permanent residence in the United States. 
+ (b) Provide proof of United States citizenship or lawful permanent residence in the United States. 
 
  (A) Proof of United States citizenship is: 
 
@@ -149,26 +149,34 @@
 
  (e) Satisfy all requirements set forth in ORS 807.285. 
 
- (9) A citizen of a nation with a Compact of Free Association (COFA) with the United States may apply for full-term commercial driving privileges. COFA nations are the Federated States of Micronesia, the Republic of the Marshall Islands, and the Republic of Palau. An applicant from a COFA nation may present as proof of lawful status in the United States: 
+ (9) An applicant for a CLP is subject to the provisions of OAR 735-062-0007(2) to (9). 
 
- (a) A valid, unexpired passport issued by a COFA nation, and 
-
- (b) An Arrival/Departure Record (I-94 or CBP I-94A). 
-
- (10) An applicant for a CLP is subject to the provisions of OAR 735-062-0007(2) to (9). 
-
- (11) DMV shall issue a CLP only as a non-REAL ID CLP. 
-
+ (10) DMV shall issue a CLP only as a non-REAL ID CLP. 
  
  
  
  
- Statutory/Other Authority:  ORS 184.619 & 802.010 
+ Statutory/Other Authority:  ORS 184.619, 802.010 & 807.168 
  
  
- Statutes/Other Implemented:  ORS 807.018, 807.031, 807.035, 807.070 & 807.285 
+ Statutes/Other Implemented:  ORS 807.018, 807.031, 807.035, 807.070, 807.168, 807.285 & 91 Fed Reg 27483 (May 14, 2026) 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DMV 31-2026, amend filed 08/13/2026, effective 08/18/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -332,44 +340,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

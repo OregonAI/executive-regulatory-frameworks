@@ -80,17 +80,19 @@
  
  
  
- 
  Department of Transportation 
  Public Transportation Division - Chapter 732 
  
- 
- 
- 
  Division 42 STATEWIDE TRANSPORTATION IMPROVEMENT FUND - FORMULA 
- 732-042-0015 
- STIF Plan Contents 
  
+ 
+ 
+ 
+ 
+ 
+ 732-042-0015 
+ 
+ STIF Plan Contents 
  (1) A Qualified Entity shall adopt a written STIF Plan to establish a list of Projects for public transportation located within the Qualified Entity’s area of responsibility to guide STIF Formula Fund investments. 
 
  (a) A STIF Plan must cover at least a Biennium, but it may include up to two Biennia subject to Commission approval. 
@@ -133,7 +135,7 @@
 
  (G) Implementation of programs to provide Student Transit Services for students in grades 9 through 12; 
 
- (H) Implementation of programs that enhance services for older adults and people with disabilities; and 
+ (H) Services for older adults and people with disabilities; and 
 
  (I) Support for the operation of existing service. 
 
@@ -148,6 +150,8 @@
  (h) Remediation Strategies: If the Qualified Entity has submitted three or more Quarterly Reports within the past two years which indicate that it failed to substantially comply with its approved STIF Plan, the STIF Plan must include a description of the Qualified Entity’s strategies to ensure that it will substantially comply with the proposed STIF Plan. 
 
  (i) Governing Body Adoption: The STIF Plan must include documentation that the Governing Body approved the STIF Plan prior to its submittal to the Agency. If STIF Formula funds will be jointly managed by two or more Qualified Entities, the STIF Plan must include documentation demonstrating each Governing Body’s commitment to joint management. 
+
+ (j) STIF Plans submitted by Qualified Intergovernmental Entities: If the Qualified Entity is a Qualified Intergovernmental Entity, the STIF Plan must include documentation that the Qualified Intergovernmental Entity has been lawfully appointed or designated to provide public transportation services on behalf of the county or tribe as described in OAR 732-042-0003. 
 
  (3) The STIF Plan must include descriptions of each proposed Project as described below. A Qualified Entity shall include in its STIF Plan only Projects which appear in a Local Plan. For proposed Projects, the STIF Plan must describe: 
 
@@ -192,7 +196,6 @@
  (a) Temporarily increase the percentage caps on the amount of funding that a Qualified Entity is allowed to include in its STIF Plan for Operations Reserve Projects and Plan Contingency Projects; or 
 
  (b) Temporarily increase the percentage of Unused Project funds that trigger the requirement for a Qualified Entity to provide the Agency with a written report of the reason the funds were not spent under OAR 732-042-0035(4). 
-
  
  
  
@@ -200,9 +203,24 @@
  Statutory/Other Authority:  ORS 184.619, 184.758 & 184.761 
  
  
- Statutes/Other Implemented:  ORS 184.751-184.766 
+ Statutes/Other Implemented:  ORS 184.751-184.766 & 2026 Oregon Laws, Ch 84, Section 3 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ PTD 4-2026, amend filed 10/08/2026, effective 10/08/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -279,44 +297,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

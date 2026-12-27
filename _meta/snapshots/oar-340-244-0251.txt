@@ -79,18 +79,20 @@
  
  
  
- 
  Department of Environmental Quality 
  Chapter 340 
  
  
- 
- 
- 
  Division 244 OREGON FEDERAL HAZARDOUS AIR POLLUTANT PROGRAM 
- 340-244-0251 
- Gasoline Dispensing Facilities: Reporting 
  
+ 
+ 
+ 
+ 
+ 
+ 340-244-0251 
+ 
+ Gasoline Dispensing Facilities: Reporting 
  (1) Test Reports . Each owner or operator of a GDF subject to the requirement to perform a test under OAR 340-244-0249 must report the results to DEQ within 30 days of the completion of the performance testing. 
 
  (2) Annual reports . Each owner or operator of a GDF 3, 4 or 5 must report, by February 15 of each year, the following information, as applicable: 
@@ -105,9 +107,9 @@
 
  (e) A description of actions taken by the owner or operator of a GDF during a malfunction to minimize emissions in accordance with OAR 340-244-0235, including actions taken to correct the malfunction. 
 
- (3) Initial Notifications . Each owner or operator of a GDF 2, 3, 4, or 5 must: 
+ (3) Initial Notifications . Each owner or operator of a GDF 3, 4, or 5 must: 
 
- (a) Submit an Initial Notification that the owner or operator is subject to the Gasoline Dispensing Facilities NESHAP by May 9, 2008, or within 120 days of becoming a GDF 2, 3, 4, or 5. The Initial Notification must contain the information specified in paragraphs (3)(a)(A) through (D). The notification must be submitted to EPA’s Region 10 Office and DEQ as specified in 40 C.F.R. 63.13. 
+ (a) Submit an Initial Notification that the owner or operator is subject to the Gasoline Dispensing Facilities NESHAP by May 9, 2008, or within 120 days of becoming a GDF 3, 4, or 5. The Initial Notification must contain the information specified in paragraphs (3)(a)(A) through (D). The notification must be submitted to EPA’s Region 10 Office and DEQ as specified in 40 CFR 63.13. 
 
  (A) The name and mailing address of the owner and the operator; 
 
@@ -119,7 +121,7 @@
 
  (b) The owner or operator of a GDF who has already submitted an Initial Notification does not need to submit an additional Initial Notification to comply with this section (3) unless requested to do so, in writing, by DEQ. 
 
- (4) Notification of Compliance Status . The owner or operator of a GDF must submit a Notification of Compliance Status to EPA’s Region 10 Office and DEQ, as specified in 40 C.F.R. 63.13, within 60 days of the GDF becoming an affected source subject to the requirements of this division. 
+ (4) Notification of Compliance Status . The owner or operator of a GDF must submit a Notification of Compliance Status to EPA’s Region 10 Office and DEQ, as specified in 40 CFR 63.13, within 60 days of the GDF becoming an affected source subject to the requirements of this division. 
 
  (a) The Notification of Compliance Status must be signed by a responsible official who must certify its accuracy, must indicate whether the source has complied with the requirements of this division, and must indicate whether the GDF’s throughput is calculated based on the volume of gasoline loaded into all storage tanks or on the volume of gasoline dispensed from all storage tanks. 
 
@@ -127,9 +129,9 @@
 
  (c) The owner or operator of a GDF who has already submitted a Notification of Compliance Status does not need to submit an additional Notification of Compliance Status to comply with this section (4) unless requested to do so, in writing, by DEQ. 
 
- (5) Notification of Performance Test . The owner or operator of a GDF must submit a Notification of Performance Test, as specified in 40 C.F.R. 63.9(e), at least 60 days prior to initiating testing required by OAR 340-244-0249. 
+ (5) Notification of Performance Test . The owner or operator of a GDF must submit a Notification of Performance Test, as specified in 40 CFR 63.9(e), at least 60 days prior to initiating testing required by OAR 340-244-0249. 
 
- (6) The owner or operator of a GDF must submit additional notifications specified in 40 C.F.R. 63.9, as applicable. 
+ (6) The owner or operator of a GDF must submit additional notifications specified in 40 CFR 63.9, as applicable. 
 
  (7) The owner or operator of a GDF that has removed, capped, or otherwise decommissioned a Stage II vapor recovery system under OAR 340-244-0247(10) must notify DEQ in writing. The notification must comply with the following: 
 
@@ -151,12 +153,7 @@
 
  (G) A certification statement by a responsible official of truth, accuracy, and completeness. This certification must state that, based on information and belief formed after reasonable inquiry, the statements and information in the document are true, accurate, and complete. 
 
- [NOTE: This rule is included in the State of Oregon Clean Air Act Implementation Plan that EQC adopted under OAR 340-200-0040 only for affected sources in the Portland-Vancouver, Medford-Ashland, and Salem-Keizer Area Transportation Study air quality management areas and all of Clackamas, Multnomah, and Washington counties.] 
-
- [NOTE: This rule was renumbered from 340-244-0250 and combined with language from 340-244-0246 ‘notifications’.] 
-
- [ED. NOTE: Tables referenced are available from the agency.] 
-
+ [NOTE: This rule is included in the State of Oregon Clean Air Act Implementation Plan that EQC adopted under OAR 340-200-0040 only for affected sources in the Portland-Vancouver, Medford-Ashland, and Salem-Keizer Area Transportation Study air quality management areas and all of Clackamas, Multnomah, and Washington counties.   This rule was renumbered from 340-244-0250 and combined with language from 340-244-0246 ‘notifications’. Tables referenced are available from the agency.] 
  
  
  
@@ -174,6 +171,21 @@
  
  
  
+ DEQ 12-2026, amend filed 10/13/2026, effective 10/14/2026 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
  DEQ 4-2024, adopt filed 03/25/2024, effective 03/25/2024 
  
  
@@ -183,44 +195,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

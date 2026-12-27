@@ -80,17 +80,21 @@
  
  
  
- 
  Department of Human Services 
  Self-Sufficiency Programs - Chapter 461 
  
- 
- 
- 
  Division 25 HEARINGS 
- 461-025-0310 
- Hearing Requests
  
+ 
+ 
+ 
+ 
+ 
+ 461-025-0310 
+ 
+   Temporary rule language in effect until 04/30/2027. 
+ 
+ Hearing Requests
  
  (1) A claimant (see OAR 461-025-0305) has the right to a contested case hearing in the following situations upon the timely completion of a request for hearing: 
 
@@ -98,11 +102,11 @@
 
  (b) The Department has not acted timely on an application as follows: 
 
- (A) An application for SNAP program benefits, within 30 days of the filing date. 
+ (A) An application for Supplemental Nutrition Assistance Program (SNAP) benefits, within 30 days of the filing date. 
 
- (B) An application for a JOBS support service payment, within the time frames established in OAR 461-115-0190(3). 
+ (B) An application for a Job Opportunity and Basic Skills (JOBS) support service payment, within the time frames established in OAR 461-115-0190(3). 
 
- (c) The Department acts to deny, reduce, close, or suspend SNAP program benefits, a grant of public assistance , a grant of aid , a support service payment authorized in the JOBS program by OAR 461-190-0211, medical assistance, or child care benefits authorized under Division 160 or 165 of this chapter of rules in the ERDC or TANF child care programs. When used in this subsection, grant of public assistance and grant of aid mean the grant of cash assistance calculated according to the claimant's need. 
+ (c) Except as provided in section (13), the Department acts to deny, reduce, close, or suspend SNAP program benefits, a grant of public assistance , a grant of aid , a support service payment authorized in the JOBS program by OAR 461-190-0211 or medical assistance. When used in this subsection, grant of public assistance and grant of aid mean the grant of cash assistance calculated according to the claimant's need. 
 
  (d) The Department has sent a decision notice (see OAR 461-001-0000) that the claimant is liable for an overpayment (see OAR 461-195-0501). 
 
@@ -116,9 +120,9 @@
 
  (i) A child care provider is disputing an allegation of an overpayment of child care provided under Chapter 461 or “a finding of suspended” established under Chapter 461. 
 
- (j) In the Pre-TANF program, the Department denies payment for a basic living expense (see OAR 461-135-0475) or other support service payment in the JOBS program (see subsection (c) of this section). 
+ (j) In the Pre-Temporary Assistance for Needy Families (TANF) program, the Department denies payment for a basic living expense (see OAR 461-135-0475) or other support service payment in the JOBS program (see subsection (c) of this section). 
 
- (k) In the TA-DVS program, when OAR 461-135-1235 provides a right to a hearing. 
+ (k) In the Temporary Assistance for Domestice Violence Survivors (TA-DVS) program, when OAR 461-135-1235 provides a right to a hearing. 
 
  (l) A service re-assessment of a claimant conducted in accordance with OAR Division 411-015 has resulted in a reduction or termination of nursing facility services or home and community-based care (see OAR 461-001-0030). 
 
@@ -126,13 +130,15 @@
 
  (n) Department has issued a notice seeking repayment under ORS 411.892 to an employer participating in the JOBS program. 
 
- (o) In the OSIP and OSIPM programs, when the Department has not approved or denied an application within the time frames established in OAR 461-115-0190. 
+ (o) In the Oregon Supplemental Income Program (OSIP) and Oregon Supplemental Income Program Medical (OSIPM) programs, when the Department has not approved or denied an application within the time frames established in OAR 461-115-0190. 
 
- (p) The right to a hearing is otherwise provided by statute or rule. 
+ (p) The benefit group disputes the Department’s collection against the individual’s Supplemental Security Income (SSI) as specified in the Interim Assistance Agreement signed for the General Assistance (GA) or State Family Pre-SSI/SSDI (SFPSS) program. 
 
- (q) To resolve a grievance under 45 CFR 261.70 against an employer. A hearing request under this subsection must be in writing with the claimant's name, address, and daytime phone number (if available). The hearing request must be received by the Department within 45 days of the alleged violation or within 30 days after completion of an employer grievance process. 
+ (q) The right to a hearing is otherwise provided by statute or rule. 
 
- (r) In the Summer EBT (SEBT) program: 
+ (r) To resolve a grievance under 45 CFR 261.70 against an employer. A hearing request under this subsection must be in writing with the claimant's name, address, and daytime phone number (if available). The hearing request must be received by the Department within 45 days of the alleged violation or within 30 days after completion of an employer grievance process. 
+
+ (s) In the Summer EBT (SEBT) program: 
 
  (A) The Summer EBT agency  (see OAR 461-196-0020) acts to deny an SEBT application. 
 
@@ -156,7 +162,11 @@
 
  (c) In the case of a provider of child care, when a written request for hearing from the provider about an action or decision taken under Chapter 461 is received by the Department. 
 
- (d) For medical assistance, when a hearing request is made in a manner permitted under OAR 410-200-0145 or this section. 
+ (d) For medical assistance: 
+
+ (A) For medical programs described in OAR chapter 410 division 200, when a hearing request is made as defined in OAR 410-200-0015. 
+
+ (B) For all other medical assistance, when the Department receives a clear expression, oral or written, from a claimant or a claimant’s representative, that the claimant wishes to appeal a Department decision or action. 
 
  (e)  In the SEBT program, when the Department receives an oral or written statement from the claimant , the claimant's attorney, or the claimant's authorized representative that the claimant wishes to appeal a decision affecting the claimant's SEBT program benefits to a higher authority. 
 
@@ -164,7 +174,7 @@
 
  (5) In the event the claimant has no right to a contested case hearing on an issue, the Department may enter an order accordingly. The Department may refer a hearing request to the Office of Administrative Hearings for a hearing on the question of whether the claimant has the right to a contested case hearing. 
 
- (6) For medical assistance, to be timely, a hearing request must be received by the Department or the OHP Customer Service in the time frame set out in OAR 410-200-0015 and 410-200-0145. In other programs, to be timely, a completed hearing request must be received by the Department not later than: 
+ (6) To be timely, a completed hearing request must be received by the Department not later than: 
 
  (a) Except as provided in subsection (b) of this section, the 45th day following the date of the decision notice (see OAR 461-001-0000) in public assistance programs. 
 
@@ -181,6 +191,10 @@
  (e) In a case described in subsection (1)(h) of this rule, the request must be made within 90 days of the date the waiver was signed. 
 
  (f) For the SEBT program, the filing group must submit an appeal by the 90th day after the end of the summer operational period  (see OAR 461-196-0020 and 461-196-0060).  
+
+ (g) For medical programs described in OAR chapter 410 division 200, the time frame set out in OAR 410-200-0145 . 
+
+ (h) For all other medical assistance, 90 days from the date the decision notice was received. The notice is considered to be received on the fifth day after the notice is sent, unless the claimant shows the notice was received later or not received. 
 
  (7) When the Department receives a completed hearing request that is not filed within the timeframe required by section (6) of this rule but is filed no later than 120 days after a decision notice became a final order: 
 
@@ -224,10 +238,15 @@
 
  (b) The Department may dismiss a request for hearing as untimely if the claimant does not qualify for a hearing under subsection (a) of this section. 
 
- (12) Notwithstanding sections (7), (10), and (11) of this rule, for medical assistance, the time frame is the same as the one in OAR 410-200-0146 instead of 120 days. 
+ (12) Notwithstanding sections (7), (10), and (11) of this rule, for medical assistance, the time frame is as follows: 
+
+ (a) For medical programs described in OAR chapter 410 division 200, the time frame as described in OAR 410-200-0146 instead of 120 days. 
+
+ (b) For all other medical assistance, the time frame described in sections (7), (10), and (11) of this rule is 75 days instead of 120 days. 
+
+ (13) For medical assistance, a  claimant does not have the right to a hearing when the sole issue is a federal or state law requiring an automatic change adversely affecting some or all recipients. 
 
  [ED. NOTE: Forms referenced are available from the agency.] 
-
  
  
  
@@ -235,9 +254,39 @@
  Statutory/Other Authority:  ORS 411.060, 411.095, 411.404, 411.408, 411.816, 411.892, 412.014 & 412.049 
  
  
- Statutes/Other Implemented:  ORS 411.060, 411.095, 411.404, 411.408, 411.816, 411.892, 412.014, 412.049, 411.103, 412.009, 412.069 & 412.072 
+ Statutes/Other Implemented:  ORS 411.060, 411.095, 411.404, 411.408, 411.816, 411.892, 412.014, 412.049, 411.103, 412.009, 412.069, 412.072, 42 CFR 431.220, 42 CFR 431.221, 42 CFR 431.231 & 42 CFR 431.230 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ SSP 40-2026, temporary amend filed 11/02/2026, effective 11/02/2026 through 04/30/2027 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ SSP 35-2026, amend filed 09/28/2026, effective 10/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -656,44 +705,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

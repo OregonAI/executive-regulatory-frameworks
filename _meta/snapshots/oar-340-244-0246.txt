@@ -79,24 +79,26 @@
  
  
  
- 
  Department of Environmental Quality 
  Chapter 340 
  
  
- 
- 
- 
  Division 244 OREGON FEDERAL HAZARDOUS AIR POLLUTANT PROGRAM 
+ 
+ 
+ 
+ 
+ 
+ 
  340-244-0246 
+ 
  Gasoline Dispensing Facilities: Enhanced Vapor Recovery Requirements
  
- 
- (1) All storage tanks referred to this rule that are new, replaced, or reconstructed after July 1, 2024 must be equipped with CARB certified Stage I Enhanced Vapor Recovery equipment before being placed into gasoline service. CARB certified Enhanced Vapor Recovery system components are listed in Table 2 of this rule. 
+ (1) The owner or operator of a GDF with storage tanks referred to this rule that are new, replaced, or reconstructed after July 1, 2024 must be equipped with CARB certified Stage I Enhanced Vapor Recovery equipment before being placed into gasoline service. CARB certified Enhanced Vapor Recovery system components are listed in Table 2 of this rule. 
 
- (2) All gasoline dispensing nozzles at a GDF referred to this rule and not in Stage II vapor recovery service must be Enhanced Conventional Nozzles by no later than July 1, 2024, unless otherwise specified.   
+ (2) The owner or operator of a GDF with gasoline dispensing nozzles referred to this rule and not in Stage II vapor recovery service must be Enhanced Conventional Nozzles by no later than July 1, 2024, unless otherwise specified. 
 
- (3) Any alteration of the equipment, parts, design, or operation of the Enhanced Vapor Recovery system as certified by CARB is prohibited and must not be performed.  
+ (3) Any alteration of the equipment, parts, design, or operation of the Enhanced Vapor Recovery system as certified by CARB is prohibited and must not be performed. 
 
  (4) The owner or operator of a GDF referred to this rule must comply with the following: 
 
@@ -114,18 +116,10 @@
 
  (8) The owner or operator must maintain an equipment installation checklist or similar (e.g., record) which clearly documents which components were installed on each affected gasoline storage tank. The equipment installation checklist or similar document must be replaced, updated or revised each time a required EVR component is replaced. 
 
- [Note: For additional information on Enhanced Vapor Recovery systems, including manufacturer’s requirements, installation specifications, and warranty information, please see the applicable California Air Resources Board Executive Orders.] 
-
+ [NOTE: For additional information on Enhanced Vapor Recovery systems, including manufacturer’s requirements, installation specifications, and warranty information, please see the applicable California Air Resources Board Executive Orders.   This rule is included in the State of Oregon Clean Air Act Implementation Plan that EQC adopted under OAR 340-200-0040 only for affected sources in the Portland-Vancouver, Medford-Ashland, and Salem-Keizer Area Transportation Study air quality management areas and all of Clackamas, Multnomah, and Washington counties.] 
+ 
+ 
  [ED. NOTE: To view attachments referenced in rule text, click here to view rule.] 
-
- [NOTE: This rule is included in the State of Oregon Clean Air Act Implementation Plan that EQC adopted under OAR 340-200-0040 only for affected sources in the Portland-Vancouver, Medford-Ashland, and Salem-Keizer Area Transportation Study air quality management areas and all of Clackamas, Multnomah, and Washington counties.] 
-
- 
- 
- 
- 
- 
- [ED. NOTE: To view attachments referenced in rule text, click here for PDF copy.] 
  
  
  
@@ -135,6 +129,21 @@
  Statutes/Other Implemented:  ORS 468A.025 & 468A.050 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DEQ 12-2026, amend filed 10/13/2026, effective 10/14/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -199,44 +208,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

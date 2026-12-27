@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 10/04/2026. 
- 
- 
  
  
  
@@ -86,13 +83,16 @@
  Department of Consumer and Business Services 
  Workers' Compensation Division - Chapter 436 
  
- 
- 
- 
  Division 35 DISABILITY RATING STANDARDS 
- 436-035-0005 
- Definitions
  
+ 
+ 
+ 
+ 
+ 
+ 436-035-0005 
+ 
+ Definitions
  
  As used in OAR 436-035-0001 through 436-035-0500, unless the context requires otherwise: 
 
@@ -231,7 +231,6 @@
  (18) “Unscheduled disability” means permanent loss of earning capacity as a result of a compensable injury, as described in these rules and arising from those losses under OAR 436-035-0330 through 436-035-0450. 
 
  (19) “Work disability,” for the purposes of determining permanent disability, means impairment as modified by age, education, and adaptability to perform the job at which the worker was injured. 
-
  
  
  
@@ -242,6 +241,21 @@
  Statutes/Other Implemented:  ORS 656.005, 656.214, 656.267, 656.268, 656.273, 656.325 & 656.726 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ WCD 4-2026, amend filed 09/09/2026, effective 10/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -462,44 +476,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

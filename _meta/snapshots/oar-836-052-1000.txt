@@ -80,17 +80,19 @@
  
  
  
- 
  Department of Consumer and Business Services 
  Insurance Regulation - Chapter 836 
  
- 
- 
- 
  Division 52 INSURANCE POLICIES 
- 836-052-1000 
- Prosthetic and Orthotic Devices
  
+ 
+ 
+ 
+ 
+ 
+ 836-052-1000 
+ 
+ Prosthetic and Orthotic Devices
  
  (1) For purposes of this rule, the term device has the meaning given under ORS 743A.145.   
 
@@ -103,7 +105,6 @@
  (3) Coverage for the devices and supplies described in subsection (2) of this section may not be subject to internal or separate limits or caps other than the policy lifetime maximum benefits. This subsection does not authorize a health benefit plan or other policy of health insurance to impose a lifetime or annual dollar limit that is otherwise prohibited under state or federal law.   
 
  (4) For purposes of ORS 743A.145, coverage provided through a managed care organization includes a health insurance policy that requires an enrollee to use a closed network of providers managed, owned, under contract with or employed by the insurer in order to receive benefits under the plan. 
-
  
  
  
@@ -114,6 +115,21 @@
  Statutes/Other Implemented:  OR Laws 2025, ch 259 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ ID 16-2026, amend filed 09/17/2026, effective 01/01/2027 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -222,42 +238,6 @@
  
  
  
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

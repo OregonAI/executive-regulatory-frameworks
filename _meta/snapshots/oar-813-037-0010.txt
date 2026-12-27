@@ -79,52 +79,82 @@
  
  
  
- 
  Oregon Housing and Community Services Department 
  Chapter 813 
  
  
- 
- 
- 
  Division 37 AFFORDABLE HOUSING LAND ACQUISITION REVOLVING LOAN PROGRAM (LAP) 
+ 
+ 
+ 
+ 
+ 
+ 
  813-037-0010 
+ 
+   Temporary rule language in effect until 03/19/2027. 
+ 
  Definitions 
+ The following words and terms have the following meanings unless the context would clearly indicate otherwise.  
+
+ (1) “Affordable Housing” means housing that is affordable to households with incomes less than or equal to 80 percent of the area median income for the county in which the housing is built. 
+
+ (2) “Current Market Rate” means the ten year constant treasury maturity year rate, as determined at the time the individual loan is closed upon, plus two and one half percent. 
+
+ (3) “Department” means the Oregon Housing and Community Services Department.  
+
+ (4) “Eligible Organization” means local governments, local housing authorities, nonprofit community or neighborhood-based organizations, federally recognized Indian tribes in this state and regional or statewide nonprofit housing assistance organizations.  
+
+ (5) “Eligible Purpose” means the development of affordable housing and/or facilities intended to provide supportive services to affordable housing residents and low income households in the nearby community.  
+
+ (6) “Extenuating Circumstances” means extreme or unusual conditions that resulted in an inability to repay the loan and that were unknowable at the time of the loan.  
+
+ (7) “Identity of Interest” means any relationship where the purchaser and seller are related, affiliated through a business relationship, or both. 
+
+ (8) “Loan Recipient” means the eligible organization that has applied for and received financial assistance under the LAP.  
+
+ (9) “Local Government” means a county, city, district or other public corporation, commission, authority, or entity organized and existing under statute or city or county charter.  
+
+ (10) “Low Income Household” has the meaning given in ORS 456.270 (Definitions for ORS 456.270 to 456.295). 
+
+ (11) Metro: Census tracts within the Portland Tri-County area (Clackamas, Multnomah, Washington counties).  
+
+ (12) Non-Metro Urban: Census tracts with more than 480 housing units per square mile within a Metro County as defined by the National Center for Health Statistics (NCHS), not in the Portland Tri-County area.  
+
+ (13) “ORR-LAP” means a loan by the Department to finance land acquisition for an Affordable Rental Housing project in a rural area as part of the Oregon Rural Rehabilitation Program.  
+
+ (14) “ORR-LAP Loan” means a loan by OHCS to finance land acquisition for the construction of affordable rental housing in rural Oregon as part of the Oregon Rural Rehabilitation Land Acquisition Program. This loan type and loan criteria remains consistent with all other LAP loan award determination and oversight criteria.  
+
+ (15) Rural: Census tracts with less than 64 housing units per square mile, not in a large central metro county as defined by NCHS.  
+
+ (16) “Substantially Completed” means that the Department has determined that enough project milestones have been achieved to reasonably conclude that additional time will result in LAP compliance.   
+
+ (17) Suburban or Small City: Census tracts with more than 64, less than 480 housing units per square mile, not in a large central Metro County OR an Urban Tract in a Micropolitan/Rural County as defined by NCHS.  
  
- The following words and terms have the following meanings unless the context would clearly indicate otherwise. 
-
- (1) “Affordable Housing” means housing that is affordable to households with incomes less than or equal to 80 percent of the area median income for the county in which the housing is built. 
-
- (2) “Current Market Rate” means the ten- year constant treasury maturity year rate, as determined at the time the individual loan is closed upon, plus two- and one-half percent. 
-
- (3) “Eligible Organization” means local governments, local housing authorities, nonprofit community or neighborhood-based organizations, federally recognized Indian tribes in Oregon and regional or statewide nonprofit housing assistance organizations. 
-
- (4) “Eligible Purpose” means the development of affordable housing and/or facilities intended to provide supportive services to affordable housing residents and low-income households in the nearby community. 
-
- (5) “Extenuating Circumstances” means extreme or unusual conditions that resulted in an inability to repay the loan and that were unknowable at the time of the loan. 
-
- (6) “Identity of Interest” means any relationship where the purchaser and seller are related, affiliated through a business relationship, or both. 
-
- (7) “Land Acquisition Revolving Loan Program Manual” or “LAP Manual” or “Manual” means the program manual for the Land Acquisition Revolving Loan Program, as described in OAR 813-037-0012. 
-
- (8) “Loan Recipient” means the eligible organization that has applied for and received financial assistance under the LAP. 
-
- (9) “Local Government” means a county, city, district or other public corporation, commission, authority, or entity organized and existing under statute or city or county charter. 
-
- (10) “Low Income Household” means a household with income less than or equal to 80 percent of the area median income as defined in ORS 456.270. 
-
- (11) “Substantially Completed” means that OHCS has determined that enough project milestones have been achieved to reasonably conclude that additional time will result in LAP compliance. 
-
  
  
  
+ Statutory/Other Authority:  ORS 183.333 
  
- Statutory/Other Authority:  ORS 456.502 
  
- 
- Statutes/Other Implemented:  ORS 456.270 
+ Statutes/Other Implemented:  ORS 456.502 & ORS 456.270 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ OHCS 28-2026, temporary amend filed 09/21/2026, effective 09/21/2026 through 03/19/2027 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -156,44 +186,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

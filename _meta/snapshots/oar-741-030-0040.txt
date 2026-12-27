@@ -80,22 +80,24 @@
  
  
  
- 
  Department of Transportation 
  Rail Division - Chapter 741 
  
- 
- 
- 
  Division 30 STANDARDS TO DETERMINE PROJECT ELIGIBILITY AND APPLICATION PROCECURES FOR SHORTLINE RAILROAD REHABILITATION TAX CREDITS 
- 741-030-0040 
- Preliminary Certification Application 
  
+ 
+ 
+ 
+ 
+ 
+ 741-030-0040 
+ 
+ Preliminary Certification Application 
  (1) Applicants requesting preliminary certification for a short line rehabilitation tax credit must submit their request during the application submission periods specified in OAR 741-030-0025. 
 
  (2) Applicants requesting preliminary certification for a short line rehabilitation tax credit must apply on the Department-approved form (Short Line Railroad Rehabilitation Tax Credit Application for Preliminary Certification). 
 
- (3) The application must also include a certification, executed by an authorized representative of the short line railroad, that certifies that the applicant’s project meets the requirements for a short line railroad project set forth in ORS 315.591 - 315.603 and this division of administrative rules.  The representative’s certification must be a sworn statement attesting to the truth of the certification and attesting to the following : 
+ (3) The application must also include a certification, executed by an authorized representative of the short line railroad, that certifies that the applicant’s project meets the requirements for a short line railroad project set forth in ORS 315.591 - 315.603 and this division of administrative rules. The representative’s certification must be a sworn statement attesting to the truth of the certification and attesting to the following : 
 
  (a) That the railroad is a short line railroad; 
 
@@ -107,16 +109,32 @@
 
  (e)  That the applicant is current on all state and local taxes, fees and assessments. 
 
+ (4) For odd-numbered years, Applicant must specify which proposed expenses will be paid or incurred between January 1 and June 30, and which proposed expenses will be paid or incurred between July 1 and December 31. 
  
  
  
  
- Statutory/Other Authority:  ORS 184.619, 823.011, 315.593 & 315.597 
+ Statutory/Other Authority:  ORS 184.619, 315.593, 315.597 & 823.011 
  
  
  Statutes/Other Implemented:  ORS 315.591 - 315.603 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ RD 1-2026, amend filed 08/13/2026, effective 08/13/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -193,44 +211,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

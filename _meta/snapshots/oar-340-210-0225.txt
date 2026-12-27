@@ -79,18 +79,20 @@
  
  
  
- 
  Department of Environmental Quality 
  Chapter 340 
  
  
- 
- 
- 
  Division 210 STATIONARY SOURCE NOTIFICATION REQUIREMENTS 
- 340-210-0225 
- Notice of Construction and Approval of Plans: Types of Construction/Modification Changes 
  
+ 
+ 
+ 
+ 
+ 
+ 340-210-0225 
+ 
+ Notice of Construction and Approval of Plans: Types of Construction/Modification Changes 
  
  For the purpose of OAR 340-210-0205 through 340-210-0250, emission calculations for determining the type of change at a source must use the regulated air pollutant emission capacity, except for Type 1 changes under subsection (1)(b) and Type 4 changes. The notices of construction changes are divided into the following types: 
 
@@ -98,7 +100,7 @@
 
  (a) The construction or modification would: 
 
- (A) Have emissions from any new, modified, or replaced device or activity, or any combination of devices or activities, of less than or equal to the de minimis levels defined in OAR 340-200-0020; 
+ (A) Have emissions from any new, modified, or replaced device or activity, or any combination of devices or activities, of less than or equal to the de minimis levels defined in OAR 340-200- 0020; 
 
  (B) Not result in an increase of emissions from the source above any PSEL; 
 
@@ -110,79 +112,81 @@
 
  (b) The construction or modification is one of the following: 
 
- (A) Stationary internal combustion engines having a rated capacity <60 horsepower output; 
+ (A) Equipment, devices or processes that are explicitly allowed, covered, and regulated by a General ACDP or General ACDP attachment that the owner or operator has been assigned to; 
 
- (B) Emergency stationary internal combustion Tier 4 engines having a rated capacity <670 horsepower (500 kilowatts) output; 
+ (B) Stationary internal combustion engines having a rated capacity <60 horsepower output; 
 
- (C) Hand-held sanding equipment; 
+ (C) Emergency stationary internal combustion Tier 4 certified engines having a rated capacity <670 horsepower (500 kilowatts) output; 
 
- (D) Portable vacuum blasting equipment using steel shot and vented to a fabric filter; 
+ (D) Hand-held sanding equipment; 
 
- (E) Shot peening operations, provided that no surface material is removed; 
+ (E) Portable vacuum blasting equipment using steel shot and vented to a fabric filter; 
 
- (F) Replacement of equipment that is used to control processes, such as temperature, air pressure, water pressure, electrical current, flow rate, etc.; 
+ (F) Shot peening operations, provided that no surface material is removed; 
 
- (G) Equipment and instrumentation used for quality control/assurance or inspection purposes; 
+ (G) Replacement of equipment that is used to control processes, such as temperature, air pressure, water pressure, electrical current, flow rate, etc.; 
 
- (H) Vacuum pumps; 
+ (H) Equipment and instrumentation used for quality control/assurance or inspection purposes; 
 
- (I) Equipment used for extrusion, compression molding, and injection molding of plastics, provided that the VOC content of all mold release products or lubricants is <1% by weight; 
+ (I) Vacuum pumps; 
 
- (J) Injection or blow-molding equipment for rubber or plastics, provided that no blowing agent other than compressed air, water, or carbon dioxide is used; 
+ (J) Equipment used for extrusion, compression molding, and injection molding of plastics, provided that the VOC content of all mold release products or lubricants is <1% by weight; 
 
- (K) Presses or molds used for curing, post-curing, or forming composite products and plastic products, provided that the blowing agent contains no VOC or chlorinated compounds; 
+ (K) Injection or blow-molding equipment for rubber or plastics, provided that no blowing agent other than compressed air, water, or carbon dioxide is used; 
 
- (L) Equipment used exclusively for the mixing and blending of materials at ambient temperature to make water-based adhesives; 
+ (L) Presses or molds used for curing, post-curing, or forming composite products and plastic products, provided that the blowing agent contains no VOC or chlorinated compounds; 
 
- (M) Dredging wet spoils handling and placement; 
+ (M) Equipment used exclusively for the mixing and blending of materials at ambient temperature to make water-based adhesives; 
 
- (N) Graphic label and/or box labeling operations where the inks are applied by hand stamping or hand rolling; 
+ (N) Dredging wet spoils handling and placement; 
 
- (O) Ultraviolet disinfection processes; 
+ (O) Graphic label and/or box labeling operations where the inks are applied by hand stamping or hand rolling; 
 
- (P) The cleaning and/or deburring of metal products where all tumblers are used without abrasive blasting; 
+ (P) Ultraviolet disinfection processes; 
 
- (Q) Ozone generators and ozonation equipment; 
+ (Q) The cleaning and/or deburring of metal products where all tumblers are used without abrasive blasting; 
 
- (R) Emissions from the storage and application of road salt (calcium chloride or sodium chloride); 
+ (R) Ozone generators and ozonation equipment; 
 
- (S) Process emissions from sources which are located at private, public, or vocational education institutions, where the emissions are primarily the result of teaching and training exercises, and the institution is not engaged in the manufacture of products for commercial sale; 
+ (S) Emissions from the storage and application of road salt (calcium chloride or sodium chloride); 
 
- (T) Degreasing units which exclusively use caustics (e.g., potassium hydroxide and sodium hydroxide); 
+ (T) Process emissions from sources which are located at private, public, or vocational education institutions, where the emissions are primarily the result of teaching and training exercises, and the institution is not engaged in the manufacture of products for commercial sale; 
 
- (U) Equipment used for hydraulic or hydrostatic testing with water-based hydraulic fluids; 
+ (U) Degreasing units which exclusively use caustics (e.g., potassium hydroxide and sodium hydroxide); 
 
- (V) Storage tanks, reservoirs, pumping and handling equipment, and control equipment used to exclusively vent such equipment of any size, limited to soaps, lubricants, hydraulic fluid, vegetable oil, grease, animal fat, aqueous salt solutions or other materials and processes using appropriate lids and covers where there is no generation of objectionable odor or airborne particulate matter or toxic air pollutants listed in OAR chapter 340, division 247; 
+ (V) Equipment used for hydraulic or hydrostatic testing with water-based hydraulic fluids; 
 
- (W) Operation, loading and unloading storage of butane, propane, or liquefied petroleum gas with a vessel capacity less than 40,000 gallons where annual emissions are l ess than or equal to the de minimis levels ; 
+ (W) Storage tanks, reservoirs, pumping and handling equipment, and control equipment used to exclusively vent such equipment of any size, limited to soaps, lubricants, hydraulic fluid, vegetable oil, grease, animal fat, aqueous salt solutions or other materials and processes using appropriate lids and covers where there is no generation of objectionable odor or airborne particulate matter or toxic air pollutants listed in OAR chapter 340, division 247; 
 
- (X) Tanks, vessels and pumping equipment, with lids or other appropriate closure for storage or dispensing of aqueous solutions of inorganic salts, bases and acids; 
+ (X) Operation, loading and unloading storage of butane, propane, or liquefied petroleum gas with a vessel capacity less than 40,000 gallons where annual emissions are less than or equal to the de minimis levels; 
 
- (Y) Ultraviolet curing processes, to the extent that toxic air contaminants as defined in OAR chapter 340, division 247 are not emitted; 
+ (Y) Tanks, vessels and pumping equipment, with lids or other appropriate closure for storage or dispensing of aqueous solutions of inorganic salts, bases and acids; 
 
- (Z) Contaminant detectors, sampling devices and recorders; 
+ (Z) Ultraviolet curing processes, to the extent that toxic air contaminants as defined in OAR chapter 340, division 247 are not emitted; 
 
- (AA) Environmental chambers and humidity chambers using only gases that are not toxic air contaminants listed in OAR chapter 340, division 247; 
+ (AA) Contaminant detectors, sampling devices and recorders; 
 
- (BB) Lithographic printing equipment which uses laser printing; 
+ (BB) Environmental chambers and humidity chambers using only gases that are not toxic air contaminants listed in OAR chapter 340, division 247; 
 
- (CC) Equipment used exclusively for conveying and storage of plastic pellets that don’t break down or degrade and are only used for indoor manufacturing; 
+ (CC) Lithographic printing equipment which uses laser printing; 
 
- (DD) Gas cabinets using only gasses that are not regulated air pollutants; 
+ (DD) Equipment used exclusively for conveying and storage of plastic pellets that don’t break down or degrade and are only used for indoor manufacturing; 
 
- (EE) Salt baths using nonvolatile salts and not used in operations which result in air emissions; 
+ (EE) Gas cabinets using only gasses that are not regulated air pollutants; 
 
- (FF) Paper shredding and carpet and paper shearing, fabric brushing and sueding as well as associated conveying systems, baling equipment, and control equipment venting such equipment. This exemption does not include carpet and fabric recycling operations; 
+ (FF) Salt baths using nonvolatile salts and not used in operations which result in air emissions; 
 
- (GG) Hammermills used exclusively to process aluminum and/or tin cans, and control equipment exclusively venting such equipment; 
+ (GG) Paper shredding and carpet and paper shearing, fabric brushing and sueding as well as associated conveying systems, baling equipment, and control equipment venting such equipment. This exemption does not include carpet and fabric recycling operations; 
 
- (HH) Drop hammers or hydraulic presses for forging or metal working; or 
+ (HH) Hammermills used exclusively to process aluminum and/or tin cans, and control equipment exclusively venting such equipment; 
 
- (II) Concrete application, and installation. 
+ (II) Drop hammers or hydraulic presses for forging or metal working; or 
+
+ (JJ) Concrete application, and installation. 
 
  (2) Type 2 changes include construction or modification for which the owner or operator is not required to obtain a permit or permit modification under OAR chapter 340, division 216, and where the construction or modification would: 
 
- (a) Have emissions from any new, modified, or replaced device or activity, or any combination of devices or activities, of less than the SER defined in OAR 340-200-0020 ; 
+ (a) Have emissions from any new, modified, or replaced device or activity, or any combination of devices or activities, of less than the SER defined in OAR 340-200-0020; 
 
  (b) Not result in an increase of emissions from the source above any PSEL; 
 
@@ -194,7 +198,7 @@
 
  (f) Not require a TACT determination under OAR 340-226-0130 or a MACT determination under OAR 340-244-0200; and 
 
- (g) Not cause or contribute to a new exceedance of a National A mbient A ir Quality Standard adopted under OAR chapter 340, division 202 for a new or replaced device or activity.   
+ (g) Not cause or contribute to a new exceedance of a National Ambient Air Quality Standard adopted under OAR chapter 340, division 202 for a new or replaced device or activity. 
 
  (3) Type 3 changes include construction or modification where the construction or modification would: 
 
@@ -206,12 +210,11 @@
 
  (d) Require a TACT determination under OAR 340-226-0130 or a MACT determination under 340-244-0200; or 
 
- (e) Not cause or contribute to a new exceedance of a National A mbient A ir Quality Standard adopted under OAR chapter 340, division 202 for a new or replaced device or activity. 
+ (e) Not cause or contribute to a new exceedance of a National Ambient Air Quality Standard adopted under OAR chapter 340, division 202 for a new or replaced device or activity. 
 
  (4) Type 4 changes include construction or modification subject to New Source Review under OAR chapter 340, division 224. 
 
  [NOTE: This rule is included in the State of Oregon Clean Air Act Implementation Plan that EQC adopted under OAR 340-200-0040 except for OAR 340-210-0225(2)(e).] 
-
  
  
  
@@ -222,6 +225,21 @@
  Statutes/Other Implemented:  ORS 468A.025, 468A.035, 468A.040, 468A.050, 468A.055, 468A.070 & 468A.310 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DEQ 12-2026, amend filed 10/13/2026, effective 10/14/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -334,44 +352,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

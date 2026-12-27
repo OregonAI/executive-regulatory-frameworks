@@ -80,33 +80,45 @@
  
  
  
- 
  Department of Consumer and Business Services 
  Building Codes Division - Chapter 918 
  
- 
- 
- 
  Division 480 ONE- AND TWO-FAMILY DWELLING SPECIALTY CODE 
+ 
+ 
+ 
+ 
+ 
+ 
  918-480-0005 
+ 
  Adopted Oregon Residential Specialty Code
  
- 
  (1) The Low-Rise Residential Dwelling Code, identified in ORS 455.610, will be known as the Oregon Residential Specialty Code. 
-(2) (a) The Oregon Residential Specialty Code is adopted pursuant to OAR chapter 918, division 8; 
-(b) Additional energy provisions are adopted pursuant to OAR chapter 918, division 460, section 500. 
-(3) Effective October 1, 2023, the 2023 Oregon Residential Specialty Code consists of the following: 
-(a) The 2021 edition of the International Residential Code for One- and Two-Family Dwellings as published by the International Code Council, Inc., Chapters 1 through 24 and Chapter 44, Appendices E, F, H, K, R, S, U, and W and as further amended by the Division. Chapters 25 through 43, and Appendices A, B, C, D, G, I, J, L, M, N, O, P, Q, T, V, and X are not adopted as part of the 2023 Oregon Residential Specialty Code. 
-(b) The low-rise plumbing provisions of the Oregon Residential Specialty Code are adopted in the 2023 Oregon Plumbing Specialty Code. 
-(c) The low-rise electrical provisions of the Oregon Residential Specialty Code are adopted in the 2023 Oregon Electrical Specialty Code. 
-(d) Low-rise apartment construction provisions of the Oregon Residential Specialty Code are adopted in the 2022 Oregon Structural Specialty Code and the 2022 Oregon Mechanical Specialty Code. 
-(4) Applicability of code changes to pending applications. Code requirements in effect at the time a plan review or permit application is filed controls the construction under the application unless the applicant agrees to be controlled by subsequent changes. 
-(5) For the purposes of implementing a phase-in period for the 2023 Oregon Residential Specialty Code: 
-(a) Chapter 1 of the 2023 Oregon Residential Specialty Code is effective October 1, 2023 with no phase-in period; and 
-(b) The 2021 Oregon Residential Specialty Code, with the exception of Chapter 1, is adopted for a period of six months beginning October 1, 2023 and ending March 31, 2024. 
-(6) During the six-month phase-in period established in section (5), subsection (b) of this rule, all building departments in the state are required to accept plans for low-rise residential dwellings designed to either the 2023 Oregon Residential Specialty Code or to the 2021 Oregon Residential Specialty Code. 
-[Publications: Publications referenced are available for review at the division. See division website for information on purchasing publications.] 
 
+ (2) (a) The Oregon Residential Specialty Code is adopted pursuant to OAR chapter 918, division 8; 
+
+ (b) Additional energy provisions are adopted pursuant to OAR chapter 918, division 460, section 500. 
+
+ (3) Effective October 1, 2026, the 2026 Oregon Residential Specialty Code consists of the following: 
+
+ (a) The 2024 edition of the International Residential Code for One- and Two-Family Dwellings as published by the International Code Council, Inc., Chapters 1 through 24 and Chapter 44, Appendices BA, BE, BF, BG, BI, BJ, BK, BL, and BM, and as further amended by the Division. Chapters 25 through 43, and Appendices AA, AB, AC, BB, BC, BD, BH, BN, BO, CA, CB, CC, CD, CE, CF, CG, CH, NA, NB, NC, ND, NE, NF, NG, NH, NI, NJ, NK, and NL are not adopted as part of the 2026 Oregon Residential Specialty Code. 
+
+ (b) The low-rise plumbing provisions of the Oregon Residential Specialty Code are adopted in the 2026 Oregon Plumbing Specialty Code. 
+
+ (c) The low-rise electrical provisions of the Oregon Residential Specialty Code are adopted in the 2026 Oregon Electrical Specialty Code. 
+
+ (d) Low-rise apartment construction provisions of the Oregon Residential Specialty Code are adopted in the 2025 Oregon Structural Specialty Code and the 2025 Oregon Mechanical Specialty Code. 
+
+ (4) Applicability of code changes to pending applications. Code requirements in effect at the time a plan review or permit application is filed controls the construction under the application unless the applicant agrees to be controlled by subsequent changes. 
+
+ (5) For the purposes of implementing a phase-in period for the 2026 Oregon Residential Specialty Code: 
+
+ (a) Chapter 1 of the 2026 Oregon Residential Specialty Code is effective October 1, 2026 with no phase-in period; and 
+
+ (b) The 2023 Oregon Residential Specialty Code, with the exception of Chapter 1, is adopted for a period of six months beginning October 1, 2026 and ending March 31, 2027. 
+
+ (6) During the six-month phase-in period established in section (5), subsection (b) of this rule, all building departments in the state are required to accept plans for low-rise residential dwellings designed to either the 2026 Oregon Residential Specialty Code or to the 2023 Oregon Residential Specialty Code. 
  
  
  
@@ -117,6 +129,21 @@
  Statutes/Other Implemented:  ORS 455.610 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ BCD 14-2026, amend filed 09/30/2026, effective 10/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -236,44 +263,6 @@ DC 11-1986, f. 6-30-86, cert. ef. 7-1-86
  
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

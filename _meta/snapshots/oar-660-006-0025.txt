@@ -79,18 +79,20 @@
  
  
  
- 
  Land Conservation and Development Department 
  Chapter 660 
  
  
- 
- 
- 
  Division 6 GOAL 4 FOREST LANDS 
- 660-006-0025 
- Uses Authorized in Forest Zones 
  
+ 
+ 
+ 
+ 
+ 
+ 660-006-0025 
+ 
+ Uses Authorized in Forest Zones 
  (1) Goal 4 requires that forest land be conserved. Forest lands are conserved by adopting and applying comprehensive plan provisions and zoning regulations consistent with the goals and this rule. In addition to forest practices and operations and uses auxiliary to forest practices, as set forth in ORS 527.722, the Commission has determined that five general types of uses, as set forth in the goal, may be allowed in the forest environment, subject to the standards in the goal and in this rule. These general types of uses are: 
 
  (a) Uses related to and in support of forest operations; 
@@ -191,19 +193,13 @@
 
  (iii) The replacement dwelling must comply with applicable siting standards. However, the standards may not be applied in a manner that prohibits the siting of the replacement dwelling. 
 
- (iv) The replacement dwelling must comply with the construction provisions of section R327 of the Oregon Residential Specialty Code, if: 
-
- (I) The dwelling is in an area identified as extreme or high wildfire risk on the statewide map of wildfire risk described in ORS 477.490; or 
-
- (II) No statewide map of wildfire risk has been adopted. 
-
  (G) If an applicant is granted a deferred replacement permit under this subsection, the deferred replacement permit: 
 
  (i) Does not expire but the permit becomes void unless the dwelling to be replaced is removed or demolished within three months after the deferred replacement permit is issued; and 
 
  (ii) May not be transferred, by sale or otherwise, except by the applicant to the spouse or a child of the applicant. 
 
- (p) A lawfully established dwelling that is destroyed by wildfire may be replaced within 120 months when the county finds, based on substantial evidence, that the dwelling to be replaced contained those items listed at subsection (o)(A) through (E). For purposes of this subsection, substantial evidence includes, but is not limited to, county assessor data. The property owner of record at the time of the wildfire may reside on the subject property in an existing building, tent, travel trailer, yurt, recreational vehicle, or similar accommodation until replacement has been completed or the time of replacement has expired. 
+ (p) A lawfully established dwelling that is destroyed by wildfire may be replaced within 60 months when the county finds, based on substantial evidence, that the dwelling to be replaced contained those items listed at subsection (o)(A) through (E). For purposes of this subsection, substantial evidence includes, but is not limited to, county assessor data. The property owner of record at the time of the wildfire may reside on the subject property in an existing building, tent, travel trailer, yurt, recreational vehicle, or similar accommodation until replacement has been completed or the time for replacement has expired. 
 
  (q) An outdoor mass gathering as defined in ORS 433.735, subject to the provisions of ORS 433.735 to 433.770; 
 
@@ -353,10 +349,9 @@
 
  (b) The proposed use will not significantly increase fire hazard or significantly increase fire suppression costs or significantly increase risks to fire suppression personnel; and 
 
- (c) A written statement recorded with the deed or written contract with the county or its equivalent is obtained from the land owner that recognizes the rights of adjacent and nearby land owners to conduct forest operations consistent with the Forest Practices Act and Rules for uses authorized in subsections (4)(e), (m), (s), (t) and (w) of this rule. 
+ (c) A written statement recorded with the deed or written contract with the county or its equivalent is obtained from the land owner that recognizes the rights of adjacent and nearby land owners to conduct forest operations consistent with the Forest Practices Act and Rules for uses authorized in subsections (4)(e), (n), (t), (u) and (x) of this rule. 
 
- (6) Nothing in this rule relieves governing bodies from complying with other requirement contained in the comprehensive plan or implementing ordinances such as the requirements addressing other resource values (e.g., Goal 5) that exist on forest lands. 
-
+ (6) Nothing in this rule relieves governing bodies from complying with other requirements contained in the comprehensive plan or implementing ordinances such as the requirements addressing other resource values (e.g., Goal 5) that exist on forest lands. 
  
  
  
@@ -375,7 +370,22 @@
  
  
  
+ LCDD 15-2026, amend filed 12/11/2026, effective 01/01/2027 
+ 
+ 
+ 
+ 
+
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
  LCDD 10-2026, amend filed 09/02/2026, effective 10/01/2026 
+ 
  
  
  
@@ -644,44 +654,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

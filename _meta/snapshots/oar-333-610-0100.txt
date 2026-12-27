@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 12/21/2026. 
- 
- 
  
  
  
@@ -86,26 +83,41 @@
  Oregon Health Authority 
  Public Health Division - Chapter 333 
  
- 
- 
- 
  Division 610 DEMONSTRATION OF NEED FOR LONG-TERM CARE SERVICES 
+ 
+ 
+ 
+ 
+ 
+ 
  333-610-0100 
- Intermediate Care Facilities 
  
- 
- Distinct part intermediate care beds for when the facility houses any such individuals who require nursing care services of a level, frequency and duration equivalent to intermediate care facility nursing as defined by the Oregon Department of Human Services are subject to certificate of need according to ORS chapter 442. In determining need, the Oregon Health Authority shall consider long-range plans; comparative bed ratios in other states; and shall search, review and analyze existing professional literature and reports. The Oregon Health Authority shall evaluate local, regional and statewide need, considering access, quality and costs. Public and private facility beds shall be considered as equivalent for purposes of meeting the limited need for this category of care. 
-
- 
+ Intermediate Care Facilities for the Mentally or Emotionally Disturbed 
+ Distinct part intermediate care beds for mentally or emotionally disturbed individuals, when the facility houses any such individuals who require nursing care services of a level, frequency and duration equivalent to intermediate care facility nursing as defined by the Seniors and People with Disabilities Division, must be licensed by the Seniors and People with Disabilities Division, rather than by the Addictions and Mental Health Division, and are subject to certificate of need according to ORS Chapter 442. In determining need, the division shall take into account long-range plans of the Addictions and Mental Health Division; shall consider comparative bed ratios in other states; and shall search, review and analyze existing professional literature and reports. The division shall evaluate local, substate, regional and statewide need, considering access, quality and costs. Public and private facility beds shall be considered as equivalent for purposes of meeting the limited need for this category of care.  
  
  
  
- Statutory/Other Authority:  ORS 431.120 & 442.315 
+ Statutory/Other Authority:  ORS 431.120(6) & 442.315 
  
  
- Statutes/Other Implemented:  ORS 431.120 & 442.315 
+ Statutes/Other Implemented:  ORS 431.120(6) & 442.315 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ PH 30-2026, temporary amend filed 08/14/2026, effective 08/14/2026 through 12/21/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -134,44 +146,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

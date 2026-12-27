@@ -79,18 +79,20 @@
  
  
  
- 
  Oregon Department of Education 
  Chapter 581 
  
  
- 
- 
- 
  Division 22 STANDARDS FOR PUBLIC ELEMENTARY AND SECONDARY SCHOOLS 
- 581-022-2100 
- Administration of State Assessments
  
+ 
+ 
+ 
+ 
+ 
+ 581-022-2100 
+ 
+ Administration of State Assessments
  
  (1) Definitions. As used in this rule: 
 
@@ -146,7 +148,7 @@
 
  (m) “School test coordinator” (STC) means school personnel who provide comprehensive training to test administrators and monitor the testing process. 
 
- (n) “Test Administration Manual”, “Oregon Accessibility Manual”, and “SEED Survey Administration Manual" refer to manuals published annually by ODE that include descriptions of the specific policies and procedures that school districts are required to follow when administering components of the Oregon Statewide Assessment System. References to these manuals refer to the edition published on August 1, 2025 and approved by the State Board of Education on March 19, 2026. 
+ (n) “Test Administration Manual”, “Oregon Accessibility Manual”, and “SEED Survey Administration Manual" refer to manuals published annually by ODE that include descriptions of the specific policies and procedures that school districts are required to follow when administering components of the Oregon Statewide Assessment System. References to these manuals refer to the edition approved by the State Board of Education on September 17 , 2026, and published on October 1, 2026 . 
 
  (o) “Test administrator” (TA) means an individual trained to administer the Oregon Statewide Assessments in accordance with the Test Administration Manual. 
 
@@ -189,13 +191,9 @@
  (10) Per federal requirements, administering institutions must administer a state-adopted ELP screener upon enrollment to students who would potentially meet the federal definition of an English Language Learner. 
 
  (11) The information gathering process at kindergarten is governed by OAR 581-022-2130. 
-
  
  
- 
- 
- 
- [ED. NOTE: To view attachments referenced in rule text, click here for PDF copy.] 
+ [ED. NOTE: To view attachments referenced in rule text, click here to view rule.] 
  
  
  
@@ -205,6 +203,21 @@
  Statutes/Other Implemented:  ORS 329.075, ORS 329.485 & ORS 329.078 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ ODE 46-2026, amend filed 09/18/2026, effective 10/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -391,44 +404,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

@@ -80,27 +80,33 @@
  
  
  
- 
  Oregon Health Authority 
- Health Systems Division: Behavioral Health Services - Chapter 309 
- 
- 
- 
+ Behavioral Health Services - Chapter 309 
  
  Division 8 CERTIFICATION OF BEHAVIORAL HEALTH TREATMENT SERVICES 
+ 
+ 
+ 
+ 
+ 
+ 
  309-008-0500 
+ 
+   Temporary rule language in effect until 06/01/2027. 
+ 
  Response to Application
  
- 
- (1) Within 60 days upon receipt of application materials, the Division shall conduct a comprehensive audit of the application materials to determine compliance with these rules: 
+ (1) If the application is found to be complete and all required application materials are provided, the Division will schedule a certification review; 
 
- (a) If the application is found to be complete and the materials demonstrate compliance with applicable administrative rules, the Division may contact the applicant to schedule a certification review; 
+ (2) If the application is incomplete and/or all required application materials are not included, the Division may provide written notice of the incomplete or noncompliant application: 
 
- (b) If the application is not complete or does not demonstrate compliance, the Division shall provide written notice of the incomplete or noncompliant application describing any necessary amendment to the application. The applicant must submit an amended application to the Division within 14 calendar days of receipt of the Division’s notice. 
+ (a) The applicant must submit an amended application to the Division within 45 calendar days of receipt of the Division’s notice. 
 
- (2) The Division shall issue a written notice of intent to deny completed applications in accordance with ORS 183. 
+ (b) Failure to submit a complete amended application will result in the application being issued a status of VOID. 
 
- (3) An application for certification may be denied when: 
+ (3) The Division shall issue a written notice of intent to deny completed applications in accordance with ORS 183. 
+
+ (4) An application for certification may be denied when: 
 
  (a) The applicant’s proposed behavioral health treatment services are not subject to the service delivery rules listed in OAR 309-008-0100(2) and, therefore, are not subject to certification under these rules; 
 
@@ -108,9 +114,9 @@
 
  (c) The applicant’s operation would threaten the health, welfare, or safety of one or more individuals or the public; or 
 
- (d) The applicant submits an application within 180 days of a prior application denial or certificate revocation under these rules by the Division. 
+ (d) The applicant submits an application within 12 months of a prior application denial or certificate revocation under these rules by the Division. 
 
- (4) The Division may issue a notice of intent to deny a completed application when: 
+ (5) The Division may issue a notice of intent to deny a completed application when: 
 
  (a) The applicant has previously had any certification or license suspended or revoked by the Division, the Authority, the Department of Human Services, or any other similar state agency outside of Oregon; 
 
@@ -120,8 +126,7 @@
 
  (d) The applicant submits false or inaccurate information to the Division. 
 
- (5) An applicant may withdraw an initial or renewal application at any time prior to the Division acting on the application unless the Division has determined that the applicant submitted false or misleading information in which case the Division may refuse to accept the withdrawal and may issue a notice of proposed denial in accordance with this rule. 
-
+ (6) An applicant may withdraw an initial or renewal application at any time prior to the Division acting on the application unless the Division has determined that the applicant submitted false or misleading information in which case the Division may refuse to accept the withdrawal and may issue a notice of proposed denial in accordance with this rule. 
  
  
  
@@ -132,6 +137,21 @@
  Statutes/Other Implemented:  ORS 413.520, 426.060, 426.140, 430.010, 430.254, 430.335, 430.590, 430.620 & 430.637 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ BHS 32-2026, temporary amend filed 12/04/2026, effective 12/04/2026 through 06/01/2027 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -187,44 +207,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

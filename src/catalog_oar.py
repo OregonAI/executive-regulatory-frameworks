@@ -507,6 +507,8 @@ FIELDS = {
     "legal_status": FieldSpec((LEGAL,), required=False),
     "legal_status_action": FieldSpec((LEGAL,), required=False),
     "legal_status_notice": FieldSpec((LEGAL,), required=False),
+    # the last day of a suspension that ends by itself; only a marked row has one
+    "legal_status_through": FieldSpec((LEGAL,), required=False),
 }
 
 # THREE BOTH-OR-NEITHER GROUPS, DECLARED RATHER THAN INFERRED (#334). A row may hold every

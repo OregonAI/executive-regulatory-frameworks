@@ -79,19 +79,24 @@
  
  
  
- 
  Department of Environmental Quality 
  Chapter 340 
  
  
- 
- 
- 
  Division 230 INCINERATOR REGULATIONS 
- 340-230-0220 
- Crematory Incinerators: Monitoring and Reporting 
  
- (1) All crematory incinerators shall operate and maintain continuous monitoring for final combustion chamber exit temperature. The monitoring device shall be installed and operated in accordance with the manufacturer's instructions, and shall be located in an area of the secondary combustion chamber that will allow evaluation of compliance with OAR 340-230-0210  (2) All records associated with continuous monitoring data including, but not limited to, original data sheets, charts, calculations, calibration data, production records and final reports shall be maintained for a continuous period of at least two years and shall be furnished to the Department upon request. 
+ 
+ 
+ 
+ 
+ 
+ 340-230-0220 
+ 
+ Crematory Incinerators: Monitoring and Reporting
+ 
+ (1) All crematory incinerators shall operate and maintain continuous monitoring for final combustion chamber exit temperature. The monitoring device shall be installed and operated in accordance with the manufacturer's instructions, and shall be located in an area of the secondary combustion chamber that will allow evaluation of compliance with OAR 340-230-0210. 
+
+ (2) All records associated with continuous monitoring data including, but not limited to, original data sheets, charts, calculations, calibration data, production records and final reports shall be maintained for a continuous period of at least five years and shall be furnished to the Department upon request. 
  
  
  
@@ -102,6 +107,21 @@
  Statutes/Other Implemented:  ORS 468A.025 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DEQ 12-2026, amend filed 10/13/2026, effective 10/14/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -163,44 +183,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 02/05/2027. 
- 
- 
  
  
  
@@ -86,14 +83,17 @@
  Department of Human Services 
  Aging and People with Disabilities and Developmental Disabilities - Chapter 411 
  
- 
- 
- 
  Division 54 RESIDENTIAL CARE AND ASSISTED LIVING FACILITIES 
- 411-054-0017 
- Consultants 
  
- (1) As required by OAR 411-054-0016(4), the applicant must retain a consultant or management entity that meets the following minimum qualifications: 
+ 
+ 
+ 
+ 
+ 
+ 411-054-0017 
+ 
+ Consultants 
+ (1) As required by OAR 411-054-0016(4), the applicant as defined in OAR 411-054-0005(9) must retain a consultant or management entity that meets the following minimum qualifications: 
 
  (a) Holds, or employs a person who holds, an active residential care facility administrator license issued under ORS 678.710 to 678.820 that is in good standing. 
 
@@ -103,16 +103,17 @@
 
  (d) Is not listed as an excluded provider on the comprehensive listing maintained by the United States Department of Health and Human Services’ Office of Inspector General of providers that are excluded from participation in federal health care programs. 
 
- (2) The consultant or management entity must submit an application to the Department. The consultant and management entity will be required to demonstrate the minimum qualifications listed in paragraph (1) above and provide any other required materials as outlined in the application process. The Department will review these materials, and review any prior investigations, sanctions and enforcement actions initiated by the Department. 
+ (2) To become a Department-approved consultant or management entity, the consultant or management entity must submit an application to the Department. The consultant and management entity will be required to demonstrate the minimum qualifications listed in paragraph (1) above and provide any other required materials as outlined in the application process. The Department will review these materials, and review any prior investigations, sanctions and enforcement actions initiated by the Department. 
 
  (3) The consultant or management entity must comply with the Department’s rules and perform the following tasks required by OAR 411-054-0016(4) including but not limited to: 
 
  (a) Review of the facility’s policies, procedures and quality improvement program. 
 
- (b) Conduct audits at least monthly as well as conduct periodic on-site compliance audits, which must include a review of facility systems.(c) Submit monthly reports to the Department and the licensee after the facility begins operation. Each of the reports must include documentation evaluating the facility systems, policies and procedures. Each report must include the facility’s actions taken to correct any deficient practices. 
+ (b) Conduct audits at least monthly as well as conduct periodic on-site compliance audits, which must include a review of facility systems. 
+
+ (c) Submit monthly reports to the Department and the licensee after the facility begins operation. Each of the reports must include documentation evaluating the facility systems, policies and procedures. Each report must include the facility’s actions taken to correct any deficient practices. 
 
  (4) The Department retains the right to rescind approval of a consultant or management entity as outlined in the application process. 
-
  
  
  
@@ -130,53 +131,30 @@
  
  
  
+ APD 30-2026, adopt filed 11/20/2026, effective 12/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+ 
+ 
+ 
+ 
+ 
  
  APD 21-2026, temporary adopt filed 08/03/2026, effective 08/10/2026 through 02/05/2027 
  
  
  
  
-
-
- 
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
  
 
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
 
+ 
  
  
  

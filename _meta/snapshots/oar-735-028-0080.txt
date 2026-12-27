@@ -80,25 +80,34 @@
  
  
  
- 
  Department of Transportation 
  Driver and Motor Vehicle Services Division - Chapter 735 
  
- 
- 
- 
  Division 28 ODOMETERS 
+ 
+ 
+ 
+ 
+ 
+ 
  735-028-0080 
- Odometer Disclosures — Power of Attorney Between the Buyer and Seller
  
- 
+ Odometer Disclosures — Power of Attorney Between the Buyer and Seller 
  (1) A person may sign an odometer disclosure as both the buyer and seller by power of attorney only when allowed under OAR 735-028-0060. 
 
- (2) When a seller gives a power of attorney to the buyer for the purpose of making an odometer disclosure, the form used must be the Driver and Motor Vehicle Services Division of the Department of Transportation (DMV) “Secure Power of Attorney,” Form 735-402, DMV’s “Secure Power of Attorney,” Form 735-402A, or a secure form issued by another state that conforms to federal rules (49 CFR, Part 580). 
+ (2) When a seller gives a power of attorney to the buyer for the purpose of making an odometer disclosure, they must use one of the following forms: 
 
- (3) DMV does not accept secure power of attorney forms for use in making odometer disclosures that are photocopies, facsimiles, digitized copies or other reproductions of such forms. This section does not prevent persons from making copies of completed forms for their records. 
+ (a) DMV “Secure Power of Attorney,” Form 735-402; 
 
- (4) DMV’s Secure Power of Attorney, Form 735-402 , and the secure forms of some other states, are multi-copy forms, each copy of which is a secure form. When used as intended, completion of the original power of attorney will result in the other copies being completed with the same information. Such copies must be acceptable for submission to the state as otherwise provided in this rule. 
+ (b) DMV “Secure Power of Attorney,” Form 735-402A; 
+
+ (c) DMV "Electronic Secure Power of Attorney,” Form 735-402B; or 
+
+ (d) A secure form issued by another state that conforms to federal rules (49 CFR Part 580). 
+
+ (3) DMV does not accept secure power of attorney forms for use in making odometer disclosures that are photocopies, facsimiles, digitized copies or other reproductions of such forms. This section does not prevent a person from making copies of completed forms for their records. 
+
+ (4) DMV’s Secure Power of Attorney, Form 735-402, and the secure forms of some other states, are multi-copy forms, each copy of which is a secure form. When used as intended, completion of the original power of attorney will result in the other copies being completed with the same information. Such copies must be acceptable for submission to the state as otherwise provided in this rule. 
 
  (5) A seller who grants power of attorney under section (2) of this rule, shall complete Part A of the secure power of attorney form, including the seller’s signature and all other information required to be part of an odometer disclosure, as covered in OAR 735-028-0050. 
 
@@ -145,7 +154,6 @@
  (a) The Oregon DMV, along with the title and any other requirements, if that person is applying for title in their name or on behalf of the new applicant; or 
 
  (b) Whomever that person provides the title. 
-
  
  
  
@@ -156,6 +164,21 @@
  Statutes/Other Implemented:  ORS 803.120, 803.122, 803.124 & 49 CFR Part 580 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DMV 26-2026, amend filed 08/13/2026, effective 09/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -211,44 +234,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

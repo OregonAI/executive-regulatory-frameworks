@@ -80,17 +80,19 @@
  
  
  
- 
  Oregon Health Authority 
  Public Health Division - Chapter 333 
  
- 
- 
- 
  Division 4 OREGON REPRODUCTIVE HEALTH PROGRAM 
- 333-004-3070 
- Reproductive Health Access Fund Covered Services by Funding Source 
  
+ 
+ 
+ 
+ 
+ 
+ 333-004-3070 
+ 
+ Reproductive Health Access Fund Covered Services by Funding Source 
  (1) Each of the funding sources that make up the Reproductive Health Access Fund (RH Access Fund) may only be used to cover the services defined in this rule and only for enrollees who meet the funding source’s eligibility requirements as defined in OAR 333-004-3090 (Client Eligibility for the RH Access Fund). 
 
  (2) Title X covers preventive reproductive health and related services. 
@@ -107,9 +109,9 @@
 
  (E) Health screenings, laboratory tests, medical procedures, and pharmaceutical supplies and devices directly related to preventing or achieving pregnancy; 
 
- (F) Treatment and rescreening for gonorrhea and Chlamydia (GC/CT) pursuant to a family planning visit; 
+ (F) Screening, treatment and rescreening for sexually transmitted infections (STIs); 
 
- (G) Repeat Pap tests pursuant to a family planning visit; 
+ (G) Cervical cancer screening and rescreening; 
 
  (H) Non-emergent medical transportation to and from clinic appointments provided through a brokerage, as that term is defined in OAR 410-136-3000; and 
 
@@ -141,7 +143,7 @@
 
  (a) Covered services include: 
 
- (A) Annual visits that include education, counseling, or clinical services; 
+ (A) Annual visits that include education, counseling, or clinical services related to preventing or achieving pregnancy; 
 
  (B) Contraceptive drugs, devices, and supplies; 
 
@@ -151,11 +153,11 @@
 
  (E) Health screenings, laboratory tests, medical procedures, and pharmaceutical supplies and devices directly related to preventing or achieving pregnancy; 
 
- (F) Sexually transmitted infections (STI) screening; 
+ (F) Sexually transmitted infections (STI) screening, treatment, and rescreening; 
 
  (G) Non-emergent medical transportation to and from clinic appointments provided through a brokerage, as that term is defined in OAR 410-136-3000; and 
 
- (H) Repeat Pap tests. 
+ (H) Cervical cancer screening and rescreening. 
 
  (b) Abortion services include: 
 
@@ -168,7 +170,6 @@
  (D) Contraceptive drugs, devices, and supplies provided immediately following abortion procedures; and 
 
  (E) Post-abortion follow-up visits. 
-
  
  
  
@@ -186,8 +187,8 @@
  
  
  
- 
  PH 31-2026, amend filed 09/01/2026, effective 09/14/2026 
+ 
  
  
  
@@ -255,44 +256,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

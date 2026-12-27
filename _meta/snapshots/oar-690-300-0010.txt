@@ -79,18 +79,20 @@
  
  
  
- 
  Water Resources Department 
  Chapter 690 
  
  
- 
- 
- 
  Division 300 DEFINITIONS 
- 690-300-0010 
- Definitions
  
+ 
+ 
+ 
+ 
+ 
+ 690-300-0010 
+ 
+ Definitions
  
  The following definitions apply in OAR chapter 690, divisions 310, 320, 330, 340, 350, 380, 382, and 385 and to any permits, certificates, limited licenses, or transfers issued under these rules: 
 
@@ -110,7 +112,7 @@
 
  (8) "Commission" means the Water Resources Commission. 
 
- (9) "Contested Case" means a hearing before the Department or Commission as defined in ORS 183.310(2) and conducted according to the procedures described in ORS 183.413 - 183.497, Or Laws 2025, ch 575, and OAR chapter 690, division 2. 
+ (9) "Contested Case" means a hearing before the Department or Commission as defined in ORS 183.310(2) and conducted according to the procedures described in ORS 183.413 - 183.497, ORS 536.076, ORS 536.077, and OAR chapter 690, division 2. 
 
  (10) "Cranberry Use" means all necessary beneficial uses of water for growing, protecting and harvesting cranberries. Examples of these uses include, but are not limited to, irrigation of cranberries or other crops in rotation, chemical application, flooding for harvesting or pest control, and temperature control. 
 
@@ -251,7 +253,6 @@
  (60) "Wetland Enhancement Water Use" means the use of water to restore, create, or enhance or maintain wetland resources. 
 
  (61) "Wildlife Water Use" means the use of water by or for sustaining wildlife species and their habitat. 
-
  
  
  
@@ -259,9 +260,24 @@
  Statutory/Other Authority:  ORS 536.027, ORS 537.505-537.795 & ORS 537.992 
  
  
- Statutes/Other Implemented:  ORS 536, ORS 537, ORS 539, ORS 540, ORS 541, ORS 183, ORS 198 & Or Laws 2025, ch 575 
+ Statutes/Other Implemented:  ORS 536, ORS 537, ORS 539, ORS 540, ORS 541, ORS 183, ORS 198, ORS 536.076 & ORS 536.077 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ WRD 62-2026, minor correction filed 08/03/2026, effective 08/03/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -466,42 +482,6 @@
  
  
  
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

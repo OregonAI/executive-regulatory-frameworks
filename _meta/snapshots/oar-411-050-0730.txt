@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 01/27/2027. 
- 
- 
  
  
  
@@ -86,13 +83,16 @@
  Department of Human Services 
  Aging and People with Disabilities and Developmental Disabilities - Chapter 411 
  
- 
- 
- 
  Division 50 ADULT FOSTER HOMES FOR OLDER ADULTS OR ADULTS WITH PHYSICAL DISABILITIES - STANDARDS OF OPERATION 
- 411-050-0730 
- Operational Standards 
  
+ 
+ 
+ 
+ 
+ 
+ 411-050-0730 
+ 
+ Operational Standards 
  (1) A licensee must own, rent, or lease the home to be licensed, however, the LLA may grant a variance to churches, hospitals, non-profit associations, or similar organizations. If a licensee rents or leases the premises where the AFH is located, the licensee may not enter into a contract that requires anything other than a flat rate for the lease or rental. The licensee of a building where an AFH is located may not allow the owner, landlord, or lessor to interfere with the admission, transfer, or voluntary or involuntary move of any resident in the AFH unless the owner, landlord, or lessor is named on the license. 
 
  (2) Each AFH licensee must comply with: 
@@ -165,7 +165,7 @@
 
  (B) The licensee or administrator must maintain the weekly menus for a minimum of the most recent six months during which the home has conducted business. 
 
- (C) The licensee or administrator must support the resident's right to access food at any time. Limitations may only be used when there is a health or safety risk, as stated in OAR 411-051-0105, and when a written informed consent is obtained. Licensees have until June 30, 2020 to fully comply with this HCB Settings requirement, OAR 411-051-0105(3). 
+ (C) The licensee or administrator must support the resident's right to access food at any time. Limitations may only be used when there is a health or safety risk, as stated in OAR 411-051-0105, and when a written informed consent is obtained. Licensees have until June 30, 2020, to fully comply with this HCB Settings requirement, OAR 411-051-0105(3). 
 
  (D) If a resident misses a meal at a scheduled time, an alternative meal must be made available. 
 
@@ -193,12 +193,11 @@
 
  (9) TELEPHONE. 
 
- (a) The home must have a working landline and corded telephone with a listed number that is separate from any other number the home has, such as, but not limited to, internet or fax lines, unless the system includes features that notify the caregiver of an incoming call, or automatically switches to the appropriate mode. If a licensee has a caller identification service on the home number, the blocking feature must be disabled to allow incoming calls to be received unhindered. A licensee may have only one phone line if the phone line complies with the requirements of these rules. Voice over internet protocol (VoIP), voice over broadband (VoBB), or cellular telephone service may not be used in place of a landline. 
+ (a) The home must have a working landline or other telephone that is separate from any other number the home has, such as, but not limited to, internet or fax lines, unless the system includes features that notify the caregiver of an incoming call, or automatically switches to the appropriate mode. If a licensee has a caller identification service on the home number, the blocking feature must be disabled to allow incoming calls to be received unhindered. A licensee may have only one phone line if the phone line complies with the requirements of these rules 
 
- (b) The licensee must make a telephone that is in good working order available and accessible for the residents use with reasonable accommodation for privacy during telephone conversations. A resident with a hearing impairment, to the extent the resident may not hear a normal telephone conversation, must be provided with a telephone that is amplified with a volume control or a telephone that is hearing aid compatible. 
+ (b) The licensee must make a telephone that is in good working order available and accessible for the residents use with accommodation for privacy during telephone conversations. A resident with a hearing impairment, to the extent the resident may not hear a normal telephone conversation, must be provided with a telephone that is amplified with a volume control or a telephone that is hearing aid compatible. 
 
  (c) Restrictions on the use of the telephone by the residents must be specified in the written Residency Agreement and may not violate the residents' rights. Individual restrictions must be well documented in the resident's care plan. 
-
  
  
  
@@ -209,6 +208,21 @@
  Statutes/Other Implemented:  ORS 197.660 - 197.670, 409.050, 410.070, 413.085, 441.114, 441.373, 443.001 - 443.004, 443.705 - 443.825, 443.875 & 443.991 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ APD 29-2026, amend filed 11/20/2026, effective 12/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -345,44 +359,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

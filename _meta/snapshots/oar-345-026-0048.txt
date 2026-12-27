@@ -80,18 +80,29 @@
  
  
  
- 
  Department of Energy 
  Energy Facility Siting Council - Chapter 345 
  
- 
- 
- 
  Division 26 CONSTRUCTION AND OPERATION RULES FOR FACILITIES 
- 345-026-0048 
- Compliance Plans 
  
- Following receipt of a site certificate or an amended site certificate, the certificate holder shall implement a plan that verifies compliance with all site certificate terms and conditions and applicable statutes and rules. As a part of the compliance plan, to verify compliance with the requirement to begin construction by the date specified in the site certificate, the certificate holder shall report promptly to the Department of Energy when construction begins. Construction is defined in OAR 345-001-0010. In reporting the beginning of construction, the certificate holder shall describe all work on the site performed before beginning construction, including work performed before the Council issued the site certificate, and shall state the cost of that work. For the purpose of this exhibit, “work on the site” means any work within a site or corridor, other than surveying, exploration or other activities to define or characterize the site or corridor. The certificate holder shall document the compliance plan and maintain it for inspection by the Department or the Council. 
+ 
+ 
+ 
+ 
+ 
+ 345-026-0048 
+ 
+ Pre-Construction Compliance Plans and Construction Commencement Notification
+ 
+ (1) Pre-Construction Compliance Plan. Before construction of a facility, facility component, or phase, the certificate holder must demonstrate compliance with all pre-construction site certificate terms and conditions applicable to the facility component or phase under review. 
+
+ (a) If a certificate holder proposes to construct portions of the facility in phases, the certificate holder must demonstrate compliance for each facility component or phase prior to initiating construction on that component or phase. The certificate holder must identify all site certificate conditions applicable to each component or phase, as well as any site certificate conditions related to compliance on a facility-wide basis. 
+
+ (b) The Department may require a condition to be addressed on a facility-wide basis if phased review would result in duplicative review, fragmented mitigation or monitoring, incomplete evaluation of the condition, or insufficient information to determine compliance. 
+
+ (2) Construction Commencement Notification. To demonstrate compliance with the requirement to begin construction by the date specified in the site certificate, the certificate holder shall report promptly to the Department of Energy when construction begins. Construction is defined in ORS 469.300(7). In reporting the beginning of construction, the certificate holder shall describe all proposed work on the site before beginning construction, including work performed before the Council issued the site certificate, and shall state the cost of that work. For this rule, “work on the site” means any work within a site or corridor, other than surveying, exploration, or other activities to define or characterize the site or corridor. 
+
+ (3) Construction cannot begin until the certificate holder receives written authorization from the Department approving the component or phase that was the subject of the review. 
  
  
  
@@ -102,6 +113,21 @@
  Statutes/Other Implemented:  ORS 469.310, 469.410, 469.430 & 469.507 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ EFSC 12-2026, amend filed 11/30/2026, effective 11/30/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -151,44 +177,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

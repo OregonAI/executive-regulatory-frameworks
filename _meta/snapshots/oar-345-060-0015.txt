@@ -80,18 +80,23 @@
  
  
  
- 
  Department of Energy 
  Energy Facility Siting Council - Chapter 345 
  
- 
- 
- 
  Division 60 TRANSPORTATION OF RADIOACTIVE MATERIAL 
- 345-060-0015 
- Vehicles, Operator, Equipment 
  
- The carrier shall maintain all aspects of vehicles, operators and equipment in accordance with OAR 740, division 100. These Oregon Department of Transportation rules reference the requirements of 49 CFR 390 through 397 in effect as of the date of this rule. 
+ 
+ 
+ 
+ 
+ 
+ 345-060-0015 
+ 
+ Vehicles, Operator, Equipment
+ 
+ (1) The carrier shall maintain all aspects of vehicles, operators and equipment in accordance with OAR 740, division 100. These Oregon Department of Transportation rules reference the requirements of 49 CFR 390 through 397 in effect as of the date of this rule. 
+
+ (2) Rail carriers shall maintain all aspects of vehicles, operators, and equipment in accordance to applicable Federal Railroad Administration regulations, including, but not limited to 49 CFR Parts 200-299. 
  
  
  
@@ -102,6 +107,21 @@
  Statutes/Other Implemented:  ORS 469.603, 469.605 & 469.607 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ EFSC 9-2026, amend filed 08/25/2026, effective 08/25/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -171,44 +191,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

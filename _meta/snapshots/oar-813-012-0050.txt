@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 01/08/2027. 
- 
- 
  
  
  
@@ -86,16 +83,18 @@
  Chapter 813 
  
  
- 
- 
- 
  Division 12 MULTI-FAMILY RENTAL FINANCING PROGRAM 
+ 
+ 
+ 
+ 
+ 
+ 
  813-012-0050 
+ 
  Restrictions Associated with Tax-Exempt Financing
  
- 
- Projects may be required to comply with the applicable restrictions of Section 103 and Sections 141 to 149 of the code. The Department expects to provide financing for projects under the Multifamily rental financing program by issuing bonds, the interest on which may be excludable from gross income under the code. The exclusion is available under Section 103 of the Code, and is detailed in Sections 141 through 149 of the code. These code provisions impose substantial restrictions on the projects receiving financing, the amount of financing, and the residents who occupy the projects. The restrictions may vary depending on the type of entity that owns and operates the project. Projects owned or operated by private, for-profit entities are subject to the greatest restrictions, as detailed in Section 142(d) of the code and the applicable regulations. 
-
+ Projects funded by the proceeds of tax-exempt bonds will be required to comply with the applicable restrictions of Section 103 and Sections 141 to 149 of the code. The department expects to provide financing for projects under the multifamily rental financing program by issuing bonds, the interest on which may be excludable from gross income under the code. The exclusion is available under Section 103 of the Code, and is detailed in Sections 141 through 149 of the code. These code provisions impose substantial restrictions on the projects receiving financing, the amount of financing, and the residents who occupy the projects. The restrictions may vary depending on the type of entity that owns and operates the project. Projects owned or operated by private, for-profit entities are subject to the greatest restrictions, as detailed in Section 142(d) of the code and the applicable regulations. 
  
  
  
@@ -106,6 +105,21 @@
  Statutes/Other Implemented:  ORS 456.625 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ OHCS 37-2026, amend filed 12/17/2026, effective 12/17/2026 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -158,44 +172,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

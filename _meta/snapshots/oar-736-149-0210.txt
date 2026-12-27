@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 10/19/2026. 
- 
- 
  
  
  
@@ -86,14 +83,17 @@
  Chapter 736 
  
  
- 
- 
- 
  Division 149 GENERAL PROVISIONS RELATED TO PUBLIC CONTRACTS FOR CONSTRUCTION SERVICES 
- 736-149-0210 
- Public Notice of Solicitation Documents 
  
- (1) The department will provide notice of solicitation documents for Formal Procurements and other notices required or authorized by these rules by one or more of the following methods: 
+ 
+ 
+ 
+ 
+ 
+ 736-149-0210 
+ 
+ Public Notice of Solicitation Documents 
+ (1) The department will provide notice of solicitation documents for formal procurements and other notices required or authorized by these rules by one or more of the following methods: 
 
  (a) By publishing notice on the on-line system maintained by the Oregon Department of Administrative Services; 
 
@@ -109,16 +109,19 @@
 
  (a) The project; 
 
- (b) The office where contract terms, conditions and Specifications may be reviewed; 
+ (b) The location where contract terms, conditions and Specifications may be reviewed; 
 
- (c) The scheduled closing, which shall not be less than five days after the date of the last publication of the advertisement; 
+ (c) The interval between the first date of notice of the solicitation document given in accordance with section (1) above and bid closing, shall not be less than fourteen (14) days. The scheduled closing,  shall not be less than five days after the date of the last publication of the advertisement; 
 
  (d) The name, title and address of the department person authorized to receive offers; 
 
- (e) The scheduled opening; and 
+ (e) The date that persons must file applications for prequalification under OAR 736-149-0220, if prequalification is a requirement, and the class or classes of work for which persons must be prequalified; 
 
- (f) If applicable, that the contract is for a public work subject to Davis-Bacon Act (40 U.S.C. 3141 to 3148). 
+ (f) The scheduled opening; and 
 
+ (g) If applicable, that the contract is for a public work subject to Davis-Bacon Act (40 U.S.C. 3141 to 3148). 
+
+   
  
  
  
@@ -136,6 +139,21 @@
  
  
  
+ PRD 8-2026, adopt filed 10/01/2026, effective 10/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
  PRD 2-2026, temporary adopt filed 04/23/2026, effective 04/24/2026 through 10/19/2026 
  
  
@@ -145,44 +163,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

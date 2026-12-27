@@ -7,7 +7,8 @@
     site.division("333-002", url)       # -> {rule number: [Page, ...]}, every rule of it in full
     site.rule_page(url)                 # -> Page(url, html), one rule
     site.page(url)                      # -> Page(url, html), any other page (the Oregon Bulletin)
-    RecordsSite().filing("1234567")     # -> bytes, the PDF of one filing the Bulletin links
+    site.filing("12345")                # -> bytes, the PDF of one filing the Bulletin links here
+    RecordsSite().filing("1234567")     # -> bytes, the PDF of one filing it links there
 
 NOTHING ELSE IN THIS REPOSITORY ASKS THESE TWO SERVERS (`ingest_lib.fetch` refuses to).
 
@@ -17,7 +18,8 @@ number of the version in force. That is one request a chapter. The page of a div
 all its rules in full, for one request too. Looking a single rule up by its number is three.
 
 A FILING IS ASKED FOR AS THE FILE ITSELF (`DocumentStream.ashx`), one request each. The page a
-person opens for it (`RECORD_VIEWER`) holds only a frame around that file.
+person opens for it (`RECORD_VIEWER`) holds only a frame around that file. A filing that the
+Bulletin links by `filingRsn` is at the rules site (`FILING_PDF`), which sends the PDF itself.
 
 EACH OF THE TWO IS ONE `Sitting`, which keeps these manners so that no caller has to:
 
@@ -26,7 +28,8 @@ EACH OF THE TWO IS ONE `Sitting`, which keeps these manners so that no caller ha
     included, it rests PAUSE seconds, or as long as the answer took if that was longer. It sends
     nothing more once CAP requests are sent or LONGEST seconds are over. (The records server has
     a cap of its own: a month has up to 200 filings, a file each.)
-  * The first answer that is not the site's own page ends the sitting. The refusal of the
+  * The first answer that is not the site's own page (or the filing's PDF that was asked for)
+    ends the sitting. The refusal of the
     state's firewall, its script check and the office's maintenance page all arrive as
     HTTP 200, so the test is the page's title. Nobody asks again in that run, and nobody asks
     under another name or from another address: a refusal is an answer.
@@ -62,6 +65,7 @@ from repo_lib import REPO_ROOT  # noqa: E402
 BASE = "https://secure.sos.state.or.us/oard/"
 RECORD_VIEWER = "https://records.sos.state.or.us/ORSOSCMSearch/Search/RecordViewer.aspx?uri={}"   # for a person
 DOCUMENT_STREAM = "https://records.sos.state.or.us/ORSOSCMSearch/Search/DocumentStream.ashx?uri={}"   # the file
+FILING_PDF = BASE + "viewReceiptPDF.action?filingRsn={}"   # the file, where the Bulletin links it here
 TITLE = "Oregon Secretary of State Administrative Rules"
 # Where the site sends an address it knows no single rule for: an unknown number, a temporary
 # rule that has run out, a number that several rules share. Every rule's address passes through
@@ -244,7 +248,18 @@ class RulesSite(Sitting):
     name, cap = "the rules site", CAP
 
     def _foreign(self, page: Page) -> str:
+        # A PDF is the site's own only at a filing's address: there, and not where a redirect led.
+        if page.url.startswith(FILING_PDF.format("")) and page.body.startswith(PDF_START):
+            return ""
         return not_the_sites_own(page.html)
+
+    def filing(self, filing_rsn: str) -> bytes:
+        """The PDF of a filing that the Bulletin links at this site."""
+        def read(page):
+            if not page.body.startswith(PDF_START):
+                raise _SignOfTrouble("the answer is no PDF")
+            return page.body
+        return self._read(FILING_PDF.format(filing_rsn), read)
 
     def page(self, url: str) -> Page:
         """Any page of the site, whole. Whether it is the one that was meant is the caller's to see."""
@@ -308,7 +323,7 @@ class RulesSite(Sitting):
 
 
 class RecordsSite(Sitting):
-    """One sitting at the records server, where the filings are kept that the Bulletin links."""
+    """One sitting at the records server, where most filings are kept that the Bulletin links."""
 
     name, cap = "the records server", FILINGS_CAP
 

@@ -80,22 +80,23 @@
  
  
  
- 
  Department of Consumer and Business Services 
  Building Codes Division - Chapter 918 
  
- 
- 
- 
  Division 306 QUALIFYING ELECTRICAL PRODUCTS FOR SALE OR DISPOSAL IN OREGON 
+ 
+ 
+ 
+ 
+ 
+ 
  918-306-0005 
+ 
  Standards for Product Evaluations
  
- 
  The following standards shall be adopted for use when completing product evaluation: 
-(1) NFPA standards on list dated October 1, 2023, maintained by the division titled “NFPA Standards”; and 
-(2) UL standards on list dated October 1, 2023, maintained by the division titled “UL Standards.” 
-
+(1) NFPA standards on list dated October 1, 2026, maintained by the division titled “NFPA Standards”; and 
+(2) UL standards on list dated October 1, 2026, maintained by the division titled “UL Standards.” 
  
  
  
@@ -106,6 +107,21 @@
  Statutes/Other Implemented:  ORS 479.730 & ORS 455.610 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ BCD 16-2026, amend filed 09/30/2026, effective 10/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -188,44 +204,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

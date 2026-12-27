@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 01/08/2027. 
- 
- 
  
  
  
@@ -86,19 +83,25 @@
  Chapter 813 
  
  
- 
- 
- 
  Division 30 ELDERLY & DISABLED HOUSING PROGRAM 
+ 
+ 
+ 
+ 
+ 
+ 
  813-030-0030 
+ 
  Eligible Elderly and Disabled Housing Projects
  
- 
- (1) The Multifamily rental financing: permanent loan program manual (July 13, 2026) is incorporated into this Division 30 by reference. All references to these OAR 813, division 030 rules shall be deemed to include the multifamily rental financing: permanent loan program manual. 
-(2) Through its multifamily rental financing: permanent loan program manual, the Department shall establish a method by which the Department will evaluate each project to ensure program and departmental standards are met for each program loan and for any program contribution.  
-(3) Notwithstanding any eligibility requirements established in the multifamily rental financing: permanent loan program manual, any project with an outstanding program loan is deemed eligible for elderly & disabled housing program funds, subject to satisfying OHCS underwriting criteria. 
+ (1) The Multifamily Rental Financing: Permanent Loan program manual (November 2026) is incorporated into this Division 30 by reference. All references to these OAR 813, division 030 rules shall be deemed to include the multifamily rental financing: permanent loan program manual. 
 
+ (2) Through its multifamily rental financing: permanent loan program manual, the department shall establish a method by which the department will evaluate each project to ensure program and departmental standards are met for each program loan and for any program contribution.  
+
+ (3) A project with an outstanding program loan may be eligible for a program contribution, in accordance with the standards described for a program contribution, in accordance with the standards described in the Multifamily Rental Financing: Permanent Loan program manual, and subject to satisfying OHCS underwriting criteria. 
  
+ 
+ [ED. NOTE: To view attachments referenced in rule text, click here to view rule.] 
  
  
  
@@ -108,6 +111,21 @@
  Statutes/Other Implemented:  ORS 90.800 - 90.840, 91.886, 183.335, 456.515 - 456.723, 458.210 - 458.650 & ORS 456.515 - 456.547 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ OHCS 37-2026, amend filed 12/17/2026, effective 12/17/2026 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -288,44 +306,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

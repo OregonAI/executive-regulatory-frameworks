@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 01/08/2027. 
- 
- 
  
  
  
@@ -86,17 +83,22 @@
  Chapter 813 
  
  
- 
- 
- 
  Division 30 ELDERLY & DISABLED HOUSING PROGRAM 
+ 
+ 
+ 
+ 
+ 
+ 
  813-030-0035 
+ 
  Approved Housing Borrowers
  
- 
  (1) To be eligible to receive a program loan or a program contribution, a borrower must satisfy and comply with all applicable statutory requirements, the rules set forth in this OAR chapter 813, division 30, including all terms as outlined in the multifamily rental financing: permanent loan program manual. 
-(2) Any entity may apply for a program loan or a program contribution, provided its proposed use of loan proceeds meets project eligibility requirements and the entity meets all applicable applicant eligibility criteria. Program contributions may only be awarded to applicants who receive a program loan. 
 
+ (2) Any entity may apply for a Program Loan, provided its proposed use of loan proceeds meets project eligibility requirements and the entity meets all applicable applicant eligibility criteria.  
+
+ (3) Any Borrower with an outstanding Program Loan or who simultaneously applies for a Program Loan may apply for a Program Contribution in accordance with the terms and procedures outlined in the Multifamily Rental Financing: Permanent Loan Program Manual, Program Contributions will only be awarded to Projects with a Program Loan. 
  
  
  
@@ -107,6 +109,21 @@
  Statutes/Other Implemented:  ORS 456.515 - 456.720 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ OHCS 37-2026, amend filed 12/17/2026, effective 12/17/2026 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -291,44 +308,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

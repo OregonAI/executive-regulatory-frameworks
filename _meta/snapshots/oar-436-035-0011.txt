@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 10/04/2026. 
- 
- 
  
  
  
@@ -86,13 +83,16 @@
  Department of Consumer and Business Services 
  Workers' Compensation Division - Chapter 436 
  
- 
- 
- 
  Division 35 DISABILITY RATING STANDARDS 
- 436-035-0011 
- Determining Percent of Impairment
  
+ 
+ 
+ 
+ 
+ 
+ 436-035-0011 
+ 
+ Determining Percent of Impairment
  
  (1) The total impairment rating for a body part cannot be more than 100% of the body part. 
 
@@ -102,19 +102,7 @@
 
  (b) Range of motion values for multiple joints in a single body part (e.g., of a finger) are determined by finding the range of motion values for each joint (e.g., MCP, PIP, DIP) and combining those values for an overall loss of range of motion value for that body part. This value is then combined with other impairment values. 
 
- (3) The range of motion or laxity (instability) of an injured joint is compared to and valued proportionately to the contralateral joint except when the contralateral joint has a history of injury or disease or when either joint’s range of motion is zero degrees or is ankylosed. The strength of an injured extremity, shoulder, or hip may be compared to and valued proportionately to the contralateral body part except when the contralateral body part has a history of injury or disease. 
-
- 
- Instability example: The injured knee is reported to have severe instability of the anterior cruciate ligament. The standards grant an impairment value of 15% for severe instability of the anterior cruciate ligament. The contralateral knee is reported to have mild instability of the anterior cruciate ligament. The standards grant an impairment value of 5% for mild instability of the anterior cruciate ligament. A proportion is established by subtracting the contralateral instability of 5% from the 15% for the injured joint which = 10% impairment for the instability. 
-
- Strength example: The injured deltoid muscle is reported to have 3/5 strength. The standards note 3/5 strength = 50%. The contralateral deltoid muscle is reported to have 4+/5 strength. The standards note 4+/5 strength = 10%. A proportion is established by subtracting the contralateral strength of 10% from the 50% for the injured arm which = 40%. This percentage is then used to determine the loss of strength for the injured deltoid. 
-
- Range of motion examples: 
-
- Flexion (knee): 80° retained on injured side, the contralateral joint flexes to 140°. A proportion is established to determine the expected degrees of flexion since 140° has been established as normal for this worker. One method of determining this proportion is: 80/140 = X/150. X = expected retained range of motion compared to the established norm of 150° upon which flexion is determined under these rules. X, in this case, equals 86°. 86° of retained flexion of the knee is calculated under these rules, after rounding, to 23% impairment. 
-
- Extension (knee): 35° retained on injured side, the contralateral joint extends to 15°. First, find the complement, i.e., 150 - 15 =135 (uninjured) and 150 - 35 = 115 (injured). Next, using the same method as for flexion, 115/135 = X/150, or, X = 127.77. Then, revert back, so, 150 - 127.77 = 22.23 rounded to 22° for an impairment value of 9%. [See ED. NOTE.] 
- 
+ (3) The range of motion or laxity (instability) of an injured joint is compared to and valued proportionately to the contralateral joint except when the contralateral joint has a history of injury or disease or when either joint’s range of motion is zero degrees or is ankylosed. The strength of an injured extremity, shoulder, or hip may be compared to and valued proportionately to the contralateral body part except when the contralateral body part has a history of injury or disease. [SEE EXAMPLES IN ATTACHMENT.] 
 
  (a) If the motion of the injured or contralateral joint exceeds the values for ranges of motion established under these rules, the values established under these rules are maximums used to establish impairment. 
 
@@ -147,8 +135,9 @@
  (10) When a joint is ankylosed in more than one direction or plane, the largest ankylosis value is used for rating the loss or only one of the values is used if they are identical. This value is granted in lieu of all other range of motion or ankylosis values for that joint. 
 
  [ED. NOTE: Examples referenced are available from the agency. Publications referenced are available from the agency.] 
-
  
+ 
+ [ED. NOTE: To view attachments referenced in rule text, click here to view rule.] 
  
  
  
@@ -158,6 +147,21 @@
  Statutes/Other Implemented:  ORS 656.005, 656.214, 656.268 & 656.726 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ WCD 4-2026, amend filed 09/09/2026, effective 10/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -228,44 +232,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

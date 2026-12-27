@@ -79,18 +79,20 @@
  
  
  
- 
  Board of Licensed Social Workers 
  Chapter 877 
  
  
- 
- 
- 
  Division 20 PROCEDURE FOR CERTIFICATION OF CLINICAL SOCIAL WORK ASSOCIATES AND LICENSING OF LICENSED CLINICAL SOCIAL WORKERS 
- 877-020-0012 
- Requirements of Supervision
  
+ 
+ 
+ 
+ 
+ 
+ 877-020-0012 
+ 
+ Requirements of Supervision
  
  (1) An associate or applicant’s plan supervisor must be an Oregon licensed clinical social worker, approved by the board at the time the applicant submits the plan of practice and supervision for approval, except as provided in subsection (3) of this rule. 
 
@@ -112,7 +114,7 @@
 
  (C) The field experience requirement described in OAR 877-020-0009(4); or 
 
- (b) A clinical psychologist licensed in Oregon or a psychiatrist licensed in Oregon. 
+ (b) A clinical psychologist licensed in Oregon ,  a psychiatrist licensed in Oregon , a marriage and family therapist licensed in Oregon, or a professional counselor licensed in Oregon. 
 
  (4) A plan supervisor approved under Section 3 of this rule must pass the examination on BLSW Oregon rules and statutes described in OAR 877-020-0008(4) and (5), and must have completed at least fifteen (15) hours of initial continuing education hours described in OAR 877-025-0006(1) through (5) in techniques of supervision prior to commencing the supervision of an associate and must complete at least six (6) hours of continuing education on supervision every five years. 
 
@@ -153,7 +155,6 @@
  (b) Conduct the video-conference or telephone call in a setting and in a manner that protects the privacy of both parties; and 
 
  (c) Utilize secure transmittal methods, (encryption, for example) to maintain confidentiality of the information. 
-
  
  
  
@@ -164,6 +165,21 @@
  Statutes/Other Implemented:  ORS 675.510-675.600 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ BLSW 3-2026, amend filed 09/22/2026, effective 09/23/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -321,44 +337,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

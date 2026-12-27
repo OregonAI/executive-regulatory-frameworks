@@ -79,18 +79,20 @@
  
  
  
- 
  Oregon Racing Commission 
  Chapter 462 
  
  
- 
- 
- 
  Division 150 HORSE RACING REQUIREMENTS AND PROCEDURES 
- 462-150-0030 
- Claiming Rules
  
+ 
+ 
+ 
+ 
+ 
+ 462-150-0030 
+ 
+ Claiming Rules
  
  (1) The primary purpose of claiming races is the classification of horses. No person shall enter or allow to be entered in a claiming race a horse against which any mortgage, bill of sale or lien of any kind is held, unless the written consent of the mortgagor, the holder of the bill of sale or the lien claimant has been filed with the racing secretary. 
 
@@ -100,7 +102,7 @@
 
  (4) No person shall claim or cause to be claimed, directly or indirectly, a horse in which the person has an ownership interest. 
 
- (5) A person may claim more than one horse from any one race. An authorized agent may submit claims for more than one owner in any one race, but may not submit more than one claim for any one horse. When a trainer’s stable consists of more than one owner, each owner may submit a claim in any one race, but no two or more shall submit a claim for any one horse or all such claims shall be void. No person will be eligible to claim another owner’s horse from his/her own trainer’s stable. "Person" includes any corporation, partnership, stable name or other legal entity. 
+ (5) A person may claim more than one horse from any one race. An authorized agent may submit claims for more than one owner in any one race but may not submit more than one claim for any one horse. When a trainer’s stable consists of more than one owner, each owner may submit a claim in any one race, but no two or more shall submit a claim for any one horse or all such claims shall be void. No person will be eligible to claim another owner’s horse from his/her own trainer’s stable. "Person" includes any corporation, partnership, stable name or other legal entity. 
 
  (6) The claiming price of each horse in a claiming race shall be printed on the official program, and all claims shall be for the designated amount. However, if there is a printer's error in the official program, the claiming price designated on the official entry form shall govern. Submission of a claim in excess of the official claiming price shall not void the claim. 
 
@@ -128,7 +130,7 @@
 
  (14) A claim shall represent a bona fide offer by the claimant to buy at the claiming price. Claiming owners are bound by claims made by their authorized agent. By entering a horse in a claiming race, all owners agree to sell at the designated claiming price if the stewards determine there is a valid claim. 
 
- (15) Any horse that has been claimed may be directed by the board of stewards to be taken to the test barn by the prior owner or their representative for delivery to the claimant or representative. The claimant or representative shall accompany the claimed horse to the test barn, however, the care and custody of the horse shall be the responsibility of the original owner or representative until the post race samples have been taken. If a claimed horse is not directed to the test barn, the original owner or their representative shall accompany the horse to the paddock for delivery to the claimant or their representative unless otherwise instructed by the stewards. Written authorization for any claim must be signed by a steward, the clerk of scales, or claims clerk and delivered to the original owner or representative. 
+ (15) Any horse that has been claimed may be directed by the board of stewards to be taken to the test barn by the prior owner or their representative for delivery to the claimant or representative. The claimant or representative shall accompany the claimed horse to the test barn; however, the care and custody of the horse shall be the responsibility of the original owner or representative until the post-race samples have been taken. If a claimed horse is not directed to the test barn, the original owner or their representative shall accompany the horse to the paddock for delivery to the claimant or their representative unless otherwise instructed by the stewards. Written authorization for any claim must be signed by a steward, the clerk of scales, or claims clerk and delivered to the original owner or representative. 
 
  (16) No person shall refuse to deliver to a valid claimant a horse claimed out of a claiming race. A horse that has been validly claimed shall be disqualified until delivery is made to the claimant. 
 
@@ -140,7 +142,7 @@
 
  (20) In claiming races, engagements follow the horse unless the conditions of the race specifically state to the contrary. 
 
- (21) No person shall offer or enter into an agreement to claim or not to claim or attempt to prevent another person from claiming, any horse in a claiming race. No person shall attempt to prevent anyone from running a horse in any claiming race. No owner or trainer shall make any agreement with another owner or trainer or jockey for the protection of each other's horses in a claiming race, or refuse to race to prevent a claim. 
+ (21) No person shall offer or enter into an agreement to claim or not to claim or attempt to prevent another person from claiming, any horse in a claiming race. No person shall attempt to prevent anyone from running a horse in any claiming race. No owner or trainer shall make any agreement with another owner or trainer or jockey for the protection of each other's horses in a claiming race or refuse to race to prevent a claim. 
 
  (22) Should any stable name be eliminated by sale or removal from the racecourse, the right to claim is void without a valid claim certificate. When a stable name has been eliminated by claiming, the affected owner shall have the right to claim during the next 30 calendar days at the same continuous race meet in this state, even though all or a portion of the next 30 calendar days may take place in the following year. 
 
@@ -155,7 +157,6 @@
  (27) If, in a claiming race, a horse is scratched after scratch time or is declared a non-starter, any claim or claims for the horse will be void. The stewards may require the horse to run back at the same price in the horse's next start. 
 
  (28) Notwithstanding any designation of sex or age appearing in the racing program or in any racing publication, the claimant of a horse shall be solely responsible for the determination of the sex or age of any horse claimed. 
-
  
  
  
@@ -166,6 +167,21 @@
  Statutes/Other Implemented:  ORS 462.270 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ RC 31-2026, minor correction filed 08/18/2026, effective 08/18/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -230,44 +246,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

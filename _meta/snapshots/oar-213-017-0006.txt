@@ -79,18 +79,20 @@
  
  
  
- 
  Oregon Criminal Justice Commission 
  Chapter 213 
  
  
- 
- 
- 
  Division 17 CRIME SERIOUSNESS SCALE 
- 213-017-0006 
- Crime Category 6
  
+ 
+ 
+ 
+ 
+ 
+ 213-017-0006 
+ 
+ Crime Category 6
  
  The following offenses are classified at crime category 6 on the Crime Seriousness Scale: 
 
@@ -120,156 +122,163 @@
 
  (13) ORS 162.325 — HINDERING PROSECUTION — (C). 
 
- (14) ORS 163.160(3) — ASSAULT IV (FELONY) — (C). 
+ (14) ORS 162.375(2)(b) ─ INITIATING A FALSE REPORT THAT CAUSES ENHANCED LAW ENFORCEMENT DEPLOYMENT ─ (C) (If recklessly causes the death of another person; otherwise CC4) 
 
- (15) ORS 163.165 — ASSAULT III — (C). (If the offense cannot be ranked at CC 8). 
+ (15) ORS 163.160(3) — ASSAULT IV (FELONY) — (C). 
 
- (16) ORS 163.187(4)(a) - (b) and (d) – (g) — STRANGULATION (FELONY) — (C). Effective January 1, 2019 as applied to the offense of Strangulation as set forth in SB 1562 (2018).  ORS 163.187(4) – STRANGULATION (FELONY) – (C), through December 31, 2018. 
+ (16) ORS 163.165 — ASSAULT III — (C). (If the offense cannot be ranked at CC 8). 
 
- (17) ORS 163.208 — ASSAULT OF A PUBLIC SAFETY OFFICER — (C). 
+ (17) ORS 163.187(4)(a) - (b) and (d) – (g) — STRANGULATION (FELONY) — (C). Effective January 1, 2019 as applied to the offense of Strangulation as set forth in SB 1562 (2018). ORS 163.187(4) – STRANGULATION (FELONY) – (C), through December 31, 2018. 
 
- (18) ORS 163.213 — USE OF A STUN GUN, TEAR GAS, MACE I — (C). 
+ (18) ORS 163.208 — ASSAULT OF A PUBLIC SAFETY OFFICER — (C). 
 
- (19) ORS 163.257 — CUSTODIAL INTERFERENCE I — (C). 
+ (19) ORS 163.213 — USE OF A STUN GUN, TEAR GAS, MACE I — (C). 
 
- (20) ORS 163.264 — SUBJECTING ANOTHER PERSON TO INVOLUNTARY SERVITUDE I — (B). (If offender physically restrained or threatened to physically restrain a person; otherwise CC 9.) 
+ (20) ORS 163.257 — CUSTODIAL INTERFERENCE I — (C). 
 
- (21) ORS 163.275 — COERCION — (C). (No threat of physical injury; otherwise CC 7.) 
+ (21) ORS 163.264 — SUBJECTING ANOTHER PERSON TO INVOLUNTARY SERVITUDE I — (B). (If offender physically restrained or threatened to physically restrain a person; otherwise CC 9.) 
 
- (22) ORS 163.355 — RAPE III — (C). 
+ (22) ORS 163.275 — COERCION — (C). (No threat of physical injury; otherwise CC 7.) 
 
- (23) ORS 163.385 — SODOMY III — (C). 
+ (23) ORS 163.355 — RAPE III — (C). 
 
- (24) ORS 163.432 — ONLINE SEXUAL CORRUPTION OF A CHILD II — (C). 
+ (24) ORS 163.385 — SODOMY III — (C). 
 
- (25) ORS 163.465 — PUBLIC INDECENCY (FELONY) — (C). 
+ (25) ORS 163.432 — ONLINE SEXUAL CORRUPTION OF A CHILD II — (C). 
 
- (26) ORS 163.472 – UNLAWFUL DISSEMINATION OF INTIMATE IMAGE – (C). 
+ (26) ORS 163.465 — PUBLIC INDECENCY (FELONY) — (C). 
 
- (27) ORS 163.525 — INCEST — (C). (If one of the participants is under the age of 18; otherwise CC 1.) 
+ (27) ORS 163.472 – UNLAWFUL DISSEMINATION OF INTIMATE IMAGE – (C). 
 
- (28) ORS 163.547 — CHILD NEGLECT IN THE FIRST DEGREE — (B). 
+ (28) ORS 163.525 — INCEST — (C). (If one of the participants is under the age of 18; otherwise CC 1.) 
 
- (29) ORS 163.688 — POSSESSION OF MATERIAL DEPICTING SEX. EXPLICIT CONDUCT OF A CHILD I — (B). 
+ (29) ORS 163.547 — CHILD NEGLECT IN THE FIRST DEGREE — (B). 
 
- (30) ORS 163.701 – INVASION OF PERSONAL PRIVACY I – (C). 
+ (30) ORS 163.688 — POSSESSION OF MATERIAL DEPICTING SEX. EXPLICIT CONDUCT OF A CHILD I — (B). 
 
- (31) ORS 164.055 — THEFT I* — (C). 
+ (31) ORS 163.701 – INVASION OF PERSONAL PRIVACY I – (C). 
 
- (32) ORS 164.057 — AGGRAVATED THEFT — (B). (Economic loss was greater than $50,000; otherwise CC 5.) 
+ (32) ORS 164.055 — THEFT I* — (C). 
 
- (33) ORS 164.065 — THEFT OF LOST/MISLAID PROPERTY * — (C). 
+ (33) ORS 164.057 — AGGRAVATED THEFT — (B). (Economic loss was greater than $50,000; otherwise CC 5.) 
 
- (34) ORS 164.075 — EXTORTION* — (B). (If not CC 7 and if not threat to report immigration status or suspected immigration status to law enforcement under ORS 164.075(1)(e).) 
+ (34) ORS 164.065 — THEFT OF LOST/MISLAID PROPERTY * — (C). 
 
- (35) ORS 164.075(1)(e) – EXTORTION – (B). (If threat to report immigration status or suspected status to law enforcement.) 
+ (35) ORS 164.075 — EXTORTION* — (B). (If not CC 7 and if not threat to report immigration status or suspected immigration status to law enforcement under ORS 164.075(1)(e).) 
 
- (36) ORS 164.085 — THEFT BY DECEPTION* — (C). 
+ (36) ORS 164.075(1)(e) – EXTORTION – (B). (If threat to report immigration status or suspected status to law enforcement.) 
 
- (37) ORS 164.125 — THEFT OF SERVICES* — (C). 
+ (37) ORS 164.085 — THEFT BY DECEPTION* — (C). 
 
- (38) ORS 164.135 — UNAUTHORIZED USE OF VEHICLE* — (C). 
+ (38) ORS 164.125 — THEFT OF SERVICES* — (C). 
 
- (39) ORS 164.138 — CRIMINAL POSSESSION OF A RENTED OR LEASED MOTOR VEHICLE* — (C). 
+ (39) ORS 164.135 — UNAUTHORIZED USE OF VEHICLE* — (C). 
 
- (40) ORS 164.140(4) — POSSESSION OF RENTED PROPERTY* — (C). 
+ (40) ORS 164.138 — CRIMINAL POSSESSION OF A RENTED OR LEASED MOTOR VEHICLE* — (C). 
 
- (41) ORS 164.162 — MAIL THEFT OR RECEIPT OF STOLEN MAIL — (C). (For sentences imposed prior to February 15, 2010, and for sentences imposed for crimes committed on or after January 1, 2012; otherwise a Class A misdemeanor.) 
+ (41) ORS 164.140(4) — POSSESSION OF RENTED PROPERTY* — (C). 
 
- (42) ORS 164.215 — BURGLARY II* — (C). 
+ (42) ORS 164.162 — MAIL THEFT OR RECEIPT OF STOLEN MAIL — (C). (For sentences imposed prior to February 15, 2010, and for sentences imposed for crimes committed on or after January 1, 2012; otherwise a Class A misdemeanor.) 
 
- (43) ORS 164.315 — ARSON II* — (C). 
+ (43) ORS 164.215 — BURGLARY II* — (C). 
 
- (44) ORS 164.365 — CRIMINAL MISCHIEF I* — (C). 
+ (44) ORS 164.315 — ARSON II* — (C). 
 
- (45) ORS 164.377 — COMPUTER FRAUD (LOTTERY)* — (C). 
+ (45) ORS 164.365 — CRIMINAL MISCHIEF I* — (C). 
 
- (46) ORS 164.377(3) — COMPUTER CRIME* — (C). 
+ (46) ORS 164.377 — COMPUTER FRAUD (LOTTERY)* — (C). 
 
- (47) ORS 164.868 — UNLAWFUL LABEL SOUND RECORDING* — (C). 
+ (47) ORS 164.377(3) — COMPUTER CRIME* — (C). 
 
- (48) ORS 164.869 — UNLAWFUL RECORD LIVE PERFORMANCE* — (C). 
+ (48) ORS 164.868 — UNLAWFUL LABEL SOUND RECORDING* — (C). 
 
- (49) ORS 164.872 — UNLAWFUL LABEL VIDEOTAPE* — (C). 
+ (49) ORS 164.869 — UNLAWFUL RECORD LIVE PERFORMANCE* — (C). 
 
- (50) ORS 164.877(1) — TREE-SPIKING — (C). 
+ (50) ORS 164.872 — UNLAWFUL LABEL VIDEOTAPE* — (C). 
 
- (51) ORS 164.889 — INTERFERE W/ AGRICULTURAL RESEARCH* — (C). 
+ (51) ORS 164.877(1) — TREE-SPIKING — (C). 
 
- (52) ORS 165.013 — FORGERY I* — (C). 
+ (52) ORS 164.889 — INTERFERE W/ AGRICULTURAL RESEARCH* — (C). 
 
- (53) ORS 165.022 — CRIMINAL POSSESSION OF FORGED INSTRUMENT I* — (C). 
+ (53) ORS 165.013 — FORGERY I* — (C). 
 
- (54) ORS 165.055(3)(A) — CREDIT CARD FRAUD* — (C). 
+ (54) ORS 165.022 — CRIMINAL POSSESSION OF FORGED INSTRUMENT I* — (C). 
 
- (55) ORS 165.065 — NEGOTIATING BAD CHECKS* — (C). 
+ (55) ORS 165.055(3)(A) — CREDIT CARD FRAUD* — (C). 
 
- (56) ORS 165.074 — UNLAWFUL FACTORING PAYMENT CARD* -- (C). 
+ (56) ORS 165.065 — NEGOTIATING BAD CHECKS* — (C). 
 
- (57) ORS 165.692 — FILING A FALSE CLAIM FOR HEALTH CARE PAYMENT — (C). 
+ (57) ORS 165.074 — UNLAWFUL FACTORING PAYMENT CARD* -- (C). 
 
- (58) ORS 165.800 — IDENTITY THEFT* — (C). 
+ (58) ORS 165.692 — FILING A FALSE CLAIM FOR HEALTH CARE PAYMENT — (C). 
 
- (59) ORS 166.015 — RIOT — (C). 
+ (59) ORS 165.800 — IDENTITY THEFT* — (C). 
 
- (60) ORS 166.070 — AGGRAVATED HARRASSMENT — (C). 
+ (60) ORS 166.015 — RIOT — (C). 
 
- (61) ORS 166.165 — BIAS CRIME I — (C). 
+ (61) ORS 166.070 — AGGRAVATED HARASSMENT — (C). 
 
- (62) ORS 166.220 — UNLAWFUL USE OF WEAPON — (C). 
+ (62) ORS 166.165 — BIAS CRIME I — (C). 
 
- (63) ORS 166.270 — EX-CON IN POSSESSION OF FIREARM — (C). 
+ (63) ORS 166.220 — UNLAWFUL USE OF WEAPON — (C). 
 
- (64) ORS 166.272 — UNLAWFUL POSSESSION OF FIREARM — (B). 
+ (64) ORS 166.270 — EX-CON IN POSSESSION OF FIREARM — (C). 
 
- (65) ORS 166.370(1) — INTENT POSS. FIREARM OR DANG. WEAP. IN PUBLIC BUILDING; (2)(a)(C) – INTENT POSS. FIREARM IN LOCAL COURT FACILITY CONTRARY TO ORDER; and (5)(a) — DISCHARGE FIREARM IN SCHOOL — (C). 
+ (65) ORS 166.272 — UNLAWFUL POSSESSION OF FIREARM — (B). 
 
- (66) ORS 166.382 — POSSESSION OF DESTRUCTIVE DEVICE — (C). 
+ (66) ORS 166.352(1) ─ UNLAWFUL TRANSPORT/MANUFACTURE/TRANSFER OF RAPID FIRE ACTIVATOR ─ (B). 
 
- (67) ORS 166.384 — UNLAWFUL MANUFACTURE OF DESTRUCTIVE DEVICE — (C). 
+ (67) ORS 166.370(1) — INTENT POSS. FIREARM OR DANG. WEAP. IN PUBLIC BUILDING; (2)(a)(C) – INTENT POSS. FIREARM IN LOCAL COURT FACILITY CONTRARY TO ORDER; and (5)(a) — DISCHARGE FIREARM IN SCHOOL — (C). 
 
- (68) ORS 166.410 — ILLEGAL MANUFACTURE, IMPORTATION OR TRANSFER OF FIREARMS — (B). 
+ (68) ORS 166.382 — POSSESSION OF DESTRUCTIVE DEVICE — (C). 
 
- (69) ORS 166.643 — UNLAWFUL POSSESS SOFT BODY ARMOR — (B). (If offender committed or was attempting to commit a person felony or misdemeanor involving violence, otherwise CC 4.) 
+ (69) ORS 166.384 — UNLAWFUL MANUFACTURE OF DESTRUCTIVE DEVICE — (C). 
 
- (70) ORS 167.057 — LURING A MINOR — (C). 
+ (70) ORS 166.410 — ILLEGAL MANUFACTURE, IMPORTATION OR TRANSFER OF FIREARMS — (B). 
 
- (71) ORS 167.320 — ANIMAL ABUSE I (FELONY) — (C). 
+ (71) ORS 166.643 — UNLAWFUL POSSESS SOFT BODY ARMOR — (B). (If offender committed or was attempting to commit a person felony or misdemeanor involving violence, otherwise CC 4.) 
 
- (72) ORS 167.322 — AGGRAVATED ANIMAL ABUSE I — (C). (If not categorized at CC 7) 
+ (72) ORS 167.057 — LURING A MINOR — (C). 
 
- (73) ORS 167.325 — ANIMAL NEGLECT II (FELONY) — (C). (If 11 to 40 animals were the subject of the neglect). 
+ (73) ORS 167.320 — ANIMAL ABUSE I (FELONY) — (C). 
 
- (74) ORS 167.330 — ANIMAL NEGLECT I (FELONY) — (C). (If 10 to 40 animals were the subject of the neglect). 
+ (74) ORS 167.322 — AGGRAVATED ANIMAL ABUSE I — (C). (If not categorized at CC7.) 
 
- (75) ORS 167.333 – SEXUAL ASSAULT OF AN ANIMAL – (C). 
+ (75) ORS 167.325 — ANIMAL NEGLECT II (FELONY) — (C). (If 11 to 40 animals were the subject of the neglect). 
 
- (76) ORS 167.339 — ASSAULT OF A LAW ENFORCEMENT ANIMAL — (C). 
+ (76) ORS 167.330 — ANIMAL NEGLECT I (FELONY) — (C). (If 10 to 40 animals were the subject of the neglect). 
 
- (77) ORS 167.388 — INTERFERE LIVESTOCK PRODUCTION* — (C). 
+ (77) ORS 167.333 – SEXUAL ASSAULT OF AN ANIMAL – (C). 
 
- (78) ORS 305.091 — UNAUTHORIZED USE OR DISCLOSURE BY STATE OFFICER OR EMPLOYEE OF INFORMATION PERTAINING TO DELINQUENT DEBTOR TRANSMITTED TO OR FROM DEPARTMENT OF REVENUE THROUGH DATA MATCH SYSTEM— (C). (If offender knowingly causes economic loss of $50,000 or more.) 
+ (78) ORS 167.339 — ASSAULT OF A LAW ENFORCEMENT ANIMAL — (C). 
 
- (79) ORS 647.145 — TRADEMARK COUNTERFEITING II* — (C). 
+ (79) ORS 167.388 — INTERFERE LIVESTOCK PRODUCTION* — (C). 
 
- (80) ORS 647.150 — TRADEMARK COUNTERFEITING I* — (B). 
+ (80) ORS 305.091 — UNAUTHORIZED USE OR DISCLOSURE BY STATE OFFICER OR EMPLOYEE OF INFORMATION PERTAINING TO DELINQUENT DEBTOR TRANSMITTED TO OR FROM DEPARTMENT OF REVENUE THROUGH DATA MATCH SYSTEM— (C). (If offender knowingly causes economic loss of $50,000 or more.) 
 
- (81) ORS 811.182 — DRIVING WHILE SUSPENDED/REVOKED (FELONY) — (C). (If the suspension or revocation resulted from (a) any degree of murder, manslaughter, criminally negligent homicide, or an assault that caused serious physical injury, resulting from the operation of a motor vehicle, or (b) aggravated vehicular homicide or aggravated driving while suspended or revoked). 
+ (81) ORS 647.145 — TRADEMARK COUNTERFEITING II* — (C). 
 
- (82) ORS 811.705 — HIT & RUN VEHICLE (INJURY) — (C). See OAR 213-018-0038(3).   
+ (82) ORS 647.150 — TRADEMARK COUNTERFEITING I* — (B). 
 
- (83) ORS 813.010(5) — DRIVING UNDER THE INFLUENCE (FELONY) — (C). 
+ (83) ORS 811.182 — DRIVING WHILE SUSPENDED/REVOKED (FELONY) — (C). (If the suspension or revocation resulted from (a) any degree of murder, manslaughter, criminally negligent homicide, or an assault that caused serious physical injury, resulting from the operation of a motor vehicle, or (b) aggravated vehicular homicide or aggravated driving while suspended or revoked). 
 
- (84) ORS 819.300 — POSSESSION OF STOLEN VEHICLE* — (C). 
+ (84) ORS 811.540 (1)(b)(A) FELONY ELUDE ─ (C). (If the defendant (a) has two or more prior convictions under this subsection or an equivalent crime in another jurisdiction in the 10 years prior to the date of the current offense, or (b) the defendant’s act results in physical injury to any other person.) 
 
- (85) ORS 819.310 — TRAFFICKING IN STOLEN VEHICLES — (C). (If part of an organized operation or if value of property taken from one or more victims was greater than $50,000; otherwise CC 5.) 
+ (85) ORS 811.705 — HIT & RUN VEHICLE (INJURY) — (C). See OAR 213-018-0038(3). 
 
- (86) ORS 830.475 — HIT AND RUN BOAT — (C). 
+ (86) ORS 813.010(5) — DRIVING UNDER THE INFLUENCE (FELONY) — (C). 
 
- (87) ORS 837.365(2)(b) – UNLAWFUL OPERATION OF WEAPONIZED UNMANNED AIRCRAFT SYSTEM – (C). 
+ (87) ORS 819.300 — POSSESSION OF STOLEN VEHICLE* — (C). 
 
- (88) * Property offenses marked with an asterisk shall be ranked at Crime Category 6 if the value of the property stolen or destroyed was $50,000 or more, excluding the theft of a motor vehicle used primarily for personal rather than commercial transportation. 
+ (88) ORS 819.310 — TRAFFICKING IN STOLEN VEHICLES — (C). (If part of an organized operation or if value of property taken from one or more victims was greater than $50,000; otherwise CC 5.) 
 
+ (89) ORS 830.475 — HIT AND RUN BOAT — (C). 
+
+ (90) ORS 837.365(2)(b) – UNLAWFUL OPERATION OF WEAPONIZED UNMANNED AIRCRAFT SYSTEM – (C). 
+
+ (91) ORS.837.374(4) ­­­ ── INTENTIONAL INTERFERENCE OF UNMANNED AIRCRAFT SYSTEM WITH LAW ENFORCEMENT OR EMERGENCY RESPONSE ─ (C) 
+
+ (92) * Property offenses marked with an asterisk shall be ranked at Crime Category 6 if the value of the property stolen or destroyed was $50,000 or more, excluding the theft of a motor vehicle used primarily for personal rather than commercial transportation. 
  
  
  
@@ -277,9 +286,39 @@
  Statutory/Other Authority:  ORS 137.667, 2003 OL Ch. 453 & 2009 OL Ch. 660 
  
  
- Statutes/Other Implemented:  ORS 137.667 - 137.669, 2001 OL Ch. 147, 635, 828, 2003 OL Ch. 383, 453, 543, 2005 OL Ch. 708, 2007 OL Ch. 684, 811, 869, 876, SB 1087 (2008), Ballot Measure 57 (2008), 2009 OL Ch. 660, HB 3508 (2009), 2009 OL Ch. 783, 2011 OL Ch. 3 Sec. 1, 2011 OL Ch. 598, 2011 OL Ch. 666, SB 6 (2013), HB 3194 (2013), HB 4128 (2016), SB 254 (2017), SB 302 (2017), SB 323 (2017), HB 2721 (2017), HB 3047 (2017), SB 1562 (2018), HB 4055 (2018), SB 577 (2019), HB 2328 (2019), HB 2393 (2019), HB 2428 (2019) & ORS 167.322 
+ Statutes/Other Implemented:  ORS 137.667 - 137.669, 2001 OL Ch. 147, 635, 828, 2003 OL Ch. 383, 453, 543, 2005 OL Ch. 708, 2007 OL Ch. 684, 811, 869, 876, SB 1087 (2008), Ballot Measure 57 (2008), 2009 OL Ch. 660, HB 3508 (2009), 2009 OL Ch. 783, 2011 OL Ch. 3 Sec. 1, 2011 OL Ch. 598, 2011 OL Ch. 666, SB 6 (2013), HB 3194 (2013), HB 4128 (2016), SB 254 (2017), SB 302 (2017), SB 323 (2017), HB 2721 (2017), HB 3047 (2017), SB 1562 (2018), HB 4055 (2018), SB 577 (2019), HB 2328 (2019), HB 2393 (2019), HB 2428 (2019), ORS 167.322, HB 243 (2025), SB 1125 (2025), HB 4041 (2026) & HB 4151 (2026) 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ CJC 4-2026, amend filed 12/08/2026, effective 12/09/2026 
+ 
+ 
+ 
+ 
+
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ CJC 3-2026, amend filed 10/02/2026, effective 10/02/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -586,44 +625,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

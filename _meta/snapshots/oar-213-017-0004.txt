@@ -79,18 +79,20 @@
  
  
  
- 
  Oregon Criminal Justice Commission 
  Chapter 213 
  
  
- 
- 
- 
  Division 17 CRIME SERIOUSNESS SCALE 
- 213-017-0004 
- Crime Category 8
  
+ 
+ 
+ 
+ 
+ 
+ 213-017-0004 
+ 
+ Crime Category 8
  
  The following offenses are classified at crime category 8 on the Crime Seriousness Scale: 
 
@@ -112,7 +114,7 @@
 
  (9) ORS 163.408 — SEXUAL PENETRATION II — (B). 
 
- (10) ORS 163.425(1)(a) — SEXUAL ABUSE II — (C). If victim incapable of consent because under age 18, offender is age 21 or older, and offender was victim’s coach prior to offense; otherwise CC 7. 
+ (10) ORS 163.425(1)(a) — SEXUAL ABUSE II — (C). If victim incapable of consent because under age 18, offender is age 21 or older, and offender was victim’s coach prior or teacher to offense; otherwise CC 7. 
 
  (11) ORS 163.427 — SEXUAL ABUSE I — (B). 
 
@@ -142,25 +144,53 @@
 
  (24) ORS 167.262 — USING A MINOR IN CONTROLLED SUBSTANCE OFFENSE — (A). CC 4 if minor less than 3 yrs. younger than offender. 
 
- (25) ORS 811.705 — HIT & RUN VEHICLE (DEATH/SERIOUS INJURY) — (B). See OAR 213-018-0038(3). 
+ (25) ORS 811.540 (1)(b)(A) FELONY ELUDE (SERIOUS INJURY) ─ (C). 
 
- (26) ORS 837.365(2)(c) – UNLAWFUL OPERATION OF WEAPONIZED UNMANNED AIRCRAFT SYSTEM – (B). 
+ (26) ORS 811.705 — HIT & RUN VEHICLE (DEATH/SERIOUS INJURY) — (B). See OAR 213-018-0038(3). 
 
+ (27) ORS 837.365(2)(c) – UNLAWFUL OPERATION OF WEAPONIZED UNMANNED AIRCRAFT SYSTEM – (B). 
+
+ (28) ORS.837.374 (5) ­­­ ── INTERFERENCE OF UNMANNED AIRCRAFT SYSTEM WITH AIRCRAFT, LAW ENFORCEMENT OR EMERGENCY RESPONSE (DEATH/SERIOUS INJURY) ─ (A) 
  
  
  
  
- 
- [ED. NOTE: To view attachments referenced in rule text, click here for PDF copy.] 
- 
+ Statutory/Other Authority:  ORS 137.667, 811.707, 2003 OL Ch. 453 & 2009 OL Ch. 660 
  
  
- Statutory/Other Authority:  ORS 137.667, 811.707, & 2003 OL Ch. 453 & 2009 OL Ch. 660 
- 
- 
- Statutes/Other Implemented:  ORS 137.667 - 137.669, 811.707 & 2003 OL Ch. 453, 815, & 2007 OL Ch. 876, 2009 OL Ch. 660, HB 2334 (2013), HB 3400 (2015), HB 4014 (2016), HB 4082 (2016), SB 302 (2017), SB 323, HB 2721 (2017), HB 3047 (2017) & HB 4055 (2018) 
+ Statutes/Other Implemented:  ORS 137.667 - 137.669, 811.707, 815, 2007 OL Ch. 876, 2009 OL Ch. 660, HB 2334 (2013), HB 3400 (2015), HB 4014 (2016), HB 4082 (2016), SB 302 (2017), SB 323, HB 2721 (2017), HB 3047 (2017), HB 4055 (2018), SB 1125 (2025) & HB 4041 (2026) 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ CJC 4-2026, amend filed 12/08/2026, effective 12/09/2026 
+ 
+ 
+ 
+ 
+
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ CJC 3-2026, amend filed 10/02/2026, effective 10/02/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -309,44 +339,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

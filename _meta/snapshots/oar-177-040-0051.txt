@@ -79,18 +79,20 @@
  
  
  
- 
  Oregon State Lottery 
  Chapter 177 
  
  
- 
- 
- 
  Division 40 RETAILER CONTRACT 
- 177-040-0051 
- Designated Employees and Payment of Prizes
  
+ 
+ 
+ 
+ 
+ 
+ 177-040-0051 
+ 
+ Designated Employees and Payment of Prizes
  
  (1) Designated Employees: A traditional Lottery retailer must designate employees authorized to redeem winning Lottery tickets and shares. A Video Lottery retailer must designate employees authorized to redeem Video Lottery cash slips as defined in OAR 177-200-0005(1). 
 
@@ -106,12 +108,11 @@
 
  (d) If the Director finds that the delay was not appropriate, the retailer’s delay of payment shall be considered a failure to perform contract duties or requirements, and the Lottery may take appropriate action including termination of the retailer contract. The Director’s decision is final. 
 
- (4) Payment: Except as provided in section (3) of this rule, a retailer must immediately pay prizes in cash or by check, or any combination thereof, when a winning Lottery ticket or share meeting the requirements of these rules is presented for payment, including a Video Lottery cash slip. A retailer must not pay prizes in tokens, chips, or merchandise or charge a fee for paying a prize or for issuing payment. 
+ (4) Payment: Except as provided in section (3) of this rule, a retailer must immediately pay prizes in cash or by check or money order, or any combination thereof, when a winning Lottery ticket or share meeting the requirements of these rules is presented for payment, including a Video Lottery cash slip. A retailer may not pay prizes in tokens, chips, or merchandise or charge a fee for paying a prize or for issuing payment. 
 
  (5) A retailer and their employees may not purchase winning tickets or cash slips from players or provide misinformation to players about prize claim requirements or aid a prize claimant in avoiding tax withholding or debt offsets required by law. 
 
  (6) Validation: Notwithstanding section (3) of this rule, once a Lottery retailer validates a winning ticket or share, including a Video Lottery cash slip, the retailer must immediately pay it. The Lottery’s terminal will not validate a cash slip issued for a Jackpot Prize. 
-
  
  
  
@@ -122,6 +123,21 @@
  Statutes/Other Implemented:  Or. Const. Art. XV, § 4(4), ORS 316.194, 461.560, ORS 461.120, 461.217, 461.250, 461.300, 461.715 & 461.719 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ LOTT 4-2026, amend filed 08/28/2026, effective 09/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -179,44 +195,6 @@ LOTT 11-2002(Temp), f. 9-6-02, cert. ef. 9-9-02 thru 3-6-03
  
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

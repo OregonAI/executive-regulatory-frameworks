@@ -79,18 +79,20 @@
  
  
  
- 
  Department of Public Safety Standards and Training 
  Chapter 259 
  
  
- 
- 
- 
  Division 8 CRIMINAL JUSTICE EMPLOYMENT, TRAINING AND CERTIFICATION 
- 259-008-0300 
- Grounds for Denial, Revocation or Emergency Suspension of Public Safety Professional Certifications
  
+ 
+ 
+ 
+ 
+ 
+ 259-008-0300 
+ 
+ Grounds for Denial, Revocation or Emergency Suspension of Public Safety Professional Certifications
  
  (1) The Board has established moral fitness standards that it has determined are critical to upholding the public’s trust in the public safety profession, protecting the public and ensuring that the conduct of a public safety professional or an applicant does not reflect adversely on the public safety profession. The Board finds by adopting this rule that a violation of these standards is substantially related to the duties performed by a certified public safety professional. 
 
@@ -163,7 +165,6 @@
  (6) Emergency Suspension. The Department must issue an Emergency Suspension Order immediately suspending a public safety professional’s certifications when a Policy Committee, the Board or the Board’s Executive Committee finds that there is a serious danger to public health and safety. 
 
  (7) Any Board or Department action to deny, revoke or emergency suspend a public safety professional’s certifications will be administered in accordance with OAR 259-008-0300 through OAR 259-008-0340 and the applicable provisions of the Attorney General’s Model Rules of Procedure adopted under OAR 259-005-0015. 
-
  
  
  
@@ -174,6 +175,21 @@
  Statutes/Other Implemented:  ORS 181A.410, ORS 181A.630, ORS 181A.640, ORS 181A.650 & ORS 183.341 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DPSST 9-2026, amend filed 10/27/2026, effective 02/01/2027 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -756,44 +772,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

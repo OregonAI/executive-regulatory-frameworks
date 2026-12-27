@@ -79,18 +79,20 @@
  
  
  
- 
  Oregon Racing Commission 
  Chapter 462 
  
  
- 
- 
- 
  Division 130 PROHIBITED CONDUCT AND HEARING PROCEDURES 
- 462-130-0010 
- Prohibited Conduct; Investigations; Discipline
  
+ 
+ 
+ 
+ 
+ 
+ 462-130-0010 
+ 
+ Prohibited Conduct; Investigations; Discipline
  
  (1) No person (including licensees) shall: 
 
@@ -122,7 +124,7 @@
 
  (n) Administer, offer to administer, or allow to be administered to any racing animal any prohibited drug or medication, or an unauthorized quantity of an approved drug or medication. 
 
- (o) Alter or forge a prescription for medication for a racing animal, or any legal document including but not limited to: a bill of sale, a claim blank, a license application, a treatment form, a registration certificate, ownership registration certificate, lease certificate, a check, or a license application. 
+ (o) Alter or forge a prescription for medication for a racing animal, or any legal document including but not limited to: a bill of sale, a claim blank, a license application, a treatment form, a registration certificate, ownership registration certificate, lease certificate, a check, or license application. 
 
  (p) Impersonate any racing official, commission member or employee, or any other person having official duties in relation to any race, racecourse, or animal in any manner including forging any of these individuals’ names or initials on any document. 
 
@@ -138,7 +140,7 @@
 
  (v) Test barn commission staff is permitted to have food or beverages in specified areas only under the following conditions: 
 
- (A) Test barn staff is to be free of food residues on their person and to wash their hands prior to testing horses or handling samples. 
+ (A) Test barn staff is to be free of food residues on their person and wash their hands prior to testing horses or handling samples. 
 
  (B) Food or beverage items that contain prohibited substances are not permitted in the test barn enclosure. 
 
@@ -222,7 +224,7 @@
 
  (z) Willfully and deliberately fail or refuse to pay any monies when due for any service, supplies or fees connected with their operations as a licensee; nor shall a licensee falsely deny any such amount due or the validity of the complaint thereof with the purpose of hindering or delaying the payment of the debt or defrauding the person to whom the indebtedness is due. 
 
- (aa) Write, issue, make or present any check in payment for any license fee, fine, nomination or entry fee or other fees, or for any service or supplies when such licensee knows or should reasonably know that the said check will be refused for payment by the bank upon which it is written, or that the account upon which the check is written does not contain sufficient funds for payment of the said check, or that the check is a stop payment check or is written on a closed account or a nonexistent account. The fact that such a check is returned to the payee by the bank as refused, constitutes a rebuttable presumption for a finding of financial irresponsibility. 
+ (aa) Write, issue, make or present any check in payment for any license fee, fine, nomination or entry fee or other fees, or for any service or supplies when such licensee knows or should reasonably know that the said check will be refused for payment by the bank upon which it is written, or that the account upon which the check is written does not contain sufficient funds for payment of the said check, or that the check is a stop payment check or is written on a closed account or a nonexistent account. The fact that such a check is returned to the payee by the bank as refused constitutes a rebuttable presumption for a finding of financial irresponsibility. 
 
  (bb) Except in cases deemed appropriate by the board of stewards, no person shall enter the stalls, shed row, tack rooms, feed sheds or the immediate adjacent area of the locations, unless the person has prior approval of the trainer to whom the locations are assigned by the association. This rule does not apply to racing officials, investigators of the commission, security officers, employees or agents of the association who are on duty, law enforcement or fire protection officers, or employees, agents or representatives of the trainer to whom the locations are assigned. 
 
@@ -238,23 +240,23 @@
 
  (D) Sanctions for Alcohol Violations 
 
- (i) Penalties for a first offense may result in a fine and/or a suspension up to 15 days. The licensee may be required to present an evaluation by a certified rehabilitation program approved in advance by the commission. If the evaluation determines treatment is needed, the licensee shall provide documented proof of completion or current enrollment in an appropriate certified rehabilitation program prior to reinstatement. 
+ (i) Penalties for a first offense may result in a fine and/or a suspension of up to 15 days. The licensee may be required to present an evaluation by a certified rehabilitation program approved in advance by the commission. If the evaluation determines treatment is needed, the licensee shall provide documented proof of completion or current enrollment in an appropriate certified rehabilitation program prior to reinstatement. 
 
- (ii) Penalties for a second offense may result in a fine and suspension up to 30 days. The licensee may be required to present an evaluation by a certified rehabilitation program approved in advance by the commission. If the evaluation determines treatment is needed, the licensee shall provide documented proof of completion or current enrollment in an appropriate certified rehabilitation program prior to reinstatement. 
+ (ii) Penalties for a second offense may result in a fine and suspension of up to 30 days. The licensee may be required to present an evaluation by a certified rehabilitation program approved in advance by the commission. If the evaluation determines treatment is needed, the licensee shall provide documented proof of completion or current enrollment in an appropriate certified rehabilitation program prior to reinstatement. 
 
  (iii) Penalties for third and subsequent offenses shall result in a fine and suspension for no less than 90 days. The licensee shall be required to present an evaluation by a certified rehabilitation program approved in advance by the commission. If the evaluation determines treatment is needed, the licensee shall provide documented proof of completion or current enrollment in an appropriate certified rehabilitation program prior to reinstatement. 
 
- (iv) A history of substance abuse violations other than alcohol may be considered as aggravating circumstances when considering penalties for alcohol abuse, and may result in penalties greater than those listed in these rules. 
+ (iv) A history of substance abuse violations other than alcohol may be considered as aggravating circumstances when considering penalties for alcohol abuse and may result in penalties greater than those listed in these rules. 
 
  (b) Drugs/Controlled Substances: No licensee within any place under the jurisdiction of the racing commission shall have in the licensee's body any controlled substance or drug listed in Schedules I through V of 21 USC Section 812 except for a drug which was obtained or taken pursuant to a valid legal written prescription or order from a licensed physician acting in the course of the physician's professional conduct and which is produced by the licensee upon request. 
 
- (A) Acting with reasonable suspicion, the stewards, or a designated racing commission representative, may direct any licensee observed in a restricted area or any racing official acting in their capacity to submit to drug testing for analysis. When so directed, said licensee shall submit to such examination. If the result of the test indicates the presence of a controlled substance as delineated above, or if the person refuses to be tested, either for reasonable suspicion or under random testing criteria, or if the specimen was adulterated as reported by the official testing laboratory, the person may be fined and/or suspended as described in this rule. If the laboratory determines that the sample is dilute, the licensee being tested shall be required to submit another urine sample. To ensure the sample will not be dilute, the licensee will be required to report for testing at a specified time and remain until the sample is acquired. 
+ (A) Acting with reasonable suspicion, the stewards, or a designated racing commission representative, may direct any licensee observed in a restricted area or any racing official acting in their capacity to submit to drug testing for analysis. When so directed, said licensee shall submit to such examination. If the result of the test indicates the presence of a controlled substance as delineated above, or if the person refuses to be tested, either for reasonable suspicion or under random testing criteria, or if the specimen was adulterated as reported by the official testing laboratory, the person may be fined and/or suspended as described in this rule. If the laboratory determines that the sample is diluted, the licensee being tested shall be required to submit another urine sample. To ensure the sample will not be diluted, the licensee will be required to report for testing at a specified time and remain until the sample is acquired. 
 
  (B) Controlled Substance Testing Expense: Except for split samples, laboratory analysis will be performed at the racing commission's expense, unless pursuant to a prior order of the stewards or commission reinstating the licensee, or the person produced an adulterated specimen, in which case retesting may be performed only after the person pays the cost of the first test to the commission. 
 
  (C) Sanctions for Controlled Substance Violations 
 
- (i) A licensee's first violation may in a fine and/or suspension. If suspended, reinstatement shall not occur until the licensee has been evaluated by, and a current written report is received from, a drug counselor certified by the State of Oregon and who is approved in advance by the commission or stewards. If the report states that treatment is required, reinstatement shall not occur until the licensee presents documented proof of current enrollment in or completion of an appropriate certified rehabilitation program approved in advance by the commission. Reinstatement is also subject to licensee producing at licensee’s expense, a negative test from a laboratory approved in advance by the commission, and the licensee agreeing in writing to submit urine specimens at the request of the stewards, or designated racing commission representative, for not less than five years, or until no longer licensed. Any failure to comply with the certified counselor’s and/or stewards’ instructions may result in immediate suspension. 
+ (i) A licensee's first violation may in a fine and/or suspension. If suspended, reinstatement shall not occur until the licensee has been evaluated by, and a current written report is received from, a drug counselor certified by the State of Oregon and who is approved in advance by the commission or stewards. If the report states that treatment is required, reinstatement shall not occur until the licensee presents documented proof of current enrollment in or completion of an appropriate certified rehabilitation program approved in advance by the commission. Reinstatement is also subject to licensee producing at licensee’s expense, a negative test from a laboratory approved in advance by the commission, and the licensee agrees in writing to submit urine specimens at the request of the stewards, or designated racing commission representative, for not less than five years, or until no longer licensed. Any failure to comply with the certified counselor’s and/or stewards’ instructions may result in immediate suspension. 
 
  (ii) A licensee's second violation within five years of the first violation shall result in an indefinite suspension and reinstatement shall not occur until the licensee completes all of the contingencies listed above in subsection (i). 
 
@@ -276,10 +278,9 @@
 
  (6) When a license is suspended, it may be suspended for all categories licensed, including reciprocity suspensions. 
 
- (7) Ejection. The race meet licensee may eject any person from the race course for any reasons and in any manner that is not contrary to law. The race meet licensee shall notify the commission within 24 hours of any ejection or arrest occurring on the racecourse, including the details thereof. 
+ (7) Ejection. The race meet licensee may eject any person from the racecourse for any reasons and in any manner that is not contrary to law. The race meet licensee shall notify the commission within 24 hours of any ejection or arrest occurring on the racecourse, including the details thereof. 
 
  (8) All licensees shall report any known irregularities or wrong doings by any person immediately to a commission employee and cooperate in subsequent investigations. 
-
  
  
  
@@ -290,6 +291,21 @@
  Statutes/Other Implemented:  ORS 462.270 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ RC 37-2026, minor correction filed 08/20/2026, effective 08/20/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -414,44 +430,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

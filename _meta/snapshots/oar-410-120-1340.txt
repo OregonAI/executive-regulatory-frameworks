@@ -80,17 +80,19 @@
  
  
  
- 
  Oregon Health Authority 
  Health Systems Division: Medical Assistance Programs - Chapter 410 
  
- 
- 
- 
  Division 120 MEDICAL ASSISTANCE PROGRAMS 
- 410-120-1340 
- Payment
  
+ 
+ 
+ 
+ 
+ 
+ 410-120-1340 
+ 
+ Payment
  
  (1) The Division shall make payment only to the enrolled provider (see OAR 410-120-1260) who actually performs the service or to the provider's enrolled billing provider for covered services rendered to eligible clients.  
 
@@ -211,7 +213,6 @@
  (17) Payment by the Division does not restrict or limit the Authority or any state or federal oversight entity’s right to review or audit a claim before or after the payment. Claim payment may be denied or subject to recovery if medical review, audit, or other post-payment review determines the service was not provided in accordance with applicable rules or does not meet the criteria for quality of care or medical appropriateness of the care or payment.  
 
    
-
  
  
  
@@ -222,6 +223,21 @@
  Statutes/Other Implemented:  ORS 414.025, 414.033, 414.065, 414.095, 414.727, 414.728, 414.742 & 414.743 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DMAP 56-2026, amend filed 12/16/2026, effective 01/01/2027 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -463,44 +479,6 @@ PWC 683, f. 7-19-74, cert. ef. 8-11-784
  
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

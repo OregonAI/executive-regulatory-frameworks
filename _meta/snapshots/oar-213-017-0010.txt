@@ -79,24 +79,26 @@
  
  
  
- 
  Oregon Criminal Justice Commission 
  Chapter 213 
  
  
- 
- 
- 
  Division 17 CRIME SERIOUSNESS SCALE 
- 213-017-0010 
- Crime Category 2
  
+ 
+ 
+ 
+ 
+ 
+ 213-017-0010 
+ 
+ Crime Category 2
  
  The following offenses are classified at crime category 2 on the Crime Seriousness Scale: 
 
- (1)  CONTROLLED SUBSTANCE OFFENSES – See division 19. 
+ (1) CONTROLLED SUBSTANCE OFFENSES – See division 19. 
 
- (2)  CANNABIS OFFENSES – See division 21. 
+ (2) CANNABIS OFFENSES – See division 21. 
 
  (3) ORS Chapter 59 — BLUE SKY LAWS & SECURITIES LAWS* — (C). 
 
@@ -174,16 +176,17 @@
 
  (40) ORS 647.150 — TRADEMARK COUNTERFEITING I* — (B). 
 
- (41) ORS 807.500 — UNLAWFUL PRODUCTION ODOT ID CARDS — (C). 
+ (41) ORS 687.991(1)(b) ─ VIOLATION OF MASSAGE LICENSE OR PERMIT REQUIREMENTS (prior conviction) ─ (C). 
 
- (42) ORS 811.125 — ORGANIZE SPEED RACING EVENT — (C). 
+ (42) ORS 807.500 — UNLAWFUL PRODUCTION ODOT ID CARDS — (C). 
 
- (43) ORS 811.540 — FELONY ATTEMPTING TO ELUDE (in a vehicle) — (C). 
+ (43) ORS 811.125 — ORGANIZE SPEED RACING EVENT — (C). 
 
- (44) ORS 819.300 — POSSESSION OF STOLEN VEHICLE* — (C). 
+ (44) ORS 811.540 — FELONY ATTEMPTING TO ELUDE (in a vehicle) — (C). 
 
- (45) * Property offenses marked with an asterisk shall be ranked at Crime Category 2 if the value of the property stolen or destroyed was less than $1,000. 
+ (45) ORS 819.300 — POSSESSION OF STOLEN VEHICLE* — (C). 
 
+ (46) * Property offenses marked with an asterisk shall be ranked at Crime Category 2 if the value of the property stolen or destroyed was less than $1,000. 
  
  
  
@@ -191,9 +194,24 @@
  Statutory/Other Authority:  ORS 137.667 & 2003 OL Ch. 453 
  
  
- Statutes/Other Implemented:  ORS 137.667 - 137.669, 164.889, 166.642, 2003 OL Ch. 383, 453, 550, 632, 633, 2007 OL Ch. 684, SB 254 (2017), SB 302 (2017), SB 323 (2017) & HB 2328 (2019) 
+ Statutes/Other Implemented:  ORS 137.667 - 137.669, 164.889, 166.642, 2003 OL Ch. 383, 453, 550, 632, 633, 2007 OL Ch. 684, SB 254 (2017), SB 302 (2017), SB 323 (2017), HB 2328 (2019) & HB 3819 (2025) 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ CJC 4-2026, amend filed 12/08/2026, effective 12/09/2026 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -273,44 +291,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

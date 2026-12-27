@@ -1,0 +1,148 @@
+
+
+
+
+ 
+ 
+ 
+ 
+ Oregon Secretary of State Administrative Rules 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+
+
+ Skip to main content. 
+ 
+ 
+ 
+ Oregon Secretary of State 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ Home 
+ Business 
+ Voting 
+ Elections 
+ State Archives 
+ Audits 
+ 
+ 
+
+
+ 
+ 
+ 
+
+ 
+ OARD Home 
+ Search Current Rules 
+ Search Filings 
+ Access the Oregon Bulletin 
+ Access the Annual Compilation 
+ FAQ 
+ 
+ Rules Coordinator / Rules Writer Login 
+ 
+ 
+ 
+
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ Oregon Racing Commission 
+ Chapter 462 
+ 
+ 
+ Division 240 Third-Party Information Security Audits 
+ 
+ 
+ 
+ 
+ 
+ 
+ 462-240-0000 
+ 
+ Third-Party Information Security Audits 
+ (1) Purpose: This rule establishes the requirement for all online wagering companies, also known as Advanced Deposit Wagering (ADW) companies, to undergo a third-party audit to ensure compliance with industry security and auditing standards. ( See attached table for number, section, item, control or mitigating control, and standards) 
+
+ (2) Third-Party Audit Requirement: 
+(a) All ADW companies must engage an independent third-party auditor to conduct an annual audit of their information security and operational controls.  
+
+ (b) The third-party auditor must possess at least one of the following credentials: 
+
+ (A) Certified Information Systems Auditor (CISA) Certification, issued by ISACA; 
+
+ (B) Certified Information Security Manager (CISM), Issued by ISACA; or 
+
+ (C) ISO/IEC 27001 Lead Auditor certification, issued by a body accredited to ISO/IEC 17024. 
+
+ (3) Auditing Standards: The audit shall assess compliance with all standards outlined in the Association of Racing Commissioners International (ARCI) Information Security Auditing Standards. 
+
+ (4) Reporting and Compliance: 
+(a) The results of the third-party audit shall be submitted to the appropriate regulatory body within 30 days of completion. 
+(b) ADW companies found non-compliant with the required standards must implement corrective measures within 90 days of notification. 
+(c) Failure to comply with this rule may result in penalties, suspension, or revocation of licensure. 
+ 
+ 
+ [ED. NOTE: To view attachments referenced in rule text, click here to view rule.] 
+ 
+ 
+ 
+ Statutory/Other Authority:  ORS 462.270(3) & 462.725 
+ 
+ 
+ Statutes/Other Implemented:  ORS 462.270(3) & 462.725 
+ 
+ History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ RC 49-2026, adopt filed 11/18/2026, effective 11/18/2026 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 

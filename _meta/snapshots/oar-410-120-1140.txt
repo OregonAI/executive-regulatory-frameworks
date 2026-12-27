@@ -80,17 +80,19 @@
  
  
  
- 
  Oregon Health Authority 
  Health Systems Division: Medical Assistance Programs - Chapter 410 
  
- 
- 
- 
  Division 120 MEDICAL ASSISTANCE PROGRAMS 
- 410-120-1140 
- Verification of Eligibility and Coverage
  
+ 
+ 
+ 
+ 
+ 
+ 410-120-1140 
+ 
+ Verification of Eligibility and Coverage
  
  (1) To ensure Division reimbursement of services, providers are responsible to verify the following before rendering services: 
 
@@ -115,7 +117,6 @@
  (c) Batch or real-time electronic data interchange (EDI) eligibility inquiry (270) and response (271) transactions; 
 
  (5) The client may also present the Temporary Oregon Health ID: OHP 3263A: Approval Notice for Hospital Presumptive Eligibility for Medical Coverage: This ID is issued for those who are “presumed” eligible based on certain information and authorizes benefit coverage only on a temporary basis. The OHP 3263A informs the client of the exact date by which the Division must receive their full Medicaid application so that they may be evaluated for ongoing eligibility. 
-
  
  
  
@@ -126,6 +127,21 @@
  Statutes/Other Implemented:  ORS 414.065, 414.025 & 411.400 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DMAP 56-2026, amend filed 12/16/2026, effective 01/01/2027 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -203,44 +219,6 @@ PWC 683, f. 7-19-74, cert. ef. 8-11-74
  
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

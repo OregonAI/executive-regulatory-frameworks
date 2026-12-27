@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 12/01/2026. 
- 
- 
  
  
  
@@ -86,13 +83,16 @@
  Chapter 407 
  
  
- 
- 
- 
  Division 7 CRIMINAL HISTORY AND ABUSE CHECKS 
- 407-007-0610 
- Definitions
  
+ 
+ 
+ 
+ 
+ 
+ 407-007-0610 
+ 
+ Definitions
  
  In addition to the definitions in OAR 125-007-0210, 407-007-0010, and 407-007-0210, the following definitions apply to OAR 407-007-0600 to 407-007-0640:  
 
@@ -104,7 +104,7 @@
 
  (a) A long term care facility in Oregon as defined in ORS 442.015 including skilled nursing facilities and intermediate care facilities.   
 
- (b) A residential facility as defined in ORS 443.400 including assisted living facilities, residential care facilities, residential training facilities, residential treatment facilities, residential training homes, residential treatment homes. Under these rules, “residential facility” does not include a secure residential treatment facility or residential training facility located on an Oregon State Hospital campus or otherwise operated by the state.  
+ (b) A residential facility as defined in ORS 443.400 including assisted living facilities, residential care facilities, residential training facilities, residential treatment facilities, residential training homes, and residential treatment homes. Under these rules, “residential facility” does not include a secure residential treatment facility or residential training facility located on an Oregon State Hospital campus or otherwise operated by the state.  
 
  (c) An adult foster home as defined in ORS 443.705.   
 
@@ -134,14 +134,13 @@
 
  (d) An agency, program or county office in Oregon serving individuals with mental illness which assists an individual to complete personal support worker enrollment; or  
 
- (e) The Department’s Children’s Intensive In-home Services program in accordance with OAR 411-0300-0100 to 411-300-0205.  
+ (e) The Department’s Children’s Intensive In-home Services program in accordance with OAR 411-300-0100 to 411-300-0205.  
 
  (f) A long term care referral entity pursuant to OAR 411-058-0000 to 411-058-0100.  
 
  (g) A staffing agency which provides staffing services to long term care skilled nursing facilities, residential care facilities, or assisted living facilities; and completed background checks through BCU in accordance with OAR 407-007-0200 to 407-007-0370.  
 
  (h) An in-home care agency as defined by ORS 443.305 which has enrolled to deliver Medicaid funded services as described in OAR 411-033-0000 to 411-033-0030 for Department clients. 
-
  
  
  
@@ -152,6 +151,21 @@
  Statutes/Other Implemented:  ORS 181A.195, 181A.200, 409.025, 409.027, 411.060, 443.006, 409.010, 443.004 & Or. Law 2026 ch. 59 (2026 HB 4115) 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DHS 2-2026, amend filed 11/30/2026, effective 12/02/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -297,44 +311,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

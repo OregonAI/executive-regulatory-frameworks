@@ -80,27 +80,29 @@
  
  
  
- 
  Department of Human Services 
  Aging and People with Disabilities and Developmental Disabilities - Chapter 411 
  
- 
- 
- 
  Division 20 ADULT PROTECTIVE SERVICES — GENERAL 
+ 
+ 
+ 
+ 
+ 
+ 
  411-020-0080 
+ 
  Triage
  
- 
- (1) Triage is the APS process of determining the nature and severity of risk to individuals and the immediacy of response required. 
+ (1) Triage is the APS activity of determining the nature and severity of risk to individuals and the immediacy of response required. 
 
- (2) The local office shall provide for a prompt and timely initial response to all APS referrals meeting the eligibility criteria established in these rules. The specific times for response are governed by the nature and severity of the reported abuse and the rules and laws related to the category of reported abuse. 
+ (2) The local office must provide for a prompt and timely initial response to all APS reports meeting the eligibility and jurisdiction criteria established in these rules. The specific times for response are governed by the nature and severity of the reported abuse or self-neglect. 
 
  (3) General time frames for response as determined by the Department are as follows: 
 
  (a) COMMUNITY CASES. 
 
- (A) IMMEDIATELY FOR EMERGENCY SITUATIONS: Immediately contact 911 when the evidence presented suggests an emergency situation exists, such as the following: 
+ (A) IMMEDIATELY FOR EMERGENCY SITUATIONS: Immediately contact 911 when the evidence presented suggests an emergency exists, such as the following: 
 
  (i) A human life is in jeopardy. 
 
@@ -112,15 +114,15 @@
 
  (v) There is a clear and present danger of harm to self or others. 
 
- (B) BY THE END OF THE SAME WORKING DAY: Initiate an investigation by the end of the same working day when the alleged victim has been identified as being in imminent danger. 
+ (B) BY THE END OF THE SAME BUSINESS DAY: Initiate an investigation by the end of the same Business Day when the alleged victim has been identified as being in imminent danger. 
 
- (C) BY THE END OF THE NEXT WORKING DAY: Initiate an investigation by the end of the next working day when the individual is identified as being in a hazardous situation that may lead to increased harm or risk. 
+ (C) BY THE END OF THE NEXT BUSINESS DAY: Initiate an investigation by the end of the next Business Day when the individual is identified as being in a situation that may lead to increased harm or risk. 
 
- (D) WITHIN FIVE WORKING DAYS: Initiate an investigation within five working days when screening determines the situation is problematic, one that is chronic or ongoing, or is a situation where an immediate response is unlikely to change the alleged victim's risk level. 
+ (D) WITHIN FIVE BUSINESS DAYS: Initiate an investigation within five Business Days when screening determines the situation is problematic, one that is chronic or ongoing, or is a situation where an immediate response is unlikely to change the alleged victim's risk level. 
 
  (b) ASSISTED LIVING, RESIDENTIAL CARE, AND ADULT FOSTER HOME CASES. 
 
- (A) IMMEDIATELY FOR EMERGENCY SITUATIONS: Immediately contact 911 when the evidence presented suggests an emergency situation exists, such as the following: 
+ (A) IMMEDIATELY FOR EMERGENCY SITUATIONS: Immediately contact 911 when the evidence presented suggests an emergency exists, such as the following: 
 
  (i) A human life is in jeopardy. 
 
@@ -132,20 +134,34 @@
 
  (v) There is a clear and present danger of harm to self or others. 
 
- (B) BY THE END OF THE SAME WORKING DAY: Initiate an investigation by the end of the same working day when the alleged victim has been identified as being in imminent danger. 
+ (B) BY THE END OF THE SAME BUSINESS DAY: Initiate an investigation by the end of the same Business Day when the alleged victim has been identified as being in imminent danger. 
 
- (C) BY THE END OF THE NEXT WORKING DAY: Initiate an investigation by the end of the next working day when the individual is identified as being in a hazardous situation that may lead to increased harm or risk. 
-
+ (C) BY THE END OF THE NEXT BUSINESS DAY: Initiate an investigation by the end of the next Business Day when the individual is identified as being in a situation that may lead to increased harm or risk. 
  
  
  
  
- Statutory/Other Authority:  ORS 124.055, 124.065, 124.070, 409.010, 410.020, 410.040, 410.070 & 411.060, 411.116, 443.450, 443.765, 443.767 
+ Statutory/Other Authority:  ORS 124.055, 124.065, 124.070, 409.010, 410.020, 410.040, 410.070, 411.060, 411.116, 443.450, 443.765 & 443.767 
  
  
- Statutes/Other Implemented:  ORS 124.050 – 124.095, 409.010, 410.020, 410.040, 410.070 & 411.060, 411.116, 443.500, 443.767 
+ Statutes/Other Implemented:  ORS 124.050 - 124.095, 409.010, 410.020, 410.040, 410.070, 411.060, 411.116, 443.500 & 443.767 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ APD 25-2026, amend filed 09/30/2026, effective 10/15/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -219,44 +235,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 10/27/2026. 
- 
- 
  
  
  
@@ -86,13 +83,18 @@
  Oregon Health Authority 
  Health Systems Division: Medical Assistance Programs - Chapter 410 
  
- 
- 
- 
  Division 141 OREGON HEALTH PLAN 
- 410-141-3855 
- Pharmaceutical Services 
  
+ 
+ 
+ 
+ 
+ 
+ 410-141-3855 
+ 
+   Temporary rule language in effect until 12/31/2026. 
+ 
+ Pharmaceutical Services 
  (1) Prescription drugs are a covered service for conditions that are described in the funded region of the Prioritized List of Health Services, as described in OAR 410-141-3820. CCOs shall pay for covered prescription drugs except: 
 
  (a) As otherwise provided, mental health drugs that are in Standard Therapeutic Class 7 (ataractics-tranquilizers) or Standard Therapeutic Class 11 (psychostimulants-antidepressants) (based on the National Drug Code (NDC) as submitted by the manufacturer to First Data Bank) and are dispensed through a licensed pharmacy; 
@@ -103,7 +105,7 @@
 
  (d) Prescriptions for Physician Assisted Suicide under the Oregon Death with Dignity Act, for which payment is governed by OAR 410-121-0150. 
 
- (e) Drugs appearing on the High-Cost Drug Carve-Out (HCDCO) List dated 5/1/2026, appearing at www.orpdl.org, and included here by reference. CCOs will be responsible for all other associated costs, including non-emergency medical transportation, care coordination, inpatient hospital services and other medically necessary expenses. 
+ (e) Drugs appearing on the High-Cost Drug Carve-Out (HCDCO) List dated 11/1/2026, appearing at www.orpdl.org, and included here by reference. CCOs will be responsible for all other associated costs, including non-emergency medical transportation, care coordination, inpatient hospital services and other medically necessary expenses. 
 
  (A) The HCDCO List is limited to drugs determined by the Authority to present extreme financial uncertainty for CCOs. Drugs meeting the following general criteria will be considered by the Authority for inclusion on the HCDCO List: 
 
@@ -252,7 +254,6 @@
  (F) Individuals admitted to an inpatient hospital facility. This exemption shall only apply to schedule II controlled substances provided or administered to the individual admitted to the inpatient hospital facility. 
 
  (d) PDMP requirements are in accordance with OAR 333-023-0800 to 333-023-0830. 
-
  
  
  
@@ -263,6 +264,51 @@
  Statutes/Other Implemented:  ORS 414.570–414.686 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DMAP 58-2026, temporary amend filed 12/17/2026, effective 01/01/2027 through 04/29/2027 
+ 
+ 
+ 
+ 
+
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DMAP 45-2026, temporary amend filed 10/23/2026, effective 11/01/2026 through 04/29/2027 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DMAP 42-2026, amend filed 10/13/2026, effective 10/13/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -414,44 +460,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

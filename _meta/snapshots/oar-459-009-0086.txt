@@ -79,18 +79,20 @@
  
  
  
- 
  Oregon Public Employees Retirement System 
  Chapter 459 
  
  
- 
- 
- 
  Division 9 PUBLIC EMPLOYER 
- 459-009-0086 
- Employer Unfunded Actuarial Liability Lump-Sum Payments, Generally 
  
+ 
+ 
+ 
+ 
+ 
+ 459-009-0086 
+ 
+ Employer Unfunded Actuarial Liability Lump-Sum Payments, Generally 
  (1) Definitions. For the purposes of this rule: 
 
  (a) “Amortized amount” means the amount of a side account used to offset pension contributions due from the employer. 
@@ -155,14 +157,45 @@
 
  (b) Chooses the year in which to begin the employer rate offset. 
 
- (10) Each employer side account shall be charged an administration fee of $1,500 for the year in which the side account is established, and $500 per year thereafter. 
+ (10) Each employer side account shall be charged an administration fee of $1,500 for the year in which the side account is established, and $500 per year thereafter. No administrative fee shall be charged for any calendar year following the last calendar year in which an amortized amount was transferred from the side account to an employer reserve account under section (6) of this rule. 
 
  (11) Side accounts shall be credited with earnings and losses in accordance with OAR 459-007-0530. 
 
- (12) Nothing in this rule shall be construed to prevent the PERS Board from taking action pursuant to ORS 238.225. 
+ (12) If, during a month, the balance of a side account is reduced to zero or a negative amount after application of the monthly amortized amount and earnings or losses under section (11) of this rule: 
 
- (13) Nothing in this rule shall be construed to convey to an employer making a UAL lump-sum payment any proprietary interest in the Public Employees Retirement Fund or in the UAL lump-sum payment made to the fund by the employer. 
+ (a) The employer rate offset attributable to the side account shall cease effective the first day of the following month; 
 
+ (b)The side account shall thereafter be considered inactive. The employer rate offset attributable to the side account shall not apply to payroll periods beginning on or after the effective date of the inactive status. PERS may continue to apply rate offsets and make adjustments attributable to payroll periods before the effective date of the inactive status, including adjustments resulting from corrected payroll reporting or other employer reporting corrections; 
+
+ (c) An inactive side account shall continue to receive earnings and losses under section (11) of this rule through the end of the applicable amortization schedule and through completion of the final annual earnings and loss allocation for the final calendar year of the amortization schedule; 
+
+ (d) Following completion of the final annual earnings and loss allocation described in subsection (c) of this section: 
+
+ (A) if the side account has a negative balance, PERS shall invoice the employer for the amount necessary to restore the side account balance to zero; 
+
+ (B) if the side account has a remaining credit balance, the remaining balance shall be administered in accordance with section (13) of this rule; 
+
+ (C) if the side account balance is zero, the side account shall be administratively closed. 
+
+ (e) An employer shall remit payment of an invoiced amount under subsection (d)(A) of this section within the time period established by PERS. 
+
+ (f) Upon completion of the actions required under subsection (d) of this section, the side account shall be administratively closed. 
+
+ (13) At the end of a side account amortization schedule, if a side account has a remaining credit balance and: 
+
+ (a) If the remaining credit balance is equal to or greater than 35 percent of the employer payroll amount used in the employer’s most recent actuarial valuation, the employer may elect to: 
+
+ (A) Establish a new side account using the remaining credit balance, subject to the applicable requirements of OAR 459-009-0085 for establishment of a new side account; or 
+
+ (B) Transfer the remaining credit balance into another existing side account of the employer, subject to the applicable requirements of OAR 459-009-0085 for deposits into an existing side account. 
+
+ (b) A transfer or establishment under subsection (a) of this section shall be treated as a UAL lump-sum payment for purposes of determining the effective date of any resulting employer contribution rate adjustment under OAR 459-009-0085(7). 
+
+ (c) An employer election under subsection (a) of this section must be made in the manner and within the time period prescribed by PERS. If the remaining credit balance is less than 35 percent of the employer payroll amount used in the employer’s most recent actuarial valuation, the remaining credit balance shall be credited to the employer in a manner determined by PERS. 
+
+ (1 4 ) Nothing in this rule shall be construed to prevent the PERS Board from taking action pursuant to ORS 238.225. 
+
+ (1 5 ) Nothing in this rule shall be construed to convey to an employer making a UAL lump-sum payment any proprietary interest in the Public Employees Retirement Fund or in the UAL lump-sum payment made to the fund by the employer. 
  
  
  
@@ -173,6 +206,21 @@
  Statutes/Other Implemented:  ORS 238.225 - 238.229 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ PERS 18-2026, amend filed 09/25/2026, effective 09/25/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -249,44 +297,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

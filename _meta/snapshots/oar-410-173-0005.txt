@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 02/15/2027. 
- 
- 
  
  
  
@@ -86,13 +83,18 @@
  Oregon Health Authority 
  Health Systems Division: Medical Assistance Programs - Chapter 410 
  
- 
- 
- 
  Division 173 1915(i) HOME AND COMMUNITY BASED SERVICES STATE PLAN OPTION 
- 410-173-0005 
- Definitions 
  
+ 
+ 
+ 
+ 
+ 
+ 410-173-0005 
+ 
+   Temporary rule language in effect until 02/15/2027. 
+ 
+ Definitions 
  The defined terms listed in this rule apply to all of the administrative rules included in chapter 410, division 173, 1915(i) Home and Community Based Services State Plan Option.     
 
  (1) "Activities of Daily Living (ADL)" has the meaning provided in OAR 410-172-0600.   
@@ -302,7 +304,6 @@
  (71) “Supervision” has the meaning provided in OAR 410-172-0600.   
 
  (72) “Transition Management” means the services and supports offered to an Individual to assist them transition from a residential setting to an independent living setting of their choice.  
-
  
  
  
@@ -320,8 +321,8 @@
  
  
  
- 
  DMAP 36-2026, temporary amend filed 08/20/2026, effective 08/20/2026 through 02/15/2027 
+ 
  
  
  
@@ -404,44 +405,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

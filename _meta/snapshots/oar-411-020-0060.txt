@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 10/27/2026. 
- 
- 
  
  
  
@@ -86,48 +83,74 @@
  Department of Human Services 
  Aging and People with Disabilities and Developmental Disabilities - Chapter 411 
  
- 
- 
- 
  Division 20 ADULT PROTECTIVE SERVICES — GENERAL 
+ 
+ 
+ 
+ 
+ 
+ 
  411-020-0060 
- Screening
  
+ Intakes and Screening
  
- (1) All calls or contacts involving the possibility of abuse or self-neglect must be directed to APS screening. 
+ (1) A separate intake must be created in the Centralized Abuse Management system for each alleged victim, known or unknown. 
 
- (2) Screening is the skilled interviewing process used to gather and assess information in order to determine eligibility for Adult Protective Services. This activity includes a determination of whether the reported concern meets the definition of abuse or self-neglect. 
+ (2) All calls or contacts (phone, in person, email, or by any other means) involving the possibility of abuse or self-neglect must be directed to the local APS office screeners for intake and screening, unless the call or contact has already been screened by Central APS staff. 
 
- (3) All complaints regarding a person receiving services in a Nursing Facility must be referred immediately to the APD Nursing Facility Survey Unit (NFSU) for screening, triage, and Facility investigation. NFSU will refer any concerns regarding external parties (e.g. family members) back to APS for screening and potential investigation under Community APS rules. 
+ (3) INTAKE TIMELINES. 
 
- (4) If the reported concern meets the definition of abuse or self-neglect, screening activities may include, but are not limited to: 
+ (a) APS staff must be available in local offices during state Business Hours to receive intakes. If a report is left on voicemail, staff will respond within two Business Hours or by the end of the Business Day, whichever comes first. 
 
- (a) Gathering information about the alleged victim's current level of functioning. 
+ (b) Each office must provide after-hours reporting systems such as email and voicemail to allow reports to be made after Business Hours. 
 
- (b) Gathering demographic information and the history of the current problem. 
+ (c) Once an intake is received, APS staff must reach a screening decision by the end of the next Business Day unless a timeline deviation is approved by the supervisor. 
 
- (c) Reviewing any agency records related to the reported concern. 
+ (4) SCREENING AND DOCUMENTING INTAKES. 
 
- (d) Gathering information from collateral sources. 
+ (a) Screening is the process used to gather and evaluate information to determine APS eligibility for services and the investigation of abuse or self-neglect. 
 
- (5) If the reported concern does not meet the definition of abuse or self-neglect, but requires intervention, response shall include referral to other resources, including case management, licensing, APS risk management, or other services as appropriate. 
+ (b) If the following screening criteria are met, the intake must be assigned for investigation: 
 
- (6) If the reported concern does not meet the definition of abuse or self-neglect or require intervention, but may be addressed by specialized information or assistance, a referral to APS consultation may be appropriate. 
+ (A) The alleged victim is eligible for APS as described in OAR 411-020-0015; 
 
- (7) If the reported abuse involves an individual who is currently: 
+ (B) The reported concern, if assumed to be true, would meet the definition of abuse or self-neglect as defined in OAR 411-020-0002; and 
 
- (a) Receiving APD case management or eligibility services, the assigned APD worker must be notified. 
+ (C) The situation falls under APS investigative jurisdiction as described in OAR 411-020-0055. 
 
- (b) An adult foster home resident, the local licensor must be notified. 
+ (c) If the assignment criteria in (4)(b) are not met, APS workers must still assess whether some other action should be taken by APS (for example, referral to case management, notification or referral to another agency, APS consultation, APS Risk Management, etc.) and document the actions taken in CAM. 
 
- (c) Receiving services from a regulated provider, the appropriate regulating authority must be notified. 
+ (d) APS staff must document a comprehensive explanation for all screening decisions in CAM. 
 
- (d) Receiving services from an APD contracted provider, then the appropriate Central APD unit must be notified. 
+ (5) ASSIGNING AND CLOSING INTAKES. 
 
- (e) A minor with Child Welfare involvement or an individual up to age 21 receiving services from a Child Caring Agency, then Child Welfare must be notified. 
+ (a) APS activities when making a screening decision include, but are not limited to, the following: 
 
- (8) Each local office must establish an after-hours reporting system. 
+ (A) Gathering information about the alleged victim's current level of functioning. 
 
+ (B) Gathering demographic information and the history of the reported concern. 
+
+ (C) Reviewing any agency records related to the reported concern. 
+
+ (D) Gathering information from collateral sources. 
+
+ (b) Prior to closing an intake, APS workers must determine if notifications or referrals should be made as a result of the reported concern. 
+
+ (6) OTHER NOTIFICATIONS AND REFERRALS. 
+
+ (a) Regardless of the screening decision, if the reported concern involves any individual who is: 
+
+ (A) Residing in a Nursing Facility, the report must be referred immediately to the APD Nursing Facility Survey Unit (NFSU). NFSU will refer any concerns regarding external parties (for example, family members) back to APS for screening and potential investigation under Community APS rules. 
+
+ (B) Receiving APD case management services, the assigned APD worker must be notified. 
+
+ (C) An adult foster home resident, the local licensing manager must be notified. 
+
+ (D) Receiving services from a regulated provider, including APD contracted providers (for example, specialized living), the appropriate regulating authority or program staff must be notified. 
+
+ (E) A minor with Child Welfare involvement or an individual up to age 21 receiving services from a Child Caring Agency, then Child Welfare must be notified. 
+
+ (b) All notifications and referrals must be documented in CAM and provide enough information to understand what services are being sought and how it impacts the safety of the alleged victim, if applicable. 
  
  
  
@@ -138,6 +161,21 @@
  Statutes/Other Implemented:  ORS 124.050 - 124.095, 409.010, 410.020, 410.040, 410.070, 411.116 & 443.767 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ APD 25-2026, amend filed 09/30/2026, effective 10/15/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -226,44 +264,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

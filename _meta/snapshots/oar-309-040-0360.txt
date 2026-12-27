@@ -76,23 +76,23 @@
  
  
  
-   Temporary rule language in effect until 12/01/2026. 
- 
- 
  
  
  
  
  Oregon Health Authority 
- Health Systems Division: Behavioral Health Services - Chapter 309 
- 
- 
- 
+ Behavioral Health Services - Chapter 309 
  
  Division 40 ADULT FOSTER HOMES 
- 309-040-0360 
- Qualifications for AFH Providers, Resident Managers, and Other Caregivers
  
+ 
+ 
+ 
+ 
+ 
+ 309-040-0360 
+ 
+ Qualifications for AFH Providers, Resident Managers, and Other Caregivers
  
  (1) An AFH provider must meet the following qualifications: 
 
@@ -100,19 +100,7 @@
 
  (b) Live in the AFH to be licensed, unless an approved resident manager lives in the AFH; 
 
- (c) Provide evidence satisfactory to the Division regarding experience, training, knowledge, interest, and concern in providing care to persons with severe and persistent mental illness. Evidence may include, but is not limited to the following: 
-
- (A) Certified nurse's aide training; 
-
- (B) Nursing home, hospital, or institutional work experience; 
-
- (C) Licensed practical nurse or registered nurse training and experience; 
-
- (D) Division approved training; 
-
- (E) Experience in caring for individuals with severe and persistent mental illness; and 
-
- (F) Home management skills. 
+ (c) Provide evidence satisfactory to the Division regarding experience, training, knowledge, interest, and concern in providing care to persons with serious mental illness. 
 
  (d) Have and maintain current CPR and First Aid certification. 
 
@@ -128,7 +116,7 @@
 
  (B) The provider must notify the Division of self-reported information within 24 hours. 
 
- (g) Provide evidence of sufficient financial resources to operate an AFH for at least two months, unless the application is for renewal of an AFH that is already in operation; 
+ (g) Provide evidence of sufficient financial resources to operate an AFH for at least two months, unless the application is for renewal of an AFH that is already in operation. A credit report may be required; 
 
  (h) Be proficient in the English language and capable of understanding and communicating orally and in writing with residents, medical professionals, case managers, and others involved in the care of residents; 
 
@@ -138,11 +126,11 @@
 
  (k) If transporting residents by motorized conveyance, have a current driver's license in compliance with the Department of Motor Vehicles laws and vehicle insurance as required by the State of Oregon. 
 
- (l) Provide evidence of completion of the approved course Mandatory Reporting for Individuals Working in Community Mental Health Programs, or another equivalent course; and 
+ (l) Provide evidence of completion of an approved Mandatory Reporting course; and 
 
- (m) Have a clear understanding of job responsibilities, have knowledge of the resident’s Residential Care Plans RCPs, and be able to provide the care specified for each resident.  
+ (m) Have a clear understanding of job responsibilities, have knowledge of the resident’s Residential Care Plans (RCPs), and be able to provide the care specified for each resident.  
 
- (2) The resident manager must meet the provider qualifications listed in section (1) (a) through (l) of this rule. A resident manager applicant may work in the home pending outcome of the national criminal history check, if the Oregon background check was clear and no convictions were self-disclosed on the criminal record authorization. 
+ (2) The resident manager must meet the provider qualifications listed in section (1) (a) through (m) of this rule. A resident manager applicant may work in the home pending outcome of the national criminal history check, if the Oregon background check was clear and no convictions were self-disclosed on the criminal record authorization. 
 
  (3) Substitute caregivers must have access to resident records and must meet the following qualifications: 
 
@@ -187,7 +175,6 @@
  (b) and identify a plan for providing care to the residents. 
 
  (7) Volunteers, and occupants over the age of 16, excluding residents, must have documentation of an approved background check in accordance with ORS 181A.200, 443.735 and OAR 943-007-0001 through 0501. 
-
  
  
  
@@ -198,6 +185,21 @@
  Statutes/Other Implemented:  ORS 443.705 - 443.825 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ BHS 26-2026, amend filed 11/04/2026, effective 11/04/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -325,44 +327,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 09/28/2026. 
- 
- 
  
  
  
@@ -86,13 +83,16 @@
  Department of Human Services 
  Child Welfare Programs - Chapter 413 
  
- 
- 
- 
  Division 10 CLIENT RIGHTS 
- 413-010-0180 
- Rights of Children and Young Adults in the Legal Custody of the Department
  
+ 
+ 
+ 
+ 
+ 
+ 413-010-0180 
+ 
+ Rights of Children and Young Adults in the Legal Custody of the Department
  
  (1) Every child and young adult in the legal custody of the Department has rights, including but not limited to the right: 
 
@@ -104,9 +104,9 @@
 
  (d) To be provided routine and necessary medical, dental, and mental health care and treatment; 
 
- (e) To be provided with free and appropriate public education; 
+ (e) To regularly attend school and be provided with free and appropriate public education; 
 
- (f) To be protected from  abuse, exploitation, neglect, intimidation, retaliation and wrongful use of restraint or seclusion.; 
+ (f) To be protected from all forms of abuse as defined in ORS 419B.005 and 418.25 including but not limited to, exploitation, neglect, intimidation, retaliation and wrongful use of restraint or seclusion.; 
 
  (g) To be provided services designed for reunification with the parent or guardian except when there is clear evidence that the parent or guardian may not protect the child's or young adult's welfare; 
 
@@ -116,9 +116,9 @@
 
  (j) To have the Department present its position on best interests to the court; 
 
- (k) To attend court hearings and speak directly to the judge; 
+ (k) To be present at all court hearings regarding their case and speak directly to the judge; 
 
- (l) To have unimpeded and unmonitored contact with their attorney; 
+ (l) To be assigned an attorney to represent their interests and have unimpeded and unmonitored contact with their attorney; 
 
  (m) To have unimpeded and unmonitored contact, as applicable, with the Residential Facilities Ombudsman, the Children’s Advocate or a foster care ombudsman who has been formally designated by the Children’s Advocate or the Department of Human Services. 
 
@@ -192,7 +192,7 @@
 
  (h) To ensure that contact with siblings will be regularly maintained, encouraged and facilitated in any adoptive or guardianship placement, except as limited, denied or prohibited by court order (i) To have more private or less restrictive communication with siblings as compared to communications with others who are not siblings, whenever it is safe and appropriate; 
 
- (j) To be immediately and timely notified of the birth of a sibling, placement, or placement change of a sibling who is in the legal custody of the Departmentin a developmentally appropriate and trauma-responsive manner. and 
+ (j) To be immediately and timely notified of the birth of a sibling, placement, or placement change of a sibling who is in the legal custody of the Department in a developmentally appropriate and trauma-responsive manner. and 
 
  (k) To be immediately and timely notified of a catastrophic event or an emergency affecting a sibling, or a parent, in a developmentally appropriate and trauma responsible manner; 
 
@@ -217,7 +217,6 @@
  (e) To have these rights apply regardless of whether the parental rights of one or more of the foster child’s parents have been terminated. 
 
  (5) A child or young adult in the legal custody of the Department may have other rights not specified in this rule as appropriate to the child's or young adult's age and developmental stage. 
-
  
  
  
@@ -228,6 +227,21 @@
  Statutes/Other Implemented:  ORS 418.005, ORS 418.200, ORS 418.202, ORS 418.201 & ORS 418.606-418.609 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ CWP 64-2026, amend filed 08/19/2026, effective 09/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -406,44 +420,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

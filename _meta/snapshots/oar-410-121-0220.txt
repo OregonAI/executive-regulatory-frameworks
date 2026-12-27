@@ -80,22 +80,23 @@
  
  
  
- 
  Oregon Health Authority 
  Health Systems Division: Medical Assistance Programs - Chapter 410 
  
- 
- 
- 
  Division 121 PHARMACEUTICAL SERVICES 
- 410-121-0220 
- Instructions for Completion of the Prescription Drug Invoice
  
+ 
+ 
+ 
+ 
+ 
+ 410-121-0220 
+ 
+ Instructions for Completion of the Prescription Drug Invoice
  
  (1) The 1.2 Universal Claim Form is the required billing form for pharmacies billing on a paper claim. Use the standard instructions for completion of the 1.2 Universal Claim Form. 
 
  (2) Enter all applicable information for billing of prescription drug claims for clients on the Oregon Health Plan. 
-
  
  
  
@@ -106,6 +107,21 @@
  Statutes/Other Implemented:  ORS 414.065 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DMAP 54-2026, amend filed 12/15/2026, effective 01/01/2027 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -218,44 +234,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

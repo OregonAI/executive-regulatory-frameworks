@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 02/15/2027. 
- 
- 
  
  
  
@@ -86,13 +83,18 @@
  Oregon Health Authority 
  Health Systems Division: Medical Assistance Programs - Chapter 410 
  
- 
- 
- 
  Division 172 MEDICAID PAYMENT FOR BEHAVIORAL  HEALTH SERVICES 
- 410-172-0845 
- Agency with Choice Provider Requirements 
  
+ 
+ 
+ 
+ 
+ 
+ 410-172-0845 
+ 
+   Temporary rule language in effect until 02/15/2027. 
+ 
+ Agency with Choice Provider Requirements 
  (1) An Agency with Choice (AWC) is a qualified provider under this rule so long as it meets all applicable standards in OAR chapter 309, division 045 including provider enrollment, service delivery, background checks, critical incident reporting, and co-employer responsibilities.   
 
  (2) An AWC must enroll with the Authority as a Medicaid provider in accordance with OAR 410-120-1260.  
@@ -119,7 +121,6 @@
 
  (8) An AWC must report to the Authority any critical incidents, abuse or suspected abuse, or neglect in accordance with OAR 410-172-0630 and OAR 309-045-0390.  
 (9) An AWC shall participate in Authority-led quality assurance activities, including reviews and audits.  
-
  
  
  
@@ -137,53 +138,15 @@
  
  
  
- 
  DMAP 36-2026, temporary adopt filed 08/20/2026, effective 08/20/2026 through 02/15/2027 
  
  
  
  
-
-
- 
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
  
 
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
 
+ 
  
  
  

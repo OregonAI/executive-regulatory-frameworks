@@ -79,18 +79,20 @@
  
  
  
- 
  Department of Agriculture 
  Chapter 603 
  
  
- 
- 
- 
  Division 57 PESTICIDE CONTROL 
- 603-057-0100 
- License Fees
  
+ 
+ 
+ 
+ 
+ 
+ 603-057-0100 
+ 
+ License Fees
  
  The following designated annual fees shall be applicable to each described license: 
 
@@ -107,7 +109,6 @@
  (6) Pesticide Consultant: $40. 
 
  (7) Noncommercial Applicator: Same as commercial applicators. 
-
  
  
  
@@ -115,9 +116,24 @@
  Statutory/Other Authority:  ORS 561 & 634 
  
  
- Statutes/Other Implemented:  ORS 634.116, 634.122, 634.126, 634.132, 634.136 & HB 4062 (2022) 
+ Statutes/Other Implemented:  ORS 634.116, 634.122-634.124, 634.126-634.127, 634.132 & 634.136 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DOA 118-2026, minor correction filed 11/30/2026, effective 11/30/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -206,44 +222,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

@@ -80,17 +80,19 @@
  
  
  
- 
  Oregon Health Authority 
  Health Systems Division: Medical Assistance Programs - Chapter 410 
  
- 
- 
- 
  Division 120 MEDICAL ASSISTANCE PROGRAMS 
- 410-120-1320 
- Authorization of Payment
  
+ 
+ 
+ 
+ 
+ 
+ 410-120-1320 
+ 
+ Authorization of Payment
  
  (1) Some services or items covered by the Oregon Health Authority require authorization before the service can be provided. See the appropriate Oregon Health Authority rules for information on services requiring authorization and the process to be followed to obtain authorization, such as "OAR 410-120-1360 Requirements for Financial, Clinical and Other Records.” 
 
@@ -135,7 +137,6 @@
  (a) When Medicare is the primary payer for a service, no payment authorization from the Oregon Health Authority is required, unless specified in the appropriate Oregon Health Authority program rules; 
 
  (b) When other TPR is primary, such as Blue Cross, CHAMPUS, etc., the Oregon Health Authority requires payment authorization when the other insurer or resource does not cover the service or reimburses less than the Oregon Health Authority rate. 
-
  
  
  
@@ -146,6 +147,21 @@
  Statutes/Other Implemented:  ORS 414.065 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DMAP 56-2026, amend filed 12/16/2026, effective 01/01/2027 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -258,44 +274,6 @@ PWC 683, f. 7-19-74, cert. ef. 8-11-74
  
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

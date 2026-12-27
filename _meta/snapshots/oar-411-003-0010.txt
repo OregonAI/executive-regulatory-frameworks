@@ -80,24 +80,30 @@
  
  
  
- 
  Department of Human Services 
  Aging and People with Disabilities and Developmental Disabilities - Chapter 411 
  
- 
- 
- 
  Division 3 HOME AND COMMUNITY-BASED SERVICES CAREGIVER QUALIFICATIONS AND REGISTRY 
- 411-003-0010 
- Caregiver Qualifications for Certification 
  
+ 
+ 
+ 
+ 
+ 
+ 411-003-0010 
+ 
+ Caregiver Qualifications for Certification 
  (1) To be eligible for initial certification on the Department’s registry as a home or community-based caregiver, caregivers must: 
 
  (a) Be 18 years of age or older; 
 
  (b) Not be excluded from participation in federal health care programs as specified under OAR 407-007-0279; 
 
- (c) Have an approved background check from the Department’s Background Check Unit (BCU) in accordance with ORS 443.004; and 
+ (c) Have an approved background check: 
+
+ (A) From the Department’s Background Check Unit (BCU) if required by ORS 443.004; or 
+
+ (B) From a private background check vendor if allowed in the employer’s licensing rule. 
 
  (d) Complete the minimum training requirements specified for each caregiver type as follows: 
 
@@ -146,7 +152,6 @@
  (b) An Enhanced Home Care Worker must maintain an active home care worker credential, maintain current Adult CPR and First Aid certification, and complete required trainings specified in OAR 418-020-0030 by the end of the 24th month of Enhanced home care worker certification period. 
 
  (c) To maintain a Ventilator Dependent Quadriplegia certification, a caregiver must maintain an active home care worker credential, maintain current Adult CPR and First Aid certification, and complete required ventilator dependent quadriplegia certification courses specified in OAR 418-020-0030 between the 13th and 24th month of the certification period. 
-
  
  
  
@@ -164,6 +169,21 @@
  
  
  
+ 
+ APD 32-2026, amend filed 12/18/2026, effective 12/24/2026 
+ 
+ 
+ 
+ 
+
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
  APD 16-2026, adopt filed 06/30/2026, effective 07/01/2026 
  
  
@@ -173,44 +193,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

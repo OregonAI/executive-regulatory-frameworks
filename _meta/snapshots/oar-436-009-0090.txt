@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 10/04/2026. 
- 
- 
  
  
  
@@ -86,13 +83,16 @@
  Department of Consumer and Business Services 
  Workers' Compensation Division - Chapter 436 
  
- 
- 
- 
  Division 9 OREGON MEDICAL FEE AND PAYMENT 
- 436-009-0090 
- Pharmaceutical
  
+ 
+ 
+ 
+ 
+ 
+ 436-009-0090 
+ 
+ Pharmaceutical
  
  (1) General. 
 
@@ -119,13 +119,9 @@
  (a) Except in an emergency, prescription drugs for oral consumption dispensed by a physician’s or nurse practitioner’s office are compensable only for the initial supply to treat the patient, up to a maximum of 10 days. 
 
  (b) For dispensed over-the-counter medications, the insurer must pay the retail-based fee. 
-
  
  
- 
- 
- 
- [ED. NOTE: To view attachments referenced in rule text, click here for PDF copy.] 
+ [ED. NOTE: To view attachments referenced in rule text, click here to view rule.] 
  
  
  
@@ -135,6 +131,21 @@
  Statutes/Other Implemented:  ORS 656.248, ORS 656.252 & ORS 656.254 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ WCD 4-2026, amend filed 09/09/2026, effective 10/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -388,44 +399,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

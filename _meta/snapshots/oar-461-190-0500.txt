@@ -80,17 +80,19 @@
  
  
  
- 
  Department of Human Services 
  Self-Sufficiency Programs - Chapter 461 
  
- 
- 
- 
  Division 190 EMPLOYMENT PROGRAM COMPONENTS 
- 461-190-0500 
- Workfare; SNAP
  
+ 
+ 
+ 
+ 
+ 
+ 461-190-0500 
+ 
+ Workfare; SNAP
  
  (1) Workfare is a voluntary employment program to assist ABAWDs (see OAR 461-135-0520) to meet the work requirements in OAR 461-135-0520. Workfare is for ABAWD clients who reside in one of the SNAP time limit areas (see OAR 461-135-0520). 
 
@@ -127,7 +129,6 @@
  (9) An individual may not be given more than one Workfare plan in a month. 
 
  (10) Individuals in a Workfare job site placement must provide proof from the employer of Workfare hours worked each month. 
-
  
  
  
@@ -138,6 +139,21 @@
  Statutes/Other Implemented:  ORS 409.050, 411.060, 411.070, 411.116 & 411.816 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ SSP 44-2026, temporary amend filed 12/17/2026, effective 01/01/2027 through 06/29/2027 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -207,42 +223,6 @@
  
  
  
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

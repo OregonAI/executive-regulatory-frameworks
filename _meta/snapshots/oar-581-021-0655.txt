@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 10/17/2026. 
- 
- 
  
  
  
@@ -86,13 +83,16 @@
  Chapter 581 
  
  
- 
- 
- 
  Division 21 SCHOOL GOVERNANCE AND STUDENT CONDUCT 
- 581-021-0655 
- Duty to Designate One or More Civil Rights Coordinators 
  
+ 
+ 
+ 
+ 
+ 
+ 581-021-0655 
+ 
+ Duty to Designate One or More Civil Rights Coordinators 
  (1) Each district must designate one or more civil rights coordinators. A civil rights coordinator designated under this rule must: 
 
  (a) Be knowledgeable of the requirements of OAR 581-0021-0038, 581-021-0045, 581-021-0046, and 581-021-0660; and 
@@ -115,8 +115,7 @@
 
  (4) A civil rights coordinator designated under this rule may be a person employed by a district for purposes other than those set forth in OAR 581-021-0660. 
 
- (5) Pursuant to a contract entered into between a school district and an education service district, an education service district may designate and provide one or more civil rights coordinators for the school district. If an education service district designates and provides one or more civil rights coordinators for a school district, the education service district assumes the school district’s duties under OAR 581-021-0650 to OAR 581-021-0660 to the extent that the contract delegates those duties. An education service district may designate and provide the same civil rights coordinator for multiple districts 
-
+ (5) Pursuant to a contract entered into between a school district and an education service district, an education service district may designate and provide one or more civil rights coordinators for the school district. If an education service district designates and provides one or more civil rights coordinators for a school district, the education service district assumes the school district’s duties under OAR 581-021-0650 to OAR 581-021-0660 to the extent that the contract delegates those duties. An education service district may designate and provide the same civil rights coordinator for multiple districts. 
  
  
  
@@ -127,6 +126,21 @@
  Statutes/Other Implemented:  ORS 332.505, ORS 338.115, ORS 659.855 & ORS 326.051 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ ODE 48-2026, amend filed 10/15/2026, effective 10/16/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -173,44 +187,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

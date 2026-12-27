@@ -80,42 +80,38 @@
  
  
  
- 
  Department of Human Services 
  Child Welfare Programs - Chapter 413 
  
+ Division 15 CHILD PROTECTIVE SERVICES 
  
  
  
- Division 15 INTRODUCTION TO CPS RULES 
+ 
+ 
+ 
  413-015-1015 
- Making the CPS Assessment Disposition Determination 
  
- (1) Except as provide section (3) of this rule, abuse of a child, for the purpose of determining the CPS assessment disposition, includes, among others, the behavior, conditions, and circumstances described in this section. 
+   Temporary rule language in effect until 04/13/2027. 
+ 
+ Making the CPS Assessment Disposition Determination 
+ (1) Except as provided in section (3) of this rule, abuse of a child, for the purpose of determining the CPS assessment disposition, includes,  the behavior, conditions, and circumstances described in this section. 
 
- (a) Abandonment, including parental behavior showing an intent to permanently give up all rights and claims to the child. 
+ (a)  Access or exposure to a controlled substance or manufacturing, which includes: 
 
- (b) Child selling, including the selling of a child that consists of buying, selling, bartering, trading, or offering to buy or sell the legal or physical custody of a child. 
+ (A) Permitting a person under 18 years of age to enter or remain in or upon premises where methamphetamines are being manufactured. 
 
- (c) Mental injury (psychological maltreatment), includes only cruel or unconscionable acts or statements made, or threatened to be made, to a child if the acts, statements or threats result in severe harm to the child's psychological, cognitive, emotional, or social well-being and functioning. 
+ (B) Unlawful exposure to a controlled substance, as defined in ORS 475.005, or to the unlawful manufacturing of a cannabinoid extract, as defined in ORS 475C.009, that subjects a child to a substantial risk of harm to the child’s health or safety. 
 
- (d) Neglect, including failure, through action or omission, to provide and maintain adequate food, clothing, shelter, medical care, supervision, protection, or nurturing that is likely to endanger the health or welfare of the child. Chronic neglect is a persistent pattern of family functioning in which the parent or caregiver does not sustain or meet the basic needs of a child resulting in an accumulation of harm that can have long term effect on the child's overall physical, mental, or emotional development. Neglect may include, but is not limited to the following: 
+ (b) Buying or selling a person under 18 years of age, including buying, selling, bartering, trading, or offering to buy or sell the legal or physical custody of a person under 18 years of age, as described in ORS 163.537. 
 
- (A) Physical neglect, which includes each of the following: 
+ (c) Mental injury includes only cruel or unconscionable acts or statements made, or threatened to be made, to a child if the acts, statements or threats result in severe harm to the child's psychological, cognitive, emotional, or social well-being and functioning. 
 
- (i) Failing to provide for the child's basic physical needs including adequate shelter, food, and clothing. 
+ (d) Neglect is the negligent treatment or maltreatment of a child, including but not limited to the failure, through action or omission, to provide adequate food, clothing, shelter, or medical care that is likely to endanger the health or welfare of the child. Chronic neglect is a persistent pattern of family functioning in which the parent or caregiver does not meet the basic needs of a child resulting in an accumulation of harm that endangers the health or welfare of the child. Neglect may include, but is not limited to the following: 
 
- (ii) Permitting a child to enter or remain in or upon premises where methamphetamines are being manufactured. 
+ (A) Failure to provide for the child's basic physical needs including adequate shelter, food, or clothing. 
 
- (iii) Unlawful exposure of a child to a controlled substance, as defined in ORS 475.005, or to the unlawful manufacturingof a cannabinoid extract, as defined in ORS 475C.009, that subjects a child to a substantial risk of harm to the child's health or safety. When the CPS worker is making a determination of physical neglect based on a substantial risk of harm to the child's health due to unlawful exposure to a substance, this determination must be consistent with medical findings. 
-
- (B) Medical neglect is a refusal or failure to seek, obtain, or maintain necessary medical, dental, or mental health care. Medical neglect includes withholding medically indicated treatment from infants who have disabilities and life-threatening conditions. However, failure to provide the child with immunizations or routine well-child care alone does not constitute medical neglect. When the CPS worker is making a determination of medical neglect, this determination must be consistent with medical findings. 
-
- (C) Lack of supervision and protection, including failure to provide supervision and protection appropriate to the child's age, mental ability, and physical condition. 
-
- (D) Desertion, which includes the parent or caregiver leaving the child with another person and failing to reclaim the child, or parent or caregiver failure to provide information about their whereabouts, providing false information about their whereabouts, or failing to establish a legal guardian or custodian for the child. 
-
- (E) Psychological neglect, which includes serious inattention to the child's need for affection, support, nurturing, or emotional development. The parent or caregiver behavior must be related to the observable and severe harm of the child's psychological, cognitive, emotional, or social well-being and functioning. 
+ (B) Failure to provide adequate medical care. Medical neglect also includes withholding medically indicated treatment from infants who have disabilities and life-threatening conditions (42 USC §§ 5101 note (2); 5106a(b)(2); 5106g). However, failure to provide the child with immunizations or routine well-child care alone does not constitute medical neglect. A determination of medical neglect must be consistent with medical findings. 
 
  (e) Physical abuse, including an injury to a child that is inflicted or allowed to be inflicted by non-accidental means that results in harm. Physical abuse may include injury that could not reasonably be the result of the explanation given. Physical abuse may also include injury that is a result of discipline or punishment. Examples of injuries that may result from physical abuse include: 
 
@@ -145,7 +141,7 @@
 
  (C) Sex trafficking. 
 
- (g) Threat of harm, including all activities, conditions, and circumstances that place the child at threat of severe harm of physical abuse, sexual abuse, neglect, mental injury, or other child abuse. 
+ (g) Threat of harm to a child, which means subjecting a child to a substantial risk of harm to the child’s health or welfare. 
 
  (2) Except as provided in section (3) of this rule or when the abuse is familial or third party abuse, abuse of a child in care when the child in care lives with a resource family or receives services from a respite provider certified by Child Welfare includes, among others, the behavior, conditions, and circumstances described in this section. 
 
@@ -249,6 +245,7 @@
 
  (iii) The physical intervention is not a prohibited restraint described in ORS 418.519 and 418.523. 
 
+ (3) Abuse does not include reasonable discipline unless the discipline results in one of the conditions described in sections (1) or (2) of this rule. 
  
  
  
@@ -259,6 +256,21 @@
  Statutes/Other Implemented:  ORS 409.185, ORS 419B.005 - 419B.050, ORS 418.205 - 418.327 & ORS 418.519 - 418.523 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ CWP 71-2026, temporary amend filed 10/15/2026, effective 10/16/2026 through 04/13/2027 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -500,44 +512,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

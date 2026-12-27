@@ -124,7 +124,7 @@
   "166": 4,
   "167": 5,
   "169": 3,
-  "171": 8,
+  "171": 7,
   "174": 6,
   "176": 1,
   "177": 3,
@@ -161,7 +161,7 @@
   "238a": 1,
   "240": 3,
   "243": 6,
-  "244": 5,
+  "244": 4,
   "246": 1,
   "247": 1,
   "248": 1,
@@ -175,14 +175,14 @@
   "260": 2,
   "267": 2,
   "270": 3,
-  "271": 2,
-  "273": 5,
+  "271": 1,
+  "273": 4,
   "274": 1,
   "276": 8,
   "276a": 1,
   "279": 1,
   "279a": 19,
-  "279b": 9,
+  "279b": 8,
   "279c": 8,
   "280": 1,
   "282": 1,
@@ -194,7 +194,7 @@
   "286a": 5,
   "287a": 1,
   "289": 1,
-  "291": 8,
+  "291": 7,
   "292": 36,
   "293": 25,
   "294": 1,
@@ -247,7 +247,7 @@
   "352": 3,
   "353": 2,
   "357": 3,
-  "358": 2,
+  "358": 1,
   "359": 1,
   "36": 45,
   "366": 4,
@@ -290,11 +290,11 @@
   "431a": 5,
   "432": 2,
   "433": 7,
-  "435": 4,
+  "435": 3,
   "438": 1,
   "44": 1,
   "441": 5,
-  "442": 4,
+  "442": 3,
   "443": 10,
   "444": 1,
   "446": 4,
@@ -419,7 +419,7 @@
   "660": 3,
   "663": 1,
   "67": 1,
-  "670": 27,
+  "670": 28,
   "671": 8,
   "672": 3,
   "673": 2,
@@ -428,7 +428,7 @@
   "676": 27,
   "677": 3,
   "678": 6,
-  "679": 3,
+  "679": 4,
   "680": 3,
   "681": 3,
   "682": 3,
@@ -510,13 +510,13 @@
   "822": 2,
   "823": 2,
   "824": 1,
-  "825": 3,
+  "825": 2,
   "826": 2,
   "830": 1,
   "835": 1,
   "836": 2,
   "837": 1,
-  "84": 5,
+  "84": 7,
   "86": 1,
   "86a": 1,
   "87": 3,
@@ -655,7 +655,7 @@
   {
    "slug": "board-of-nursing",
    "name": "Oregon State Board of Nursing",
-   "rules": 151,
+   "rules": 150,
    "parent": null,
    "group": "board-of-nursing",
    "group_name": "Oregon State Board of Nursing",
@@ -700,7 +700,7 @@
   {
    "slug": "board-of-parole-and-post-prison-supervision",
    "name": "State Board of Parole and Post-Prison Supervision",
-   "rules": 156,
+   "rules": 157,
    "parent": null,
    "group": "board-of-parole-and-post-prison-supervision",
    "group_name": "State Board of Parole and Post-Prison Supervision",
@@ -871,23 +871,19 @@
   {
    "slug": "department-of-administrative-services",
    "name": "Oregon Department of Administrative Services",
-   "rules": 364,
+   "rules": 355,
    "parent": null,
    "group": "department-of-administrative-services",
    "group_name": "Oregon Department of Administrative Services",
    "governance": "executive_branch",
    "chapters": [
-    "171",
     "181a",
     "182",
     "183",
     "184",
     "190",
     "200",
-    "244",
     "270",
-    "271",
-    "273",
     "276",
     "279",
     "279a",
@@ -944,19 +940,20 @@
   {
    "slug": "department-of-administrative-services-office-of-the-state-chief-information-officer",
    "name": "Department of Administrative Services, Office of the State Chief Information Officer",
-   "rules": 2,
+   "rules": 3,
    "parent": "department-of-administrative-services",
    "group": "department-of-administrative-services",
    "group_name": "Oregon Department of Administrative Services",
    "governance": "executive_branch",
    "chapters": [
-    "276a"
+    "276a",
+    "84"
    ]
   },
   {
    "slug": "department-of-agriculture",
    "name": "State Department of Agriculture",
-   "rules": 1462,
+   "rules": 1467,
    "parent": null,
    "group": "department-of-agriculture",
    "group_name": "State Department of Agriculture",
@@ -1429,7 +1426,7 @@
   {
    "slug": "department-of-consumer-and-business-services-insurance-regulation",
    "name": "Department of Consumer and Business Services, Insurance Regulation",
-   "rules": 893,
+   "rules": 894,
    "parent": "department-of-consumer-and-business-services",
    "group": "department-of-consumer-and-business-services",
    "group_name": "Department of Consumer and Business Services",
@@ -1573,7 +1570,7 @@
   {
    "slug": "department-of-energy",
    "name": "State Department of Energy",
-   "rules": 267,
+   "rules": 264,
    "parent": null,
    "group": "department-of-energy",
    "group_name": "State Department of Energy",
@@ -1612,7 +1609,7 @@
   {
    "slug": "department-of-environmental-quality",
    "name": "Department of Environmental Quality",
-   "rules": 1810,
+   "rules": 1811,
    "parent": null,
    "group": "department-of-environmental-quality",
    "group_name": "Department of Environmental Quality",
@@ -1649,7 +1646,7 @@
   {
    "slug": "department-of-fish-and-wildlife",
    "name": "State Department of Fish and Wildlife",
-   "rules": 1491,
+   "rules": 1492,
    "parent": null,
    "group": "department-of-fish-and-wildlife",
    "group_name": "State Department of Fish and Wildlife",
@@ -1847,7 +1844,7 @@
   {
    "slug": "department-of-human-services-self-sufficiency-programs",
    "name": "Department of Human Services, Self-Sufficiency Programs",
-   "rules": 530,
+   "rules": 533,
    "parent": "department-of-human-services",
    "group": "department-of-human-services",
    "group_name": "Department of Human Services",
@@ -1879,11 +1876,9 @@
     "416",
     "417",
     "419b",
-    "435",
     "458",
     "659",
     "743b",
-    "825",
     "84",
     "93"
    ]
@@ -2029,7 +2024,6 @@
     "321",
     "323",
     "324",
-    "358",
     "403",
     "418",
     "431a",
@@ -2046,7 +2040,7 @@
   {
    "slug": "department-of-state-lands",
    "name": "Department of State Lands",
-   "rules": 535,
+   "rules": 536,
    "parent": null,
    "group": "department-of-state-lands",
    "group_name": "Department of State Lands",
@@ -2082,7 +2076,7 @@
   {
    "slug": "department-of-state-police",
    "name": "Department of State Police",
-   "rules": 78,
+   "rules": 79,
    "parent": null,
    "group": "department-of-state-police",
    "group_name": "Department of State Police",
@@ -2170,7 +2164,7 @@
   {
    "slug": "department-of-transportation-driver-and-motor-vehicle-services-division",
    "name": "Department of Transportation, Driver and Motor Vehicle Services Division",
-   "rules": 578,
+   "rules": 581,
    "parent": "department-of-transportation",
    "group": "department-of-transportation",
    "group_name": "Department of Transportation",
@@ -2208,6 +2202,7 @@
     "822",
     "825",
     "826",
+    "84",
     "87",
     "90",
     "98"
@@ -2245,7 +2240,7 @@
   {
    "slug": "department-of-transportation-motor-carrier-transportation-division",
    "name": "Department of Transportation, Motor Carrier Transportation Division",
-   "rules": 186,
+   "rules": 187,
    "parent": "department-of-transportation",
    "group": "department-of-transportation",
    "group_name": "Department of Transportation",
@@ -2402,7 +2397,7 @@
   {
    "slug": "higher-education-coordinating-commission",
    "name": "Higher Education Coordinating Commission",
-   "rules": 107,
+   "rules": 108,
    "parent": null,
    "group": "higher-education-coordinating-commission",
    "group_name": "Higher Education Coordinating Commission",
@@ -2462,7 +2457,7 @@
   {
    "slug": "higher-education-coordinating-commission-office-of-student-access-and-completion",
    "name": "Office of Student Access and Completion",
-   "rules": 100,
+   "rules": 78,
    "parent": "higher-education-coordinating-commission",
    "group": "higher-education-coordinating-commission",
    "group_name": "Higher Education Coordinating Commission",
@@ -2470,8 +2465,7 @@
    "chapters": [
     "183",
     "341",
-    "348",
-    "442"
+    "348"
    ]
   },
   {
@@ -2490,7 +2484,7 @@
   {
    "slug": "land-conservation-and-development-department",
    "name": "Department of Land Conservation and Development",
-   "rules": 467,
+   "rules": 496,
    "parent": null,
    "group": "land-conservation-and-development-department",
    "group_name": "Department of Land Conservation and Development",
@@ -2585,7 +2579,7 @@
   {
    "slug": "mental-health-regulatory-agency-oregon-board-of-licensed-professional-counselors-and-therapists",
    "name": "Oregon Board of Licensed Professional Counselors and Therapists",
-   "rules": 72,
+   "rules": 71,
    "parent": "mental-health-regulatory-agency",
    "group": "mental-health-regulatory-agency",
    "group_name": "Mental Health Regulatory Agency",
@@ -2692,7 +2686,7 @@
   {
    "slug": "oregon-board-of-accountancy",
    "name": "Oregon Board of Accountancy",
-   "rules": 57,
+   "rules": 58,
    "parent": null,
    "group": "oregon-board-of-accountancy",
    "group_name": "Oregon Board of Accountancy",
@@ -2701,6 +2695,7 @@
     "183",
     "297",
     "36",
+    "670",
     "673"
    ]
   },
@@ -2759,7 +2754,7 @@
   {
    "slug": "oregon-business-development-department",
    "name": "Oregon Business Development Department",
-   "rules": 620,
+   "rules": 629,
    "parent": null,
    "group": "oregon-business-development-department",
    "group_name": "Oregon Business Development Department",
@@ -2837,7 +2832,7 @@
   {
    "slug": "oregon-department-of-education",
    "name": "Department of Education",
-   "rules": 743,
+   "rules": 745,
    "parent": null,
    "group": "oregon-department-of-education",
    "group_name": "Department of Education",
@@ -2881,7 +2876,7 @@
   {
    "slug": "oregon-department-of-education-early-learning-division",
    "name": "Oregon Department of Education, Early Learning Division",
-   "rules": 536,
+   "rules": 537,
    "parent": "oregon-department-of-education",
    "group": "oregon-department-of-education",
    "group_name": "Department of Education",
@@ -3027,7 +3022,7 @@
   {
    "slug": "oregon-health-authority-equity-and-inclusion-division",
    "name": "Oregon Health Authority Equity and Inclusion Division",
-   "rules": 49,
+   "rules": 62,
    "parent": "oregon-health-authority",
    "group": "oregon-health-authority",
    "group_name": "Oregon Health Authority",
@@ -3041,7 +3036,7 @@
   {
    "slug": "oregon-health-authority-health-licensing-office",
    "name": "Health Licensing Office",
-   "rules": 301,
+   "rules": 311,
    "parent": "oregon-health-authority",
    "group": "oregon-health-authority",
    "group_name": "Oregon Health Authority",
@@ -3059,6 +3054,7 @@
     "670",
     "675",
     "676",
+    "679",
     "680",
     "681",
     "688",
@@ -3210,7 +3206,7 @@
   {
    "slug": "oregon-health-authority-health-systems-division-behavioral-health-services",
    "name": "Oregon Health Authority, Health Systems Division: Behavioral Health Services",
-   "rules": 591,
+   "rules": 617,
    "parent": "oregon-health-authority",
    "group": "oregon-health-authority",
    "group_name": "Oregon Health Authority",
@@ -3326,7 +3322,7 @@
   {
    "slug": "oregon-health-authority-public-health-division",
    "name": "Oregon Health Authority, Public Health Division",
-   "rules": 2396,
+   "rules": 2409,
    "parent": "oregon-health-authority",
    "group": "oregon-health-authority",
    "group_name": "Oregon Health Authority",
@@ -3397,7 +3393,7 @@
   {
    "slug": "oregon-housing-and-community-services-department",
    "name": "Housing and Community Services Department",
-   "rules": 687,
+   "rules": 675,
    "parent": null,
    "group": "oregon-housing-and-community-services-department",
    "group_name": "Housing and Community Services Department",
@@ -3536,7 +3532,7 @@
   {
    "slug": "oregon-racing-commission",
    "name": "Oregon Racing Commission",
-   "rules": 173,
+   "rules": 186,
    "parent": null,
    "group": "oregon-racing-commission",
    "group_name": "Oregon Racing Commission",
@@ -3564,7 +3560,7 @@
   {
    "slug": "oregon-state-lottery",
    "name": "Oregon State Lottery",
-   "rules": 247,
+   "rules": 241,
    "parent": null,
    "group": "oregon-state-lottery",
    "group_name": "Oregon State Lottery",
@@ -3693,7 +3689,7 @@
   {
    "slug": "oregon-youth-authority",
    "name": "Oregon Youth Authority",
-   "rules": 244,
+   "rules": 249,
    "parent": null,
    "group": "oregon-youth-authority",
    "group_name": "Oregon Youth Authority",
@@ -3715,7 +3711,7 @@
   {
    "slug": "parks-and-recreation-department",
    "name": "State Parks and Recreation Department",
-   "rules": 469,
+   "rules": 464,
    "parent": null,
    "group": "parks-and-recreation-department",
    "group_name": "State Parks and Recreation Department",
@@ -3733,9 +3729,7 @@
     "244",
     "273",
     "279a",
-    "279b",
     "282",
-    "291",
     "352",
     "358",
     "36",
@@ -3753,7 +3747,7 @@
   {
    "slug": "psychiatric-security-review-board",
    "name": "Psychiatric Security Review Board",
-   "rules": 223,
+   "rules": 226,
    "parent": null,
    "group": "psychiatric-security-review-board",
    "group_name": "Psychiatric Security Review Board",
@@ -3786,7 +3780,7 @@
   {
    "slug": "public-utility-commission",
    "name": "Public Utility Commission of Oregon",
-   "rules": 825,
+   "rules": 826,
    "parent": null,
    "group": "public-utility-commission",
    "group_name": "Public Utility Commission of Oregon",
@@ -3841,7 +3835,7 @@
   {
    "slug": "secretary-of-state-archives-division",
    "name": "Secretary of State, Archives Division",
-   "rules": 138,
+   "rules": 148,
    "parent": "secretary-of-state",
    "group": "secretary-of-state",
    "group_name": "Secretary of State",
@@ -3912,7 +3906,7 @@
   {
    "slug": "secretary-of-state-elections-division",
    "name": "Secretary of State, Elections Division",
-   "rules": 91,
+   "rules": 92,
    "parent": "secretary-of-state",
    "group": "secretary-of-state",
    "group_name": "Secretary of State",
@@ -3984,7 +3978,7 @@
   {
    "slug": "teacher-standards-and-practices-commission",
    "name": "Teacher Standards and Practices Commission",
-   "rules": 251,
+   "rules": 252,
    "parent": null,
    "group": "teacher-standards-and-practices-commission",
    "group_name": "Teacher Standards and Practices Commission",
@@ -4031,7 +4025,7 @@
   {
    "slug": "water-resources-department",
    "name": "Water Resources Department",
-   "rules": 685,
+   "rules": 678,
    "parent": null,
    "group": "water-resources-department",
    "group_name": "Water Resources Department",

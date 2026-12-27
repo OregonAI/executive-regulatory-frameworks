@@ -201,9 +201,10 @@ after a Bulletin are about the same rules in the same week, and in one file they
 The listing also gives the address of each division's page, which prints the whole text of all of its
 rules for one request. The record keeps those addresses. `reingest_oar.py --run` reads every rule
 that the Bulletin or the watch names by whole division, through the same reader
-(`src/rules_site.py`). A filing that is not in force yet moves no text, and a History that would change
-a rule's status is refused and left to a person. `catalog_oar.py --discover` reads only new chapters and those where the record
-lists a rule that the catalog lacks.
+(`src/rules_site.py`), unless its text was compared after the Bulletin came out and the watch does not
+call it changed. A History that would change a rule's status now is refused and left to a person.
+`catalog_oar.py --discover` reads only new chapters and those where the record lists a rule that the
+catalog lacks.
 
 **Why.** Hashing asked for three pages a rule: about 20,850 requests a month to reach a sixth of the
 rules, and as many again on the 6th for the monthly report. In December 2026 the state's firewall
@@ -260,3 +261,42 @@ own History or by a filing in the Bulletins of September to December 2026. The w
 reads the record instead of the site's listings, and opens five unlisted links a week.
 `upstream_tracking` (*hashed* or *not hashed*) no longer tells rules apart and is not shown to agents
 any more.
+
+## Amendment (2026-12-27): a filing counts from the day it takes effect
+
+**The owner ordered the wrong dates and statuses corrected (24 December 2026).** The state prints a
+filing at the head of a rule's History from the day it is made, months before it takes effect in some
+cases, and leaves a temporary one there after it has ended. The text above it is the text of the filing
+in force. `enrich_oar.py` took a rule's date, version and status from the first filing printed. So
+141-085-0745 was served as repealed although its repeal takes effect on 3 May 2027, and 278 documents
+carried the date of a filing whose text they do not hold.
+
+**What holds now.** The filing in force on a day is the first one printed that has taken effect and has
+not ended. The order printed decides: under some numbers the state prints an old, repealed record after
+the present one, with the later dates. In the records taken over in 2017 there are two places where it
+does not, and `enrich_oar._in_force()` names them. The date and version of a document are those of the
+filing in force when its text was taken, or of the repeal once its own History prints one that has taken
+effect. A rule that only the Bulletin repeals keeps the date it had. Where no Bulletin has set
+one, a rule's status is that of the filing in force today.
+
+**Not decided.** A rule that has only temporary filings, all of them ended, has no filing in force. It
+stays `current`, although its own History gives its last day, until the owner decides whether such a rule
+is marked as out of force.
+
+**What follows for a repeal that is filed ahead.** The next month's Bulletin names it, sometimes long
+before its day. The worklist's row says from when it holds (`effective`), and `legal_status.py --mark`
+leaves the rule alone as long as that day was still ahead when the Bulletin was read, and names it with
+its day. No gate turns red because a day has passed: that would have nothing to do with the commit it
+judges. The rule's text is read once more, so that its own History carries the repeal; `reingest_oar.py
+--check` fails until it does. `enrich_oar.py` acts on it on its day and names the rule, because a claim
+about force reaches a person. A rule that is out of force already is the exception: its text is not
+read again, so its repeal, or a further suspension, is marked at once.
+
+**What follows for a suspension that ends by itself.** Its filing states the last day. The worklist's
+row and the catalog row keep it (`through`, `legal_status_through`), and `legal_status.py --mark` takes
+the mark back once a Bulletin is read after that day, and names the rule. Before, such a mark stayed
+for good, and the rule would have been served as out of force long after its suspension had ended. A
+suspension has no text of its own, so the document then names the filing before it. A later Bulletin's
+filing that puts a marked rule back in force before that, such as an amendment that ends a suspension
+early, changes nothing by itself: `reingest_oar.py` refuses the marked rule, names it and says what a
+person has to do.

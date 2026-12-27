@@ -80,34 +80,26 @@
  
  
  
- 
  Department of Consumer and Business Services 
  Building Codes Division - Chapter 918 
  
- 
- 
- 
  Division 305 ELECTRICAL CODES AND STANDARDS 
+ 
+ 
+ 
+ 
+ 
+ 
  918-305-0105 
+ 
  Amendments to the Oregon Electrical Specialty Code
  
- 
- (1) The Oregon Electrical Specialty Code is amended pursuant to OAR chapter 918, division 8. Amendments adopted during the code-cycle for inclusion into the Oregon Electrical Specialty Code are placed in this rule, showing the section reference and a descriptive caption. Amendments to the Oregon Electrical Specialty Code are printed in their entirety in Table 1-E. 
+ The Oregon Electrical Specialty Code is amended pursuant to OAR chapter 918, division 8. Amendments adopted during the code-cycle for inclusion into the Oregon Electrical Specialty Code are placed in this rule, showing the section reference and a descriptive caption. Amendments to the Oregon Electrical Specialty Code are printed in their entirety in Table 1-E. 
 
- (2) Effective January 1, 2025, the 2023 Oregon Eectrical Specialty Code Table 1-E  is amended to include errata that corrects errors and aligns section references for accuracy. 
-
- (3) Effective January 1, 2026, the 2023 Oregon Electrical Specialty Code is amended to require that microgrid equipment and distribution on the customer side of the service point must be installed in accordance with the applicable sections of the current code. 
-
- [Publications: Publications referenced are available from the agency.] 
-
- [NOTE: Table referenced is not included in rule text.] 
-
+ [Publications: Publications referenced are available from the agency. Note: Table referenced is not included in rule text.] 
  
  
- 
- 
- 
- [ED. NOTE: To view attachments referenced in rule text, click here for PDF copy.] 
+ [ED. NOTE: To view attachments referenced in rule text, click here to view rule.] 
  
  
  
@@ -117,6 +109,21 @@
  Statutes/Other Implemented:  ORS 479.730 & ORS 455.610 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ BCD 16-2026, amend filed 09/30/2026, effective 10/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -375,44 +382,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

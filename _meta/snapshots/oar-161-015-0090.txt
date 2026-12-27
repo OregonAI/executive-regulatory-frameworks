@@ -79,21 +79,22 @@
  
  
  
- 
  Appraiser Certification and Licensure Board 
  Chapter 161 
  
  
- 
- 
- 
  Division 15 APPLICATION AND EXAMINATION PROCESS 
+ 
+ 
+ 
+ 
+ 
+ 
  161-015-0090 
+ 
  Re-examination
  
- 
- An applicant may take the exam up to three times within six months of the date of the Board’s approval to take the examination. Any applicant who has failed to successfully pass the examination after six months or three attempts, whichever occurs first, may be required to furnish the ACLB Administrator with evidence of additional study as determined by the Administrator before submitting a new application and being approved to take subsequent examinations. 
-
+ An applicant may take the exam up to three times within twelve months of the date of the Board’s approval to take the examination. Any applicant who has failed to successfully pass the examination after twelve months or three attempts, whichever occurs first, may be required to furnish the ACLB Administrator with evidence of additional study as determined by the Administrator before submitting a new application and being approved to take subsequent examinations. 
  
  
  
@@ -104,6 +105,21 @@
  Statutes/Other Implemented:  ORS 674 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ ACLB 4-2026, amend filed 10/20/2026, effective 11/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -209,42 +225,6 @@
  
  
  
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

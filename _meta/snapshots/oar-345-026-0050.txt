@@ -80,18 +80,67 @@
  
  
  
- 
  Department of Energy 
  Energy Facility Siting Council - Chapter 345 
  
- 
- 
- 
  Division 26 CONSTRUCTION AND OPERATION RULES FOR FACILITIES 
- 345-026-0050 
- Inspections 
  
- (1) General provisions:  (a) Each certificate holder shall allow properly identified representatives of the Council or Department of Energy to inspect the facility during construction, operation and retirement, including all materials, activities, related or supporting facilities, premises and records pertaining to design, construction, operation or retirement of the facility at any time.  (b) The certificate holder's representative may accompany Council or Department inspectors during an inspection.  (c) Council or Department inspectors may refuse to permit any individual who deliberately interferes with a fair and orderly inspection to be present during an inspection.  (d) The Department shall maintain written records of facility inspections. If the inspector finds any potential violations of state, federal or local law, Council rules, a Council order or site certificate conditions, the inspector shall promptly notify the certificate holder’s onsite manager or designee.  (e) If the inspector finds any actual or potential violations of state, federal or local law, Council rules, a Council order, or site certificate conditions or warranties, the inspector shall notify the Council secretary, the Council and the certificate holder. The Council secretary shall be responsible for reporting all pertinent findings to the Council at its next scheduled meeting.  (2) Requests for inspections:  (a) Any person may request Department inspection of a facility if the requestor believes:  (A) That a violation of a Council order or a site certificate condition or warranty has occurred or may imminently occur; or  (B) A situation exists that may lead to unnecessary exposure of an individual to hazardous materials or unsafe or dangerous conditions.  (b) The person submitting a request for inspection shall describe, in writing, the specific grounds for the request. The requestor shall submit the request to the Department, or, during an inspection, to the Department’s representative. A requestor who is employed directly or indirectly by the certificate holder may ask that his or her name not be disclosed in any manner except where disclosure is required by law.  (c) The Department shall promptly notify the certificate holder of the request and nature of the alleged violation or other basis for the inspection.  (d) If the request concerns matters of state, federal or local law or rule not administered by the Council, the Department shall forward the request to the appropriate agency.  (e) The Department shall make a prompt evaluation of allegations related to matters under Council jurisdiction. If the Department concludes that there are reasonable grounds to believe that the alleged violation has occurred or is imminent or that a situation exists that may lead to unnecessary exposure of an individual to hazardous materials or to unsafe or dangerous conditions, the Department shall cause an inspection to be made as soon as practicable.  (f) If the Department determines that an inspection is not warranted, it shall give written notice of that conclusion to the requestor, stating its reasons. The requestor may then submit a written request for review to the Council. The Council shall send a copy of the request to the certificate holder by certified mail. The certificate holder may submit a written statement of its position to the Council, and the Council shall provide a copy of the statement, if any, to the requestor by certified mail. At its discretion, the Council may hold an informal conference to discuss the merits of the request. The Council shall affirm, modify or reverse the determination made by the Department. The Council shall send written notification of its decision and reasoning to the requestor and the certificate holder.  (g) Inspections conducted under subsection (e) need not be limited to matters referred to in the request for inspection.  (h) No certificate holder shall discharge or in any manner discriminate against any employee because he or she submitted a request for inspection, provided information to a Council or Department representative or otherwise exercised options afforded to the worker under these rules. 
+ 
+ 
+ 
+ 
+ 
+ 345-026-0050 
+ 
+ Inspections and Compliance Review
+ 
+ (1) General provisions: 
+
+ (a) Each certificate holder must allow properly identified representatives of the Council or Department of Energy to inspect the facility during construction, operation, and retirement, including all materials, activities, related or supporting facilities, premises, and records to the extent reasonably related to determining compliance with the site certificate, a Council order, applicable provisions of ORS chapter 469, or OAR chapter 345. 
+
+ (b) The certificate holder's representative may accompany Council or Department inspectors during an inspection. 
+
+ (c) Council or Department inspectors may refuse to permit any individual who deliberately interferes with a fair and orderly inspection to be present during an inspection. 
+
+ (d) The Department must maintain written records of facility inspections and issue inspection reports to the certificate holder. If the inspector finds any potential violations of site certificate conditions, the inspector must promptly notify the certificate holder’s onsite manager or designee and summarize the potential violations in the inspection report. 
+
+ (e)  If the inspector identifies a potential violation of a site certificate term or condition, a Council order, an applicable provision of ORS chapter 469, or OAR chapter 345, the Department must notify the Council Secretary, the Council, and the certificate holder. The Department may identify potential violations of site certificate construction and operational conditions regardless of whether the certificate holder has reported beginning commercial operation under OAR 345-026-0080. The Council Secretary must report all pertinent or meaningful findings to the Council at its next scheduled meeting. 
+
+ (2) Requests for compliance review: 
+
+ (a) Any person may request that the Department review a certificate holder’s compliance with its site certificate if the requestor believes: 
+
+ (A) That a violation of a Council order or a site certificate term or condition has occurred or may imminently occur; or 
+
+ (B) That a situation exists that may lead to unnecessary exposure of an individual to hazardous materials or unsafe or dangerous conditions. 
+
+ (b) The person submitting a request for a compliance review shall describe, in writing, the specific grounds for the request. The request must include the following: 
+
+ (A) The site certificate condition or requirement that is allegedly not being followed; 
+
+ (B) Any supporting facts; and 
+
+ (C) Whether the request for compliance includes a request for a site inspection. 
+
+ (c) Failure to properly submit a request as described in (b) may result in the Department rejecting the request. 
+
+ (d) A requestor who is employed directly or indirectly by the certificate holder may ask that their name not be disclosed in any manner except where disclosure is required by law. 
+
+ (e) The Department shall promptly notify the certificate holder of the request and nature of the alleged violation or other basis for the compliance review. 
+
+ (f) If the request concerns matters of state, federal or local law or rule not administered by the Council, the Department shall forward the request to the appropriate agency. 
+
+ (g) The Department shall promptly evaluate allegations related to matters under Council jurisdiction and give the requestor written notice of its determination, including the reasons for the determination, and whether a site inspection is warranted. 
+
+ (h) The requestor may petition the Council to review the Department’s determination by submitting a request to the Department. The Council shall then send a copy of the request to the certificate holder. The certificate holder may submit a written statement of its position to the Council, and the Council shall provide a copy of the statement, if any, to the requestor. At its discretion, the Council may hold an informal conference to discuss the merits of the request. The Council shall affirm, modify or reverse the determination made by the Department. The Council shall send written notification of its decision and reasoning to the requestor and the certificate holder. 
+
+ (i) Inspections conducted under subsection (g) need not be limited to matters referred to in the request for compliance review. 
+
+ (j) If, after a compliance review, the Department identifies a potential site certificate compliance issue or a potential threat to public health and safety, the Department may require the certificate holder to submit a corrective action plan. The corrective action plan must detail the compliance issue identified by the Department, describe interim measures necessary to protect public health and safety or to come into compliance with applicable conditions, identify the cause of the issue to the extent known, describe the actions the certificate holder will take to correct the condition, provide a schedule for completing those actions, and describe the reporting the certificate holder will provide to verify completion. 
+
+ (A) The Department may require the certificate holder to implement interim protective measures pending completion of the corrective action plan, including but not limited to inspections, monitoring, notices, restricted access, operational limitations, repair protocols, or other measures reasonably necessary to protect public health and safety. 
+
+ (B) A requirement imposed under this subsection does not limit the Council’s or Department’s authority to pursue enforcement under OAR chapter 345, division 29, if the Department determines that a violation has occurred or is reasonably likely to occur. 
  
  
  
@@ -102,6 +151,21 @@
  Statutes/Other Implemented:  ORS 469.310, 469.410, 469.430 & 469.507 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ EFSC 12-2026, amend filed 11/30/2026, effective 11/30/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -175,44 +239,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 10/04/2026. 
- 
- 
  
  
  
@@ -86,13 +83,16 @@
  Department of Consumer and Business Services 
  Workers' Compensation Division - Chapter 436 
  
- 
- 
- 
  Division 9 OREGON MEDICAL FEE AND PAYMENT 
- 436-009-0025 
- Worker Reimbursement
  
+ 
+ 
+ 
+ 
+ 
+ 436-009-0025 
+ 
+ Worker Reimbursement
  
  (1) General. 
 
@@ -116,47 +116,11 @@
 
  (C) An Oregon or toll-free phone number for the insurer or its representative, and a statement that the insurer or its representative must respond to a worker’s reimbursement question within two days, excluding Saturdays, Sundays, and legal holidays; 
 
- (D) The following notice, Web link, and phone number: 
-
- 
- “To access Bulletin 112 with information about reimbursement amounts for travel, food, and lodging costs visit wcd.oregon.gov or call 503-947-7606.”; 
- 
+ (D) The following notice, Web link, and phone number: “To access Bulletin 112 with information about reimbursement amounts for travel, food, and lodging costs visit wcd.oregon.gov or call 503-947-7606.”; 
 
  (E) Space for the worker’s signature and date; and 
 
- (F) A notice of the right to administrative review in bold text and formatted as follows: 
-
- 
- If you disagree with this decision about payment, contact {the insurer or its representative} first. If you still disagree about payment, you may request administrative review by the Department of Consumer and Business Services (DCBS). To request review, you must do all of the following: 
-
-           - Submit your request within 90 days of the mailing date of this explanation 
-
-           - Sign and date this explanation in the space provided 
-
-           - Explain why you think the payment is incorrect 
-
-           - Attach required supporting documentation of your expense 
-
-           - Send the documents to: 
-
-                     DCBS Workers’ Compensation Division 
-
-                     Medical Resolution Team 
-
-                     350 Winter Street NE 
-
-                     PO Box 14480 
-
-                     Salem OR 97309-0405 
-
-                               Or 
-
-                     Fax your request to the Medical Resolution Team at 503-947-7629 
-
-           - Send a copy of your request to the insurer 
-
- Keep a copy of this document for your records. 
- 
+ (F) A notice of the right to administrative review in bold text and formatted as follows: [SEE ATTACHMENT.] 
 
  (f) According to ORS 656.325(1)(f) and OAR 436-060-0095(4), when a worker attends an independent medical examination (IME), the insurer must reimburse the worker for related costs regardless of claim acceptance, deferral, or denial. 
 
@@ -221,8 +185,9 @@
  (d) Home health care provided by a worker’s family member is not required to be under the direct control and supervision of the attending physician. A worker may receive reimbursement for such home health care services only if the family member demonstrates competency to the satisfaction of the worker’s attending physician. 
 
  (6) Advancement Request. If necessary to attend a medical appointment, the worker may request an advance for transportation and lodging expenses. Such a request must be made to the insurer in sufficient time to allow the insurer to process the request. 
-
  
+ 
+ [ED. NOTE: To view attachments referenced in rule text, click here to view rule.] 
  
  
  
@@ -232,6 +197,21 @@
  Statutes/Other Implemented:  ORS 656.245, ORS 656.704 & ORS 656.726(4) 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ WCD 4-2026, amend filed 09/09/2026, effective 10/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -424,44 +404,6 @@ WCB 6-1969, f. 10-23-69, cert. ef. 10-29-69
  
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

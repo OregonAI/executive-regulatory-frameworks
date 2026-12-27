@@ -80,17 +80,19 @@
  
  
  
- 
  Oregon Health Authority 
  Health Systems Division: Medical Assistance Programs - Chapter 410 
  
- 
- 
- 
  Division 50 TAX RULES 
- 410-050-0861 
- Assessment Rate 
  
+ 
+ 
+ 
+ 
+ 
+ 410-050-0861 
+ 
+ Assessment Rate 
  (1) DRG Hospital Assessment rate. 
 
  (a) The assessment rate for the period beginning January 1, 2005, and ending June 30, 2006, is .68 percent. 
@@ -125,13 +127,17 @@
 
  (p) The assessment rate for the period beginning January 1, 2018, is 6.0 percent. 
 
- (q) The assessment rate for period beginning July 1, 2025, and ending September 30, 2025, is 10.54 percent for outpatient and 7.73 percent for inpatient.   
+ (q) The assessment rate for period beginning July 1, 2025, and ending September 30, 2025, is 10.54 percent for outpatient and 7.73 percent for inpatient.  
 
- (r) The assessment rate for period beginning October 1, 2025, and ending December 31, 2025 is 9.80 percent for outpatient and 8.64 percent for inpatient.   
+ (r) The assessment rate for period beginning October 1, 2025, and ending December 31, 2025 is 9.80 percent for outpatient and 8.64 percent for inpatient.  
 
- (s) The assessment rate for period beginning January 1, 2026, and ending March 31 2026, is 8.30 percent for outpatient and 7.47 percent for inpatient.   
+ (s) The assessment rate for period beginning January 1, 2026, and ending March 31, 2026 is 8.30 percent for outpatient and 7.47 percent for inpatient.  
 
- (t) The assessment rate for period beginning April 1, 2026, is estimated to be 8.08 percent for outpatient and 7.30 percent for inpatient.    
+ (t) The assessment rate for period beginning April 1, 2026, and ending June 30, 2026 is 8.08 percent for outpatient and 7.30 percent for inpatient.    
+
+ (u) The assessment rate for period beginning July 1, 2026, 8.08 percent for outpatient and 7.30 percent for inpatient.    
+
+ (v) The assessment rate for period beginning October 1, 2026, and ending December 31, 2026 is 8.08 percent for outpatient and 7.30 percent for inpatient.  
 
  (2) Type A/B Assessment rate. 
 
@@ -146,7 +152,6 @@
  (e) For Type A/B hospitals, the assessment rate for the period beginning January 1, 2020, and ending September 30, 2020 is 5.5 percent. 
 
  (f) For Type A/B hospitals, the assessment rate for the period beginning October 1, 2020, is 6.00 percent. 
-
  
  
  
@@ -157,6 +162,36 @@
  Statutes/Other Implemented:  HB 2010 (2025) 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DMAP 50-2026, amend filed 10/29/2026, effective 11/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DMAP 35-2026, amend filed 08/20/2026, effective 08/20/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -409,44 +444,6 @@ OMAP 28-2005(Temp), f. & cert. ef. 5-10-05 thru 11-5-05
  
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

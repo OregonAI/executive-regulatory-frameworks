@@ -80,28 +80,55 @@
  
  
  
- 
  Department of Transportation 
  Driver and Motor Vehicle Services Division - Chapter 735 
  
- 
- 
- 
  Division 170 FUEL LICENSES AND RECORDS 
+ 
+ 
+ 
+ 
+ 
+ 
  735-170-0040 
- Tax Report Filing Dates 
  
- (1) A licensed dealer or registered fuel handler must complete a monthly tax report with full payment of taxes which must be received by the Department not later than the 25th of the succeeding calendar month.  (a) “Received” is the date the report is physically received by the Department or its designated agent.  (b) When the due date falls on a Saturday, a Sunday, or any recognized state or federal holiday, the report and payment must be received by the Department or its designated agent on or before the next business day.  (2) Tax reports and payments not received by the Department in a timely fashion will be considered late and subject to interest and penalty as described in ORS 319.180. Any tax report and payment not received by the due date of the subsequent report constitutes a “failure to report” and is subject to an additional 10% penalty as described in ORS 319.200.  (3) If the report and payment are not received on or before the 25th day of the month a penalty will be assessed pursuant to ORS 319.180 or, if the Department determines that no tax is due, a penalty of $25 will be assessed. 
+ Tax Report Filing Dates 
+ (1) A licensed dealer or registered fuel handler must complete a monthly tax report with full payment of taxes which must be received by the Department not later than the 25th of the succeeding calendar month. 
+
+ (a) “Received” is the date the report is physically received by the Department or its designated agent, or the date that the report has been electronically filed with full payment initiated for any taxes resulting from the report. 
+
+ (b) When the due date falls on a Saturday, a Sunday, or any recognized state or federal holiday, the report and payment must be received by the Department or its designated agent on or before the next business day. 
+
+ (2) A monthly tax report must be filed by a licensed dealer or registered fuel handler, even when there is no tax due. 
+
+ (3) Tax reports and payments not received by the Department in a timely fashion will be considered late and subject to interest and penalty as described in ORS 319.180. Any tax report and payment not received by the due date of the subsequent report constitutes a “failure to report” and is subject to an additional 10% penalty as described in ORS 319.200. 
+
+ (4) If the report and payment are not received on or before the 25th day of the month a penalty will be assessed pursuant to ORS 319.180 or, if the Department determines that no tax is due, a penalty of $25 will be assessed. 
  
  
  
  
- Statutory/Other Authority:  ORS 184.616, 184.619, 319.010 - 319.430 & 319.990 
+ Statutory/Other Authority:  ORS 184.619, 319.010 - 319.420 & 319.990 
  
  
  Statutes/Other Implemented:  ORS 319.020, 319.180, 319.190 & 319.200 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DMV 33-2026, amend filed 10/08/2026, effective 10/08/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -211,44 +238,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

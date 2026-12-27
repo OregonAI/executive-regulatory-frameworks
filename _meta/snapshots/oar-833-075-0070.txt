@@ -80,21 +80,23 @@
  
  
  
- 
  Mental Health Regulatory Agency 
  Oregon Board of Licensed Professional Counselors and Therapists - Chapter 833 
  
- 
- 
- 
  Division 75 GENERAL LICENSURE PROVISIONS 
- 833-075-0070 
- Client Records
  
+ 
+ 
+ 
+ 
+ 
+ 833-075-0070 
+ 
+ Client Records
  
  (1) A licensed professional counselor, licensed marriage family therapist, registered associate, or person granted a limited permit or temporary practice authorization  must: 
 
- (a) Maintain client records for each client for a minimum of seven years from the date of last service ; 
+ (a) Unless otherwise required by state or federal law, maintain client records for each client for a minimum of seven years from the date of last service ; 
 
  (b) Ensure that client records are legible; 
 
@@ -115,7 +117,6 @@
  (4) Licensees, registered associates, and temporary practitioners do not withhold records under their control that are requested by the client solely because payment has not been received for services. 
 
  (5) The seven-year retention period described in section (1)(a) is calculated from the last date of service rendered by the treatment provider, regardless of whether the record holder is the provider or the custodian of record who is maintaining the record pursuant to OAR 833-75-0080. 
-
  
  
  
@@ -126,6 +127,21 @@
  Statutes/Other Implemented:  ORS 675.705 - 675.835 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ BLPCT 3-2026, amend filed 08/12/2026, effective 08/12/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -217,44 +233,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

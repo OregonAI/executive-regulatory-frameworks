@@ -79,18 +79,20 @@
  
  
  
- 
  Land Conservation and Development Department 
  Chapter 660 
  
  
- 
- 
- 
  Division 33 AGRICULTURAL LAND 
- 660-033-0140 
- Permit Expiration Dates
  
+ 
+ 
+ 
+ 
+ 
+ 660-033-0140 
+ 
+ Permit Expiration Dates
  
  (1) Except as provided for in section (5) of this rule, a discretionary decision, except for a land division, made after the effective date of this division approving a proposed development on agricultural or forest land outside an urban growth boundary under ORS 215.010 to 215.293 and 215.317 to 215.438 or under county legislation or regulation adopted pursuant thereto is void two years from the date of the final decision if the development action is not initiated in that period. 
 
@@ -110,16 +112,15 @@
 
  (5)(a) If a permit is approved for a proposed residential development on agricultural or forest land outside of an urban growth boundary, the permit shall be valid for four years. 
 
- (b) An extension of a permit described in subsection (5)(a) of this rule is valid for two years.  A county may approve no more than five additional one-year extensions of a permit if: 
+ (b) An extension of a permit described in subsection (5)(a) of this rule is valid for two years. A county may approve no more than five additional one-year extensions of a permit if: 
 
  (A) The applicant makes a written request for the additional extension prior to the expiration of the extension; 
 
- (B) The applicable residential development statute has not been amended following the approval of the permit, except the amendments to ORS 215.750 by Oregon Laws 2019, chapter 433, section 1; and 
+ (B) The applicable residential development statute has not been amended following the approval of the permit, except the amendments to ORS 215.750 by Oregon Laws 2019, chapter 433, section 1; and 
 
  (C) An applicable rule or land use regulation has not been amended following the issuance of the permit, unless allowed by the county, which may require that the applicant comply with the amended rule or land use regulation. 
 
- (6) As used in section (5) of this rule, "residential development" only includes the dwellings provided for under ORS 215.213(3) and (4), 215.284, 215.317, 215.705(1) to (3), 215.720, 215.740, 215.750 and 215.755 (1) and (3). 
-
+ (6) As used in section (5) of this rule, “residential development” only includes the dwellings provided for under ORS 215.213(1)(q), (3) and (4), 215.283(1)(p), 215.284, 215.317, 215.705(1) to (3), 215.720, 215.740, 215.750, and 215.755(1) and (3). 
  
  
  
@@ -127,9 +128,24 @@
  Statutory/Other Authority:  ORS 197.040 
  
  
- Statutes/Other Implemented:  ORS 197.015, ORS 197.040, ORS 197.230 & ORS 197.245 
+ Statutes/Other Implemented:  ORS 197.040, ORS 197.015, ORS 197.230 & ORS 197.245 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ LCDD 10-2026, amend filed 09/02/2026, effective 10/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -194,44 +210,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

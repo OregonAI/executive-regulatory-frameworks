@@ -10,8 +10,9 @@ HTML generator) just reads the cache, so its --check runs cheaply in CI.
   python3 src/build_freshness_data.py --check   # exit 1 if missing/stale vs graph.json
 
 Method + honesty:
-- rule / policy year   = the year of its `effective_date` frontmatter (its last recorded
-  filing). ~98% of rules, ~90% of policies have one.
+- rule / policy year   = the year of its `effective_date` frontmatter (a rule: the filing
+  in force when its text was taken; a rule repealed in its own History: its repeal). ~98% of rules, ~90% of
+  policies have one.
 - statute year         = the MAX 4-digit year across the `[YYYY c.N …]` legislative-history
   brackets in the statute text (its last amendment). ~94% of cited statutes yield one; the
   rest are an explicit UNKNOWN bucket, never treated as fresh or stale.

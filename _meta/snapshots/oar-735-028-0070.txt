@@ -80,18 +80,19 @@
  
  
  
- 
  Department of Transportation 
  Driver and Motor Vehicle Services Division - Chapter 735 
  
- 
- 
- 
  Division 28 ODOMETERS 
+ 
+ 
+ 
+ 
+ 
+ 
  735-028-0070 
- Odometer Disclosures — Power of Attorney Granted to Disinterested Third Party
  
- 
+ Odometer Disclosures — Power of Attorney Granted to Disinterested Third Party 
  All of the following apply to the use of powers of attorney for the purpose of making an odometer disclosure, when the power of attorney is granted by the buyer or seller to a “disinterested third party,” as defined in OAR 735-028-0060: 
 
  (1) The power of attorney may be on any form as long as it: 
@@ -106,8 +107,7 @@
 
  (2) The person who receives the authority granted by the power of attorney must exercise the power of attorney by completing an odometer disclosure in the same manner and form required under OAR 735-028-0050 of the person who granted the power of attorney. 
 
- (3) The power of attorney must be submitted to DMV with the title or title documents with which it is used. When application for title is submitted, DMV may accept a copy of a general power of attorney that is not limited to the authority to make an odometer disclosure or transfer title on a specific vehicle. DMV also may accept a copy if the power of attorney is lost. Any copy submitted shall include a certification signed by either the person who granted the power of attorney or the person who received the authority, that the document is a true copy of the original. 
-
+ (3) The power of attorney must be submitted to DMV with the title or title documents with which it is used. When application for title is submitted, DMV may accept a copy of a general power of attorney that is not limited to the authority to make an odometer disclosure or transfer title on a specific vehicle. DMV also may accept a copy if the power of attorney is lost. Any copy submitted with a manual signature shall include a certification signed by either the person who granted the power of attorney or the person who received the authority, that the document is a true copy of the original. 
  
  
  
@@ -118,6 +118,21 @@
  Statutes/Other Implemented:  ORS 803.120, 803.122, 803.124 & 49 CFR Part 580 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DMV 26-2026, amend filed 08/13/2026, effective 09/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -146,44 +161,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

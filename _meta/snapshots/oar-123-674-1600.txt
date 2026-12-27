@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 12/01/2026. 
- 
- 
  
  
  
@@ -86,21 +83,24 @@
  Chapter 123 
  
  
- 
- 
- 
  Division 674 STANDARD EXEMPTION ON TAXABLE ENTERPRISE ZONE PROPERTY 
- 123-674-1600 
- Call Centers and Like Operations
  
+ 
+ 
+ 
+ 
+ 
+ 123-674-1600 
+ 
+ Call Centers and Like Operations
  
  For purposes of ORS 285C.135(4)(a): 
 
- (1) A Firm/applicant and its operations are eligible, regardless of retail transactions, financial services or other ineligible activities, if: 
+ (1) A firm/applicant and its operations are eligible, regardless of retail transactions, financial services or other ineligible activities, if: 
 
- (a) They serve the firm or its clients exclusively through computer, electronic, online, telephone or other information and communication  technologies or  methods; 
+ (a) They serve the firm or its clients exclusively through computer, electronic, online, telephone or other information and communication technologies or methods; 
 
- (b) No more than 10 percent of the customers or business transactions come from inside the local calling area, in which telephone calls could be made to and from the firm’s location in the enterprise zone without long distance telephone charges or service as traditionally applied to landlines; and 
+ (b) No more than 10 percent of the customers or business transactions come from inside the local calling area, in which telephone calls could be made to and from the firm’s location in the enterprise zone without long-distance telephone charges or service as traditionally applied to landlines; and 
 
  (c) Not engaged in telemarketing, but rather the firm is taking unsolicited orders or responding to prior instruction, including but not limited to: 
 
@@ -112,7 +112,7 @@
 
  (2) The percentage in subsection (1)(b) of this rule is: 
 
- (a) First substantiated by the Firm/applicant or local zone manager with the Application or Preauthorization Conference; 
+ (a) First substantiated by the firm/applicant or local zone manager with the application or Preauthorization Conference; 
 
  (b) Not predicated on the actual transaction or customer communication through a landline telephone call, but only on relative location as if it were; 
 
@@ -120,8 +120,7 @@
 
  (d) Not dependent on precise calculation or verification, if the generally regional or national extent or scope of the firm’s activities allow for a reasonable assumption of compliance. 
 
- (3) Communications in accordance with this rule will generally be anonymous in nature and involve only a brief period, if any, of repeat interaction on a given matter or order. They do not include the delivery of advice, services or products between known individuals, such as ongoing provision of professional services to clients by any particular employee or agent of the business firm. 
-
+ (3) Communications in accordance with this rule will generally be anonymous in nature and involve only a brief period, if any, of repeat interaction on a given matter or order. They do not include the delivery of advice, services or products between known individuals, such as ongoing provision of professional services to clients by any particular employee or agent of the business firm. 
  
  
  
@@ -132,6 +131,21 @@
  Statutes/Other Implemented:  ORS 285C.135 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ OBDD 22-2026, amend filed 11/24/2026, effective 11/24/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -175,44 +189,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

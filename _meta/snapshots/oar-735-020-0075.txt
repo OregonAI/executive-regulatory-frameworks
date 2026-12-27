@@ -80,18 +80,19 @@
  
  
  
- 
  Department of Transportation 
  Driver and Motor Vehicle Services Division - Chapter 735 
  
- 
- 
- 
  Division 20 GENERAL TITLE PROVISIONS 
+ 
+ 
+ 
+ 
+ 
+ 
  735-020-0075 
- Release or Assignment of Interest; Oregon Title or Salvage Title
  
- 
+ Release or Assignment of Interest; Oregon Title or Salvage Title 
  Authority and Purpose. This rule specifies the requirements for the release or assignment of interest shown on an Oregon-titled vehicle as required by ORS 803.094. 
 
  (1) Definitions. For purposes of ORS 803.094 and this rule: 
@@ -122,7 +123,7 @@
 
  (k) “Other ownership document” means a primary ownership document as described in OAR 735-020-0010. For example, MCO, a sheriff’s bill of sale, a court judgment or a completed signed Certification of Ownership Facts (DMV Form 735-550); 
 
- (L) “Person” means an individual, corporation, business trust, estate, trust, partnership, limited liability company, association, joint venture, governmental agency, public corporation or a legal or commercial entity; 
+ (l) “Person” means an individual, corporation, business trust, estate, trust, partnership, limited liability company, association, joint venture, governmental agency, public corporation or a legal or commercial entity; 
 
  (m) “Release” or “release of interest” means the act of a lien holder, owner, or security interest holder transferring an interest in a vehicle by signing the release section on an Oregon title, a secure odometer form, a bill of sale, or other document showing the transfer of the interest. For purposes of these rules, transferring includes release, termination, assignment or transfer of an interest; 
 
@@ -164,7 +165,7 @@
 
  (a) Transfer of Interest upon Death. The personal representative of an estate must sign the original release or assignment document unless DMV receives: 
 
- (A) If the owner of the vehicle died intestate, an original Inheritance Affidavit (DMV Form 735-516) signed by all of the heirs; or 
+ (A) If the owner of the vehicle died intestate, an Inheritance Affidavit (DMV Form 735-516) signed by all of the heirs; or 
 
  (B) An original Simple Estate Certification (DMV Form 735-6797) signed by the affiant; 
 
@@ -184,16 +185,15 @@
 
  (a) A title application that lists the additional owner; or 
 
- (b) A written document that identifies and permits the addition of the additional owner on the title. 
+ (b) A document that identifies and permits the addition of the additional owner on the title. 
 
- (8) DMV may accept a copy of a document described in section (2) of this rule, when DMV is satisfied the person seeking the transfer has made all reasonable efforts to obtain a release of interest and the interests of all parties to the transfer are protected.  Before DMV may accept a copy of a document described in section (2) of this rule, DMV will: 
+ (8) DMV may accept a copy of a document described in section (2) of this rule, when DMV is satisfied the person seeking the transfer has made all reasonable efforts to obtain a release of interest and the interests of all parties to the transfer are protected. Before DMV may accept a copy of a document described in section (2) of this rule, DMV will: 
 
  (a) Check if the vehicle is listed as stolen; 
 
  (b) Review any evidence that an interested party is contesting ownership; and 
 
  (c) Review any information provided by the person, or required by the department, concerning the missing original document. 
-
  
  
  
@@ -204,6 +204,21 @@
  Statutes/Other Implemented:  ORS 803.015 & 803.094 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DMV 26-2026, amend filed 08/13/2026, effective 09/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -247,44 +262,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

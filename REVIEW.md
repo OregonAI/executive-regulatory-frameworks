@@ -22,7 +22,7 @@ These carry `content_exception`: their sources are image-only scans or binary fo
 - `agencies/department-of-administrative-services/policies/das-105-050-0030.md` — Upstream serves a placeholder, not the policy: the source PDF is a 7,319-byte file (shared byte-for-byte by all nine DAS 105-* policies) whose entire text content is the single line 'BLANK DOCUMENT TO BE USED FOR STATEWIDE POLICY PAGE'. It is NOT an image-only scan and OCR cannot recover anything. DAS publishes this policy as an administrative rule instead - the operative text is oar-105-050-0030, held verbatim in this corpus and linked under relationships.related.
 - `executive-orders/ (2 documents)` — image-only scans or unusable OCR layers — metadata stubs only; resolvable only by an OCR + human-verification pass; per-order detail in `_meta/catalog/eo.yml` (`text_layer` field)
 
-## Explicit TODO markers (57)
+## Explicit TODO markers (56)
 
 Files containing `TODO: human verification required` — usually inserted by a source refresh: effective/version dates must be re-transcribed by a human from the changed source (HC-1 forbids assuming them). Resolve by editing the file and removing the marker.
 
@@ -82,7 +82,6 @@ Files containing `TODO: human verification required` — usually inserted by a s
 - `agencies/oregon-youth-authority/policies/oya-i-e-1-0.md` — effective_date: "2021-02-01"  # <!-- TODO: human verification required: source changed; re-transcribe effective/reviewed/version dates from 
 - `agencies/oregon-youth-authority/policies/oya-iii-d-3-6.md` — effective_date: "2022-08-01"  # <!-- TODO: human verification required: source changed; re-transcribe effective/reviewed/version dates from 
 - `agencies/psychiatric-security-review-board/schedules/schedule-psrb.md` — effective_date: null  # <!-- TODO: human verification required: source changed; re-transcribe effective/reviewed/version dates from the new 
-- `rules/165/016/oar-165-016-9901.md` — effective_date: "2026-03-04"  # <!-- TODO: human verification required: source changed; re-transcribe effective/reviewed/version dates from 
 
 ## Pending drafts — not current policy (9)
 
@@ -112,7 +111,7 @@ The document prints a different date than its listing of record (known site typo
 - `agencies/department-of-administrative-services/accounting-manual/oam-15-60-25.md` — document's printed date differs from the listing of record (see Curator notes)
 - `agencies/department-of-administrative-services/accounting-manual/oam-45-20-00.md` — document's printed date differs from the listing of record (see Curator notes)
 
-## Unlinked rules/policies/procedures/standards — no graph edges (354)
+## Unlinked rules/policies/procedures/standards — no graph edges (355)
 
 `src/link_graph.py` found no authority citation (or, for procedures, no `_PR` naming match) connecting this document to anything else in the corpus. Itemized entries usually mean the source's authority text doesn't match the extractor's citation patterns — check the source and either fix the citation text or add a hand-authored relationship. Per-chapter aggregate entries are rules whose own cited authority is chapter-level or not in the corpus — correct non-links, nothing to fix.
 
@@ -207,6 +206,8 @@ The document prints a different date than its listing of record (known site typo
 - `agencies/department-of-human-services/policies/dhs-060-034-02.md` — policy has zero relationship edges — link_graph.py found no authority citation (or naming pair) to resolve; add/verify one manually
 - `agencies/oregon-health-authority/policies/oha-irb-compensating-research-participants.md` — policy has zero relationship edges — link_graph.py found no authority citation (or naming pair) to resolve; add/verify one manually
 - `agencies/oregon-health-authority/policies/oha-irb-financial-conflicts-of-interest-in-federally-sponsored-research-activities.md` — policy has zero relationship edges — link_graph.py found no authority citation (or naming pair) to resolve; add/verify one manually
+- `agencies/oregon-health-authority/policies/oha-irb-is-my-study-an-applicable-clinical-trial-as-defined-by-42-cfr-11.md` — policy has zero relationship edges — link_graph.py found no authority citation (or naming pair) to resolve; add/verify one manually
+- `agencies/oregon-health-authority/policies/oha-irb-policy-and-procedures-for-addressing-allegations-of-research-misconduct.md` — policy has zero relationship edges — link_graph.py found no authority citation (or naming pair) to resolve; add/verify one manually
 - `agencies/oregon-health-authority/policies/oha-irb-protocol-deviations-and-noncompliance.md` — policy has zero relationship edges — link_graph.py found no authority citation (or naming pair) to resolve; add/verify one manually
 - `agencies/oregon-health-authority/policies/oha-irb-unanticipated-problems-and-adverse-events.md` — policy has zero relationship edges — link_graph.py found no authority citation (or naming pair) to resolve; add/verify one manually
 - `agencies/oregon-health-authority/policies/oha-ispo-090-005.md` — policy has zero relationship edges — link_graph.py found no authority citation (or naming pair) to resolve; add/verify one manually
@@ -284,19 +285,18 @@ The document prints a different date than its listing of record (known site typo
 - `rules/114/ (20 rules)` — correct non-links — 20 cite only chapter-level authority (no section to link to); per-rule detail in each file's legal_authority
 - `rules/115/ (91 rules)` — correct non-links — 91 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/122/ (9 rules)` — correct non-links — 1 cite only chapter-level authority (no section to link to); 8 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
-- `rules/123/ (206 rules)` — correct non-links — 2 cite only chapter-level authority (no section to link to); 204 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
-- `rules/125/ (65 rules)` — correct non-links — 39 cite only chapter-level authority (no section to link to); 26 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
+- `rules/123/ (211 rules)` — correct non-links — 2 cite only chapter-level authority (no section to link to); 209 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
+- `rules/125/ (77 rules)` — correct non-links — 39 cite only chapter-level authority (no section to link to); 38 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/125/075/oar-125-075-0000.md` — rule has zero relationship edges — link_graph.py found no authority citation (or naming pair) to resolve; add/verify one manually
 - `rules/128/ (15 rules)` — correct non-links — 9 cite only chapter-level authority (no section to link to); 6 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/137/ (125 rules)` — correct non-links — 10 cite only chapter-level authority (no section to link to); 115 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
-- `rules/141/ (243 rules)` — correct non-links — 107 cite only chapter-level authority (no section to link to); 136 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
-- `rules/150/ (44 rules)` — correct non-links — 44 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
+- `rules/141/ (242 rules)` — correct non-links — 107 cite only chapter-level authority (no section to link to); 135 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
+- `rules/150/ (45 rules)` — correct non-links — 45 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/160/ (64 rules)` — correct non-links — 64 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/161/ (34 rules)` — correct non-links — 34 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/162/ (4 rules)` — correct non-links — 1 cite only chapter-level authority (no section to link to); 3 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/165/ (25 rules)` — correct non-links — 25 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/165/014/oar-165-014-0090.md` — rule has zero relationship edges — link_graph.py found no authority citation (or naming pair) to resolve; add/verify one manually
-- `rules/165/016/oar-165-016-9901.md` — rule has zero relationship edges — link_graph.py found no authority citation (or naming pair) to resolve; add/verify one manually
 - `rules/165/020/oar-165-020-0125-v25304.md` — rule has zero relationship edges — link_graph.py found no authority citation (or naming pair) to resolve; add/verify one manually
 - `rules/165/020/oar-165-020-0125-v25305.md` — rule has zero relationship edges — link_graph.py found no authority citation (or naming pair) to resolve; add/verify one manually
 - `rules/165/020/oar-165-020-0125-v25309.md` — rule has zero relationship edges — link_graph.py found no authority citation (or naming pair) to resolve; add/verify one manually
@@ -304,27 +304,27 @@ The document prints a different date than its listing of record (known site typo
 - `rules/165/020/oar-165-020-0125-v25315.md` — rule has zero relationship edges — link_graph.py found no authority citation (or naming pair) to resolve; add/verify one manually
 - `rules/165/020/oar-165-020-0125-v25319.md` — rule has zero relationship edges — link_graph.py found no authority citation (or naming pair) to resolve; add/verify one manually
 - `rules/165/020/oar-165-020-0125-v25321.md` — rule has zero relationship edges — link_graph.py found no authority citation (or naming pair) to resolve; add/verify one manually
-- `rules/166/ (93 rules)` — correct non-links — 79 cite only chapter-level authority (no section to link to); 14 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
+- `rules/166/ (84 rules)` — correct non-links — 79 cite only chapter-level authority (no section to link to); 5 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/167/ (20 rules)` — correct non-links — 3 cite only chapter-level authority (no section to link to); 17 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/170/ (17 rules)` — correct non-links — 17 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/171/ (3 rules)` — correct non-links — 3 cite only chapter-level authority (no section to link to); per-rule detail in each file's legal_authority
 - `rules/173/ (23 rules)` — correct non-links — 23 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
-- `rules/177/ (35 rules)` — correct non-links — 35 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
+- `rules/177/ (42 rules)` — correct non-links — 42 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/199/ (5 rules)` — correct non-links — 5 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/213/ (56 rules)` — correct non-links — 56 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/230/ (48 rules)` — correct non-links — 1 cite only chapter-level authority (no section to link to); 47 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
-- `rules/250/ (51 rules)` — correct non-links — 25 cite only chapter-level authority (no section to link to); 26 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
+- `rules/250/ (52 rules)` — correct non-links — 25 cite only chapter-level authority (no section to link to); 27 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/250/010/oar-250-010-0430.md` — rule has zero relationship edges — link_graph.py found no authority citation (or naming pair) to resolve; add/verify one manually
-- `rules/255/ (22 rules)` — correct non-links — 4 cite only chapter-level authority (no section to link to); 18 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
+- `rules/255/ (18 rules)` — correct non-links — 3 cite only chapter-level authority (no section to link to); 15 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/255/075/oar-255-075-0073.md` — rule has zero relationship edges — link_graph.py found no authority citation (or naming pair) to resolve; add/verify one manually
-- `rules/257/ (52 rules)` — correct non-links — 1 cite only chapter-level authority (no section to link to); 51 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
+- `rules/257/ (59 rules)` — correct non-links — 1 cite only chapter-level authority (no section to link to); 58 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/259/ (4 rules)` — correct non-links — 4 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/265/ (2 rules)` — correct non-links — 2 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
-- `rules/274/ (54 rules)` — correct non-links — 16 cite only chapter-level authority (no section to link to); 38 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
+- `rules/274/ (64 rules)` — correct non-links — 16 cite only chapter-level authority (no section to link to); 48 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/291/ (23 rules)` — correct non-links — 23 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
-- `rules/309/ (54 rules)` — correct non-links — 54 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
+- `rules/309/ (56 rules)` — correct non-links — 56 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/325/ (77 rules)` — correct non-links — 77 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
-- `rules/330/ (228 rules)` — correct non-links — 82 cite only chapter-level authority (no section to link to); 146 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
+- `rules/330/ (231 rules)` — correct non-links — 82 cite only chapter-level authority (no section to link to); 149 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/330/067/oar-330-067-0067.md` — rule has zero relationship edges — link_graph.py found no authority citation (or naming pair) to resolve; add/verify one manually
 - `rules/331/ (14 rules)` — correct non-links — 1 cite only chapter-level authority (no section to link to); 13 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/332/ (1 rules)` — correct non-links — 1 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
@@ -335,7 +335,7 @@ The document prints a different date than its listing of record (known site typo
 - `rules/337/ (8 rules)` — correct non-links — 1 cite only chapter-level authority (no section to link to); 7 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/339/ (11 rules)` — correct non-links — 11 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/340/ (305 rules)` — correct non-links — 37 cite only chapter-level authority (no section to link to); 268 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
-- `rules/345/ (29 rules)` — correct non-links — 29 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
+- `rules/345/ (31 rules)` — correct non-links — 31 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/350/ (146 rules)` — correct non-links — 146 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/350/011/oar-350-011-0005.md` — rule has zero relationship edges — link_graph.py found no authority citation (or naming pair) to resolve; add/verify one manually
 - `rules/350/013/oar-350-013-0001.md` — rule has zero relationship edges — link_graph.py found no authority citation (or naming pair) to resolve; add/verify one manually
@@ -343,7 +343,7 @@ The document prints a different date than its listing of record (known site typo
 - `rules/409/ (27 rules)` — correct non-links — 27 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/409/015/oar-409-015-0022.md` — rule has zero relationship edges — link_graph.py found no authority citation (or naming pair) to resolve; add/verify one manually
 - `rules/410/ (98 rules)` — correct non-links — 98 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
-- `rules/411/ (6 rules)` — correct non-links — 6 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
+- `rules/411/ (8 rules)` — correct non-links — 8 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/411/340/oar-411-340-0135.md` — rule has zero relationship edges — link_graph.py found no authority citation (or naming pair) to resolve; add/verify one manually
 - `rules/413/ (54 rules)` — correct non-links — 54 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/414/ (146 rules)` — correct non-links — 19 cite only chapter-level authority (no section to link to); 127 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
@@ -359,12 +359,12 @@ The document prints a different date than its listing of record (known site typo
 - `rules/440/ (7 rules)` — correct non-links — 1 cite only chapter-level authority (no section to link to); 6 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/441/ (62 rules)` — correct non-links — 1 cite only chapter-level authority (no section to link to); 61 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/459/ (41 rules)` — correct non-links — 3 cite only chapter-level authority (no section to link to); 38 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
-- `rules/461/ (35 rules)` — correct non-links — 35 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
+- `rules/461/ (34 rules)` — correct non-links — 34 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/462/ (4 rules)` — correct non-links — 1 cite only chapter-level authority (no section to link to); 3 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/471/ (9 rules)` — correct non-links — 2 cite only chapter-level authority (no section to link to); 7 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/543/ (5 rules)` — correct non-links — 4 cite only chapter-level authority (no section to link to); 1 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/573/ (10 rules)` — correct non-links — 10 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
-- `rules/575/ (119 rules)` — correct non-links — 78 cite only chapter-level authority (no section to link to); 41 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
+- `rules/575/ (141 rules)` — correct non-links — 79 cite only chapter-level authority (no section to link to); 62 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/581/ (274 rules)` — correct non-links — 18 cite only chapter-level authority (no section to link to); 256 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/582/ (1 rules)` — correct non-links — 1 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/583/ (5 rules)` — correct non-links — 5 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
@@ -372,7 +372,7 @@ The document prints a different date than its listing of record (known site typo
 - `rules/585/ (2 rules)` — correct non-links — 2 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/586/ (27 rules)` — correct non-links — 20 cite only chapter-level authority (no section to link to); 7 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/589/ (2 rules)` — correct non-links — 2 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
-- `rules/603/ (172 rules)` — correct non-links — 63 cite only chapter-level authority (no section to link to); 109 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
+- `rules/603/ (173 rules)` — correct non-links — 64 cite only chapter-level authority (no section to link to); 109 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/603/011/oar-603-011-0345.md` — rule has zero relationship edges — link_graph.py found no authority citation (or naming pair) to resolve; add/verify one manually
 - `rules/603/011/oar-603-011-0540.md` — rule has zero relationship edges — link_graph.py found no authority citation (or naming pair) to resolve; add/verify one manually
 - `rules/604/ (7 rules)` — correct non-links — 1 cite only chapter-level authority (no section to link to); 6 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
@@ -403,7 +403,7 @@ The document prints a different date than its listing of record (known site typo
 - `rules/656/ (10 rules)` — correct non-links — 3 cite only chapter-level authority (no section to link to); 7 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/657/ (8 rules)` — correct non-links — 2 cite only chapter-level authority (no section to link to); 6 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/658/ (6 rules)` — correct non-links — 6 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
-- `rules/660/ (82 rules)` — correct non-links — 4 cite only chapter-level authority (no section to link to); 78 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
+- `rules/660/ (53 rules)` — correct non-links — 4 cite only chapter-level authority (no section to link to); 49 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/660/001/oar-660-001-0105.md` — rule has zero relationship edges — link_graph.py found no authority citation (or naming pair) to resolve; add/verify one manually
 - `rules/661/ (2 rules)` — correct non-links — 2 cite only chapter-level authority (no section to link to); per-rule detail in each file's legal_authority
 - `rules/664/ (11 rules)` — correct non-links — 1 cite only chapter-level authority (no section to link to); 10 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
@@ -411,21 +411,21 @@ The document prints a different date than its listing of record (known site typo
 - `rules/669/ (10 rules)` — correct non-links — 3 cite only chapter-level authority (no section to link to); 7 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/670/ (8 rules)` — correct non-links — 1 cite only chapter-level authority (no section to link to); 7 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/678/ (15 rules)` — correct non-links — 11 cite only chapter-level authority (no section to link to); 4 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
-- `rules/690/ (462 rules)` — correct non-links — 271 cite only chapter-level authority (no section to link to); 191 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
+- `rules/690/ (475 rules)` — correct non-links — 271 cite only chapter-level authority (no section to link to); 204 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/690/040/oar-690-040-0000.md` — rule has zero relationship edges — link_graph.py found no authority citation (or naming pair) to resolve; add/verify one manually
 - `rules/695/ (7 rules)` — correct non-links — 7 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/698/ (4 rules)` — correct non-links — 4 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/705/ (18 rules)` — correct non-links — 18 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/715/ (15 rules)` — correct non-links — 15 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/731/ (69 rules)` — correct non-links — 69 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
-- `rules/732/ (42 rules)` — correct non-links — 42 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
+- `rules/732/ (43 rules)` — correct non-links — 43 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/733/ (4 rules)` — correct non-links — 4 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/734/ (25 rules)` — correct non-links — 1 cite only chapter-level authority (no section to link to); 24 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
-- `rules/735/ (24 rules)` — correct non-links — 1 cite only chapter-level authority (no section to link to); 23 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
-- `rules/736/ (70 rules)` — correct non-links — 1 cite only chapter-level authority (no section to link to); 69 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
+- `rules/735/ (23 rules)` — correct non-links — 1 cite only chapter-level authority (no section to link to); 22 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
+- `rules/736/ (117 rules)` — correct non-links — 1 cite only chapter-level authority (no section to link to); 116 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/737/ (10 rules)` — correct non-links — 10 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/738/ (9 rules)` — correct non-links — 4 cite only chapter-level authority (no section to link to); 5 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
-- `rules/740/ (9 rules)` — correct non-links — 1 cite only chapter-level authority (no section to link to); 8 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
+- `rules/740/ (8 rules)` — correct non-links — 8 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/741/ (17 rules)` — correct non-links — 2 cite only chapter-level authority (no section to link to); 15 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/801/ (16 rules)` — correct non-links — 16 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/804/ (7 rules)` — correct non-links — 1 cite only chapter-level authority (no section to link to); 6 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
@@ -436,12 +436,12 @@ The document prints a different date than its listing of record (known site typo
 - `rules/809/ (7 rules)` — correct non-links — 6 cite only chapter-level authority (no section to link to); 1 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/811/ (10 rules)` — correct non-links — 6 cite only chapter-level authority (no section to link to); 4 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/812/ (56 rules)` — correct non-links — 56 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
-- `rules/813/ (100 rules)` — correct non-links — 100 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
+- `rules/813/ (122 rules)` — correct non-links — 122 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/817/ (6 rules)` — correct non-links — 3 cite only chapter-level authority (no section to link to); 3 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/818/ (14 rules)` — correct non-links — 11 cite only chapter-level authority (no section to link to); 3 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/820/ (1 rules)` — correct non-links — 1 cite only chapter-level authority (no section to link to); per-rule detail in each file's legal_authority
 - `rules/830/ (1 rules)` — correct non-links — 1 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
-- `rules/833/ (7 rules)` — correct non-links — 1 cite only chapter-level authority (no section to link to); 6 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
+- `rules/833/ (8 rules)` — correct non-links — 1 cite only chapter-level authority (no section to link to); 7 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/836/ (199 rules)` — correct non-links — 10 cite only chapter-level authority (no section to link to); 189 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/836/010/oar-836-010-0014.md` — rule has zero relationship edges — link_graph.py found no authority citation (or naming pair) to resolve; add/verify one manually
 - `rules/836/052/oar-836-052-0225.md` — rule has zero relationship edges — link_graph.py found no authority citation (or naming pair) to resolve; add/verify one manually
@@ -452,8 +452,8 @@ The document prints a different date than its listing of record (known site typo
 - `rules/847/ (24 rules)` — correct non-links — 1 cite only chapter-level authority (no section to link to); 23 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/848/ (4 rules)` — correct non-links — 4 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/850/ (16 rules)` — correct non-links — 11 cite only chapter-level authority (no section to link to); 5 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
-- `rules/851/ (73 rules)` — correct non-links — 73 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
-- `rules/852/ (3 rules)` — correct non-links — 3 cite only chapter-level authority (no section to link to); per-rule detail in each file's legal_authority
+- `rules/851/ (74 rules)` — correct non-links — 74 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
+- `rules/852/ (5 rules)` — correct non-links — 5 cite only chapter-level authority (no section to link to); per-rule detail in each file's legal_authority
 - `rules/855/ (150 rules)` — correct non-links — 15 cite only chapter-level authority (no section to link to); 135 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/856/ (5 rules)` — correct non-links — 2 cite only chapter-level authority (no section to link to); 3 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/858/ (6 rules)` — correct non-links — 6 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
@@ -462,8 +462,8 @@ The document prints a different date than its listing of record (known site typo
 - `rules/860/ (51 rules)` — correct non-links — 11 cite only chapter-level authority (no section to link to); 40 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/863/ (48 rules)` — correct non-links — 1 cite only chapter-level authority (no section to link to); 47 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/875/ (6 rules)` — correct non-links — 6 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
-- `rules/877/ (3 rules)` — correct non-links — 1 cite only chapter-level authority (no section to link to); 2 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
-- `rules/918/ (35 rules)` — correct non-links — 35 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
+- `rules/877/ (4 rules)` — correct non-links — 1 cite only chapter-level authority (no section to link to); 3 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
+- `rules/918/ (36 rules)` — correct non-links — 36 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/943/ (26 rules)` — correct non-links — 26 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/944/ (3 rules)` — correct non-links — 3 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/945/ (10 rules)` — correct non-links — 10 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
@@ -492,11 +492,53 @@ ORS catalog entries whose section text couldn't be found in the chapter HTML (li
 - `ORS 569.150` — no section in force and no repealed-section stub is printed under this number: no paragraph of the c
 - `ORS 701.900` — the chapter page prints this number only as the bracket stub of a repealed or renumbered section; no
 
-## Rules the Oregon Bulletin took out of force — verify each (83)
+## Rules the Oregon Bulletin took out of force — verify each (223)
 
-The Bulletin is the official monthly digest of rule filings, and these are the rules it repealed or suspended that this corpus holds. Per ADR 0006 the document is MARKED and KEPT: every citation pointing at it still resolves, and its `status` frontmatter now says it is not current text. An amendment is a text refresh that re-ingests on its own; a claim about legal FORCE is not applied silently, which is why these are listed here. A SUSPENSION IS NOT A REPEAL — every suspension Oregon files carries an end date, so check whether one has lapsed before treating the rule as gone. Derived from `_meta/catalog/oar.yml` (`legal_status`), written by `python3 src/legal_status.py --mark`; verify each against the bulletin named beside it and record the review in the file.
+The Bulletin is the official monthly digest of rule filings, and these are the rules it repealed or suspended that this corpus holds. Per ADR 0006 the document is MARKED and KEPT: every citation pointing at it still resolves, and its `status` frontmatter now says it is not current text. An amendment is a text refresh that re-ingests on its own; a claim about legal FORCE is not applied silently, which is why these are listed here. A SUSPENSION IS NOT A REPEAL — a line names its last day where the filing states one, and `python3 src/legal_status.py --mark` takes the mark back once a Bulletin is read after that day. Derived from `_meta/catalog/oar.yml` (`legal_status`), written by `python3 src/legal_status.py --mark`; verify each against the bulletin named beside it and record the review in the file.
 
-- `OAR 165-002-0010` — suspend — the document is stamped `status: superseded` and stays retrievable; filed in August 2026 (bulltnRsn=1761)
+- `OAR 123-025-0012` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in October 2026 (bulltnRsn=1801)
+- `OAR 123-025-0016` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in October 2026 (bulltnRsn=1801)
+- `OAR 123-025-0017` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in October 2026 (bulltnRsn=1801)
+- `OAR 123-025-0023` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in October 2026 (bulltnRsn=1801)
+- `OAR 125-045-0210` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in September 2026 (bulltnRsn=1781)
+- `OAR 125-045-0211` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in September 2026 (bulltnRsn=1781)
+- `OAR 125-045-0212` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in September 2026 (bulltnRsn=1781)
+- `OAR 125-045-0213` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in September 2026 (bulltnRsn=1781)
+- `OAR 125-045-0214` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in September 2026 (bulltnRsn=1781)
+- `OAR 125-045-0221` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in September 2026 (bulltnRsn=1781)
+- `OAR 125-045-0222` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in September 2026 (bulltnRsn=1781)
+- `OAR 125-045-0230` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in September 2026 (bulltnRsn=1781)
+- `OAR 125-045-0235` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in September 2026 (bulltnRsn=1781)
+- `OAR 125-045-0240` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in September 2026 (bulltnRsn=1781)
+- `OAR 125-045-0255` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in September 2026 (bulltnRsn=1781)
+- `OAR 125-045-0270` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in September 2026 (bulltnRsn=1781)
+- `OAR 150-358-0500` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in September 2026 (bulltnRsn=1781)
+- `OAR 165-002-0010` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in December 2026 (bulltnRsn=1841)
+- `OAR 165-007-2020` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in December 2026 (bulltnRsn=1841)
+- `OAR 167-060-0100` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in October 2026 (bulltnRsn=1801)
+- `OAR 167-060-0110` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in October 2026 (bulltnRsn=1801)
+- `OAR 167-060-0120` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in October 2026 (bulltnRsn=1801)
+- `OAR 177-083-0000` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in October 2026 (bulltnRsn=1801)
+- `OAR 177-083-0010` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in October 2026 (bulltnRsn=1801)
+- `OAR 177-083-0020` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in October 2026 (bulltnRsn=1801)
+- `OAR 177-083-0030` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in October 2026 (bulltnRsn=1801)
+- `OAR 177-083-0040` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in October 2026 (bulltnRsn=1801)
+- `OAR 177-083-0050` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in October 2026 (bulltnRsn=1801)
+- `OAR 177-083-0060` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in October 2026 (bulltnRsn=1801)
+- `OAR 177-083-0070` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in October 2026 (bulltnRsn=1801)
+- `OAR 257-030-0040` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in October 2026 (bulltnRsn=1801)
+- `OAR 257-030-0050` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in October 2026 (bulltnRsn=1801)
+- `OAR 257-030-0060` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in October 2026 (bulltnRsn=1801)
+- `OAR 257-030-0070` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in October 2026 (bulltnRsn=1801)
+- `OAR 257-030-0080` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in October 2026 (bulltnRsn=1801)
+- `OAR 257-030-0090` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in October 2026 (bulltnRsn=1801)
+- `OAR 257-030-0100` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in October 2026 (bulltnRsn=1801)
+- `OAR 309-035-0275` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in December 2026 (bulltnRsn=1841)
+- `OAR 330-118-0030` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in November 2026 (bulltnRsn=1821)
+- `OAR 330-118-0050` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in November 2026 (bulltnRsn=1821)
+- `OAR 330-118-0055` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in November 2026 (bulltnRsn=1821)
+- `OAR 345-026-0005` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in December 2026 (bulltnRsn=1841)
+- `OAR 345-026-0010` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in December 2026 (bulltnRsn=1841)
 - `OAR 350-011-0001` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in August 2026 (bulltnRsn=1761)
 - `OAR 350-011-0003` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in August 2026 (bulltnRsn=1761)
 - `OAR 350-011-0004` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in August 2026 (bulltnRsn=1761)
@@ -538,8 +580,84 @@ The Bulletin is the official monthly digest of rule filings, and these are the r
 - `OAR 350-016-0022` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in August 2026 (bulltnRsn=1761)
 - `OAR 350-016-0024` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in August 2026 (bulltnRsn=1761)
 - `OAR 350-016-0025` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in August 2026 (bulltnRsn=1761)
+- `OAR 411-020-0110` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in October 2026 (bulltnRsn=1801)
+- `OAR 411-328-0650` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in September 2026 (bulltnRsn=1781)
 - `OAR 461-135-0880` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in August 2026 (bulltnRsn=1761)
+- `OAR 575-001-0030` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in November 2026 (bulltnRsn=1821)
+- `OAR 575-001-0035` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in November 2026 (bulltnRsn=1821)
+- `OAR 575-038-0000` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in November 2026 (bulltnRsn=1821)
+- `OAR 575-038-0010` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in November 2026 (bulltnRsn=1821)
+- `OAR 575-038-0020` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in November 2026 (bulltnRsn=1821)
+- `OAR 575-038-0030` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in November 2026 (bulltnRsn=1821)
+- `OAR 575-038-0040` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in November 2026 (bulltnRsn=1821)
+- `OAR 575-045-0005` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in November 2026 (bulltnRsn=1821)
+- `OAR 575-050-0005` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in November 2026 (bulltnRsn=1821)
+- `OAR 575-050-0010` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in November 2026 (bulltnRsn=1821)
+- `OAR 575-050-0015` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in November 2026 (bulltnRsn=1821)
+- `OAR 575-050-0020` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in November 2026 (bulltnRsn=1821)
+- `OAR 575-050-0025` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in November 2026 (bulltnRsn=1821)
+- `OAR 575-050-0030` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in November 2026 (bulltnRsn=1821)
+- `OAR 575-050-0035` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in November 2026 (bulltnRsn=1821)
+- `OAR 575-050-0040` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in November 2026 (bulltnRsn=1821)
+- `OAR 575-050-0042` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in November 2026 (bulltnRsn=1821)
+- `OAR 575-050-0045` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in November 2026 (bulltnRsn=1821)
+- `OAR 575-050-0050` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in November 2026 (bulltnRsn=1821)
+- `OAR 575-071-0000` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in November 2026 (bulltnRsn=1821)
+- `OAR 575-071-0010` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in November 2026 (bulltnRsn=1821)
+- `OAR 575-071-0020` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in November 2026 (bulltnRsn=1821)
+- `OAR 575-071-0030` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in November 2026 (bulltnRsn=1821)
+- `OAR 575-071-0035` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in November 2026 (bulltnRsn=1821)
+- `OAR 575-071-0040` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in November 2026 (bulltnRsn=1821)
+- `OAR 575-071-0050` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in November 2026 (bulltnRsn=1821)
+- `OAR 575-071-0060` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in November 2026 (bulltnRsn=1821)
+- `OAR 575-071-0070` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in November 2026 (bulltnRsn=1821)
+- `OAR 575-072-0000` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in November 2026 (bulltnRsn=1821)
+- `OAR 575-072-0010` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in November 2026 (bulltnRsn=1821)
+- `OAR 575-072-0020` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in November 2026 (bulltnRsn=1821)
+- `OAR 575-072-0030` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in November 2026 (bulltnRsn=1821)
+- `OAR 575-072-0040` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in November 2026 (bulltnRsn=1821)
+- `OAR 575-072-0050` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in November 2026 (bulltnRsn=1821)
+- `OAR 575-072-0060` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in November 2026 (bulltnRsn=1821)
+- `OAR 575-072-0070` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in November 2026 (bulltnRsn=1821)
+- `OAR 575-072-0080` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in November 2026 (bulltnRsn=1821)
+- `OAR 575-072-0090` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in November 2026 (bulltnRsn=1821)
+- `OAR 575-073-0000` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in November 2026 (bulltnRsn=1821)
+- `OAR 575-073-0010` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in November 2026 (bulltnRsn=1821)
+- `OAR 575-073-0020` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in November 2026 (bulltnRsn=1821)
+- `OAR 575-073-0030` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in November 2026 (bulltnRsn=1821)
+- `OAR 575-073-0035` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in November 2026 (bulltnRsn=1821)
+- `OAR 575-073-0040` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in November 2026 (bulltnRsn=1821)
+- `OAR 575-073-0050` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in November 2026 (bulltnRsn=1821)
+- `OAR 575-073-0060` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in November 2026 (bulltnRsn=1821)
+- `OAR 575-074-0000` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in November 2026 (bulltnRsn=1821)
+- `OAR 575-074-0005` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in November 2026 (bulltnRsn=1821)
+- `OAR 575-074-0010` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in November 2026 (bulltnRsn=1821)
+- `OAR 575-074-0015` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in November 2026 (bulltnRsn=1821)
+- `OAR 575-074-0020` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in November 2026 (bulltnRsn=1821)
+- `OAR 575-074-0025` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in November 2026 (bulltnRsn=1821)
+- `OAR 575-074-0030` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in November 2026 (bulltnRsn=1821)
+- `OAR 575-085-0000` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in November 2026 (bulltnRsn=1821)
+- `OAR 575-085-0020` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in November 2026 (bulltnRsn=1821)
+- `OAR 575-085-0030` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in November 2026 (bulltnRsn=1821)
+- `OAR 575-085-0040` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in November 2026 (bulltnRsn=1821)
+- `OAR 575-085-0050` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in November 2026 (bulltnRsn=1821)
+- `OAR 575-085-0060` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in November 2026 (bulltnRsn=1821)
+- `OAR 575-085-0070` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in November 2026 (bulltnRsn=1821)
+- `OAR 603-047-0500` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in October 2026 (bulltnRsn=1801)
+- `OAR 603-052-0884` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in December 2026 (bulltnRsn=1841)
+- `OAR 690-320-0010` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in October 2026 (bulltnRsn=1801)
+- `OAR 690-320-0020` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in October 2026 (bulltnRsn=1801)
+- `OAR 690-320-0030` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in October 2026 (bulltnRsn=1801)
+- `OAR 690-320-0040` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in October 2026 (bulltnRsn=1801)
+- `OAR 690-320-0050` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in October 2026 (bulltnRsn=1801)
+- `OAR 690-330-0040` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in October 2026 (bulltnRsn=1801)
 - `OAR 695-046-0195` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in August 2026 (bulltnRsn=1761)
+- `OAR 735-063-0265` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in September 2026 (bulltnRsn=1781)
+- `OAR 735-063-0268` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in September 2026 (bulltnRsn=1781)
+- `OAR 736-006-0121` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in October 2026 (bulltnRsn=1801)
+- `OAR 736-147-0050` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in November 2026 (bulltnRsn=1821)
+- `OAR 736-147-0060` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in November 2026 (bulltnRsn=1821)
+- `OAR 740-015-0050` — suspend through 2027-02-20 — the document is stamped `status: superseded` and stays retrievable; filed in September 2026 (bulltnRsn=1781)
 - `OAR 813-001-0002` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in August 2026 (bulltnRsn=1761)
 - `OAR 813-001-0003` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in August 2026 (bulltnRsn=1761)
 - `OAR 813-001-0007` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in August 2026 (bulltnRsn=1761)
@@ -549,30 +667,52 @@ The Bulletin is the official monthly digest of rule filings, and these are the r
 - `OAR 813-005-0020` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in August 2026 (bulltnRsn=1761)
 - `OAR 813-005-0060` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in August 2026 (bulltnRsn=1761)
 - `OAR 813-005-0070` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in August 2026 (bulltnRsn=1761)
-- `OAR 813-012-0080` — suspend — the document is stamped `status: superseded` and stays retrievable; filed in August 2026 (bulltnRsn=1761)
-- `OAR 813-012-0100` — suspend — the document is stamped `status: superseded` and stays retrievable; filed in August 2026 (bulltnRsn=1761)
-- `OAR 813-012-0120` — suspend — the document is stamped `status: superseded` and stays retrievable; filed in August 2026 (bulltnRsn=1761)
-- `OAR 813-012-0140` — suspend — the document is stamped `status: superseded` and stays retrievable; filed in August 2026 (bulltnRsn=1761)
-- `OAR 813-012-0150` — suspend — the document is stamped `status: superseded` and stays retrievable; filed in August 2026 (bulltnRsn=1761)
-- `OAR 813-012-0160` — suspend — the document is stamped `status: superseded` and stays retrievable; filed in August 2026 (bulltnRsn=1761)
-- `OAR 813-012-0180` — suspend — the document is stamped `status: superseded` and stays retrievable; filed in August 2026 (bulltnRsn=1761)
-- `OAR 813-030-0020` — suspend — the document is stamped `status: superseded` and stays retrievable; filed in August 2026 (bulltnRsn=1761)
-- `OAR 813-030-0032` — suspend — the document is stamped `status: superseded` and stays retrievable; filed in August 2026 (bulltnRsn=1761)
-- `OAR 813-030-0040` — suspend — the document is stamped `status: superseded` and stays retrievable; filed in August 2026 (bulltnRsn=1761)
-- `OAR 813-030-0044` — suspend — the document is stamped `status: superseded` and stays retrievable; filed in August 2026 (bulltnRsn=1761)
-- `OAR 813-030-0060` — suspend — the document is stamped `status: superseded` and stays retrievable; filed in August 2026 (bulltnRsn=1761)
-- `OAR 813-030-0066` — suspend — the document is stamped `status: superseded` and stays retrievable; filed in August 2026 (bulltnRsn=1761)
-- `OAR 813-030-0067` — suspend — the document is stamped `status: superseded` and stays retrievable; filed in August 2026 (bulltnRsn=1761)
-- `OAR 813-030-0070` — suspend — the document is stamped `status: superseded` and stays retrievable; filed in August 2026 (bulltnRsn=1761)
-- `OAR 813-060-0025` — suspend — the document is stamped `status: superseded` and stays retrievable; filed in August 2026 (bulltnRsn=1761)
-- `OAR 813-060-0030` — suspend — the document is stamped `status: superseded` and stays retrievable; filed in August 2026 (bulltnRsn=1761)
-- `OAR 813-060-0031` — suspend — the document is stamped `status: superseded` and stays retrievable; filed in August 2026 (bulltnRsn=1761)
-- `OAR 813-060-0032` — suspend — the document is stamped `status: superseded` and stays retrievable; filed in August 2026 (bulltnRsn=1761)
-- `OAR 813-060-0036` — suspend — the document is stamped `status: superseded` and stays retrievable; filed in August 2026 (bulltnRsn=1761)
-- `OAR 813-060-0038` — suspend — the document is stamped `status: superseded` and stays retrievable; filed in August 2026 (bulltnRsn=1761)
-- `OAR 813-060-0040` — suspend — the document is stamped `status: superseded` and stays retrievable; filed in August 2026 (bulltnRsn=1761)
-- `OAR 813-060-0044` — suspend — the document is stamped `status: superseded` and stays retrievable; filed in August 2026 (bulltnRsn=1761)
-- `OAR 813-060-0045` — suspend — the document is stamped `status: superseded` and stays retrievable; filed in August 2026 (bulltnRsn=1761)
+- `OAR 813-012-0080` — suspend through 2027-01-08 — the document is stamped `status: superseded` and stays retrievable; filed in August 2026 (bulltnRsn=1761)
+- `OAR 813-012-0100` — suspend through 2027-01-08 — the document is stamped `status: superseded` and stays retrievable; filed in August 2026 (bulltnRsn=1761)
+- `OAR 813-012-0120` — suspend through 2027-01-08 — the document is stamped `status: superseded` and stays retrievable; filed in August 2026 (bulltnRsn=1761)
+- `OAR 813-012-0140` — suspend through 2027-01-08 — the document is stamped `status: superseded` and stays retrievable; filed in August 2026 (bulltnRsn=1761)
+- `OAR 813-012-0150` — suspend through 2027-01-08 — the document is stamped `status: superseded` and stays retrievable; filed in August 2026 (bulltnRsn=1761)
+- `OAR 813-012-0160` — suspend through 2027-01-08 — the document is stamped `status: superseded` and stays retrievable; filed in August 2026 (bulltnRsn=1761)
+- `OAR 813-012-0180` — suspend through 2027-01-08 — the document is stamped `status: superseded` and stays retrievable; filed in August 2026 (bulltnRsn=1761)
+- `OAR 813-015-0001` — suspend through 2027-03-19 — the document is stamped `status: superseded` and stays retrievable; filed in October 2026 (bulltnRsn=1801)
+- `OAR 813-015-0006` — suspend through 2027-03-19 — the document is stamped `status: superseded` and stays retrievable; filed in October 2026 (bulltnRsn=1801)
+- `OAR 813-015-0011` — suspend through 2027-03-19 — the document is stamped `status: superseded` and stays retrievable; filed in October 2026 (bulltnRsn=1801)
+- `OAR 813-015-0016` — suspend through 2027-03-19 — the document is stamped `status: superseded` and stays retrievable; filed in October 2026 (bulltnRsn=1801)
+- `OAR 813-015-0021` — suspend through 2027-03-19 — the document is stamped `status: superseded` and stays retrievable; filed in October 2026 (bulltnRsn=1801)
+- `OAR 813-015-0026` — suspend through 2027-03-19 — the document is stamped `status: superseded` and stays retrievable; filed in October 2026 (bulltnRsn=1801)
+- `OAR 813-015-0031` — suspend through 2027-03-19 — the document is stamped `status: superseded` and stays retrievable; filed in October 2026 (bulltnRsn=1801)
+- `OAR 813-015-0035` — suspend through 2027-03-19 — the document is stamped `status: superseded` and stays retrievable; filed in October 2026 (bulltnRsn=1801)
+- `OAR 813-015-0040` — suspend through 2027-03-19 — the document is stamped `status: superseded` and stays retrievable; filed in October 2026 (bulltnRsn=1801)
+- `OAR 813-015-0045` — suspend through 2027-03-19 — the document is stamped `status: superseded` and stays retrievable; filed in October 2026 (bulltnRsn=1801)
+- `OAR 813-015-0050` — suspend through 2027-03-19 — the document is stamped `status: superseded` and stays retrievable; filed in October 2026 (bulltnRsn=1801)
+- `OAR 813-030-0020` — suspend through 2027-01-08 — the document is stamped `status: superseded` and stays retrievable; filed in August 2026 (bulltnRsn=1761)
+- `OAR 813-030-0032` — suspend through 2027-01-08 — the document is stamped `status: superseded` and stays retrievable; filed in August 2026 (bulltnRsn=1761)
+- `OAR 813-030-0040` — suspend through 2027-01-08 — the document is stamped `status: superseded` and stays retrievable; filed in August 2026 (bulltnRsn=1761)
+- `OAR 813-030-0044` — suspend through 2027-01-08 — the document is stamped `status: superseded` and stays retrievable; filed in August 2026 (bulltnRsn=1761)
+- `OAR 813-030-0060` — suspend through 2027-01-08 — the document is stamped `status: superseded` and stays retrievable; filed in August 2026 (bulltnRsn=1761)
+- `OAR 813-030-0066` — suspend through 2027-01-08 — the document is stamped `status: superseded` and stays retrievable; filed in August 2026 (bulltnRsn=1761)
+- `OAR 813-030-0067` — suspend through 2027-01-08 — the document is stamped `status: superseded` and stays retrievable; filed in August 2026 (bulltnRsn=1761)
+- `OAR 813-030-0070` — suspend through 2027-01-08 — the document is stamped `status: superseded` and stays retrievable; filed in August 2026 (bulltnRsn=1761)
+- `OAR 813-060-0025` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in November 2026 (bulltnRsn=1821)
+- `OAR 813-060-0030` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in November 2026 (bulltnRsn=1821)
+- `OAR 813-060-0031` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in November 2026 (bulltnRsn=1821)
+- `OAR 813-060-0032` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in November 2026 (bulltnRsn=1821)
+- `OAR 813-060-0036` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in November 2026 (bulltnRsn=1821)
+- `OAR 813-060-0038` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in November 2026 (bulltnRsn=1821)
+- `OAR 813-060-0040` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in November 2026 (bulltnRsn=1821)
+- `OAR 813-060-0044` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in November 2026 (bulltnRsn=1821)
+- `OAR 813-060-0045` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in November 2026 (bulltnRsn=1821)
+- `OAR 813-060-0047` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in November 2026 (bulltnRsn=1821)
+- `OAR 813-060-0055` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in November 2026 (bulltnRsn=1821)
+- `OAR 813-060-0056` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in November 2026 (bulltnRsn=1821)
+- `OAR 813-060-0061` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in November 2026 (bulltnRsn=1821)
+- `OAR 813-060-0062` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in November 2026 (bulltnRsn=1821)
+- `OAR 813-060-0065` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in November 2026 (bulltnRsn=1821)
+- `OAR 813-060-0070` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in November 2026 (bulltnRsn=1821)
+- `OAR 833-075-0040` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in September 2026 (bulltnRsn=1781)
+- `OAR 851-031-0065` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in September 2026 (bulltnRsn=1781)
+- `OAR 852-060-0065` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in December 2026 (bulltnRsn=1841)
+- `OAR 859-200-0148` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in September 2026 (bulltnRsn=1781)
 - `OAR 918-311-0060` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in August 2026 (bulltnRsn=1761)
 - `OAR 918-674-0025` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in August 2026 (bulltnRsn=1761)
 - `OAR 918-674-0033` — repeal — the document is stamped `status: repealed` and stays retrievable; filed in August 2026 (bulltnRsn=1761)
@@ -1474,6 +1614,7 @@ by directory:
 - `rules/123/001/`: 9 documents
 - `rules/123/005/`: 4 documents
 - `rules/123/006/`: 7 documents
+- `rules/123/007/`: 1 documents
 - `rules/123/008/`: 8 documents
 - `rules/123/009/`: 6 documents
 - `rules/123/011/`: 11 documents
@@ -1486,7 +1627,7 @@ by directory:
 - `rules/123/021/`: 19 documents
 - `rules/123/022/`: 6 documents
 - `rules/123/024/`: 5 documents
-- `rules/123/025/`: 10 documents
+- `rules/123/025/`: 13 documents
 - `rules/123/027/`: 11 documents
 - `rules/123/030/`: 7 documents
 - `rules/123/039/`: 12 documents
@@ -1525,6 +1666,7 @@ by directory:
 - `rules/123/142/`: 9 documents
 - `rules/123/165/`: 6 documents
 - `rules/123/200/`: 20 documents
+- `rules/123/250/`: 9 documents
 - `rules/123/300/`: 18 documents
 - `rules/123/400/`: 12 documents
 - `rules/123/401/`: 6 documents
@@ -1540,7 +1682,7 @@ by directory:
 - `rules/123/662/`: 7 documents
 - `rules/123/668/`: 21 documents
 - `rules/123/670/`: 14 documents
-- `rules/123/674/`: 64 documents
+- `rules/123/674/`: 65 documents
 - `rules/123/680/`: 5 documents
 - `rules/123/690/`: 21 documents
 - `rules/123/700/`: 13 documents
@@ -1556,7 +1698,7 @@ by directory:
 - `rules/125/030/`: 10 documents
 - `rules/125/035/`: 15 documents
 - `rules/125/040/`: 3 documents
-- `rules/125/045/`: 19 documents
+- `rules/125/045/`: 22 documents
 - `rules/125/050/`: 5 documents
 - `rules/125/055/`: 18 documents
 - `rules/125/060/`: 2 documents
@@ -1709,7 +1851,7 @@ by directory:
 - `rules/150/316/`: 146 documents
 - `rules/150/317/`: 104 documents
 - `rules/150/318/`: 5 documents
-- `rules/150/320/`: 13 documents
+- `rules/150/320/`: 14 documents
 - `rules/150/321/`: 44 documents
 - `rules/150/323/`: 49 documents
 - `rules/150/324/`: 6 documents
@@ -1780,7 +1922,7 @@ by directory:
 - `rules/166/200/`: 62 documents
 - `rules/166/300/`: 9 documents
 - `rules/166/350/`: 2 documents
-- `rules/166/400/`: 12 documents
+- `rules/166/400/`: 13 documents
 - `rules/166/450/`: 26 documents
 - `rules/166/475/`: 22 documents
 - `rules/166/500/`: 10 documents
@@ -1823,7 +1965,7 @@ by directory:
 - `rules/177/010/`: 16 documents
 - `rules/177/037/`: 8 documents
 - `rules/177/038/`: 27 documents
-- `rules/177/040/`: 30 documents
+- `rules/177/040/`: 31 documents
 - `rules/177/045/`: 5 documents
 - `rules/177/046/`: 20 documents
 - `rules/177/050/`: 8 documents
@@ -1899,7 +2041,7 @@ by directory:
 - `rules/250/011/`: 21 documents
 - `rules/250/014/`: 12 documents
 - `rules/250/015/`: 13 documents
-- `rules/250/016/`: 22 documents
+- `rules/250/016/`: 23 documents
 - `rules/250/017/`: 5 documents
 - `rules/250/018/`: 12 documents
 - `rules/250/020/`: 69 documents
@@ -1935,7 +2077,7 @@ by directory:
 - `rules/257/015/`: 11 documents
 - `rules/257/020/`: 1 documents
 - `rules/257/025/`: 6 documents
-- `rules/257/030/`: 15 documents
+- `rules/257/030/`: 23 documents
 - `rules/257/035/`: 1 documents
 - `rules/257/040/`: 4 documents
 - `rules/257/045/`: 5 documents
@@ -1984,6 +2126,7 @@ by directory:
 - `rules/274/030/`: 13 documents
 - `rules/274/031/`: 9 documents
 - `rules/274/032/`: 5 documents
+- `rules/274/034/`: 10 documents
 - `rules/274/035/`: 1 documents
 - `rules/274/036/`: 11 documents
 - `rules/274/037/`: 10 documents
@@ -2108,14 +2251,15 @@ by directory:
 - `rules/309/035/`: 35 documents
 - `rules/309/036/`: 8 documents
 - `rules/309/037/`: 3 documents
+- `rules/309/038/`: 11 documents
 - `rules/309/039/`: 8 documents
 - `rules/309/040/`: 36 documents
 - `rules/309/045/`: 28 documents
 - `rules/309/048/`: 9 documents
 - `rules/309/060/`: 15 documents
-- `rules/309/065/`: 7 documents
+- `rules/309/065/`: 8 documents
 - `rules/309/072/`: 7 documents
-- `rules/309/073/`: 22 documents
+- `rules/309/073/`: 38 documents
 - `rules/309/080/`: 6 documents
 - `rules/309/081/`: 11 documents
 - `rules/309/083/`: 7 documents
@@ -2236,6 +2380,9 @@ by directory:
 - `rules/331/720/`: 3 documents
 - `rules/331/735/`: 2 documents
 - `rules/331/740/`: 1 documents
+- `rules/331/755/`: 2 documents
+- `rules/331/765/`: 6 documents
+- `rules/331/770/`: 2 documents
 - `rules/331/800/`: 2 documents
 - `rules/331/810/`: 13 documents
 - `rules/331/820/`: 2 documents
@@ -2352,6 +2499,7 @@ by directory:
 - `rules/333/205/`: 5 documents
 - `rules/333/250/`: 29 documents
 - `rules/333/255/`: 23 documents
+- `rules/333/256/`: 13 documents
 - `rules/333/260/`: 8 documents
 - `rules/333/264/`: 11 documents
 - `rules/333/265/`: 28 documents
@@ -2508,7 +2656,7 @@ by directory:
 - `rules/340/234/`: 15 documents
 - `rules/340/236/`: 12 documents
 - `rules/340/238/`: 9 documents
-- `rules/340/239/`: 12 documents
+- `rules/340/239/`: 13 documents
 - `rules/340/240/`: 39 documents
 - `rules/340/242/`: 48 documents
 - `rules/340/244/`: 27 documents
@@ -2546,9 +2694,9 @@ by directory:
 - `rules/345/023/`: 4 documents
 - `rules/345/024/`: 20 documents
 - `rules/345/025/`: 3 documents
-- `rules/345/026/`: 14 documents
+- `rules/345/026/`: 15 documents
 - `rules/345/027/`: 26 documents
-- `rules/345/029/`: 21 documents
+- `rules/345/029/`: 22 documents
 - `rules/345/030/`: 2 documents
 - `rules/345/050/`: 19 documents
 - `rules/345/060/`: 13 documents
@@ -2662,7 +2810,7 @@ by directory:
 - `rules/411/017/`: 9 documents
 - `rules/411/018/`: 3 documents
 - `rules/411/019/`: 4 documents
-- `rules/411/020/`: 21 documents
+- `rules/411/020/`: 23 documents
 - `rules/411/025/`: 1 documents
 - `rules/411/026/`: 8 documents
 - `rules/411/027/`: 10 documents
@@ -2774,7 +2922,7 @@ by directory:
 - `rules/414/055/`: 4 documents
 - `rules/414/061/`: 17 documents
 - `rules/414/070/`: 19 documents
-- `rules/414/075/`: 7 documents
+- `rules/414/075/`: 8 documents
 - `rules/414/100/`: 5 documents
 - `rules/414/150/`: 11 documents
 - `rules/414/175/`: 41 documents
@@ -2819,6 +2967,7 @@ by directory:
 - `rules/416/050/`: 2 documents
 - `rules/416/060/`: 8 documents
 - `rules/416/070/`: 6 documents
+- `rules/416/080/`: 5 documents
 - `rules/416/100/`: 8 documents
 - `rules/416/105/`: 4 documents
 - `rules/416/106/`: 4 documents
@@ -3017,12 +3166,12 @@ by directory:
 - `rules/461/105/`: 13 documents
 - `rules/461/110/`: 10 documents
 - `rules/461/115/`: 21 documents
-- `rules/461/120/`: 16 documents
+- `rules/461/120/`: 17 documents
 - `rules/461/125/`: 8 documents
 - `rules/461/130/`: 7 documents
 - `rules/461/135/`: 101 documents
 - `rules/461/140/`: 16 documents
-- `rules/461/145/`: 103 documents
+- `rules/461/145/`: 104 documents
 - `rules/461/150/`: 9 documents
 - `rules/461/155/`: 37 documents
 - `rules/461/160/`: 33 documents
@@ -3044,6 +3193,7 @@ by directory:
 - `rules/462/110/`: 1 documents
 - `rules/462/120/`: 12 documents
 - `rules/462/130/`: 8 documents
+- `rules/462/135/`: 12 documents
 - `rules/462/140/`: 39 documents
 - `rules/462/150/`: 11 documents
 - `rules/462/160/`: 6 documents
@@ -3051,6 +3201,7 @@ by directory:
 - `rules/462/210/`: 4 documents
 - `rules/462/220/`: 13 documents
 - `rules/462/230/`: 2 documents
+- `rules/462/240/`: 1 documents
 - `rules/471/007/`: 5 documents
 - `rules/471/008/`: 1 documents
 - `rules/471/010/`: 20 documents
@@ -3111,8 +3262,8 @@ by directory:
 - `rules/581/017/`: 179 documents
 - `rules/581/018/`: 81 documents
 - `rules/581/020/`: 52 documents
-- `rules/581/021/`: 93 documents
-- `rules/581/022/`: 65 documents
+- `rules/581/021/`: 94 documents
+- `rules/581/022/`: 66 documents
 - `rules/581/023/`: 24 documents
 - `rules/581/024/`: 29 documents
 - `rules/581/025/`: 4 documents
@@ -3160,7 +3311,7 @@ by directory:
 - `rules/584/023/`: 3 documents
 - `rules/584/044/`: 9 documents
 - `rules/584/046/`: 8 documents
-- `rules/584/050/`: 18 documents
+- `rules/584/050/`: 19 documents
 - `rules/584/070/`: 20 documents
 - `rules/584/080/`: 12 documents
 - `rules/584/200/`: 13 documents
@@ -3200,10 +3351,10 @@ by directory:
 - `rules/603/008/`: 7 documents
 - `rules/603/009/`: 8 documents
 - `rules/603/010/`: 7 documents
-- `rules/603/011/`: 67 documents
+- `rules/603/011/`: 68 documents
 - `rules/603/012/`: 21 documents
 - `rules/603/013/`: 17 documents
-- `rules/603/014/`: 17 documents
+- `rules/603/014/`: 19 documents
 - `rules/603/015/`: 25 documents
 - `rules/603/017/`: 11 documents
 - `rules/603/018/`: 6 documents
@@ -3224,7 +3375,7 @@ by directory:
 - `rules/603/048/`: 57 documents
 - `rules/603/050/`: 8 documents
 - `rules/603/051/`: 122 documents
-- `rules/603/052/`: 99 documents
+- `rules/603/052/`: 102 documents
 - `rules/603/053/`: 9 documents
 - `rules/603/054/`: 19 documents
 - `rules/603/055/`: 2 documents
@@ -3376,7 +3527,7 @@ by directory:
 - `rules/635/040/`: 18 documents
 - `rules/635/041/`: 30 documents
 - `rules/635/042/`: 25 documents
-- `rules/635/043/`: 28 documents
+- `rules/635/043/`: 29 documents
 - `rules/635/044/`: 21 documents
 - `rules/635/045/`: 2 documents
 - `rules/635/046/`: 5 documents
@@ -3584,9 +3735,9 @@ by directory:
 - `rules/690/033/`: 13 documents
 - `rules/690/040/`: 1 documents
 - `rules/690/051/`: 35 documents
-- `rules/690/052/`: 17 documents
-- `rules/690/053/`: 11 documents
-- `rules/690/054/`: 9 documents
+- `rules/690/052/`: 18 documents
+- `rules/690/053/`: 12 documents
+- `rules/690/054/`: 10 documents
 - `rules/690/076/`: 8 documents
 - `rules/690/077/`: 33 documents
 - `rules/690/078/`: 12 documents
@@ -3618,7 +3769,7 @@ by directory:
 - `rules/690/315/`: 10 documents
 - `rules/690/320/`: 7 documents
 - `rules/690/325/`: 11 documents
-- `rules/690/330/`: 4 documents
+- `rules/690/330/`: 7 documents
 - `rules/690/340/`: 5 documents
 - `rules/690/350/`: 6 documents
 - `rules/690/380/`: 62 documents
@@ -3687,7 +3838,7 @@ by directory:
 - `rules/715/013/`: 11 documents
 - `rules/715/015/`: 2 documents
 - `rules/715/017/`: 2 documents
-- `rules/715/020/`: 1 documents
+- `rules/715/020/`: 2 documents
 - `rules/715/025/`: 24 documents
 - `rules/715/030/`: 11 documents
 - `rules/715/045/`: 36 documents
@@ -3722,7 +3873,7 @@ by directory:
 - `rules/732/030/`: 7 documents
 - `rules/732/035/`: 8 documents
 - `rules/732/040/`: 12 documents
-- `rules/732/042/`: 11 documents
+- `rules/732/042/`: 12 documents
 - `rules/732/044/`: 11 documents
 - `rules/733/001/`: 7 documents
 - `rules/733/030/`: 32 documents
@@ -3770,7 +3921,7 @@ by directory:
 - `rules/735/012/`: 1 documents
 - `rules/735/014/`: 1 documents
 - `rules/735/016/`: 7 documents
-- `rules/735/018/`: 19 documents
+- `rules/735/018/`: 20 documents
 - `rules/735/020/`: 15 documents
 - `rules/735/022/`: 15 documents
 - `rules/735/024/`: 15 documents
@@ -3779,7 +3930,7 @@ by directory:
 - `rules/735/030/`: 15 documents
 - `rules/735/032/`: 6 documents
 - `rules/735/034/`: 6 documents
-- `rules/735/040/`: 17 documents
+- `rules/735/040/`: 18 documents
 - `rules/735/042/`: 7 documents
 - `rules/735/046/`: 7 documents
 - `rules/735/048/`: 8 documents
@@ -3849,7 +4000,7 @@ by directory:
 - `rules/736/040/`: 42 documents
 - `rules/736/045/`: 34 documents
 - `rules/736/050/`: 17 documents
-- `rules/736/051/`: 10 documents
+- `rules/736/051/`: 11 documents
 - `rules/736/052/`: 6 documents
 - `rules/736/053/`: 22 documents
 - `rules/736/054/`: 15 documents
@@ -3861,10 +4012,10 @@ by directory:
 - `rules/736/080/`: 8 documents
 - `rules/736/100/`: 9 documents
 - `rules/736/140/`: 10 documents
-- `rules/736/146/`: 14 documents
-- `rules/736/147/`: 6 documents
+- `rules/736/146/`: 15 documents
+- `rules/736/147/`: 35 documents
 - `rules/736/148/`: 14 documents
-- `rules/736/149/`: 38 documents
+- `rules/736/149/`: 49 documents
 - `rules/737/010/`: 4 documents
 - `rules/737/015/`: 17 documents
 - `rules/737/020/`: 9 documents
@@ -3945,7 +4096,7 @@ by directory:
 - `rules/800/020/`: 9 documents
 - `rules/800/025/`: 11 documents
 - `rules/800/030/`: 5 documents
-- `rules/801/001/`: 11 documents
+- `rules/801/001/`: 12 documents
 - `rules/801/005/`: 1 documents
 - `rules/801/010/`: 23 documents
 - `rules/801/020/`: 4 documents
@@ -4017,7 +4168,7 @@ by directory:
 - `rules/813/004/`: 14 documents
 - `rules/813/005/`: 12 documents
 - `rules/813/006/`: 8 documents
-- `rules/813/007/`: 13 documents
+- `rules/813/007/`: 14 documents
 - `rules/813/009/`: 6 documents
 - `rules/813/010/`: 16 documents
 - `rules/813/012/`: 20 documents
@@ -4077,8 +4228,10 @@ by directory:
 - `rules/813/262/`: 5 documents
 - `rules/813/270/`: 9 documents
 - `rules/813/275/`: 7 documents
+- `rules/813/290/`: 3 documents
 - `rules/813/300/`: 18 documents
 - `rules/813/310/`: 22 documents
+- `rules/813/315/`: 6 documents
 - `rules/813/330/`: 7 documents
 - `rules/813/350/`: 8 documents
 - `rules/813/360/`: 6 documents
@@ -4202,7 +4355,7 @@ by directory:
 - `rules/836/085/`: 18 documents
 - `rules/836/100/`: 5 documents
 - `rules/836/150/`: 6 documents
-- `rules/836/200/`: 70 documents
+- `rules/836/200/`: 71 documents
 - `rules/837/001/`: 5 documents
 - `rules/837/007/`: 12 documents
 - `rules/837/012/`: 112 documents
@@ -4326,9 +4479,9 @@ by directory:
 - `rules/851/070/`: 19 documents
 - `rules/852/001/`: 2 documents
 - `rules/852/005/`: 5 documents
-- `rules/852/010/`: 11 documents
+- `rules/852/010/`: 12 documents
 - `rules/852/020/`: 7 documents
-- `rules/852/050/`: 11 documents
+- `rules/852/050/`: 12 documents
 - `rules/852/060/`: 8 documents
 - `rules/852/070/`: 12 documents
 - `rules/852/080/`: 4 documents
@@ -4390,12 +4543,12 @@ by directory:
 - `rules/859/045/`: 2 documents
 - `rules/859/050/`: 24 documents
 - `rules/859/060/`: 10 documents
-- `rules/859/070/`: 7 documents
+- `rules/859/070/`: 9 documents
 - `rules/859/080/`: 3 documents
 - `rules/859/090/`: 3 documents
 - `rules/859/100/`: 7 documents
 - `rules/859/110/`: 1 documents
-- `rules/859/200/`: 47 documents
+- `rules/859/200/`: 48 documents
 - `rules/859/300/`: 24 documents
 - `rules/859/400/`: 29 documents
 - `rules/859/501/`: 2 documents
@@ -4414,7 +4567,7 @@ by directory:
 - `rules/860/011/`: 1 documents
 - `rules/860/016/`: 10 documents
 - `rules/860/021/`: 56 documents
-- `rules/860/022/`: 27 documents
+- `rules/860/022/`: 28 documents
 - `rules/860/023/`: 22 documents
 - `rules/860/024/`: 16 documents
 - `rules/860/025/`: 15 documents
@@ -4471,7 +4624,7 @@ by directory:
 - `rules/875/015/`: 6 documents
 - `rules/875/030/`: 8 documents
 - `rules/875/040/`: 2 documents
-- `rules/877/001/`: 8 documents
+- `rules/877/001/`: 9 documents
 - `rules/877/005/`: 1 documents
 - `rules/877/010/`: 9 documents
 - `rules/877/015/`: 6 documents
@@ -4510,7 +4663,7 @@ by directory:
 - `rules/918/460/`: 12 documents
 - `rules/918/465/`: 5 documents
 - `rules/918/470/`: 10 documents
-- `rules/918/480/`: 10 documents
+- `rules/918/480/`: 11 documents
 - `rules/918/500/`: 33 documents
 - `rules/918/515/`: 23 documents
 - `rules/918/550/`: 10 documents
@@ -4547,7 +4700,7 @@ by directory:
 - `rules/950/038/`: 1 documents
 - `rules/950/040/`: 3 documents
 - `rules/950/050/`: 19 documents
-- `rules/950/060/`: 17 documents
+- `rules/950/060/`: 30 documents
 - `rules/951/001/`: 2 documents
 - `rules/951/002/`: 5 documents
 - `rules/951/003/`: 5 documents

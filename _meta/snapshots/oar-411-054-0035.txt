@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 02/05/2027. 
- 
- 
  
  
  
@@ -86,25 +83,35 @@
  Department of Human Services 
  Aging and People with Disabilities and Developmental Disabilities - Chapter 411 
  
- 
- 
- 
  Division 54 RESIDENTIAL CARE AND ASSISTED LIVING FACILITIES 
- 411-054-0035 
- Designated Contact Person 
  
- (1) The facility must provide written notice to residents and their designated contact person: 
+ 
+ 
+ 
+ 
+ 
+ 411-054-0035 
+ 
+ Designated Contact Person 
+ The facility must provide written notice to all residents and their designated contact person: 
 
- (a) Upon receipt of a notice of substantiated abuse findings as defined in ORS 430.735. 
+ (1) Upon receipt of a notice of substantiated abuse findings as defined in ORS 430.735. 
 
- (b) Upon receipt of a notice of enrollment in the Facility Enhanced Oversight and Supervision (FEOS) Program. 
+ (2) Upon receipt of a notice of enrollment in the Facility Enhanced Oversight and Supervision (FEOS) Program. 
 
- (2) The facility must notify the residents and their designated contact person in writing and must make the Department’s summary report available in a routinely accessible and clearly visible location, within 72 hours of receiving the report. This requirement applies when the Department’s summary report includes a finding of a substantiated rule violation that is pervasive or represents a systemic failure at the facility and the Department has: 
+ (3) SUBSTANTIATED RULE VIOLATIONS. 
 
- (a) Found a rule violation resulting in serious harm, serious physical injury or death of a resident; or 
+ (a) The facility must notify all residents and their designated contact person as outlined in this rule when there is a substantiated rule violation that is pervasive or represents a systemic failure at the facility and the Department has: 
 
- (b) Imposed a licensing condition that includes a restriction of admissions. 
+ (A) Found a rule violation resulting in serious harm, serious physical injury or death of a resident; or 
 
+ (B) Imposed a licensing condition that includes a restriction of admissions. 
+
+ (b) Within 72 hours of receiving a report for substantiated rule violations as outlined above in (1)(c)(A) of this rule the facility must: 
+
+ (A) Notify the residents and their designated contact persons in writing; and 
+
+ (B) Make the Department’s written notice available in a routinely accessible and clearly visible location. 
  
  
  
@@ -122,53 +129,30 @@
  
  
  
+ APD 30-2026, adopt filed 11/20/2026, effective 12/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+ 
+ 
+ 
+ 
+ 
  
  APD 21-2026, temporary adopt filed 08/03/2026, effective 08/10/2026 through 02/05/2027 
  
  
  
  
-
-
- 
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
  
 
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
 
+ 
  
  
  

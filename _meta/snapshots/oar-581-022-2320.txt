@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 10/16/2026. 
- 
- 
  
  
  
@@ -86,13 +83,16 @@
  Chapter 581 
  
  
- 
- 
- 
  Division 22 STANDARDS FOR PUBLIC ELEMENTARY AND SECONDARY SCHOOLS 
- 581-022-2320 
- Required Instructional Time
  
+ 
+ 
+ 
+ 
+ 
+ 581-022-2320 
+ 
+ Required Instructional Time
  
  (1)(a) Except as allowed under subsections (2) and (4), each school district shall ensure that at least 92% of all students in the district and at least 80% of all students at each school operated by the district are scheduled to receive annually the following minimum hours of instructional time: 
 
@@ -106,11 +106,11 @@
 
  (2)(a) Notwithstanding the requirements of subsection (1), with the annual approval of the local school board after a public hearing, the following students are exempted from the instructional time requirement and are not included in the district’s calculation of instructional time under subsection (1): 
 
- (A) Students who have fulfilled all state requirements for graduation under OAR 581-022- 2000; 
+ (A) Students who have fulfilled all state requirements for graduation under OAR 581-022-2000; 
 
- (B)  Students who at the start of their senior year are on track to exceed all state requirements for graduation under OAR 581-022-2000 as determined by the number and type of credits earned by the student; and 
+ (B) Students who at the start of their senior year are on track to exceed all state requirements for graduation under OAR 581-022-2000 as determined by the number and type of credits earned by the student; and 
 
- (C)  Students who are earning credits toward a diploma through accelerated learning classes, such as Advanced Placement, International Baccalaureate, or classes at a post-secondary institution, internship, work-based learning, or credits by proficiency. 
+ (C) Students who are earning credits toward a diploma through accelerated learning classes, such as Advanced Placement, International Baccalaureate, or classes at a post-secondary institution, internship, work-based learning, or credits by proficiency. 
 
  (b) Each year, the school district must report to the local school board the total number of students disaggregated by relevant sociodemographic group that have been exempted from the instructional time requirements under this subsection. 
 
@@ -126,7 +126,9 @@
 
  (5) If a school district chooses to offer less than 900 hours of instructional time for kindergarten students, the kindergarten program shall be considered a half-day program for purposes of ORS 327.006(1) and the school district shall ensure that every kindergarten student is scheduled to receive a minimum of 450 hours of instructional time per year. 
 
- (6) Upon approval by the local school board, a district may include in its calculation of instructional time required by subsection (1) of this rule the following: 
+ (6) For kindergarten programs and grades 1-5, a district may include in its calculation of instructional time required by subsection (1) of this rule hours spent engaged in play-based learning. 
+
+ (7) Upon approval by the local school board, a district may include in its calculation of instructional time required by subsection (1) of this rule the following: 
 
  (a) For kindergarten programs offering 900 hours or more of instructional time, up to 60 hours of recess; 
 
@@ -134,11 +136,13 @@
 
  (c) For grades 1–3, up to 60 hours of recess; 
 
- (d) Up to 30 for staff professional development; and 
+ (d) Up to 30 for staff professional development; 
 
- (e) Up to 30 hours for parent teacher conferences . 
+ (e) Up to 30 hours for parent teacher conferences; and 
 
- (7) For students participating in online instruction: 
+ (f) Up to 16 hours for extraordinary circumstances and calendar variances. 
+
+ (8) For students participating in online instruction: 
 
  (a) Instructional time includes online instruction supported by a licensed or registered teacher through electronic means. 
 
@@ -150,26 +154,50 @@
 
  (c) Instructional time may not be claimed for weekends or holidays, per ORS 336.010 and 187.010, or any other day during which a licensed or registered teacher is not available to students. 
 
- (8) There shall be no fewer than 265 consecutive calendar days between the first and last instructional day of each school year at each grade level. 
+ (9) There shall be no fewer than 265 consecutive calendar days between the first and last instructional day of each school year at each grade level. 
 
- (9) No student shall be required to exceed the following number of instructional hours per day: 
+ (10) No student shall be required to exceed the following number of instructional hours per day: 
 
  (a) Grades 9–12 — 8.5 hours; 
 
  (b) Grades K–8 — 8 hours. 
 
- (10) The department shall track and publish once each calendar year the instructional time provided by each district during the previous school year. 
+ (11)(a) If a district reduces instructional time from the amount of instructional time that the district scheduled students to receive below what was offered in the 2024-2025 or 2025-2026 school year, whichever is higher, the district must: 
 
+ (A) In a time and manner prescribed by the department, provide public notice and written justification for the reduction as approved by the local school board or governing body; or 
+
+ (B) Restore the instructional time to the level of instructional time scheduled for the 2024-2025 or 2025-2026 school year, whichever is higher. 
+
+ (b) A district that restores instructional time as described in paragraph (a)(B) of this subsection must submit, in a time and manner required by the department, a restoration plan to the department under which the district will restore the instructional time no later than the beginning of the second school year following the school year in which the reduction took place. The department may require a district to amend and resubmit a plan described in this paragraph. 
+
+ (c) A district must maintain the amount of instructional time that the district scheduled students to receive in the 2024-2025 or 2025-2026 school year, whichever is higher, each year after the 2026-2027 school year or the district must either publicly justify the decision as described in paragraph (a)(A) of this subsection or restore the instructional time as described in paragraph (a)(B) of this subsection. 
+
+ (12) The department shall track and publish annually the instructional time provided by each district during the previous school year. 
  
  
  
  
- Statutory/Other Authority:  ORS 326.011 & ORS 326.051 
+ Statutory/Other Authority:  ORS 326.011, ORS 326.051 & Chapter 27, Oregon Laws 2026 
  
  
- Statutes/Other Implemented:  ORS 326.051 
+ Statutes/Other Implemented:  ORS 326.051 & Chapter 27, Oregon Laws 2026 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ ODE 49-2026, amend filed 10/15/2026, effective 10/16/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -249,44 +277,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

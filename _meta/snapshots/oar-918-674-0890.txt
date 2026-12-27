@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 12/27/2026. 
- 
- 
  
  
  
@@ -86,13 +83,16 @@
  Department of Consumer and Business Services 
  Building Codes Division - Chapter 918 
  
- 
- 
- 
  Division 674 PREFABRICATED CONSTRUCTION 
- 918-674-0890 
- Record Keeping Requirements
  
+ 
+ 
+ 
+ 
+ 
+ 918-674-0890 
+ 
+ Record Keeping Requirements
  
  (1) A prefabricated third-party agency must maintain records according to the following: 
 
@@ -107,7 +107,6 @@
  (2) All records associated with subsection (1)(a) and (b) of this rule must be transferred to the division when the prefabricated third-party agency ceases operations or has been revoked by the division. 
 
  (3) A prefabricated third-party agency may be required to provide records to the division for the purposes of determining compliance with Oregon public records laws. 
-
  
  
  
@@ -118,6 +117,21 @@
  Statutes/Other Implemented:  ORS 455.705 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ BCD 15-2026, amend filed 09/30/2026, effective 10/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -161,44 +175,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  
