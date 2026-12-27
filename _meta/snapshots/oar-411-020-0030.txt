@@ -80,70 +80,120 @@
  
  
  
- 
  Department of Human Services 
  Aging and People with Disabilities and Developmental Disabilities - Chapter 411 
  
- 
- 
- 
  Division 20 ADULT PROTECTIVE SERVICES — GENERAL 
+ 
+ 
+ 
+ 
+ 
+ 
  411-020-0030 
- Confidentiality
+ 
+ Confidentiality and Information Sharing
+ 
+ (1) All APS reports and records compiled under these rules are confidential and are not accessible for public inspection. 
+
+ (2) APS-related information and records may be disclosed only by judicial process, as required by specific exceptions under state and federal law, or with the consent of the alleged victim. No names may be released externally without the consent of the individual named except as provided in these rules. 
+
+ (3) Unless an exception is specified in these rules, the Department must not acknowledge to the public the existence of any open or closed APS reports concerning an alleged victim, alleged perpetrator, or any report made to APS. 
+
+ (4) Any agency or entity who receives confidential APS records and information under an exception described below must maintain the confidentiality of the information as required by ORS 124.090, unless superseded by other state or federal law. 
+
+ (5) GENERAL CONFIDENTIALITY CONSIDERATIONS. 
+
+ (a) When disclosing APS information as allowed by these rules, the Department must limit the amount of information disclosed to that which is reasonably necessary to accomplish the intended purpose of the disclosure. This limit is known as the Minimally or Reasonably Necessary Standard, outlined in OAR 407-014-0040. 
+
+ (b) The term ”reasonably necessary” applies to both gathering and sharing of information related to APS activities. “Necessary” applies to the information required to ensure thorough and complete investigations and protective services, without hindering lawful access to APS records and information. 
+
+ (c) Unless otherwise required by law, the Department discloses only the specific APS records requested to a requestor. If a request is valid, but non-specific, only the redacted APS report is disclosed. Additional records may be provided as appropriate, considering the requestor and the purpose of the request. 
+
+ (6) When disclosure of APS information is allowed by statute and rule, the amount of information shared by APS depends on the recipient: 
+
+ (a) FULL DISCLOSURE. The following authorities are granted full access to all APS records, including the identity of the reporter when necessary: 
+
+ (A) Law Enforcement Agencies (LEA) as defined in OAR 411-020-0002, including prosecutors, when the information is related to criminal investigations or prosecutions. LEA requests unrelated to specific APS cases are treated as external disclosure and require legal authorization, such as a subpoena or other court order. 
+
+ (B) The Oregon Department of Justice (ODOJ) Medicaid Fraud Unit and the ODHS Fraud Unit. 
+
+ (C) The Department of Consumer and Business Services (DCBS), when they are investigating Financial Exploitation where the alleged perpetrator is a stockbroker, financial advisor, or other professional regulated by the DCBS under ORS 59.005 to 59.451. 
+
+ (D) Courts pursuant to a court order for disclosure of APS information. 
+
+ (E) ODOJ, when representing or advising the Department on APS matters. For all other ODOJ requests, APS information is treated as a limited external disclosure requiring legal justification to disclose. This rule also applies to the legal counsel of Area Agencies on Aging (AAA). 
+
+ (F) The Department and AAA Directors offices, the Department and OHA Executive Administration, and APD/AAA managers and their delegates. 
+
+ (G) The Governor’s Advocacy Office. 
+
+ (H) The Oregon Background Check Unit. 
+
+ (I) The APD Safety, Oversight, and Quality Unit. 
+
+ (J) Disability Rights Oregon, which is the protection and advocacy system designated by ORS 192.517, when the alleged victim is an individual with a disability or mental illness as identified by ORS 192.517. 
+
+ (b) LIMITED INTERNAL DISCLOSURE. Internal agency sharing of APS records and information is permitted within the Department and with Authority programs as needed for the administration of services and to ensure consumer safety. 
+
+ (c) LIMITED EXTERNAL DISCLOSURE. Where the law and the Department deem appropriate, limited external disclosure of APS reports and information is allowed to arrange protective services or ensure safety. Limited external disclosure, not including reporter details (unless noted below) is permitted to the following individuals and entities: 
+
+ (A) External agencies that license or certify a facility where the alleged abuse occurred, or license or certify an individual who practices in the facility. 
+
+ (B) Public agencies responsible for licensing or certifying an individual who has committed or is alleged to have committed abuse, such as the Oregon State Board of Nursing. 
+
+ (C) APD-licensed facilities for the purpose of regulatory action and safety planning. 
+
+ (D) The Department of Consumer and Business Services (DCBS). 
+
+ (E) A Multi-Disciplinary Team (MDT) as described in OAR 411-020-0025. 
+
+ (F) The Long-Term Care Ombudsman (LTCO) and the LTCO Deputies. 
+
+ (G) A governmental or private non-profit agency providing Adult Protective Services to the alleged victim. This includes, but is not limited to, other states’ APS programs, the Nine Federally Recognized Tribes of Oregon, and any federal law enforcement agency with jurisdiction to investigate or prosecute abuse as defined in these rules. Examples include, but are not limited to, Oregon Tribal police, the Federal Bureau of Investigation (FBI), the Federal Trade Commission, Social Security Administration (SSA), and Federal Office of Inspector General (OIG). 
+
+ (H) The Oregon Public Guardian, as required by ORS 125.683, and as necessary to ensure the care and safety of the protected person. 
+
+ (I) A court or petitioning attorney pursuant to ORS 125.012 (guardianship and conservatorship proceedings). 
+
+ (7) OTHER APS RECORD REQUESTS. 
+
+ (a) When a member of the public contacts an APD or AAA local office to request APS-related records or information, the local office must refer the requestor to the ODHS Public Records Unit (PRU). 
+
+ (A) PRU is responsible for responding to requests from the general public and from individual parties to an APS case, including alleged victims and their representatives, alleged perpetrators and their representatives, and reporters of abuse, unless otherwise authorized by these rules. 
+
+ (B) PRU refers requests from other agencies or entities that are authorized by these rules to receive APS information to the local office for response. 
+
+ (b) Certain APS record requests must be directed to the following designated Department authorities. These authorities must be provided with any requested unredacted APS records. 
+
+ (A) The Department Legal Unit for subpoenas, torts, and other court matters. AAAs respond to their own subpoenas and court matters but must forward all torts regarding APS to the Department Legal Unit. 
+
+ (B) Department executive and communications staff for inquiries from the media. 
  
  
- (1) Oregon and federal statutes provide for the confidentiality of the identity of certain individuals and information obtained as a result of an APS intervention. Confidentiality of information is critical to protect the privacy of individuals, to encourage the reporting of abuse and self-neglect, and to facilitate obtaining information. 
-
- (2) All information involving investigations that do not involve allegations against regulated providers is confidential, except for disclosure of the conclusion under OAR 411-020-0100(7), and may be disclosed only by judicial process, as required by specific exceptions under state and federal law, or with the consent of the victim. No names may be released without the consent of the individual named except as provided in section (5) of this rule. 
-
- (3) If an investigation involves a regulated provider, the following provisions apply: 
-
- (a) Information and records regarding the report of alleged abuse and subsequent findings may be made available internally to the appropriate regulating authority upon request or by operational procedures. 
-
- (b) Redacted copies of investigations involving regulated providers may also be made available to the provider and alleged perpetrator when the investigation is the basis for regulatory action or when providing the information to the provider is necessary for safety or protective purposes. 
-
- (c) Redacted copies of investigations involving APD-licensed facilities may be made available to the general public upon request or by operational procedures. 
-
- (d) Any disclosures of APS information and reports involving regulated providers must comply with applicable State and Federal confidentiality and privacy laws. 
-
- (4) The Department shall make the APS report and underlying investigatory materials available to the protection and advocacy system designated by ORS 192.517, e.g. Disability Rights Oregon, when the alleged victim is an individual with a disability or mental illness as identified by ORS 192.517. 
-
- (5) Where the law and the Department deem appropriate, for the purpose of furthering a protective service, when it is necessary to prevent or treat abuse, or when deemed to be in the best interest of an alleged victim, the names of the alleged victim, witnesses (other than the reporter except as expressly permitted below), any investigative report, and any records compiled during an investigation, may be made available to: 
-
- (a) Any law enforcement agency, to which the name of the reporter may also be made available. 
-
- (b) An agency that licenses or certifies a facility where the alleged abuse occurred, or licenses or certifies the individual who practices there. 
-
- (c) A public agency that licenses or certifies an individual that has abused or is alleged to have abused an older adult. 
-
- (d) The Long-Term Care Ombudsman. 
-
- (e) Any governmental or private non-profit agency providing Adult Protective Services to the alleged victim when that agency meets the confidentiality standards of ORS 124.090, including any federal law enforcement agency that has jurisdiction to investigate or prosecute for abuse defined in these rules, including, but not limited to, the Federal Bureau of Investigation (FBI), the Federal Trade Commission, or the Federal Offices of Inspector General. 
-
- (f) An MDT as described in OAR 411-020-0025. 
-
- (g) A court, pursuant to court order, to which the name of the complainant may also be made available as required by the court order. 
-
- (h) An administrative law judge in an administrative proceeding when necessary to provide protective services, investigate, prevent, or treat abuse of an older adult or when in the best interest of an older adult. 
-
- (i) The Oregon Public Guardian as required by ORS chapter 125. 
-
- (j) A court or petitioning attorney pursuant to ORS 125.012 (guardians and conservators). 
-
- (6) The Department shall limit the use and disclosure of APS reports and information to that which is reasonably necessary to accomplish the intended purpose of the disclosure. 
-
- (7) Recipients of information disclosed under section (4) of this rule must maintain the confidentiality of the information as required by Oregon statute unless superseded by other state or federal law. 
-
  
  
+ Statutory/Other Authority:  ORS 124.055, 124.065, 124.070, 409.010, 410.020, 410.040, 410.070, 411.060, 411.116, 443.450, 443.765, 443.767 & 45 CFR 164.512(j) 
  
  
- Statutory/Other Authority:  ORS 124.055 124.065, 124.070, 409.010, 410.020, 410.040, 410.070, 411.060 & 411.116, 443.450, 443.765, 443.767, 45 CFR 164.512(j) 
- 
- 
- Statutes/Other Implemented:  ORS 124.020,124.050 - 124.095, 125.012, 125.683, 192.355, 192.517, 409.010, 410.020, 410.040, 410.070, 410.150, 411.060, 411.116, 443.769, Oregon Laws 2013 Chapter 352 & 45 CFR 164.512(j) 
+ Statutes/Other Implemented:  ORS 124.020, 124.050 - 124.095, 125.012, 125.683, 192.355, 192.517, 409.010, 410.020, 410.040, 410.070, 410.150, 411.060, 411.116, 443.769, Or Laws 2013, Chapter 352 & 45 CFR 164.512(j) 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ APD 25-2026, amend filed 09/30/2026, effective 10/15/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -289,44 +339,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

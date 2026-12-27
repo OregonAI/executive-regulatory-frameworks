@@ -79,18 +79,20 @@
  
  
  
- 
  Oregon Racing Commission 
  Chapter 462 
  
  
- 
- 
- 
  Division 160 HORSE MEDICATION AND MISCELLANEOUS PROVISIONS 
- 462-160-0140 
- Testing
  
+ 
+ 
+ 
+ 
+ 
+ 462-160-0140 
+ 
+ Testing
  
  (1) Reporting to the Test Barn: 
 
@@ -124,7 +126,7 @@
 
  (B) Split samples remain the property of the commission. In the case of a compromised primary sample, the split sample shall be used as the primary sample. 
 
- (b) A trainer of a horse having been notified by commission staff that a prohibited substance or overage of a permitted medication has been found in the primary sample that was sent to the officail laboratory, may request the split sample be sent to another laboratory approved by the commission for referee testing. In the case of a compromised primary sample, the remaining portion of the split sample used by the primary laboratory for primary testing may be sent to another laboratory approved by the commission for the referee testing requested by the trainer of the horse. The request for referee testing must be made in writing, in person or by telephone. Payment for the referee testing must be paid in full and be delivered to a designated commission representative not later than 72-hours after the trainer of the horse receives notice of the findings of the primary laboratory. Notification, for the purpose of this rule, will include efforts to contact the trainer by commission staff using the information supplied by the trainer on their license application. 
+ (b) A trainer of a horse having been notified by commission staff that a prohibited substance or overage of a permitted medication has been found in the primary sample that was sent to the official laboratory, may request the split sample be sent to another laboratory approved by the commission for referee testing. In the case of a compromised primary sample, the remaining portion of the split sample used by the primary laboratory for primary testing may be sent to another laboratory approved by the commission for the referee testing requested by the trainer of the horse. The request for referee testing must be made in writing, in person or by telephone. Payment for the referee testing must be paid in full and be delivered to a designated commission representative not later than 72-hours after the trainer of the horse receives notice of the findings of the primary laboratory. Notification, for the purpose of this rule, will include efforts to contact the trainer by commission staff using the information supplied by the trainer on their license application. 
 
  (c) The trainer requesting referee testing of a split sample shall be responsible for the cost of shipping the sample to the selected laboratory and also for the cot of the requested testing. Failure of the trainer or trainer's designee to appear at the time and place designated by a commission veterinarian or other commission staff shall constitute a waiver of all rights to split sample testing. Prior to shipment of the split sample, the commission shall confirm the selected receiving laboratory's willingness to provide the testing being requested by the trainer or trainer designee and also the acceptability of the payment arrangements made by the trainer or their designee for payment of the requested sample testing. 
 
@@ -140,7 +142,7 @@
 
  (c) A testing laboratory must be able to meet minimum standards of detection, which is defined as the specific concentration at which a laboratory is expected to detect the presence of a particular drug and/or metabolite or by the adoption of a regulatory threshold. 
 
- (5) Refusal or Interfering With Sample(s)/Collection: 
+ (5) Refusal or interfering with sample(s)/collection: 
 
  (a) Failure to appear promptly for or refusal to allow the taking of a sample is prohibited; 
 
@@ -158,10 +160,9 @@
 
  (a) Laboratory analysis of saliva, urine, blood or other sample taken from a horse on race day which indicates the presence of an unauthorized drug or an excessive quantity of an authorized drug shall be conclusive evidence that the horse contained that drug or quantity of drug on race day; 
 
- (b) When laboratory analysis confirms the presence of an unauthorized drug, the commission investigators shall immediately conduct a thorough investigation of the incident. and shall write up a detailed report for presentation to the board of stewards. The report should discuss the race, the winning horse, the losing horse(s) placement, post-race testing conditions and results, transport to the official testing laboratory and, if also used, referee testing laboratory, when the mailing was made to the laboratory, when the laboratory reports receiving the package, the condition of the package upon receipt if known, the type of testing used, the results of that testing as stated in the laboratory report along with any other information which may be relevant to the case. Within a reasonable time after receipt of the lab results and the writing of the investigative report, the stewards shall hold or request the commission to hold a hearing to determine if the horse on race day had an unauthorized drug and/or an excessive amount of an authorized drug in its system, The hearing shall also determine who was responsible for the horse's condition  prior to and upon the race day that resulted in the sample testing performed by the laboratory; 
+ (b) When laboratory analysis confirms the presence of an unauthorized drug, the commission investigators shall immediately conduct a thorough investigation of the incident. and shall write up a detailed report for presentation to the board of stewards. The report should discuss the race, the winning horse, the losing horse(s) placement, post-race testing conditions and results, transport to the official testing laboratory and, if also used, referee testing laboratory, when the mailing was made to the laboratory, when the laboratory reports receiving the package, the condition of the package upon receipt if known, the type of testing used, the results of that testing as stated in the laboratory report along with any other information which may be relevant to the case w ithin a reasonable time after receipt of the lab results and the writing of the investigative report, the stewards shall hold or request the commission to hold a hearing to determine if the horse on race day had an unauthorized drug and/or an excessive amount of an authorized drug in its system. The hearing shall also determine who was responsible for the horse's condition  prior to and upon the race day that resulted in the sample testing performed by the laboratory; 
 
  (c) If on race day, a horse is found in violation of the medication statutes and rules, excluding those statutes and rules governing the use of non-steroidal anti-inflammatory drugs, or also on race day is found with trace levels of therapeutic medications as determined by the commission as pursuant to ORS 462.415, its owners shall not participate in the purse distribution of that race and the horse shall be disqualified. Those owners shall promptly return any portion of the purse previously distributed to them, together with any trophy. When a horse is disqualified in a race because of this rule, the eligibility of other horses which ran in the race and which have started in a subsequent race before announcement of the disqualification shall not be affected. If the ruling or order disqualifying a horse is appealed to the commission, all horses involved in the race shall participate in future races based upon the original order of finish of the race in question until final disposition of the appeal by the commission. 
-
  
  
  
@@ -172,6 +173,21 @@
  Statutes/Other Implemented:  ORS 462.270 & 462.415 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ RC 23-2026, minor correction filed 08/18/2026, effective 08/18/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -260,44 +276,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

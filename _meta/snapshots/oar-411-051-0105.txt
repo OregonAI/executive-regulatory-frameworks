@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 01/27/2027. 
- 
- 
  
  
  
@@ -86,13 +83,16 @@
  Department of Human Services 
  Aging and People with Disabilities and Developmental Disabilities - Chapter 411 
  
- 
- 
- 
  Division 51 ADULT FOSTER HOMES FOR OLDER ADULTS OR ADULTS WITH PHYSICAL DISABILITIES - STANDARDS OF CARE 
- 411-051-0105 
- Resident’s Rights and Protections 
  
+ 
+ 
+ 
+ 
+ 
+ 411-051-0105 
+ 
+ Resident’s Rights and Protections 
  (1) RESIDENT'S BILL OF RIGHTS AND FREEDOMS. The licensee, AFH occupants, and employees of the home must not violate these rights and must help the residents exercise them. The Resident’s Bill of Rights and Freedoms provided by the Department must be explained and a copy given to each resident at the time of admission. The Resident’s Bill of Rights and Freedoms states each resident has the right to: 
 
  (a) Be treated as an adult with respect and dignity. 
@@ -141,7 +141,7 @@
 
  (u) Be free of discrimination regarding the execution of an Advance Directive, Physician's Order for Life-Sustaining Treatment (POLST), or Do Not Resuscitate (DNR) orders. 
 
- (2) LGBTQIA2S+ and Human Immunodeficiency Virus (HIV) PROTECTIONS. A licensee, administrator, resident manager, floating resident manager, shift caregiver or substitute caregiver of the AFH may not take any of the following actions based in whole or in part on a resident’s actual or perceived sexual orientation, gender identity, gender expression or HIV  status: 
+ (2) LGBTQIA2S+ and Human Immunodeficiency Virus (HIV) PROTECTIONS. A licensee, administrator, resident manager, floating resident manager, shift caregiver or substitute caregiver of the AFH may not take any of the following actions based in whole or in part on a resident’s actual or perceived sexual orientation, gender identity, gender expression or HIV status: 
 
  (a) Deny admission to an AFH, transfer or refuse to transfer a resident within an AFH or to another home or discharge or evict a resident from an AFH; 
 
@@ -161,7 +161,7 @@
 
  (i) Fail to accept a resident’s verbal or written attestation of the resident’s gender identity or require a resident to provide proof of the resident’s gender identity using any form of identification; 
 
- (j) Fail to take reasonable actions, within the AFH’s control, to prevent discrimination or harassment when the facility knows or should have known about the discrimination or harassment;  
+ (j) Fail to take reasonable actions, within the AFH’s control, to prevent discrimination or harassment when the facility knows or should have known about the discrimination or harassment; 
 
  (k) Refuse or willfully fail to provide any service, care or reasonable accommodation to a resident; or 
 
@@ -223,6 +223,8 @@
 
  (ii) If a resident has a completed Physician's Orders for Life-Sustaining Treatment (POLST) or other legal documents, such as an Advance Directive or Do Not Resuscitate (DNR) order, copies of the documents must be made available to the emergency personnel when they arrive. 
 
+ (iii) If a resident is receiving Program for All-inclusive Care (PACE) comfort care services, the caregiver must maintain a record of and follow the written instructions for medical emergencies from the PACE interdisciplinary team. 
+
  (B) HOSPITALIZATION. In the event the resident is hospitalized. 
 
  (C) HEALTH STATUS CHANGE. When the resident's health status or physical condition changes. 
@@ -248,7 +250,6 @@
  (c) The licensee may not subject the resident or the resident's representative to unreasonable rate increases. 
 
  (d) The licensee and other caregivers may not loan money to the residents. 
-
  
  
  
@@ -259,6 +260,21 @@
  Statutes/Other Implemented:  ORS 409.050, 410.070, 413.085, 441.112, 441.114, 441.373, 443.001 - 443.004, 443.705 - 443.825, 443.875 & 443.991 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ APD 29-2026, amend filed 11/20/2026, effective 12/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -335,44 +351,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

@@ -80,17 +80,19 @@
  
  
  
- 
  Oregon Health Authority 
  Health Policy and Analytics - Chapter 409 
  
- 
- 
- 
  Division 39 TEMPORARY HEALTH CARE STAFF RATE SETTING PROGRAM 
- 409-039-0010 
- Definitions 
  
+ 
+ 
+ 
+ 
+ 
+ 409-039-0010 
+ 
+ Definitions 
  The following definitions apply to OAR 409-039-0000 through 409-039-0120: 
 (1) “Activities of daily living” means self-care activities that must be accomplished by an individual to meet his or her daily needs, but do not necessarily occur on a daily basis. 
 (2) “Agency Margin” means the amount represented as a percentage of the bill rate, including any costs not paid directly to the Personnel. This includes, but is not limited to, administrative costs, contracting fees, employee costs, margin, profit.  
@@ -135,7 +137,6 @@
 (E) In-home care agencies licensed under ORS 443.315; or  
 (F) Home care workers and personal support workers listed on the home care registry. 
 (29) “Wage Rate” means the hourly pay rate received by the Personnel, exclusive of Agency Margin, Per Diem Stipend and other supplemental pay. 
-
  
  
  
@@ -146,6 +147,21 @@
  Statutes/Other Implemented:  ORS 676.695 - 676.725 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ OHP 7-2026, amend filed 11/23/2026, effective 01/01/2027 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -192,44 +208,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

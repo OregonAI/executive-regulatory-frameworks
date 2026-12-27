@@ -79,18 +79,22 @@
  
  
  
- 
  Oregon Housing and Community Services Department 
  Chapter 813 
  
  
- 
- 
- 
  Division 135 LOCAL INNOVATION AND FAST TRACK (LIFT) 
- 813-135-0030 
- Eligibility
  
+ 
+ 
+ 
+ 
+ 
+ 813-135-0030 
+ 
+   Temporary rule language in effect until 05/22/2027. 
+ 
+ Eligibility
  
  (1) OHCS may use funds available pursuant to Article XI-Q of the Oregon Constitution for the LIFT Housing Program to acquire, construct, remodel, repair, equip, or furnish qualified property that is or will be owned or operated by the State of Oregon for the purpose of providing affordable housing in Oregon for low-income households. Resources may be used for both construction and permanent financing, as applicable and described in the ORCA for rental and NOFA for homeownership. Eligible uses for resources include initial funding or will be described in the LIFT manuals, NOFA, and ORCA documents. Eligible activities to expand affordable housing include: 
 
@@ -98,16 +102,11 @@
 
  (b) Conversion of existing non-residential structures to be used for affordable housing. 
 
- (c) Acquisition of like-new market rate affordable rental housing. 
-
- (A) Where LIFT resources are used for an acquisition where all units may not have income eligible tenants, all LIFT funded units must convert to units affordable to households earning at or below 60% area median income (AMI) within 36 months of acquisition. 
-
- (B) LIFT funding will be released over the 36-month conversion period in equal proportion to the conversion of units to affordable households earning at or below 60% AMI. 
+ (c) Acquisition and limited remodeling of like-new market rate affordable rental housing. 
 
  (2) Ownership interests in real property acquired by OHCS are documented in ORS 458.485(3). 
 
  (3) Operational interests by OHCS are allowable as documented in an Operating Agreement approved by the Oregon Department of Justice. 
-
  
  
  
@@ -118,6 +117,21 @@
  Statutes/Other Implemented:  ORS 456.559(1)(f) & ORS 458.480-458.490 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ OHCS 35-2026, temporary amend filed 11/24/2026, effective 11/24/2026 through 05/22/2027 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -233,44 +247,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

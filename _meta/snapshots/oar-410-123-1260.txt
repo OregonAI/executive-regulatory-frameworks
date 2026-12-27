@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 09/22/2026. 
- 
- 
  
  
  
@@ -86,43 +83,48 @@
  Oregon Health Authority 
  Health Systems Division: Medical Assistance Programs - Chapter 410 
  
- 
- 
- 
  Division 123 DENTAL/DENTURIST SERVICES 
+ 
+ 
+ 
+ 
+ 
+ 
  410-123-1260 
+ 
  Coverage, Limitations, Exclusions
  
- 
- (1) The Oregon Health Authority (Authority) offers Medicaid dental/denturist benefits on a Fee-For-Service (FFS) basis:  
+ (1) The Oregon Health Authority (Authority) offers Oregon Health Plan (OHP) dental/denturist benefits to OHP Members. The rules included in Chapter 410, Division 123 are specific to services provided on a Fee-for-Service (FFS) basis. For additional requirements for Coordinated Care Organization (CCO) coverage, see Division 141.  
 
- (a) Providers must be licensed to practice dentistry and enrolled as a Medicaid provider as required by OAR 410-120-1260;   
+ (2) Providers of OHP dental/denturist services and items must:   
 
- (b) All billing and rendering providers must comply with OAR Chapter 410 Division 120 rules and these Chapter 410, Division 123 rules which provide direction in the delivery of dental services and in the preparation of dental care claims; and   
+ (a) Be licensed to practice dentistry and enrolled as a Medicaid provider as required by OAR 410-120-1260;   
 
- (c) For additional requirements for Coordinated Care Organizations (CCOs) refer to OAR 410-141-3835.  
+ (b) Comply with Chapter 410 Oregon Administrative Rules (OARs) applicable to their respective scopes of practice. Compliance with applicable Chapter 410 rules does not precede compliance with any other state, local, or federal laws that may be applicable to their scopes of practice and business including, without limitation, licensing by the applicable licensing board of business licenses; and  
 
- (2) This rule incorporates the Oregon Health Evidence Review Commission (HERC) Prioritized List of Health Services (Prioritized List), included through the stated Funding Line, unless otherwise excluded in rule, and including all line items, diagnostic and treatment codes, guideline notes, statements of intent, coding specifications and annotations (refer to OAR 410-141-3830):  
+ (c) Comply with Chapter 410, Division 120 Medical Assistance Program rules and the rules included in Chapter 410, Division 123 Dental/Denturist Services which identify the requirements for providing and submitting claims for dental services.   
 
- (a) Providers must comply with the Authority rules for dental services covered by the Oregon Health Plan (OHP) which include the:   
+ (3) This rule incorporates by this reference the Oregon Health Evidence Review Commission (HERC) Prioritized List of Health Services (Prioritized List), through the stated Funding Line (unless otherwise excluded in rule), and including all line items, diagnostic and treatment codes, guideline notes, statements of intent, coding specifications and annotations (refer to OAR 410-141-3830) Providers must comply with the Authority rules for dental services covered by the OHP which include the:   
 
- (A) Funded lines on the Prioritized List as defined in OAR 410-141-3830 found at www.oregon.gov/oha/hpa/dsi-herc/pages/prioritized-list.aspx; and  
+ (a) Funded lines on the Prioritized List as defined in OAR 410-141-3830 found at www.oregon.gov/oha/hpa/dsi-herc/pages/prioritized-list.aspx; and  
 
- (B) Approved ancillary codes found at data.oregon.gov/Health-Human-Services/Group-6060-Ancillary-Services/fq2m-i6ix/about_data.  
+ (b) Approved ancillary procedure codes found at data.oregon.gov/Health-Human-Services/Group-6060-Ancillary-Services/fq2m-i6ix/about_data.  
 
- (b) Providers may consult the:   
+ (4) Information for supplemental guidance only and not to be used for benefit coverage determination includes the following:      
 
- (A) Oregon Medicaid Dental Services billing code supplemental reference at https://data.oregon.gov/Health-Human-Services/Oregon-Medicaid-Dental-Services/495m-gmu2/about_data as a tool to assist with billing for services. Use of this supplemental reference is for guidance purposes only and must not serve as the sole basis for authorization or denial of services; and  
+ (a) Oregon Medicaid Dental Services procedure code supplemental reference at https://data.oregon.gov/Health-Human-Services/Oregon-Medicaid-Dental-Services/495m-gmu2/about_data;  
 
- (B) Medical-Dental Fee Schedule found on the OHP Fee-for-Service Fee Schedule site found at www.oregon.gov/oha/hsd/ohp/pages/fee-schedule.aspx.   
+ (b) Medical-Dental Fee Schedule found on the OHP Fee-for-Service Fee Schedule site at www.oregon.gov/oha/hsd/ohp/pages/fee-schedule.aspx; and  
 
- (3) The providers rendering services and receiving payment for any of the services identified in these Chapter 410, Division 123, rules must make records available for audit, as required by OAR 410-123-1620.  
+ (c) American Dental Association (ADA)’s Current Dental Terminology (CDT) code book. The Authority does not cover all codes in the CDT code book.   
 
- (4) All Oregon Administrative Rules (OARs), Medicaid covered services, in Chapter 410 must be followed.  
+ (5) The providers rendering services and receiving payment for any of the services identified in these Chapter 410, Division 123 rules must make records available for audit, as required by OAR 410-123-1620.  
 
- (5) All coverage limitations and exclusions are subject to Early and Periodic Screening, Diagnostic, and Treatment (EPSDT) review as required by Chapter 410, Division 151. 
+ (6) Providers of OHP dental/denturist services and items must comply with Chapter 410 Oregon Administrative Rules (OARs) applicable to their respective scopes of practice. Compliance with the applicable Chapter 410 rules does not precede compliance with any other state, local, or federal laws that may be applicable to their scopes of practice and businesses including, without limitation, licensing by the applicable licensing board of business licenses.  
 
- (6) Covered dental and oral health services provided in non-dental settings including medical, community and school settings by providers who are medical providers such as physicians and nurses. Criteria and limitations are as follows: 
+ (7) All coverage limitations and exclusions for services provided to OHP Members who meet the eligibility criteria for Early and Periodic Screening, Diagnostic, and Treatment (EPSDT) will be determined in accordance with criteria set forth in Chapter 410, Division 151, which requires case-by-case review for EPSDT Medical Necessity and Dental Appropriateness.  
+
+ (8) Covered dental and oral health services provided in non-dental settings including medical, community and school settings by providers who are medical providers such as physicians and nurses. Criteria and limitations are as follows: 
 
  (a) Dental Screening of a patient (D0190) – including state or federally mandated screenings, are limited observations performed as mass screenings or EPSDT well-child and preventative care visits, to identify individuals who have suspected oral health needs and who must be seen by a dentist for diagnosis. Providers must hold a certificate of completion of the Smiles for Life or First Tooth training; and 
 
@@ -154,7 +156,7 @@
 
  (B) Documentation of need must be included on submitted claims. 
 
- (7) Diagnostic services (CDT codes D0100 – D0999): 
+ (9) Diagnostic services (CDT codes D0100 – D0999): 
 
  (a) Dental screenings (D0190) and dental assessments (D0191) do not take the place of the need for comprehensive dental evaluations and exams; 
 
@@ -256,7 +258,7 @@
 
  (m) Digital radiographs, if printed, must be on photo paper to assure sufficient diagnostic quality of images. 
 
- (8) Preventative Services (CDT codes D1000-D1999): 
+ (10) Preventative Services (CDT codes D1000-D1999): 
 
  (a) Topical application of fluoride  (D1206, D1208, 99128, 99188): 
 
@@ -346,7 +348,7 @@
 
  (B) Not replaceable when lost or damaged. 
 
- (9) The Authority’s coverage limitations of restorative, periodontic, and prosthetic treatments include the following: 
+ (11) The Authority’s coverage limitations of restorative, periodontic, and prosthetic treatments include the following: 
 
  (a) Documentation must be included in the member’s charts to support the treatment; 
 
@@ -366,7 +368,7 @@
 
  (B) A period of adequate dental hygiene and periodontal stability is demonstrated. 
 
- (10) Restorative Services (CDT codes D2000-D2999): 
+ (12) Restorative Services (CDT codes D2000-D2999): 
 
  (a) Amalgam and resin-based composite restorations, direct: 
 
@@ -464,7 +466,7 @@
 
  (J) Crown repair requires PA and is limited to anterior teeth. 
 
- (11) Endodontic Services (CDT codes D3000-D3999): 
+ (13) Endodontic Services (CDT codes D3000-D3999): 
 
  (a) All radiographic images taken during the course of root canal therapy and all post-treatment radiographic images are included in the fee for the root canal procedure.  At least one (1) pre-treatment radiographic image demonstrating the need for the procedure, and one (1) post-treatment radiographic images that demonstrates the result of the treatment, must be maintained in the member’s record;    
 
@@ -500,7 +502,7 @@
 
  (C) Covered only for EPSDT beneficiaries, or members who are pregnant or 12 months postpartum. 
 
- (12) Periodontic Services (CDT codes D4000-D4999): 
+ (14) Periodontic Services (CDT codes D4000-D4999): 
 
  (a) The Authority does not reimburse the following codes if performed on the same date of service D1110, D1120, D4210, D4211, D4341, D4346, D4355, and D4910. 
 
@@ -536,7 +538,7 @@
 
  (e) Records must clearly document the clinical indications for all periodontal procedures, including current pocket depth charting and radiographs; 
 
- (13) Prosthodontics, Removable (CDT codes D5000-D5899): 
+ (15) Prosthodontics, Removable (CDT codes D5000-D5899): 
 
  (a) The Authority covers complete dentures once (1) every 10 years, only if medically necessary and dentally appropriate, with PA approval; 
 
@@ -680,7 +682,7 @@
 
  (B) Prior to new denture placement. 
 
- (14) Maxillofacial Prosthetic Services (CDT codes D5900-D5999): 
+ (16) Maxillofacial Prosthetic Services (CDT codes D5900-D5999): 
 
  (a) Fluoride gel carrier is limited to those members whose severity of dental disease causes the increased cleaning and fluoride treatments allowed in rule to be insufficient. The Dental Practitioner must document failure of those options prior to use of the fluoride gel carrier; and 
 
@@ -692,13 +694,13 @@
 
  (C) For members receiving medical services through FFS, bill the Authority. 
 
- (15) Prosthodontics, Fixed (CDT codes D6200-D6999): Surgical removal of implant body (D6100) and Removal of implant body (D6105) are covered for all members, per Guideline Note 123, when there is: 
+ (17) Prosthodontics, Fixed (CDT codes D6200-D6999): Surgical removal of implant body (D6100) and Removal of implant body (D6105) are covered for all members, per Guideline Note 123, when there is: 
 
  (a) Advanced peri-implantitis with bone loss and mobility, abscess; or 
 
  (b) Implant fracture. 
 
- (16) Oral & Maxillofacial Surgery (D7000-D7999): Billing Procedures: 
+ (18) Oral & Maxillofacial Surgery (D7000-D7999): Billing Procedures: 
 
  (a) Bill on a dental claim form using CDT codes for procedures that are directly related to the teeth and the structures directly supporting teeth; 
 
@@ -726,7 +728,7 @@
 
  (f) Alveoloplasty not in conjunction with extractions (D7320, D7321) is reimbursable for EPSDT beneficiaries, and for members who are pregnant or 12 months postpartum. 
 
- (17) Orthodontics (CDT Codes D8000-D8999): 
+ (19) Orthodontics (CDT Codes D8000-D8999): 
 
  (a) The Authority covers orthodontia services and extractions to treat cleft palate with airway obstruction, cleft palate and/or cleft lip, or deformities of the head, and handicapping malocclusions (HM), not for cosmetic purposes, when: 
 
@@ -786,7 +788,7 @@
 
  (k) Care navigation assistance for members must be made available during transfer of care in situations such as provider changes. 
 
- (18) Adjunctive General and Other Services (CDT codes D9000-D9999): 
+ (20) Adjunctive General and Other Services (CDT codes D9000-D9999): 
 
  (a) Fixed partial denture sectioning (D9120) is covered only when extracting a tooth connected to a fixed prosthesis and a portion of the fixed prosthesis is to remain intact and serviceable, preventing the need for more costly treatment; 
 
@@ -816,7 +818,7 @@
 
  (c) House/extended care facility call (D9410) is limited to urgent or emergent dental visits that occur outside of a dental office. This code is not reimbursable for provision of preventive services or for services provided outside of the office for the provider’s or facility’s convenience. 
 
- (19) Sleep Apnea Services: 
+ (21) Sleep Apnea Services: 
 
  (a) Sleep apnea devices and appliances may be placed or fabricated by a general dentist or specialist although they are considered medical services; 
 
@@ -828,13 +830,13 @@
 
  (e) Dental sleep apnea repairs (D9949) are covered when necessary and appropriate to make item serviceable. If the expense for repairs exceeds the estimated expense of purchasing another item, no payment must be made for the excess. 
 
- (20) Dental care access standards for pregnant members: 
+ (22) Dental care access standards for pregnant members: 
 
  (a) Dental care benefits for pregnant members shall continue for 12 months following the end of pregnancy; and 
 
  (b) For additional dental care benefit for members who are pregnant or 12 months postpartum, refer to OAR 410-123-1510. 
 
- (21) Services considered incidental, integral to the primary service rendered, part of another service, or included in routine post-op or follow-up care are not eligible for separate reimbursement. 
+ (23) Services considered incidental, integral to the primary service rendered, part of another service, or included in routine post-op or follow-up care are not eligible for separate reimbursement. 
 
  (a) Participating providers may not balance bill members for these services; 
 
@@ -844,7 +846,7 @@
 
  (d) Under the Medicare Physician Fee Schedule, the Centers for Medicare and Medicaid Services (CMS) issued regulations in 2024 for payment for dental services that are inextricably linked to certain covered medical services, such as dental exams and necessary treatments prior to organ transplants, cardiac valve replacements, valvuloplasty procedures, and treatments for head and neck cancers. Such services should be billed directly to Medicare. 
 
- (22) The following services are not eligible for separate reimbursement: 
+ (24) The following services are not eligible for separate reimbursement: 
 
  (a) Alveolectomy/Alveoloplasty in conjunction with extractions; 
 
@@ -912,7 +914,7 @@
 
  (gg) Teledentistry (D9995, D9996). 
 
- (23) The following general categories of dental services are not covered for any member, unless coverage is specified or member is an EPSDT beneficiary and meets requirements of OAR Chapter 410, Division 151, as several of these services are considered elective or “cosmetic” in nature (i.e., done for the sake of appearance): 
+ (25) The following general categories of dental services are not covered for any member, unless coverage is specified or member is an EPSDT beneficiary and meets requirements of OAR Chapter 410, Division 151, as several of these services are considered elective or “cosmetic” in nature (i.e., done for the sake of appearance): 
 
  (a) Desensitization; 
 
@@ -930,8 +932,7 @@
 
  (h) Tooth bleaching. 
 
- (24) Current Dental Terminology, © 2025 American Dental Association. All rights reserved. 
-
+ (26) Current Dental Terminology, © 2025 American Dental Association. All rights reserved. 
  
  
  
@@ -942,6 +943,36 @@
  Statutes/Other Implemented:  ORS 414.065 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DMAP 59-2026, amend filed 12/17/2026, effective 01/01/2027 
+ 
+ 
+ 
+ 
+
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DMAP 38-2026, amend filed 09/23/2026, effective 09/24/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -1227,44 +1258,6 @@ HR 3-1994, f. & cert. ef. 2-1-94
  
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

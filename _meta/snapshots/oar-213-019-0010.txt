@@ -79,18 +79,20 @@
  
  
  
- 
  Oregon Criminal Justice Commission 
  Chapter 213 
  
  
- 
- 
- 
  Division 19 DRUG OFFENSE SUBCATEGORIES 
- 213-019-0010 
- Crime Category 6 — Controlled Substance and Major Drug Offenses
  
+ 
+ 
+ 
+ 
+ 
+ 213-019-0010 
+ 
+ Crime Category 6 — Controlled Substance and Major Drug Offenses
  
  (1) ORS 164.338 – ARSON INCIDENT TO THE MANUFACTURE OF A CONTROLLED SUBSTANCE II – (C): If the value of the property destroyed was $50,000 or more. 
 
@@ -100,21 +102,38 @@
 
  (4) ORS 475.967 POSSESSION OF A PRECURSOR WITH THE INTENT TO MANUFACTURE: Possession of a Precursor Substance with the Intent to Manufacture a Controlled Substance shall be ranked at Crime Category 6. 
 
+ (5) UNLAWFUL POSSESSION BY PERSON 21 YEARS OR OLDER – 475C.337(3)(d): As specified in ORS 475C.353(5)(a). 
+
+ (6) UNLAWFUL POSSESSION BY PERSON UNDER 21 YEARS OF AGE – 475C.341(4): As specified in ORS 475C.353(5)(a). 
+
+ (7) UNLAWFUL MANUFACTURE OF MARIJUANA ITEM – 475C.349(3)(c)(B): As specified in ORS 475C.353(5)(a). 
+
+ (8) UNLAWFUL MANUFACTURE OF MARIJUANA ITEM – 475C.349(3)(c)(C): As specified in ORS 475C.353(5)(a). 
  
  
  
  
- 
- [ED. NOTE: To view attachments referenced in rule text, click here for PDF copy.] 
- 
+ Statutory/Other Authority:  ORS 137.667, 475.986, 475.998, 2003 OL Ch 453, 2005 OL Ch. 708 (SB 907) & HB 3194 (2013) 
  
  
- Statutory/Other Authority:  ORS 137.667, 475.986, 475.998 & 2003 OL, Ch. 453, 2005 OL, Ch. 708 (SB 907) & HB 3194 (2013) 
- 
- 
- Statutes/Other Implemented:  ORS 137.667 - 137.669, 475.967, 475.996 & 2003 OL, Ch. 453, HB 3194 (2013), SB 302 (2017), SB 323 (2017) & HB 2355 (2017) 
+ Statutes/Other Implemented:  ORS 137.667 - 137.669, 475.967, 475.996, 2003 OL Ch. 453, HB 3194 (2013), SB 302 (2017), SB 323 (2017), HB 2355 (2017) & SB 326 (2023 Regular Session) 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ CJC 3-2026, amend filed 10/02/2026, effective 10/02/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -203,44 +222,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

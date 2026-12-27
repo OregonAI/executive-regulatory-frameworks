@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 10/04/2026. 
- 
- 
  
  
  
@@ -86,13 +83,16 @@
  Department of Consumer and Business Services 
  Workers' Compensation Division - Chapter 436 
  
- 
- 
- 
  Division 15 MANAGED CARE ORGANIZATIONS 
- 436-015-0040 
- Reporting Requirements for an MCO
  
+ 
+ 
+ 
+ 
+ 
+ 436-015-0040 
+ 
+ Reporting Requirements for an MCO
  
  (1) In order to ensure the MCO complies with the requirements of these rules, each MCO must provide the director with a copy of the entire text of any MCO-insurer contract, signed by the insurer and the MCO, within 30 days of execution of such contracts. The MCO must submit any amendments, addenda, or cancellations to the director within 30 days of execution. 
 
@@ -147,7 +147,6 @@
  (7) An MCO must report any new board members or shareholders to the director within 14 days of such changes. These parties must submit affidavits certifying they have no interest in an insurer or other non-qualifying employer as described under OAR 436-015-0009. 
 
  (8) Nothing in this rule limits the director’s ability to require information from the MCO as necessary to monitor the MCO’s compliance with the requirements of these rules. 
-
  
  
  
@@ -158,6 +157,21 @@
  Statutes/Other Implemented:  ORS 656.260 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ WCD 4-2026, amend filed 09/09/2026, effective 10/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -429,44 +443,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

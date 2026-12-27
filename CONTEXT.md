@@ -187,9 +187,9 @@ is a claim about Oregon law. `superseded` has two meanings, both "not the operat
 now": a rule the Bulletin filed a suspension against (the `filed_suspend` ones below), and,
 since #439, an OLDER OARD record of a rule whose newer record the plain id holds
 (`oar-<number>-v<rsn>`, carried by `legal_status.resolve(older_record=True)`; 581-023-0006's
-older record is the one such record today, and it is counted in the `superseded` figure below). Measured over the committed corpus: 40,772
-<!--census:legal_status_docs.status_current--> rules read `current`, 2,106
-<!--census:legal_status_docs.status_repealed--> `repealed` and 26
+older record is the one such record today, and it is counted in the `superseded` figure below). Measured over the committed corpus: 40,846
+<!--census:legal_status_docs.status_current--> rules read `current`, 2,241
+<!--census:legal_status_docs.status_repealed--> `repealed` and 28
 <!--census:legal_status_docs.status_superseded--> `superseded`, computed by
 `legal_status.document_status_counts()` and printed on every `legal_status.py --check` run
 — a DIFFERENT MEASUREMENT from that module's own `census()`, which counts WRITE SITES in
@@ -201,40 +201,63 @@ created, and `enrich_oar.py` derived the field from the rule's own History line 
 in a nightly gate, which would have restamped a Bulletin repeal back to `current` and then
 failed the build for the Bulletin being right. Both now read the one writer, which weighs what
 each of them knows in a fixed order: a status the Bulletin set, then a repeal in the rule's own
-served History, then what the document already says, then `current` — which a fresh ingest may
-assert only where nothing better is known. A Bulletin-set status is carried on the OAR catalog
-row in `legal_status` and stamped onto the document from there, so the catalog writes and the
-document reads. `legal_status.py --check` fails if a second writer appears and `--selftest`
-proves it, a re-ingest overwriting a Bulletin-set status included. Since #229 the August 2026
-bulletin's 58 <!--census:legal_status_docs.filed_repeal--> repeals and 25
-<!--census:legal_status_docs.filed_suspend--> suspensions
-against rules held here are recorded, and the rules
-are MARKED AND KEPT — path, ingest status and document untouched, because deleting a repealed
+served History that has taken effect (*Filing in force*), then what the document already says, then
+`current` — which a fresh ingest may assert only where nothing better is known. A Bulletin-set status
+is carried on the OAR catalog row in `legal_status` and stamped onto the document from there, so the
+catalog writes and the document reads.
+`legal_status.py --check` fails if a second writer appears and `--selftest`
+proves it, a re-ingest overwriting a Bulletin-set status included. Since #229 the Bulletin's
+196 <!--census:legal_status_docs.filed_repeal--> repeals and 27
+<!--census:legal_status_docs.filed_suspend--> suspensions against rules held here are recorded,
+and the rules are MARKED AND KEPT — path, ingest status and document untouched, because deleting a repealed
 rule breaks every citation pointing at it.
 _Avoid_: Status, unqualified — the catalog has a different field by that name
+
+**Filing in force**:
+The filing whose words are a rule's text on a given day: the first one its History prints that has
+taken effect by then and has not ended. The order printed decides, not the latest date, but for two
+places in the records the state took over from its older system: a filing of today's form below an
+older one, unless another rule's History begins there, and a line of several older filings, oldest
+first. A temporary filing printed without an end ends when the law ends it (ORS 183.335). It is not
+always the first filing printed, because the state prints a filing from the day it is made, sometimes
+months before it takes effect, and leaves a temporary one there after it has ended. A rule document's
+`effective_date` and `source_version` name the filing in force when its text was taken (`retrieved`),
+or the repeal once its own History prints one that has taken effect; a rule that only the Bulletin
+repeals keeps the date it had. Where no Bulletin has set one, its `status` follows the filing in force
+today, so a rule whose repeal still lies ahead is `current`. A rule that has only temporary filings, all
+of them ended, is `current` too: whether such a rule is marked is not decided yet (ADR 0006). A
+suspension has no text: once it has ended, the document names the filing before it.
+_Avoid_: newest filing, latest filing
 
 **Filed force action**:
 What the Oregon Bulletin did to a rule's FORCE, as opposed to its text — `repeal` or
 `suspend`, the two of `check_bulletin.ACTIONS` that ADR 0006 routes to a person instead of to
 an automatic re-ingest. It lives on the OAR catalog row in `legal_status_action`, beside the
 `legal_status` it produces and the `legal_status_notice` that filed it, and all three arrive
-together or `legal_status.py --check` refuses the row. IT IS ON THE ROW BECAUSE THE SCHEMA
+together or `legal_status.py --check` refuses the row. One that takes effect after the day the
+Bulletin was read is not on the row: the worklist says from when (`effective`), the rule stays in
+force until then, and its own History carries the filing to its day. (Where the rule is out of force
+already, a repeal or a further suspension goes on the row at once, because its text is not read again. A
+suspension that begins later leaves a rule that is in force `current`; from its day the document says so
+in `suspended_by`.) IT IS ON THE ROW BECAUSE THE SCHEMA
 ENUM CANNOT HOLD IT: `current | superseded | repealed | proposed | draft` has one word for a
 loss of force and it means a permanent one, while every suspension Oregon files carries an
-end date — 249 <!--census:legal_status_docs.temp_suspend_full--> occurrences in this
-corpus's History text read `temporary suspend filed …, effective … through …`, across 242
+end date — 251 <!--census:legal_status_docs.temp_suspend_full--> occurrences in this
+corpus's History text read `temporary suspend filed …, effective … through …`, across 244
 <!--census:legal_status_docs.temp_suspend_lines--> distinct History lines (a rule can print
 more than one filing on the same line), computed by
 `legal_status.temporary_suspension_counts()` (#307). The shorter phrase `temporary suspend
-filed` alone matches exactly as many, 249
+filed` alone matches exactly as many, 251
 <!--census:legal_status_docs.temp_suspend_filed_mentions-->, meaning no suspension in this
 corpus is currently on record filed with no closing date — the two figures are counted
 separately (and can diverge; `--selftest` proves it) precisely so that agreement stays
 visible as a measurement rather than an assumption. So a
 suspension is stamped `superseded`, the strongest thing the shared enum can
 truthfully say (this is not the operative text right now), and the action is what says the
-loss is temporary (the gap in the shared enum is corpus-toolkit#159). Without it, 25
-<!--census:legal_status_docs.filed_suspend--> suspended rules and 58
+loss is temporary (the gap in the shared enum is corpus-toolkit#159). Until when, where the filing
+says it, stands beside it in `legal_status_through`: once a Bulletin is read after that day,
+`legal_status.py --mark` takes the mark back. Without the action, 27
+<!--census:legal_status_docs.filed_suspend--> suspended rules and 196
 <!--census:legal_status_docs.filed_repeal--> repealed ones
 would be one undifferentiated set, which is the collapse #229 exists to prevent.
 _Avoid_: Bulletin action, filing type — a filing also adopts, amends and renumbers, and those
@@ -269,7 +292,11 @@ row that carries a Bulletin-set `legal_status`: a rule out of force is MARKED AN
 (ADR 0006) and an unattended write to one is how a repealed rule comes back as current
 under provenance. `reingest_oar.py --check` reads the committed worklist and demands the
 record for every text action filed against a held rule, so the gate cannot be satisfied by
-a corpus that re-ingested nothing. The row may say instead why there was no refresh, in
+a corpus that re-ingested nothing. A rule whose text was compared with the state's page after the
+Bulletin came out gets the record without being asked for again, unless the watch calls it changed:
+its History holds whatever that Bulletin filed, and the words of a filing that takes effect later come
+once the watch finds them. A rule that a Bulletin has marked as out of force is refused by name instead.
+The row may say instead why there was no refresh, in
 `reingest_refused` and `reingest_refused_notice`: a word of *Ingest status*, or `not_fetched`,
 entered by hand for a rule that was wrongly marked out of force when its text was amended
 (15 <!--observed:2026-12-24--> rules of August 2026, the one bulletin it is accepted for).
@@ -280,7 +307,7 @@ way and this is a third fact about the same rule
 Whether this corpus holds a copy of a rule, and in what shape. It lives in
 `_meta/catalog/oar.yml` as `rules[].status`, and its vocabulary — all SIX words, declared
 in one module, `ingest_status.py` (#333, not restated here or anywhere that reads it) —
-is `ingested` (42,417 <!--census:oar.ingested-->), `not_ingested`
+is `ingested` (42,628 <!--census:oar.ingested-->), `not_ingested`
 (0 <!--census:oar.not_ingested--> since #238 ingested the 5,608
 <!--observed:2026-08-28--> rules #270's OARD-direct discovery had found: the word means
 OARD names a rule this mirror holds no document for, and a count of zero says the mirror is
@@ -299,9 +326,10 @@ were long written by `ingest_oar.py` and undeclared by this entry (#297, closed 
 changes and this vocabulary does not. It is a claim about THIS MIRROR,
 never about Oregon law: a rule can be in force and absent here, or repealed and still held.
 The Bulletin's claim about force sits on the SAME ROW under different keys — `legal_status`,
-`legal_status_action` and `legal_status_notice`, none of which may appear without the others
+`legal_status_action` and `legal_status_notice`, none of which may appear without the others, and
+`legal_status_through` for a suspension that states its last day
 — and the two vocabularies never borrow each other's words — `legal_status.py --check` reads
-all 42,951 <!--census:oar.total--> entries and refuses either field holding the other's
+all 43,162 <!--census:oar.total--> entries and refuses either field holding the other's
 vocabulary, because on the
 day they first collide nothing else in the repository would notice.
 _Avoid_: Status, unqualified. The two fields share a name and mean different things, which is

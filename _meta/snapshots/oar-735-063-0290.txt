@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 09/11/2026. 
- 
- 
  
  
  
@@ -86,14 +83,16 @@
  Department of Transportation 
  Driver and Motor Vehicle Services Division - Chapter 735 
  
- 
- 
- 
  Division 63 COMMERCIAL DRIVING PRIVILEGE PROVISIONS 
+ 
+ 
+ 
+ 
+ 
+ 
  735-063-0290 
- Requirements for Issuance and Retention of a Hazardous Materials Endorsement
  
- 
+ Requirements for Issuance and Retention of a Hazardous Materials Endorsement 
  (1) To obtain, retain or renew a CDL with a hazardous materials endorsement, a person must be qualified. To qualify for a hazardous materials endorsement a person must: 
 
  (a) Qualify for commercial driving privileges or have a valid Oregon CDL. 
@@ -134,18 +133,34 @@
 
  (6) If the person passes a TSA security check within one year from the date the person’s CDL with a hazardous materials endorsement was canceled under section (3) of this rule and otherwise qualifies for the CDL and endorsement, DMV will reissue the CDL with a hazardous materials endorsement after payment of a replacement fee. If the cancellation has been in effect for more than one year, the person must reapply for the hazardous materials endorsement as an original endorsement and must take all required tests, pay all required fees and pass the required TSA security check. 
 
- (7) A person whose limited term CDP is cancelled under section (3) of this rule is also cancelled under OAR 735-063-0269. 
+ (7) A person whose limited term commercial driver license is cancelled under section (3) of this rule is also cancelled under OAR 735-063-0269. 
 
+ (8) A citizen of a nation with a Compact of Free Association with the United States whose commercial driver license is cancelled under section (3) of this rule is also cancelled under OAR 735-063-0269. 
  
  
  
  
- Statutory/Other Authority:  ORS 184.619, 802.010, 807.085, 807.173 & 49 USC sec. 5103a 
+ Statutory/Other Authority:  ORS 184.619, 802.010, 807.085, 807.168, 807.173 & 49 USC sec. 5103a 
  
  
- Statutes/Other Implemented:  ORS 807.085, 807.170, 807.173, 807.350, 809.310 & 91 Fed Reg 7044 (February 13, 2026) 
+ Statutes/Other Implemented:  ORS 807.085, 807.168, 807.170, 807.173, 807.350, 809.310, 49 CFR § 383.71, Table 1, 91 Fed Reg 27483 (May 14, 2026) & 91 Fed Reg 7044 (February 13, 2026) 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DMV 31-2026, amend filed 08/13/2026, effective 08/18/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -348,44 +363,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

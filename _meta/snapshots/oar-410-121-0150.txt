@@ -80,17 +80,19 @@
  
  
  
- 
  Oregon Health Authority 
  Health Systems Division: Medical Assistance Programs - Chapter 410 
  
- 
- 
- 
  Division 121 PHARMACEUTICAL SERVICES 
- 410-121-0150 
- Billing Requirements
  
+ 
+ 
+ 
+ 
+ 
+ 410-121-0150 
+ 
+ Billing Requirements
  
  (1) All 340B covered entities that fill Medicaid patient prescriptions with drugs purchased at the prices authorized under Section 340B of the Public Health Service Act shall bill Medicaid at the actual acquisition cost, plus the entity’s assigned professional dispensing fee. 
 
@@ -131,7 +133,6 @@
  (b) Services shall be billed directly to the Division, even if the client is in a CCO or PHP; 
 
  (c) Prescriptions shall be billed on a 1.2 Universal Claims Form paper claim form using an NDC number. Claims shall be submitted to the address indicated in the Division’s Supplemental Information for Pharmaceutical Services. 
-
  
  
  
@@ -142,6 +143,21 @@
  Statutes/Other Implemented:  ORS 414.065 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DMAP 60-2026, amend filed 12/17/2026, effective 01/01/2027 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -213,44 +229,6 @@ AFS 15-1987, f. 3-31-87, ef. 4-1-87
  
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

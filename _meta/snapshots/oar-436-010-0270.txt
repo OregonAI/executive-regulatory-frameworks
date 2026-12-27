@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 10/04/2026. 
- 
- 
  
  
  
@@ -86,13 +83,16 @@
  Department of Consumer and Business Services 
  Workers' Compensation Division - Chapter 436 
  
- 
- 
- 
  Division 10 MEDICAL SERVICES 
- 436-010-0270 
- Insurer’s Rights and Duties
  
+ 
+ 
+ 
+ 
+ 
+ 436-010-0270 
+ 
+ Insurer’s Rights and Duties
  
  (1) Notifications. 
 
@@ -182,31 +182,7 @@
 
  (k) When an MCO pre-certifies a surgical service as medically appropriate, the insurer must, within 45 days from the mailing date of the MCO decision, notify the worker, the worker’s representative, the provider, and the MCO whether the insurer approves the surgery. 
 
- (A) If the insurer disapproves the surgery for reasons other than appropriateness or whether the surgery is excessive or ineffectual, the disapproval must include the following notice in bold text and be formatted as follows: 
-
- 
- Notice to worker, worker’s attorney, and medical provider: 
-
- If you want to appeal this decision, you must do so within 90 days from the mailing date of this notice. To appeal you must: 
-
-           - Notify the Department of Consumer and Business Services (DCBS) in writing. 
-
-           - Send your written request for review of the insurer’s disapproval to: 
-
-                     DCBS Workers’ Compensation Division 
-
-                     Medical Resolution Team 
-
-                     350 Winter Street NE 
-
-                     PO Box 14480 
-
-                     Salem OR 97309-0405 
-
- If you do not notify DCBS in writing within 90 days, you will lose all rights to appeal the insurer’s decision. 
-
- For help, call the Workers’ Compensation Division’s toll-free hotline at 800-452-0288 and ask to speak with a benefit consultant. 
- 
+ (A) If the insurer disapproves the surgery for reasons other than appropriateness or whether the surgery is excessive or ineffectual, the disapproval must include the following notice in bold text and be formatted as follows: [SEE ATTACHMENT.] 
 
  (B) If the insurer disagrees with the appropriateness decision of the MCO, the insurer must appeal the decision to the MCO under OAR 436-015-0110(4). 
 
@@ -225,8 +201,9 @@
  (m) When the insurer is disenrolling a worker from an MCO, the insurer must simultaneously provide written notice of the disenrollment to the worker, the worker’s representative, all medical service providers, and the MCO. The insurer must mail the notice no later than seven days before the date the worker is no longer subject to the contract. The notice must tell the worker how to obtain compensable medical services after disenrollment. 
 
  (n) When an MCO contract expires or is terminated without renewal, the insurer must simultaneously provide written notice to the worker, the worker’s representative, all medical service providers, and the MCO that the worker is no longer subject to the MCO contract. The notice must be mailed no later than three days before the date the contract expires or terminates. The notice must tell the worker how to obtain compensable medical services after the worker is no longer subject to the MCO contract. 
-
  
+ 
+ [ED. NOTE: To view attachments referenced in rule text, click here to view rule.] 
  
  
  
@@ -236,6 +213,21 @@
  Statutes/Other Implemented:  ORS 656.252, ORS 656.325, ORS 656.245, ORS 656.248, ORS 656.260 & ORS 656.264 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ WCD 4-2026, amend filed 09/09/2026, effective 10/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -400,44 +392,6 @@ WCD 5-1982, f. 2-23-82, cert. ef. 3-1-82
  
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

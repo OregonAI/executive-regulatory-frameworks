@@ -80,17 +80,19 @@
  
  
  
- 
  Department of Human Services 
  Aging and People with Disabilities and Developmental Disabilities - Chapter 411 
  
- 
- 
- 
  Division 3 HOME AND COMMUNITY-BASED SERVICES CAREGIVER QUALIFICATIONS AND REGISTRY 
- 411-003-0030 
- Registry Requirements 
  
+ 
+ 
+ 
+ 
+ 
+ 411-003-0030 
+ 
+ Registry Requirements 
  (1) Employers will submit the following information to the Department at least quarterly: 
 
  (a) The legal name of the caregiver with an optional field for the caregiver’s preferred name; 
@@ -99,7 +101,7 @@
 
  (c) Certification status of the caregiver and any endorsements earned by the caregiver; and 
 
- (d) Criminal records check status of the caregiver. 
+ (d) Criminal records check status of the caregiver, with a Yes or No designation. 
 
  (2) The Department will ensure that the Registry includes: 
 
@@ -115,15 +117,19 @@
 
  (f) Disclaimer language that the information is updated per these rules and may not be completely accurate and that employer specific trainings may not be listed. 
 
- (3) The Department will develop a form for caregivers who wish to decline to participate in the Registry. 
+ (3) A caregiver can decline to participate on the registry for any reason without any negative impact on their ability to work. 
 
- (4) Caregivers may decline to participate in the Registry by either: 
+ (4) The Department will develop an “opt-out” form for caregivers who wish to decline to participate in the Registry. The form will be written in plain language, explain the Registry and provide details about what information will be publicly available. The Department will provide this form to employers and will post it on the Department’s website. 
+
+ (5) Caregivers may decline to participate in the Registry by either: 
 
  (a) Notifying their employer before their employer submits the information to the Department using the Department’s required form, which will be kept by the employer; or 
 
- (b) Notifying the Department through a required form that they should be removed from the Registry once the caregiver has been added to the Registry. The Department will retain the form and notify the employer. The employer will not submit that individual’s information in the quarterly submissions. 
+ (b) Notifying the Department through a required form that they should be removed from the Registry once the caregiver has been added to the Registry. The Department will retain the form and notify the Employer within 14 calendar days. The Employer will not submit that caregiver’s information in the future quarterly submissions. 
 
- (5) Caregivers may request updates to the Registry by requesting through their employer and providing the necessary documentation, due to: 
+ (c) A caregiver may request to be reinstated on the Registry by notifying their Employer. The Employer will then include the caregiver’s information in the next quarterly submission. 
+
+ (6) Caregivers may request updates to the Registry by requesting through their employer and providing the necessary documentation, due to: 
 
  (a) Change in caregiver county or city of residence. 
 
@@ -131,12 +137,15 @@
 
  (c) Incomplete, inaccurate or changes to information regarding completed training, certification, or additional endorsements. 
 
- (6) Employers are responsible for verifying and submitting all caregiver training, certification, residence, and eligibility information required for inclusion in the Registry at least quarterly. Workers may not self-report any information for the purpose of meeting employer verification or reporting obligations. 
+ (7) Employers are responsible for verifying and submitting all caregiver training, certification, residence, and eligibility information required for inclusion in the Registry at least quarterly. Workers may not self-report any information for the purpose of meeting employer verification or reporting obligations. 
 
- (7) Caregivers may notify the Department that they wish to access the worker correction and dispute resolution process. This is distinct from employer reporting duties, through which caregivers may request correction of inaccurate information displayed in the Registry. Any forms or processes established by the Department must be used solely for worker-initiated corrections and will not substitute for employer reporting requirements. 
+ (8) Caregivers may notify the Employer of any errors. Employers must verify that the information on the Registry is correct and will submit any changes in the next quarterly submission using the Department’s prescribed method. 
 
- (8) The Department will notify Employers within 14 calendar days of any notifications from caregivers of their request to access the correction and dispute resolution process. 
+ (9) If the Employer does not address the errors to the Caregiver’s satisfaction, the Caregiver may notify the Department that they wish to access the worker correction and dispute resolution process. This is distinct from employer reporting duties, through which caregivers may request correction of inaccurate information displayed in the Registry. Any forms or processes established by the Department must be used solely for worker-initiated corrections and will not substitute for employer reporting requirements. 
 
+ (10) The Department will notify Employers within 14 calendar days of any notifications from caregivers of their request to access the correction and dispute resolution process defined in (9). 
+
+ (11) The Department will review the request and notify the Employer and the Caregiver of any changes. In the event of a system or Department error, the Department will work directly with the Registry vendor to address any needed changes. 
  
  
  
@@ -154,6 +163,21 @@
  
  
  
+ 
+ APD 32-2026, amend filed 12/18/2026, effective 12/24/2026 
+ 
+ 
+ 
+ 
+
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
  APD 16-2026, adopt filed 06/30/2026, effective 07/01/2026 
  
  
@@ -163,44 +187,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

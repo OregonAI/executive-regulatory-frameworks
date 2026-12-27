@@ -5,187 +5,335 @@
 #   does not hold the rule. A COVERAGE GAP, not a boundary.
 # corpus_state: chapter_not_mirrored          — the chapter is outside this corpus's
 #   selection. Not a fault.
-# 2026-12-24: 21 rows were taken out and APD 18-2026 listed by a script, because the site could
-# not be read again with the repaired reader (CHANGELOG). Reading this bulletin again replaces it.
-bulletin: August 2026 (bulltnRsn=1761)
-bulletin_url: https://secure.sos.state.or.us/oard/displayBulletin.action?bulltnRsn=1761
-after: July 2026 (bulltnRsn=1741)
-retrieved: '2026-08-31'
-filings: 159
+# effective: the day a repeal or suspension takes effect; the rule is in force until then.
+# through: the last day of a suspension that ends by itself.
+bulletin: December 2026 (bulltnRsn=1841)
+bulletin_url: https://secure.sos.state.or.us/oard/displayBulletin.action?bulltnRsn=1841
+after: November 2026 (bulltnRsn=1821)
+retrieved: '2026-12-27'
+filings: 72
 unread_filings:
-- filing: "APD 18-2026"
+- filing: "DFW 113-2026"
   reason: effect-unclear
-  rules: [411-057-0100, 411-057-0110, 411-057-0140, 411-057-0160, 411-057-0165, 411-057-0170]
+  rules: [635-016-0520]
+  url: "https://records.sos.state.or.us/ORSOSCMSearch/Search/RecordViewer.aspx?uri=16463707"
 rules:
-- number: 123-061-0010
+- number: 123-650-0001
   action: amend
   corpus_state: held
-- number: 123-061-0020
+- number: 123-650-0100
   action: amend
   corpus_state: held
-- number: 123-061-0030
+- number: 123-650-0105
+  action: adopt
+  corpus_state: held
+- number: 123-650-4000
   action: amend
   corpus_state: held
-- number: 123-061-0031
+- number: 123-650-4100
   action: amend
   corpus_state: held
-- number: 123-061-0032
+- number: 123-650-4200
   action: amend
   corpus_state: held
-- number: 123-061-0033
+- number: 123-650-4400
   action: amend
   corpus_state: held
-- number: 123-061-0035
+- number: 123-650-4500
   action: amend
   corpus_state: held
-- number: 161-010-0035
+- number: 123-650-4800
   action: amend
   corpus_state: held
-- number: 161-010-0045
+- number: 123-650-4900
   action: amend
   corpus_state: held
-- number: 161-010-0065
+- number: 123-656-0100
   action: amend
   corpus_state: held
-- number: 161-010-0080
+- number: 123-656-1000
   action: amend
   corpus_state: held
-- number: 161-020-0110
+- number: 123-668-2000
+  action: amend
+  corpus_state: held
+- number: 123-668-2300
+  action: amend
+  corpus_state: held
+- number: 123-668-2450
+  action: amend
+  corpus_state: held
+- number: 123-670-0001
+  action: adopt
+  corpus_state: held
+- number: 123-670-0010
+  action: adopt
+  corpus_state: held
+- number: 123-670-0011
+  action: adopt
+  corpus_state: held
+- number: 123-670-0015
+  action: adopt
+  corpus_state: held
+- number: 123-670-0020
+  action: adopt
+  corpus_state: held
+- number: 123-670-0030
+  action: adopt
+  corpus_state: held
+- number: 123-670-0040
+  action: adopt
+  corpus_state: held
+- number: 123-670-0050
+  action: adopt
+  corpus_state: held
+- number: 123-670-0060
+  action: adopt
+  corpus_state: held
+- number: 123-670-0070
+  action: adopt
+  corpus_state: held
+- number: 123-670-0080
+  action: adopt
+  corpus_state: held
+- number: 123-670-0090
+  action: adopt
+  corpus_state: held
+- number: 123-670-0100
+  action: adopt
+  corpus_state: held
+- number: 123-670-0110
+  action: adopt
+  corpus_state: held
+- number: 123-674-0001
+  action: amend
+  corpus_state: held
+- number: 123-674-0100
+  action: amend
+  corpus_state: held
+- number: 123-674-0200
+  action: amend
+  corpus_state: held
+- number: 123-674-0250
+  action: adopt
+  corpus_state: held
+- number: 123-674-0300
+  action: adopt
+  corpus_state: held
+- number: 123-674-0350
+  action: adopt
+  corpus_state: held
+- number: 123-674-0400
+  action: adopt
+  corpus_state: held
+- number: 123-674-0500
+  action: amend
+  corpus_state: held
+- number: 123-674-0600
+  action: amend
+  corpus_state: held
+- number: 123-674-0700
+  action: amend
+  corpus_state: held
+- number: 123-674-1100
+  action: amend
+  corpus_state: held
+- number: 123-674-1200
+  action: amend
+  corpus_state: held
+- number: 123-674-1300
+  action: amend
+  corpus_state: held
+- number: 123-674-1600
+  action: amend
+  corpus_state: held
+- number: 123-674-1700
+  action: amend
+  corpus_state: held
+- number: 123-674-2300
+  action: amend
+  corpus_state: held
+- number: 123-674-2500
+  action: amend
+  corpus_state: held
+- number: 123-674-4100
+  action: amend
+  corpus_state: held
+- number: 123-674-4300
+  action: amend
+  corpus_state: held
+- number: 123-674-6400
+  action: amend
+  corpus_state: held
+- number: 128-050-0005
   action: amend
   corpus_state: held
 - number: 165-002-0010
-  action: suspend
+  action: repeal
   corpus_state: held
-- number: 170-002-0147
+  effective: '2026-11-18'
+- number: 165-007-2020
+  action: repeal
+  corpus_state: held
+  effective: '2026-11-10'
+- number: 250-010-0010
+  action: amend
+  corpus_state: held
+- number: 250-010-0154
+  action: amend
+  corpus_state: held
+- number: 250-015-0010
+  action: amend
+  corpus_state: held
+- number: 250-016-0088
   action: adopt
   corpus_state: held
-- number: 170-150-0005
+- number: 250-021-0030
+  action: amend
+  corpus_state: held
+- number: 274-034-0100
   action: adopt
   corpus_state: held
-- number: 170-150-0010
+- number: 274-034-0200
   action: adopt
   corpus_state: held
-- number: 170-150-0015
+- number: 274-034-0300
   action: adopt
   corpus_state: held
-- number: 170-150-0020
+- number: 274-034-0400
   action: adopt
   corpus_state: held
-- number: 170-150-0025
+- number: 274-034-0500
   action: adopt
   corpus_state: held
-- number: 250-020-0161
-  action: amend
-  corpus_state: held
-- number: 257-015-0080
-  action: amend
-  corpus_state: held
-- number: 291-048-0200
-  action: amend
-  corpus_state: held
-- number: 291-048-0210
-  action: amend
-  corpus_state: held
-- number: 291-048-0220
-  action: amend
-  corpus_state: held
-- number: 291-048-0230
-  action: amend
-  corpus_state: held
-- number: 291-048-0240
-  action: amend
-  corpus_state: held
-- number: 291-048-0250
-  action: amend
-  corpus_state: held
-- number: 291-048-0260
-  action: amend
-  corpus_state: held
-- number: 291-048-0270
-  action: amend
-  corpus_state: held
-- number: 291-048-0280
-  action: amend
-  corpus_state: held
-- number: 291-048-0290
-  action: amend
-  corpus_state: held
-- number: 291-048-0300
-  action: amend
-  corpus_state: held
-- number: 291-048-0305
+- number: 274-034-0600
   action: adopt
   corpus_state: held
-- number: 291-048-0310
+- number: 274-034-0700
+  action: adopt
+  corpus_state: held
+- number: 274-034-0800
+  action: adopt
+  corpus_state: held
+- number: 274-034-0900
+  action: adopt
+  corpus_state: held
+- number: 274-034-0950
+  action: adopt
+  corpus_state: held
+- number: 309-035-0105
   action: amend
   corpus_state: held
-- number: 291-048-0320
+- number: 309-035-0115
   action: amend
   corpus_state: held
-- number: 291-048-0330
+- number: 309-035-0125
   action: amend
   corpus_state: held
-- number: 291-082-0100
+- number: 309-035-0135
   action: amend
   corpus_state: held
-- number: 291-082-0105
+- number: 309-035-0140
   action: amend
   corpus_state: held
-- number: 291-082-0110
+- number: 309-035-0145
   action: amend
   corpus_state: held
-- number: 291-082-0115
+- number: 309-035-0155
   action: amend
   corpus_state: held
-- number: 291-082-0120
-  action: amend
-  corpus_state: held
-- number: 291-082-0125
-  action: amend
-  corpus_state: held
-- number: 291-082-0130
-  action: amend
-  corpus_state: held
-- number: 291-082-0135
-  action: amend
-  corpus_state: held
-- number: 291-082-0140
-  action: amend
-  corpus_state: held
-- number: 291-082-0145
-  action: amend
-  corpus_state: held
-- number: 291-104-0106
-  action: amend
-  corpus_state: held
-- number: 291-104-0111
-  action: amend
-  corpus_state: held
-- number: 291-104-0116
-  action: amend
-  corpus_state: held
-- number: 291-104-0125
-  action: amend
-  corpus_state: held
-- number: 291-104-0135
-  action: amend
-  corpus_state: held
-- number: 291-104-0140
-  action: amend
-  corpus_state: held
-- number: 309-033-0210
+- number: 309-035-0156
   action: amend
   corpus_state: held
 - number: 309-035-0158
   action: amend
   corpus_state: held
-- number: 309-037-0200
+- number: 309-035-0165
+  action: amend
+  corpus_state: held
+- number: 309-035-0170
+  action: amend
+  corpus_state: held
+- number: 309-035-0175
+  action: amend
+  corpus_state: held
+- number: 309-035-0183
+  action: amend
+  corpus_state: held
+- number: 309-035-0217
+  action: amend
+  corpus_state: held
+- number: 309-035-0271
+  action: amend
+  corpus_state: held
+- number: 309-035-0275
+  action: repeal
+  corpus_state: held
+  effective: '2026-11-25'
+- number: 309-038-0100
   action: adopt
   corpus_state: held
-- number: 309-037-0210
+- number: 309-038-0105
   action: adopt
   corpus_state: held
-- number: 309-037-0220
+- number: 309-038-0107
+  action: adopt
+  corpus_state: held
+- number: 309-038-0110
+  action: adopt
+  corpus_state: held
+- number: 309-038-0125
+  action: adopt
+  corpus_state: held
+- number: 309-038-0130
+  action: adopt
+  corpus_state: held
+- number: 309-038-0135
+  action: adopt
+  corpus_state: held
+- number: 309-038-0140
+  action: adopt
+  corpus_state: held
+- number: 309-038-0205
+  action: adopt
+  corpus_state: held
+- number: 309-038-0215
+  action: adopt
+  corpus_state: held
+- number: 309-038-0220
+  action: adopt
+  corpus_state: held
+- number: 309-040-0305
+  action: amend
+  corpus_state: held
+- number: 309-040-0315
+  action: amend
+  corpus_state: held
+- number: 309-040-0335
+  action: amend
+  corpus_state: held
+- number: 309-040-0340
+  action: amend
+  corpus_state: held
+- number: 309-040-0345
+  action: amend
+  corpus_state: held
+- number: 309-040-0360
+  action: amend
+  corpus_state: held
+- number: 309-040-0420
+  action: amend
+  corpus_state: held
+- number: 309-045-1020
+  action: amend
+  corpus_state: held
+- number: 309-045-1070
+  action: amend
+  corpus_state: held
+- number: 309-065-0000
+  action: amend
+  corpus_state: held
+- number: 309-065-0060
   action: adopt
   corpus_state: held
 - number: 309-072-0100
@@ -197,346 +345,117 @@ rules:
 - number: 309-072-0120
   action: amend
   corpus_state: held
-- number: 333-090-0100
+- number: 325-011-0055
   action: amend
   corpus_state: held
-- number: 333-102-0285
+- number: 345-024-0580
   action: amend
   corpus_state: held
-- number: 333-106-0005
+- number: 345-026-0005
+  action: repeal
+  corpus_state: held
+  effective: '2026-11-30'
+- number: 345-026-0010
+  action: repeal
+  corpus_state: held
+  effective: '2026-11-30'
+- number: 345-026-0015
   action: amend
   corpus_state: held
-- number: 333-106-0205
+- number: 345-026-0048
   action: amend
   corpus_state: held
-- number: 333-106-0325
+- number: 345-026-0050
   action: amend
   corpus_state: held
-- number: 333-106-0368
+- number: 345-026-0080
   action: amend
   corpus_state: held
-- number: 333-106-0370
+- number: 345-026-0088
+  action: adopt
+  corpus_state: held
+- number: 345-026-0105
   action: amend
   corpus_state: held
-- number: 333-116-1000
+- number: 345-026-0170
   action: amend
   corpus_state: held
-- number: 333-119-0010
+- number: 345-029-0003
   action: amend
   corpus_state: held
-- number: 333-119-0080
+- number: 345-029-0010
   action: amend
   corpus_state: held
-- number: 333-119-0090
+- number: 345-029-0015
+  action: adopt
+  corpus_state: held
+- number: 345-029-0020
   action: amend
   corpus_state: held
-- number: 333-119-0100
+- number: 345-029-0040
   action: amend
   corpus_state: held
-- number: 340-041-0345
+- number: 345-029-0100
   action: amend
   corpus_state: held
-- number: 350-011-0001
-  action: repeal
-  corpus_state: held
-- number: 350-011-0003
-  action: repeal
-  corpus_state: held
-- number: 350-011-0004
-  action: repeal
-  corpus_state: held
-- number: 350-011-0006
-  action: repeal
-  corpus_state: held
-- number: 350-011-0007
-  action: repeal
-  corpus_state: held
-- number: 350-011-0008
-  action: repeal
-  corpus_state: held
-- number: 350-011-0009
-  action: repeal
-  corpus_state: held
-- number: 350-011-0010
+- number: 345-029-0503
   action: amend
   corpus_state: held
-- number: 350-011-0011
-  action: repeal
-  corpus_state: held
-- number: 350-011-0020
-  action: adopt
-  corpus_state: held
-- number: 350-011-0030
-  action: adopt
-  corpus_state: held
-- number: 350-011-0040
-  action: adopt
-  corpus_state: held
-- number: 350-011-0050
-  action: adopt
-  corpus_state: held
-- number: 350-011-0060
-  action: adopt
-  corpus_state: held
-- number: 350-011-0070
-  action: adopt
-  corpus_state: held
-- number: 350-011-0080
-  action: adopt
-  corpus_state: held
-- number: 350-011-0090
-  action: adopt
-  corpus_state: held
-- number: 350-011-0100
-  action: adopt
-  corpus_state: held
-- number: 350-011-0110
-  action: adopt
-  corpus_state: held
-- number: 350-012-0002
-  action: repeal
-  corpus_state: held
-- number: 350-012-0005
-  action: repeal
-  corpus_state: held
-- number: 350-012-0006
-  action: repeal
-  corpus_state: held
-- number: 350-012-0007
-  action: repeal
-  corpus_state: held
-- number: 350-012-0008
-  action: repeal
-  corpus_state: held
-- number: 350-012-0009
-  action: repeal
-  corpus_state: held
-- number: 350-012-0010
-  action: adopt
-  corpus_state: held
-- number: 350-012-0020
-  action: adopt
-  corpus_state: held
-- number: 350-012-0030
-  action: adopt
-  corpus_state: held
-- number: 350-012-0040
-  action: adopt
-  corpus_state: held
-- number: 350-012-0050
-  action: adopt
-  corpus_state: held
-- number: 350-012-0060
-  action: adopt
-  corpus_state: held
-- number: 350-012-0070
-  action: adopt
-  corpus_state: held
-- number: 350-012-0080
-  action: adopt
-  corpus_state: held
-- number: 350-012-0090
-  action: adopt
-  corpus_state: held
-- number: 350-014-0001
-  action: repeal
-  corpus_state: held
-- number: 350-014-0002
-  action: repeal
-  corpus_state: held
-- number: 350-014-0003
-  action: repeal
-  corpus_state: held
-- number: 350-014-0004
-  action: repeal
-  corpus_state: held
-- number: 350-014-0005
-  action: repeal
-  corpus_state: held
-- number: 350-014-0006
-  action: repeal
-  corpus_state: held
-- number: 350-014-0007
-  action: repeal
-  corpus_state: held
-- number: 350-014-0010
-  action: adopt
-  corpus_state: held
-- number: 350-014-0020
-  action: adopt
-  corpus_state: held
-- number: 350-014-0030
-  action: adopt
-  corpus_state: held
-- number: 350-014-0040
-  action: adopt
-  corpus_state: held
-- number: 350-014-0050
-  action: adopt
-  corpus_state: held
-- number: 350-014-0060
-  action: adopt
-  corpus_state: held
-- number: 350-014-0070
-  action: adopt
-  corpus_state: held
-- number: 350-014-0080
-  action: adopt
-  corpus_state: held
-- number: 350-014-0090
-  action: adopt
-  corpus_state: held
-- number: 350-014-0100
-  action: adopt
-  corpus_state: held
-- number: 350-014-0110
-  action: adopt
-  corpus_state: held
-- number: 350-014-0120
-  action: adopt
-  corpus_state: held
-- number: 350-014-0130
-  action: adopt
-  corpus_state: held
-- number: 350-016-0001
-  action: repeal
-  corpus_state: held
-- number: 350-016-0002
-  action: repeal
-  corpus_state: held
-- number: 350-016-0003
-  action: repeal
-  corpus_state: held
-- number: 350-016-0004
-  action: repeal
-  corpus_state: held
-- number: 350-016-0005
-  action: repeal
-  corpus_state: held
-- number: 350-016-0006
-  action: repeal
-  corpus_state: held
-- number: 350-016-0007
-  action: repeal
-  corpus_state: held
-- number: 350-016-0008
-  action: repeal
-  corpus_state: held
-- number: 350-016-0009
-  action: repeal
-  corpus_state: held
-- number: 350-016-0010
+- number: 345-029-0530
   action: amend
   corpus_state: held
-- number: 350-016-0011
-  action: repeal
-  corpus_state: held
-- number: 350-016-0012
-  action: repeal
-  corpus_state: held
-- number: 350-016-0013
-  action: repeal
-  corpus_state: held
-- number: 350-016-0014
-  action: repeal
-  corpus_state: held
-- number: 350-016-0015
-  action: repeal
-  corpus_state: held
-- number: 350-016-0016
-  action: repeal
-  corpus_state: held
-- number: 350-016-0017
-  action: repeal
-  corpus_state: held
-- number: 350-016-0018
-  action: repeal
-  corpus_state: held
-- number: 350-016-0020
+- number: 407-007-0220
   action: amend
   corpus_state: held
-- number: 350-016-0022
-  action: repeal
-  corpus_state: held
-- number: 350-016-0024
-  action: repeal
-  corpus_state: held
-- number: 350-016-0025
-  action: repeal
-  corpus_state: held
-- number: 350-016-0030
-  action: adopt
-  corpus_state: held
-- number: 350-016-0040
-  action: adopt
-  corpus_state: held
-- number: 350-016-0050
-  action: adopt
-  corpus_state: held
-- number: 350-016-0060
-  action: adopt
-  corpus_state: held
-- number: 350-016-0070
-  action: adopt
-  corpus_state: held
-- number: 350-016-0080
-  action: adopt
-  corpus_state: held
-- number: 350-016-0090
-  action: adopt
-  corpus_state: held
-- number: 350-016-0100
-  action: adopt
-  corpus_state: held
-- number: 350-016-0110
-  action: adopt
-  corpus_state: held
-- number: 350-016-0120
-  action: adopt
-  corpus_state: held
-- number: 350-016-0130
-  action: adopt
-  corpus_state: held
-- number: 350-016-0140
-  action: adopt
-  corpus_state: held
-- number: 350-016-0150
-  action: adopt
-  corpus_state: held
-- number: 350-016-0160
-  action: adopt
-  corpus_state: held
-- number: 350-016-0170
-  action: adopt
-  corpus_state: held
-- number: 409-026-0130
+- number: 407-007-0281
   action: amend
   corpus_state: held
-- number: 410-120-1295
+- number: 407-007-0340
   action: amend
   corpus_state: held
-- number: 410-121-0146
+- number: 407-007-0460
   action: amend
   corpus_state: held
-- number: 410-141-3830
+- number: 407-007-0610
   action: amend
   corpus_state: held
-- number: 410-172-0705
+- number: 407-007-0620
   action: amend
   corpus_state: held
-- number: 410-172-0720
+- number: 407-007-0640
   action: amend
   corpus_state: held
-- number: 410-173-0005
+- number: 409-039-0010
   action: amend
   corpus_state: held
-- number: 410-173-0010
+- number: 409-039-0020
   action: amend
   corpus_state: held
-- number: 410-173-0020
+- number: 409-039-0040
   action: amend
   corpus_state: held
-- number: 410-173-0045
+- number: 409-039-0050
+  action: amend
+  corpus_state: held
+- number: 409-039-0070
+  action: amend
+  corpus_state: held
+- number: 409-039-0080
+  action: amend
+  corpus_state: held
+- number: 409-039-0100
+  action: amend
+  corpus_state: held
+- number: 409-039-0110
+  action: amend
+  corpus_state: held
+- number: 411-031-0040
+  action: amend
+  corpus_state: held
+- number: 411-039-0020
+  action: amend
+  corpus_state: held
+- number: 411-039-0070
   action: amend
   corpus_state: held
 - number: 411-049-0102
@@ -560,13 +479,28 @@ rules:
 - number: 411-049-0150
   action: amend
   corpus_state: held
+- number: 411-050-0705
+  action: amend
+  corpus_state: held
+- number: 411-050-0720
+  action: amend
+  corpus_state: held
+- number: 411-050-0725
+  action: amend
+  corpus_state: held
 - number: 411-050-0730
   action: amend
   corpus_state: held
 - number: 411-050-0745
   action: amend
   corpus_state: held
+- number: 411-050-0750
+  action: amend
+  corpus_state: held
 - number: 411-051-0105
+  action: amend
+  corpus_state: held
+- number: 411-051-0110
   action: amend
   corpus_state: held
 - number: 411-051-0115
@@ -578,1026 +512,554 @@ rules:
 - number: 411-052-0005
   action: amend
   corpus_state: held
+- number: 411-052-0015
+  action: amend
+  corpus_state: held
+- number: 411-052-0020
+  action: amend
+  corpus_state: held
 - number: 411-052-0035
   action: amend
   corpus_state: held
-- number: 411-318-0005
+- number: 411-054-0005
   action: amend
   corpus_state: held
-- number: 411-318-0015
+- number: 411-054-0013
   action: amend
   corpus_state: held
-- number: 419-100-0010
+- number: 411-054-0016
   action: amend
   corpus_state: held
-- number: 419-100-0070
+- number: 411-054-0017
+  action: adopt
+  corpus_state: held
+- number: 411-054-0019
   action: amend
   corpus_state: held
-- number: 419-110-0010
+- number: 411-054-0025
   action: amend
   corpus_state: held
-- number: 419-110-0070
+- number: 411-054-0026
   action: amend
   corpus_state: held
-- number: 419-120-0010
+- number: 411-054-0034
   action: amend
   corpus_state: held
-- number: 419-120-0060
+- number: 411-054-0035
+  action: adopt
+  corpus_state: held
+- number: 411-054-0036
   action: amend
   corpus_state: held
-- number: 419-130-0010
+- number: 411-054-0070
   action: amend
   corpus_state: held
-- number: 419-130-0060
+- number: 411-054-0100
   action: amend
   corpus_state: held
-- number: 419-210-0170
+- number: 411-054-0105
   action: amend
   corpus_state: held
-- number: 459-005-0015
+- number: 411-054-0110
   action: amend
   corpus_state: held
-- number: 459-005-0210
+- number: 411-054-0120
   action: amend
   corpus_state: held
-- number: 459-010-0014
+- number: 411-057-0100
   action: amend
   corpus_state: held
-- number: 459-035-0070
+- number: 411-057-0110
   action: amend
   corpus_state: held
-- number: 459-050-0077
+- number: 411-057-0140
   action: amend
   corpus_state: held
-- number: 459-075-0150
+- number: 411-057-0160
   action: amend
   corpus_state: held
-- number: 461-115-0050
+- number: 411-057-0165
+  action: adopt
+  corpus_state: held
+- number: 411-057-0170
   action: amend
   corpus_state: held
-- number: 461-115-0430
-  action: amend
+- number: 416-080-0005
+  action: adopt
   corpus_state: held
-- number: 461-135-0880
+- number: 416-080-0010
+  action: adopt
+  corpus_state: held
+- number: 416-080-0015
+  action: adopt
+  corpus_state: held
+- number: 416-080-0020
+  action: adopt
+  corpus_state: held
+- number: 416-080-0025
+  action: adopt
+  corpus_state: held
+- number: 436-100-0001
   action: repeal
   corpus_state: held
-- number: 461-135-1200
+  effective: '2027-01-01'
+- number: 436-100-0002
+  action: repeal
+  corpus_state: held
+  effective: '2027-01-01'
+- number: 436-100-0003
   action: amend
   corpus_state: held
-- number: 461-140-0010
+- number: 436-100-0005
   action: amend
   corpus_state: held
-- number: 461-140-0020
+- number: 436-100-0008
   action: amend
   corpus_state: held
-- number: 461-140-0040
+- number: 436-100-0010
   action: amend
   corpus_state: held
-- number: 461-140-0070
+- number: 436-100-0020
   action: amend
   corpus_state: held
-- number: 461-140-0120
+- number: 436-100-0030
   action: amend
   corpus_state: held
-- number: 461-140-0210
+- number: 436-100-0035
+  action: adopt
+  corpus_state: missing_from_mirrored_chapter
+- number: 436-100-0040
   action: amend
   corpus_state: held
-- number: 461-140-0220
+- number: 441-505-5000
+  action: adopt
+  corpus_state: missing_from_mirrored_chapter
+- number: 461-025-0310
   action: amend
   corpus_state: held
-- number: 461-140-0242
+- number: 461-025-0311
   action: amend
   corpus_state: held
-- number: 461-140-0250
+- number: 461-115-0651
   action: amend
   corpus_state: held
-- number: 461-140-0296
+- number: 461-145-0490
   action: amend
   corpus_state: held
-- number: 461-140-0300
+- number: 461-155-0180
   action: amend
   corpus_state: held
-- number: 461-145-0000
+- number: 461-155-0190
   action: amend
   corpus_state: held
-- number: 461-145-0005
+- number: 461-160-0420
   action: amend
   corpus_state: held
-- number: 461-145-0010
-  action: amend
-  corpus_state: held
-- number: 461-145-0030
-  action: amend
-  corpus_state: held
-- number: 461-145-0040
-  action: amend
-  corpus_state: held
-- number: 461-145-0050
-  action: amend
-  corpus_state: held
-- number: 461-145-0080
-  action: amend
-  corpus_state: held
-- number: 461-145-0088
-  action: amend
-  corpus_state: held
-- number: 461-145-0089
-  action: amend
-  corpus_state: held
-- number: 461-145-0090
-  action: amend
-  corpus_state: held
-- number: 461-145-0108
-  action: amend
-  corpus_state: held
-- number: 461-145-0110
-  action: amend
-  corpus_state: held
-- number: 461-145-0120
-  action: amend
-  corpus_state: held
-- number: 461-145-0130
-  action: amend
-  corpus_state: held
-- number: 461-145-0145
-  action: amend
-  corpus_state: held
-- number: 461-145-0150
-  action: amend
-  corpus_state: held
-- number: 461-145-0254
-  action: amend
-  corpus_state: held
-- number: 461-145-0455
-  action: amend
-  corpus_state: held
-- number: 461-160-0620
-  action: amend
-  corpus_state: held
-- number: 461-170-0011
-  action: amend
-  corpus_state: held
-- number: 462-001-0008
-  action: amend
-  corpus_state: held
-- number: 462-120-0010
-  action: amend
-  corpus_state: held
-- number: 462-120-0040
-  action: amend
-  corpus_state: held
-- number: 462-120-0050
-  action: amend
-  corpus_state: held
-- number: 462-120-0055
-  action: amend
-  corpus_state: held
-- number: 462-140-0320
-  action: amend
-  corpus_state: held
-- number: 581-015-2030
-  action: amend
-  corpus_state: held
-- number: 581-015-2595
-  action: amend
-  corpus_state: held
-- number: 581-022-0102
-  action: amend
-  corpus_state: held
-- number: 581-022-0103
-  action: amend
-  corpus_state: held
-- number: 581-022-2300
-  action: amend
-  corpus_state: held
-- number: 581-022-2370
-  action: amend
-  corpus_state: held
-- number: 581-075-0200
-  action: amend
-  corpus_state: held
-- number: 581-075-0205
-  action: amend
-  corpus_state: held
-- number: 603-011-0214
-  action: amend
-  corpus_state: held
-- number: 603-011-0215
+- number: 462-240-0000
   action: adopt
   corpus_state: held
-- number: 603-011-0216
+- number: 543-080-0010
+  action: amend
+  corpus_state: held
+- number: 543-080-0030
+  action: amend
+  corpus_state: held
+- number: 543-080-0050
+  action: adopt
+  corpus_state: missing_from_mirrored_chapter
+- number: 583-030-0046
+  action: amend
+  corpus_state: held
+- number: 603-011-5013
   action: adopt
   corpus_state: held
-- number: 603-025-0030
+- number: 603-052-0880
   action: amend
   corpus_state: held
-- number: 603-095-0340
+- number: 603-052-0884
+  action: repeal
+  corpus_state: held
+  effective: '2026-11-05'
+- number: 603-052-0903
+  action: adopt
+  corpus_state: held
+- number: 603-052-0904
+  action: adopt
+  corpus_state: held
+- number: 603-052-0907
+  action: adopt
+  corpus_state: held
+- number: 603-052-0921
   action: amend
   corpus_state: held
-- number: 603-095-0840
+- number: 603-057-0100
   action: amend
   corpus_state: held
-- number: 603-095-0860
+- number: 603-057-0108
   action: amend
   corpus_state: held
-- number: 603-095-2840
+- number: 603-057-0110
   action: amend
   corpus_state: held
-- number: 603-095-3940
+- number: 603-057-0120
+  action: amend
+  corpus_state: held
+- number: 603-057-0135
+  action: amend
+  corpus_state: held
+- number: 603-057-0150
+  action: amend
+  corpus_state: held
+- number: 603-057-0160
+  action: amend
+  corpus_state: held
+- number: 603-057-0180
+  action: amend
+  corpus_state: held
+- number: 603-057-0190
+  action: amend
+  corpus_state: held
+- number: 603-057-0315
+  action: amend
+  corpus_state: held
+- number: 603-057-0500
+  action: amend
+  corpus_state: held
+- number: 603-057-0525
+  action: amend
+  corpus_state: held
+- number: 603-057-0545
   action: amend
   corpus_state: held
 - number: 635-004-0275
   action: amend
   corpus_state: held
-- number: 635-004-0585
+- number: 635-005-0465
   action: amend
   corpus_state: held
-- number: 635-011-0100
+- number: 635-019-0510
   action: amend
   corpus_state: held
-- number: 635-016-0500
+- number: 660-046-0010
   action: amend
   corpus_state: held
-- number: 635-023-0130
+- number: 660-046-0020
   action: amend
   corpus_state: held
-- number: 635-041-0072
+- number: 660-046-0105
   action: amend
   corpus_state: held
-- number: 635-041-0075
+- number: 660-046-0120
   action: amend
   corpus_state: held
-- number: 635-041-0076
+- number: 660-046-0205
   action: amend
   corpus_state: held
-- number: 635-042-0010
+- number: 660-046-0220
   action: amend
   corpus_state: held
-- number: 635-042-0031
+- number: 660-046-0320
   action: amend
   corpus_state: held
-- number: 645-010-0010
+- number: 660-046-0350
   action: amend
   corpus_state: held
-- number: 660-006-0025
+- number: 660-047-0000
+  action: adopt
+  corpus_state: missing_from_mirrored_chapter
+- number: 660-047-0010
+  action: adopt
+  corpus_state: missing_from_mirrored_chapter
+- number: 660-047-0020
+  action: adopt
+  corpus_state: missing_from_mirrored_chapter
+- number: 660-047-0030
+  action: adopt
+  corpus_state: missing_from_mirrored_chapter
+- number: 660-047-0040
+  action: adopt
+  corpus_state: missing_from_mirrored_chapter
+- number: 660-047-0050
+  action: adopt
+  corpus_state: missing_from_mirrored_chapter
+- number: 695-030-0015
   action: amend
   corpus_state: held
-- number: 660-008-0001
+- number: 804-035-0010
+  action: amend
+  corpus_state: held
+- number: 811-035-0036
+  action: amend
+  corpus_state: held
+- number: 813-135-0026
+  action: amend
+  corpus_state: held
+- number: 813-135-0030
+  action: amend
+  corpus_state: held
+- number: 813-200-0008
+  action: amend
+  corpus_state: held
+- number: 813-202-0007
+  action: amend
+  corpus_state: held
+- number: 845-026-6100
+  action: amend
+  corpus_state: held
+- number: 852-001-0002
+  action: amend
+  corpus_state: held
+- number: 852-005-0010
+  action: amend
+  corpus_state: held
+- number: 852-005-0015
+  action: amend
+  corpus_state: held
+- number: 852-010-0009
   action: adopt
   corpus_state: held
-- number: 660-021-0030
+- number: 852-010-0015
   action: amend
   corpus_state: held
-- number: 660-021-0080
+- number: 852-010-0022
   action: amend
   corpus_state: held
-- number: 660-022-0030
+- number: 852-010-0023
   action: amend
   corpus_state: held
-- number: 660-024-0001
+- number: 852-010-0051
+  action: amend
+  corpus_state: held
+- number: 852-010-0080
+  action: amend
+  corpus_state: held
+- number: 852-020-0045
+  action: amend
+  corpus_state: held
+- number: 852-050-0002
   action: adopt
   corpus_state: held
-- number: 690-002-0005
+- number: 852-050-0006
   action: amend
   corpus_state: held
-- number: 690-002-0010
+- number: 852-050-0012
   action: amend
   corpus_state: held
-- number: 690-002-0025
+- number: 852-050-0016
   action: amend
   corpus_state: held
-- number: 690-002-0030
-  action: amend
-  corpus_state: held
-- number: 690-002-0175
-  action: amend
-  corpus_state: held
-- number: 690-002-0190
-  action: amend
-  corpus_state: held
-- number: 690-002-0205
-  action: amend
-  corpus_state: held
-- number: 690-002-0210
-  action: amend
-  corpus_state: held
-- number: 690-002-0215
-  action: amend
-  corpus_state: held
-- number: 690-002-0220
-  action: amend
-  corpus_state: held
-- number: 690-002-0225
-  action: amend
-  corpus_state: held
-- number: 690-002-0235
-  action: amend
-  corpus_state: held
-- number: 690-017-0600
-  action: amend
-  corpus_state: held
-- number: 690-017-0700
-  action: amend
-  corpus_state: held
-- number: 690-077-0027
-  action: amend
-  corpus_state: held
-- number: 690-077-0029
-  action: amend
-  corpus_state: held
-- number: 690-077-0031
-  action: amend
-  corpus_state: held
-- number: 690-077-0039
-  action: amend
-  corpus_state: held
-- number: 690-077-0047
-  action: amend
-  corpus_state: held
-- number: 690-077-0051
-  action: amend
-  corpus_state: held
-- number: 690-077-0052
-  action: amend
-  corpus_state: held
-- number: 690-310-0040
-  action: amend
-  corpus_state: held
-- number: 690-310-0070
-  action: amend
-  corpus_state: held
-- number: 690-310-0080
-  action: amend
-  corpus_state: held
-- number: 690-310-0090
-  action: amend
-  corpus_state: held
-- number: 690-310-0130
-  action: amend
-  corpus_state: held
-- number: 690-310-0150
-  action: amend
-  corpus_state: held
-- number: 690-310-0190
-  action: amend
-  corpus_state: held
-- number: 690-310-0200
-  action: amend
-  corpus_state: held
-- number: 690-310-0210
-  action: amend
-  corpus_state: held
-- number: 690-310-0220
-  action: amend
-  corpus_state: held
-- number: 690-310-0270
-  action: amend
-  corpus_state: held
-- number: 690-315-0020
-  action: amend
-  corpus_state: held
-- number: 690-315-0040
-  action: amend
-  corpus_state: held
-- number: 690-315-0050
-  action: amend
-  corpus_state: held
-- number: 690-315-0060
-  action: amend
-  corpus_state: held
-- number: 690-315-0070
-  action: amend
-  corpus_state: held
-- number: 690-315-0080
-  action: amend
-  corpus_state: held
-- number: 690-315-0090
-  action: amend
-  corpus_state: held
-- number: 690-325-0070
-  action: amend
-  corpus_state: held
-- number: 690-325-0090
-  action: amend
-  corpus_state: held
-- number: 690-325-0100
-  action: amend
-  corpus_state: held
-- number: 690-325-0110
-  action: amend
-  corpus_state: held
-- number: 690-340-0060
-  action: amend
-  corpus_state: held
-- number: 690-380-2240
-  action: amend
-  corpus_state: held
-- number: 690-380-3000
-  action: amend
-  corpus_state: held
-- number: 690-380-4200
-  action: amend
-  corpus_state: held
-- number: 690-380-5000
-  action: amend
-  corpus_state: held
-- number: 690-382-0600
-  action: amend
-  corpus_state: held
-- number: 690-382-0900
-  action: amend
-  corpus_state: held
-- number: 690-382-1000
-  action: amend
-  corpus_state: held
-- number: 695-046-0010
-  action: amend
-  corpus_state: held
-- number: 695-046-0020
-  action: amend
-  corpus_state: held
-- number: 695-046-0035
-  action: amend
-  corpus_state: held
-- number: 695-046-0185
-  action: amend
-  corpus_state: held
-- number: 695-046-0190
-  action: amend
-  corpus_state: held
-- number: 695-046-0195
+- number: 852-060-0065
   action: repeal
   corpus_state: held
-- number: 695-046-0196
+  effective: '2026-11-12'
+- number: 852-060-0070
   action: amend
   corpus_state: held
-- number: 695-046-0200
+- number: 852-070-0010
   action: amend
   corpus_state: held
-- number: 695-046-0201
+- number: 852-070-0037
   action: amend
   corpus_state: held
-- number: 695-046-0202
+- number: 853-035-0000
   action: amend
   corpus_state: held
-- number: 695-046-0205
+- number: 855-139-0230
   action: amend
   corpus_state: held
-- number: 695-046-0215
+- number: 855-139-0305
   action: amend
   corpus_state: held
-- number: 695-046-0220
+- number: 858-010-0001
   action: amend
   corpus_state: held
-- number: 695-046-0230
-  action: amend
-  corpus_state: held
-- number: 699-010-0010
-  action: adopt
-  corpus_state: held
-- number: 699-010-0020
-  action: adopt
-  corpus_state: held
-- number: 699-010-0030
-  action: adopt
-  corpus_state: held
-- number: 699-010-0040
-  action: adopt
-  corpus_state: held
-- number: 699-010-0050
-  action: adopt
-  corpus_state: held
-- number: 699-010-0060
-  action: adopt
-  corpus_state: held
-- number: 699-010-0070
-  action: adopt
-  corpus_state: held
-- number: 699-010-0080
-  action: adopt
-  corpus_state: held
-- number: 699-010-0090
-  action: adopt
-  corpus_state: held
-- number: 699-010-0100
-  action: adopt
-  corpus_state: held
-- number: 811-035-0008
-  action: amend
-  corpus_state: held
-- number: 813-001-0002
+- number: 858-010-0002
   action: repeal
   corpus_state: held
-- number: 813-001-0003
-  action: repeal
+  effective: '2027-01-01'
+- number: 858-010-0003
+  action: renumber
   corpus_state: held
-- number: 813-001-0007
-  action: repeal
+  renumbered_to: 858-050-0030
+- number: 858-010-0010
+  action: renumber
   corpus_state: held
-- number: 813-001-0009
-  action: repeal
+  renumbered_to: 858-050-0040
+- number: 858-010-0012
+  action: renumber
   corpus_state: held
-- number: 813-001-0011
-  action: repeal
+  renumbered_to: 858-050-0050
+- number: 858-010-0013
+  action: renumber
   corpus_state: held
-- number: 813-001-0060
-  action: repeal
+  renumbered_to: 858-050-0060
+- number: 858-010-0016
+  action: renumber
   corpus_state: held
-- number: 813-002-0005
+  renumbered_to: 858-050-0070
+- number: 858-010-0017
+  action: renumber
+  corpus_state: held
+  renumbered_to: 858-050-0080
+- number: 858-010-0018
   action: amend
   corpus_state: held
-- number: 813-002-0015
+- number: 858-010-0020
   action: amend
   corpus_state: held
-- number: 813-002-0051
+- number: 858-010-0025
+  action: renumber
+  corpus_state: held
+  renumbered_to: 858-050-0200
+- number: 858-010-0030
+  action: renumber
+  corpus_state: held
+  renumbered_to: 858-050-0210
+- number: 858-010-0036
+  action: renumber
+  corpus_state: held
+  renumbered_to: 858-050-0090
+- number: 858-010-0038
+  action: renumber
+  corpus_state: held
+  renumbered_to: 858-050-0270
+- number: 858-010-0039
+  action: renumber
+  corpus_state: held
+  renumbered_to: 858-050-0271
+- number: 858-010-0041
+  action: renumber
+  corpus_state: held
+  renumbered_to: 858-050-0250
+- number: 858-010-0050
+  action: renumber
+  corpus_state: held
+  renumbered_to: 858-050-0260
+- number: 858-010-0055
+  action: renumber
+  corpus_state: held
+  renumbered_to: 858-050-0220
+- number: 858-010-0056
+  action: renumber
+  corpus_state: held
+  renumbered_to: 858-050-0230
+- number: 858-010-0057
+  action: renumber
+  corpus_state: held
+  renumbered_to: 858-050-0240
+- number: 858-010-0060
+  action: renumber
+  corpus_state: held
+  renumbered_to: 858-050-0310
+- number: 858-010-0062
+  action: renumber
+  corpus_state: held
+  renumbered_to: 858-050-0320
+- number: 858-010-0065
+  action: amend
+  corpus_state: held
+- number: 858-010-0075
+  action: renumber
+  corpus_state: held
+  renumbered_to: 858-050-0300
+- number: 858-020-0025
+  action: amend
+  corpus_state: held
+- number: 858-020-0045
+  action: amend
+  corpus_state: held
+- number: 858-020-0055
+  action: amend
+  corpus_state: held
+- number: 858-020-0075
+  action: amend
+  corpus_state: held
+- number: 858-020-0085
+  action: amend
+  corpus_state: held
+- number: 858-020-0096
+  action: amend
+  corpus_state: held
+- number: 858-020-0115
+  action: repeal
+  corpus_state: held
+  effective: '2027-01-01'
+- number: 858-020-0116
+  action: repeal
+  corpus_state: held
+  effective: '2027-01-01'
+- number: 858-030-0005
+  action: amend
+  corpus_state: held
+- number: 858-040-0015
+  action: amend
+  corpus_state: held
+- number: 858-040-0024
   action: adopt
+  corpus_state: missing_from_mirrored_chapter
+- number: 858-040-0025
+  action: amend
   corpus_state: held
-- number: 813-002-0053
+- number: 858-040-0026
+  action: amend
+  corpus_state: held
+- number: 858-040-0035
+  action: amend
+  corpus_state: held
+- number: 858-040-0036
+  action: amend
+  corpus_state: held
+- number: 858-040-0045
   action: adopt
-  corpus_state: held
-- number: 813-005-0001
+  corpus_state: missing_from_mirrored_chapter
+- number: 858-040-0055
   action: amend
   corpus_state: held
-- number: 813-005-0005
+- number: 858-040-0065
   action: amend
   corpus_state: held
-- number: 813-005-0020
-  action: repeal
-  corpus_state: held
-- number: 813-005-0025
+- number: 858-040-0070
   action: amend
   corpus_state: held
-- number: 813-005-0050
-  action: amend
-  corpus_state: held
-- number: 813-005-0060
-  action: repeal
-  corpus_state: held
-- number: 813-005-0070
-  action: repeal
-  corpus_state: held
-- number: 813-012-0010
-  action: amend
-  corpus_state: held
-- number: 813-012-0020
-  action: amend
-  corpus_state: held
-- number: 813-012-0030
-  action: amend
-  corpus_state: held
-- number: 813-012-0040
-  action: amend
-  corpus_state: held
-- number: 813-012-0050
-  action: amend
-  corpus_state: held
-- number: 813-012-0060
-  action: amend
-  corpus_state: held
-- number: 813-012-0065
+- number: 858-050-0010
   action: adopt
-  corpus_state: held
-- number: 813-012-0070
-  action: amend
-  corpus_state: held
-- number: 813-012-0080
-  action: suspend
-  corpus_state: held
-- number: 813-012-0090
-  action: amend
-  corpus_state: held
-- number: 813-012-0100
-  action: suspend
-  corpus_state: held
-- number: 813-012-0110
-  action: amend
-  corpus_state: held
-- number: 813-012-0115
+  corpus_state: missing_from_mirrored_chapter
+- number: 858-050-0020
   action: adopt
-  corpus_state: held
-- number: 813-012-0120
-  action: suspend
-  corpus_state: held
-- number: 813-012-0130
-  action: amend
-  corpus_state: held
-- number: 813-012-0140
-  action: suspend
-  corpus_state: held
-- number: 813-012-0150
-  action: suspend
-  corpus_state: held
-- number: 813-012-0160
-  action: suspend
-  corpus_state: held
-- number: 813-012-0170
-  action: amend
-  corpus_state: held
-- number: 813-012-0180
-  action: suspend
-  corpus_state: held
-- number: 813-030-0005
-  action: amend
-  corpus_state: held
-- number: 813-030-0010
-  action: amend
-  corpus_state: held
-- number: 813-030-0014
+  corpus_state: missing_from_mirrored_chapter
+- number: 858-060-0010
   action: adopt
-  corpus_state: held
-- number: 813-030-0020
-  action: suspend
-  corpus_state: held
-- number: 813-030-0025
-  action: amend
-  corpus_state: held
-- number: 813-030-0030
-  action: amend
-  corpus_state: held
-- number: 813-030-0031
-  action: amend
-  corpus_state: held
-- number: 813-030-0032
-  action: suspend
-  corpus_state: held
-- number: 813-030-0034
-  action: amend
-  corpus_state: held
-- number: 813-030-0035
-  action: amend
-  corpus_state: held
-- number: 813-030-0040
-  action: suspend
-  corpus_state: held
-- number: 813-030-0044
-  action: suspend
-  corpus_state: held
-- number: 813-030-0046
-  action: amend
-  corpus_state: held
-- number: 813-030-0047
-  action: amend
-  corpus_state: held
-- number: 813-030-0050
+  corpus_state: missing_from_mirrored_chapter
+- number: 858-060-0020
   action: adopt
-  corpus_state: held
-- number: 813-030-0060
-  action: suspend
-  corpus_state: held
-- number: 813-030-0062
-  action: amend
-  corpus_state: held
-- number: 813-030-0066
-  action: suspend
-  corpus_state: held
-- number: 813-030-0067
-  action: suspend
-  corpus_state: held
-- number: 813-030-0068
-  action: amend
-  corpus_state: held
-- number: 813-030-0070
-  action: suspend
-  corpus_state: held
-- number: 813-060-0005
-  action: amend
-  corpus_state: held
-- number: 813-060-0010
-  action: amend
-  corpus_state: held
-- number: 813-060-0020
-  action: amend
-  corpus_state: held
-- number: 813-060-0025
-  action: suspend
-  corpus_state: held
-- number: 813-060-0030
-  action: suspend
-  corpus_state: held
-- number: 813-060-0031
-  action: suspend
-  corpus_state: held
-- number: 813-060-0032
-  action: suspend
-  corpus_state: held
-- number: 813-060-0036
-  action: suspend
-  corpus_state: held
-- number: 813-060-0038
-  action: suspend
-  corpus_state: held
-- number: 813-060-0040
-  action: suspend
-  corpus_state: held
-- number: 813-060-0044
-  action: suspend
-  corpus_state: held
-- number: 813-060-0045
-  action: suspend
-  corpus_state: held
-- number: 813-135-0025
-  action: amend
-  corpus_state: held
-- number: 813-207-0000
-  action: amend
-  corpus_state: held
-- number: 813-207-0015
-  action: amend
-  corpus_state: held
-- number: 813-207-0040
-  action: amend
-  corpus_state: held
-- number: 813-207-0050
-  action: amend
-  corpus_state: held
-- number: 813-207-0070
-  action: amend
-  corpus_state: held
-- number: 813-207-0080
-  action: amend
-  corpus_state: held
-- number: 813-245-0000
-  action: amend
-  corpus_state: held
-- number: 813-245-0010
-  action: amend
-  corpus_state: held
-- number: 813-245-0020
-  action: amend
-  corpus_state: held
-- number: 813-245-0030
-  action: amend
-  corpus_state: held
-- number: 813-245-0040
-  action: amend
-  corpus_state: held
-- number: 813-245-0050
-  action: amend
-  corpus_state: held
-- number: 813-245-0060
-  action: amend
-  corpus_state: held
-- number: 813-245-0070
-  action: amend
-  corpus_state: held
-- number: 813-245-0080
-  action: amend
-  corpus_state: held
-- number: 813-245-0090
-  action: amend
-  corpus_state: held
-- number: 813-245-0100
-  action: amend
-  corpus_state: held
-- number: 813-245-0110
+  corpus_state: missing_from_mirrored_chapter
+- number: 858-060-0030
   action: adopt
-  corpus_state: held
-- number: 813-270-0090
+  corpus_state: missing_from_mirrored_chapter
+- number: 858-060-0040
   action: adopt
-  corpus_state: held
-- number: 813-410-0005
-  action: amend
-  corpus_state: held
-- number: 813-410-0010
-  action: amend
-  corpus_state: held
-- number: 836-053-0480
-  action: amend
-  corpus_state: held
-- number: 836-200-0406
-  action: amend
-  corpus_state: held
-- number: 836-200-0411
-  action: amend
-  corpus_state: held
-- number: 836-200-0416
-  action: amend
-  corpus_state: held
-- number: 836-200-0418
-  action: amend
-  corpus_state: held
-- number: 836-200-0421
-  action: amend
-  corpus_state: held
-- number: 837-030-0120
-  action: amend
-  corpus_state: held
-- number: 837-030-0140
-  action: amend
-  corpus_state: held
-- number: 837-030-0150
-  action: amend
-  corpus_state: held
-- number: 837-030-0160
-  action: amend
-  corpus_state: held
-- number: 837-030-0170
-  action: amend
-  corpus_state: held
-- number: 837-030-0180
-  action: amend
-  corpus_state: held
-- number: 837-030-0210
-  action: amend
-  corpus_state: held
-- number: 837-030-0240
-  action: amend
-  corpus_state: held
-- number: 837-030-0275
+  corpus_state: missing_from_mirrored_chapter
+- number: 858-060-0050
   action: adopt
-  corpus_state: held
-- number: 839-025-0200
-  action: amend
-  corpus_state: held
-- number: 839-025-0700
-  action: amend
-  corpus_state: held
-- number: 847-001-0024
-  action: amend
-  corpus_state: held
-- number: 847-003-0200
-  action: amend
-  corpus_state: held
-- number: 847-005-0005
-  action: amend
-  corpus_state: held
-- number: 847-005-0008
-  action: amend
-  corpus_state: held
-- number: 847-008-0010
-  action: amend
-  corpus_state: held
-- number: 847-020-0110
-  action: amend
-  corpus_state: held
-- number: 847-028-0030
-  action: amend
-  corpus_state: held
-- number: 847-035-0030
-  action: amend
-  corpus_state: held
-- number: 847-050-0015
-  action: amend
-  corpus_state: held
-- number: 847-070-0015
-  action: amend
-  corpus_state: held
-- number: 847-080-0002
-  action: amend
-  corpus_state: held
-- number: 855-006-0005
-  action: amend
-  corpus_state: held
-- number: 855-041-6200
-  action: amend
-  corpus_state: held
-- number: 855-115-0025
-  action: amend
-  corpus_state: held
-- number: 855-115-0125
-  action: amend
-  corpus_state: held
-- number: 855-143-0500
-  action: amend
-  corpus_state: held
-- number: 875-010-0031
-  action: amend
-  corpus_state: held
-- number: 918-098-1028
-  action: amend
-  corpus_state: held
-- number: 918-311-0040
-  action: amend
-  corpus_state: held
-- number: 918-311-0055
-  action: amend
-  corpus_state: held
-- number: 918-311-0060
-  action: repeal
-  corpus_state: held
-- number: 918-674-0025
-  action: repeal
-  corpus_state: held
-- number: 918-674-0033
-  action: repeal
-  corpus_state: held
-- number: 918-674-0038
-  action: repeal
-  corpus_state: held
-- number: 918-674-0057
-  action: repeal
-  corpus_state: held
-- number: 918-674-0100
-  action: repeal
-  corpus_state: held
-- number: 918-674-0500
-  action: amend
-  corpus_state: held
-- number: 918-674-0510
-  action: amend
-  corpus_state: held
-- number: 918-674-0520
-  action: amend
-  corpus_state: held
-- number: 918-674-0530
-  action: amend
-  corpus_state: held
-- number: 918-674-0540
+  corpus_state: missing_from_mirrored_chapter
+- number: 858-060-0060
   action: adopt
-  corpus_state: held
-- number: 918-674-0550
-  action: amend
-  corpus_state: held
-- number: 918-674-0560
-  action: amend
-  corpus_state: held
-- number: 918-674-0570
-  action: amend
-  corpus_state: held
-- number: 918-674-0580
-  action: amend
-  corpus_state: held
-- number: 918-674-0590
-  action: amend
-  corpus_state: held
-- number: 918-674-0600
-  action: amend
-  corpus_state: held
-- number: 918-674-0610
-  action: amend
-  corpus_state: held
-- number: 918-674-0620
-  action: amend
-  corpus_state: held
-- number: 918-674-0630
-  action: amend
-  corpus_state: held
-- number: 918-674-0640
-  action: amend
-  corpus_state: held
-- number: 918-674-0650
-  action: amend
-  corpus_state: held
-- number: 918-674-0660
-  action: amend
-  corpus_state: held
-- number: 918-674-0670
-  action: amend
-  corpus_state: held
-- number: 918-674-0680
-  action: amend
-  corpus_state: held
-- number: 918-674-0690
-  action: amend
-  corpus_state: held
-- number: 918-674-0700
+  corpus_state: missing_from_mirrored_chapter
+- number: 858-060-0070
   action: adopt
-  corpus_state: held
-- number: 918-674-0710
+  corpus_state: missing_from_mirrored_chapter
+- number: 858-060-0080
   action: adopt
-  corpus_state: held
-- number: 918-674-0720
-  action: amend
-  corpus_state: held
-- number: 918-674-0740
-  action: amend
-  corpus_state: held
-- number: 918-674-0800
-  action: amend
-  corpus_state: held
-- number: 918-674-0810
-  action: amend
-  corpus_state: held
-- number: 918-674-0820
-  action: amend
-  corpus_state: held
-- number: 918-674-0830
-  action: amend
-  corpus_state: held
-- number: 918-674-0840
-  action: amend
-  corpus_state: held
-- number: 918-674-0850
-  action: amend
-  corpus_state: held
-- number: 918-674-0860
+  corpus_state: missing_from_mirrored_chapter
+- number: 858-060-0090
   action: adopt
-  corpus_state: held
-- number: 918-674-0870
+  corpus_state: missing_from_mirrored_chapter
+- number: 858-060-0100
+  action: adopt
+  corpus_state: missing_from_mirrored_chapter
+- number: 860-033-0035
   action: amend
   corpus_state: held
-- number: 918-674-0880
-  action: amend
-  corpus_state: held
-- number: 918-674-0890
-  action: amend
-  corpus_state: held
-- number: 918-674-0900
-  action: amend
-  corpus_state: held
-- number: 918-674-0910
-  action: amend
-  corpus_state: held
-- number: 918-780-0040
-  action: amend
+- number: 877-001-0035
+  action: adopt
   corpus_state: held

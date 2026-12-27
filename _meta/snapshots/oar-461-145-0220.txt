@@ -80,17 +80,19 @@
  
  
  
- 
  Department of Human Services 
  Self-Sufficiency Programs - Chapter 461 
  
- 
- 
- 
  Division 145 TREATMENTS OF SPECIFIC ASSETS 
- 461-145-0220 
- Home
  
+ 
+ 
+ 
+ 
+ 
+ 461-145-0220 
+ 
+ Home
  
  (1) Home defined: A home is the place where the filing group (see OAR 461-110-0310) lives. A home may be a house, boat, trailer, mobile home, or other habitation. A home also includes the following: 
 
@@ -165,7 +167,6 @@
  (B) The members are searching for employment, and the search requires the members to relocate away from their home. If all members of the filing group are absent for this reason, the home may be excluded for up to six months from the date the last member of the filing group leaves the home to search for employment. After the six months, if a member of the filing group does not return, the home is no longer excluded. 
 
  (e) In the SNAP program, when the financial group is absent because of employment or training for future employment. 
-
  
  
  
@@ -176,6 +177,21 @@
  Statutes/Other Implemented:  ORS 409.010, 409.050, 410.010, 410.020, 410.070, 410.080, 411.060, 411.070, 411.404, 411.816, 412.049, 413.085, 414.685 & 414.839 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ SSP 46-2026, amend filed 12/18/2026, effective 01/01/2027 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -624,44 +640,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

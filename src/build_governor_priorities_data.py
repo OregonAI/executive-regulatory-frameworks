@@ -41,7 +41,6 @@ FRESHNESS = REPO_ROOT / "_meta/freshness.json"  # reused for the exact corpus-wi
                                                  # recent-activity baseline (already computes
                                                  # every rule's effective year; no need to
                                                  # re-scan all 42,561 rule files here too)
-THIS_YEAR = date.today().year
 
 
 def _rule_year(path_str):
@@ -56,7 +55,7 @@ def _rule_year(path_str):
         return None
 
 
-def compute() -> dict:
+def compute(this_year: int) -> dict:
     cat = yaml.safe_load(CATALOG.read_text())
     g = json.loads(GRAPH.read_text())
     rules_by_chapter = {}
@@ -71,7 +70,7 @@ def compute() -> dict:
     # already-computed per-rule effective years (avoids a second full-corpus file scan)
     fr = json.loads(FRESHNESS.read_text())
     base_dated = sum(1 for r in fr["rules"] if r.get("yr"))
-    base_recent = sum(1 for r in fr["rules"] if r.get("yr") and r["yr"] >= THIS_YEAR - 1)
+    base_recent = sum(1 for r in fr["rules"] if r.get("yr") and r["yr"] >= this_year - 1)
     baseline_recent_rate = round(base_recent / base_dated, 4) if base_dated else None
 
     areas = []
@@ -91,7 +90,7 @@ def compute() -> dict:
                     years[y] += 1
                     area_years[y] += 1
             area_n += len(paths)
-            recent2 = sum(n for y, n in years.items() if y >= THIS_YEAR - 1)
+            recent2 = sum(n for y, n in years.items() if y >= this_year - 1)
             chapters.append({
                 "agency": ch_entry["agency"], "oar_chapter": ch,
                 "reasoning": ch_entry["reasoning"], "n_rules": len(paths),
@@ -99,7 +98,7 @@ def compute() -> dict:
                 "recent_2yr": recent2,
                 "years": dict(sorted(years.items())),
             })
-        recent2_area = sum(n for y, n in area_years.items() if y >= THIS_YEAR - 1)
+        recent2_area = sum(n for y, n in area_years.items() if y >= this_year - 1)
         areas.append({
             "id": area["id"], "name": area["name"], "summary": area["summary"],
             "caveat": area.get("caveat", ""), "chapters": chapters,
@@ -108,7 +107,7 @@ def compute() -> dict:
             "years": dict(sorted(area_years.items())),
         })
 
-    return {"generated": date.today().isoformat(), "this_year": THIS_YEAR,
+    return {"generated": date.today().isoformat(), "this_year": this_year,
             "total_oar_rules": total_rules, "baseline_recent_rate": baseline_recent_rate,
             "mapped_rules": sum(a["n_rules"] for a in areas), "areas": areas,
             "note": cat["note"],
@@ -120,8 +119,8 @@ def compute() -> dict:
                         "rulemaking at all). Non-authoritative.")}
 
 
-def outputs():
-    return {OUT: json.dumps(compute(), ensure_ascii=False, separators=(",", ":"))}
+def outputs(this_year: int):
+    return {OUT: json.dumps(compute(this_year), ensure_ascii=False, separators=(",", ":"))}
 
 
 def _stable(text: str) -> dict:
@@ -137,8 +136,10 @@ def _stable(text: str) -> dict:
 
 
 def main():
-    outs = outputs()
-    if "--check" in sys.argv:
+    check = "--check" in sys.argv
+    # --check judges the file by the year it was made in: a new year alone is no change of the data
+    outs = outputs(json.loads(OUT.read_text())["this_year"] if check and OUT.exists() else date.today().year)
+    if check:
         stale = [p for p, t in outs.items() if not p.exists() or _stable(p.read_text()) != _stable(t)]
         if stale:
             print(f"{OUT.relative_to(REPO_ROOT)} is stale — run: "

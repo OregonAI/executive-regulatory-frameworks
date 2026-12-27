@@ -79,18 +79,20 @@
  
  
  
- 
  Oregon State Marine Board 
  Chapter 250 
  
  
- 
- 
- 
  Division 10 STATEWIDE RULES 
- 250-010-0154 
- Personal Flotation Devices
  
+ 
+ 
+ 
+ 
+ 
+ 250-010-0154 
+ 
+ Personal Flotation Devices
  
  (1) A person must not operate a boat on the waters of this state unless: 
 
@@ -98,11 +100,11 @@
 
  (b) Each PFD is used in accordance with any requirements on the approved label; and 
 
- (c) Each PFD is used in accordance with any requirements in its owner’s manual, if the approved label makes reference to such a manual. 
+ (c)  Each PFD is used in accordance with any requirements in its owner’s manual, if the approved label refers to such a manual. 
 
  (2) A person must not operate a boat 16 feet or more in length unless one throwable PFD is on board in addition to the total number of wearable PFDs required in section (1) of this rule. 
 
- (3) A person must not operate a boat on the waters of this state with a child age 12 and under, unless the child is wearing a U.S. Coast Guard approved personal flotation device, of the appropriate size, while the boat is underway. For the purpose of ORS 830.215, a personal flotation device shall not be considered "readily accessible" for children age 12 and under unless the device is worn while the boat is underway. The PFD must be worn at all times by a child age 12 and under whenever the boat is underway and the child is on an open deck or open cockpit of the vessel. The following circumstances are excepted: 
+ (3)  A person must not operate a boat on the waters of this state with a child age 12 and under, unless the child is wearing a U.S. Coast Guard approved personal flotation device, of the appropriate size, while the boat is underway. For the purpose of ORS 830.215, a personal flotation device shall not be considered "readily accessible" for children age 12 and under unless the device is worn while the boat is underway. The PFD must be worn at all times by a child age 12 and under whenever the boat is underway and the child is on an open deck or open cockpit of the vessel. The following circumstances are exempted: 
 
  (a) While the child is below deck, or in the cabin of a boat with enclosed cabin. 
 
@@ -110,7 +112,7 @@
 
  (c) While a child is on a U.S. Coast Guard inspected passenger-carrying vessel operating on the navigable waters of the United States. 
 
- (4) A person must not operate a personal watercraft (PWC), as defined in OAR 250-021-0020, unless each person operating or riding on the vessel is wearing an inherently buoyant Coast Guard approved wearable PFD that does not have a limitation or restriction on its approval that would prevent its use on a PWC. 
+ (4)  A person must not operate a personal watercraft (PWC), as defined in OAR 250-021-0020, unless each person operating or riding on the vessel is wearing a(n) foam filled U.S. Coast Guard approved wearable PFD that does not have a limitation or restriction on its approval that would prevent its use on a PWC. 
 
  (5) A properly secured wearable PFD must be worn by persons in a boat while navigating sections of river with a commonly accepted scale of river difficulty rated Class III or higher. The personal flotation devices worn by boaters must: 
 
@@ -129,7 +131,6 @@
  (c) Sailboards are exempted from the requirements for carriage of any PFD. 
 
  (d) Float tubes as defined in OAR 250-010-0010 are exempted from the requirements for carriage of any PFD. 
-
  
  
  
@@ -140,6 +141,21 @@
  Statutes/Other Implemented:  ORS 830.215 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ OSMB 6-2026, amend filed 11/02/2026, effective 11/02/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -303,44 +319,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

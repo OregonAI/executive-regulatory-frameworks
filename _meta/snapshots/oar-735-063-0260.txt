@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 10/07/2026. 
- 
- 
  
  
  
@@ -86,13 +83,16 @@
  Department of Transportation 
  Driver and Motor Vehicle Services Division - Chapter 735 
  
- 
- 
- 
  Division 63 COMMERCIAL DRIVING PRIVILEGE PROVISIONS 
- 735-063-0260 
- CDL Testing and Requirements for Issuance of CDL 
  
+ 
+ 
+ 
+ 
+ 
+ 735-063-0260 
+ 
+ CDL Testing and Requirements for Issuance of CDL 
  (1) An applicant for a CDL must first be issued a CLP and pass a CDL skills test unless the applicant qualifies for one of the following exceptions: 
 
  (a) The applicant currently holds an Oregon CDL and is applying to renew or replace a CDL granting the exact same privileges. 
@@ -123,7 +123,7 @@
 
  (a) Have an unexpired Oregon driver license; 
 
- (b) Except as described in section (16) of this rule, have an unexpired Oregon CLP that was issued not less than 14 days prior to the test; 
+ (b) Except as described in sections (15) and (16) of this rule, have an unexpired Oregon CLP that was issued not less than 14 days prior to the test; 
 
  (c) Have driving privileges that are not suspended, revoked, cancelled or otherwise withdrawn; 
 
@@ -191,11 +191,9 @@
 
  (b) Provides proof of: 
 
- (A) United States citizenship as described in OAR 735-062-0022(3); 
+ (A) United States citizenship as described in OAR 735-062-0022(3); or 
 
- (B) Permanent Legal residence in the United States as described in OAR 735-062-0022(4); or 
-
- (C) Lawful status in the United States as a citizen of the Federated States of Micronesia, the Republic of the Marshall Islands or the Republic of Palau under a Compact of Free Association (COFA) with the United States, as described in OAR 735-062-0022(5); 
+ (B) Permanent Legal residence in the United States as described in OAR 735-062-0022(4); 
 
  (c) Certifies driving type; 
 
@@ -203,26 +201,40 @@
 
  (e) Satisfies all requirements set forth in ORS 807.285. 
 
- (14) The expiration date of Real ID commercial driving privileges issued to a COFA citizen is described in OAR 735-062-0008(12). 
-
- (15) A CDL Examiner must use one of the following approved CDL skills test versions to test an applicant: 
+ (14) A CDL Examiner must use one of the following approved CDL skills test versions to test an applicant: 
 
  (a) AAMVA CDL skills test version March 2025, along with the corresponding examiner policy manual, in effect on June 1, 2025; or 
 
  (b) The ODOT CDL Skills Test in effect on March 1, 2022, which is approved for use by a CDL examiner through May 31, 2026. 
 
- (16) Due to FMCSA’s Final Rule, “Restoring Integrity to the Issuance of Non-Domiciled Commercial Drivers Licenses (CDL)” (effective March 16, 2026), and FMCSA’s Preliminary Determination of Noncompliance (January 20, 2026) issued to the State of Oregon, DMV is ceasing the issuance, renewal, reinstatement or replacement of limited-term CLPs or CDLs, March 16, 2026. As a result, an individual holding a valid limited-term CLP may not take a CDL skills test, unless the person qualifies for a CDL under this rule. 
+ (15) Due to FMCSA’s Final Rule, “Restoring Integrity to the Issuance of Non-Domiciled Commercial Drivers Licenses (CDL)” (effective March 16, 2026), and FMCSA’s Preliminary Determination of Noncompliance (January 20, 2026) issued to the State of Oregon, DMV is permanently ceasing the issuance of an original, renewal, or replacement limited-term CLP or CDL. This cessation is effective as of March 16, 2026, and includes amending, correcting, reprinting, reinstating or otherwise duplicating a previously issued limited-term CLP or CDL or completing any transaction that results in the production of a limited-term CLP or CDL card or interim card. 
 
+ (16) Due to FMCSA issuing exemption 91 FR 27483 on May 14, 2026, which revoked Oregon’s September 25, 2024, exemption (89 FR 78428) that allowed DMV to issue a full‑term CDL or CLP to a citizen of a nation with a Compact of Free Association (COFA) who is not a lawful permanent resident or a U.S. citizen, DMV is ceasing the issuance, renewal, reinstatement, replacement, or upgrading of any CLP or CDL for these individuals, effective May 14, 2026, unless the individual provides proof of lawful permanent residency in the United States or U.S. citizenship as described in Table 1 to § 383.71. COFA nations are the Federated States of Micronesia, the Republic of the Marshall Islands, and the Republic of Palau. 
  
  
  
  
- Statutory/Other Authority:  ORS 184.619, 802.010, 807.085, 807.455 & 807.480 
+ Statutory/Other Authority:  ORS 184.619, 802.010, 807.085, 807.168, 807.455 & 807.480 
  
  
- Statutes/Other Implemented:  ORS 807.018, 807.031, 807.035, 807.045, 807.085, 807.173, 807.285, 807.455, 807.480, 49 CFR §383.71, 49 CFR §§383.110 – 383.123, 49 CFR §§383.131-383.135, 49 CFR § 383.5 & 91 Fed Reg 7044 (February 13, 2026) 
+ Statutes/Other Implemented:  ORS 807.018, 807.031, 807.035, 807.045, 807.085, 807.168, 807.173, 807.285, 807.455, 807.480, 49 CFR §383.71, 49 CFR §§383.110 – 383.123, 49 CFR §§383.131-383.135, 383.71, Table 1, 49 CFR § 383.5, 91 Fed Reg 7044 (February 13, 2026) & 91 FR 27483 (May 14, 2026), § 383.71 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DMV 31-2026, amend filed 08/13/2026, effective 08/18/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -416,44 +428,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

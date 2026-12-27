@@ -79,18 +79,20 @@
  
  
  
- 
  Department of Environmental Quality 
  Chapter 340 
  
  
- 
- 
- 
  Division 216 AIR CONTAMINANT DISCHARGE PERMITS 
- 340-216-0060 
- General Air Contaminant Discharge Permits
  
+ 
+ 
+ 
+ 
+ 
+ 340-216-0060 
+ 
+ General Air Contaminant Discharge Permits
  
  (1) Applicability. 
 
@@ -136,47 +138,41 @@
 
  (b) Fees. Applicants must pay the fees in OAR 340-216-8020. The fee class for each General ACDP is Fee Class One unless otherwise specified as follows: 
 
- (A) Hard chrome platers — Fee Class Three; 
+ (A) Halogenated solvent degreasers — batch cold, batch vapor, and in-line — Fee Class Two; 
 
- (B) Decorative chrome platers — Fee Class Two; 
+ (B) Perchloroethylene dry cleaners — Fee Class Six; 
 
- (C) Halogenated solvent degreasers — batch cold, batch vapor, and in-line — Fee Class Two; 
+ (C) Asphalt plants — Fee Class Three; 
 
- (D) Perchloroethylene dry cleaners — Fee Class Six; 
+ (D) Rock crushers — Fee Class Two; 
 
- (E) Asphalt plants — Fee Class Three; 
+ (E) Ready-mix concrete — Fee Class One; 
 
- (F) Rock crushers — Fee Class Two; 
+ (F) Sawmills, planing mills, millwork, plywood manufacturing and veneer drying — Fee Class Three; 
 
- (G) Ready-mix concrete — Fee Class One; 
+ (G) Boilers — Fee Class Two; 
 
- (H) Sawmills, planing mills, millwork, plywood manufacturing and veneer drying — Fee Class Three; 
+ (H) Crematories — Fee Class One; 
 
- (I) Boilers — Fee Class Two; 
+ (I) Grain elevators — Fee Class One; 
 
- (J) Crematories — Fee Class One; 
+ (J) Prepared feeds, flour, and cereal — Fee Class One; 
 
- (K) Grain elevators — Fee Class One; 
+ (K) Seed cleaning — Fee Class One; 
 
- (L) Prepared feeds, flour, and cereal — Fee Class One; 
+ (L) Coffee roasters — Fee Class One; 
 
- (M) Seed cleaning — Fee Class One; 
+ (M) Bulk gasoline plants — Fee Class One; 
 
- (N) Coffee roasters — Fee Class One; 
+ (N) Electric power generators — Fee Class Two; 
 
- (O) Bulk gasoline plants — Fee Class One; 
+ (O) Clay ceramics — Fee Class One; 
 
- (P) Electric power generators — Fee Class Two; 
+ (P) Hospital sterilizers — Fee Class Four; 
 
- (Q) Clay ceramics — Fee Class One; 
+ (Q) Gasoline dispensing facilities — Fee Class Four; 
 
- (R) Hospital sterilizers — Fee Class Four; 
-
- (S) Gasoline dispensing facilities — Fee Class Four; 
-
- (T) Wood preserving — Fee Class Four; 
-
- (U) Metal fabrication and finishing — with two or more of the following operations — Fee Class Two; 
+ (R) Metal fabrication and finishing — with two or more of the following operations — Fee Class Two; 
 
  (i) Dry abrasive blasting performed in a vented enclosure or of objects greater than 8 feet (2.4 meters) in any one dimension that uses materials that contain MFHAP or has the potential to emit MFHAP; 
 
@@ -184,17 +180,15 @@
 
  (iii) Welding operation that uses materials that contain MFHAP or has the potential to emit MFHAP and uses 2,000 pounds or more per year of MFHAP containing welding wire and rod (calculated on a rolling 12-month basis); 
 
- (V) Metal fabrication and finishing — with only one of the operations listed in subparagraphs (2)(b)(W)(i) through (iii) — Fee Class One; 
+ (S) Metal fabrication and finishing — with only one of the operations listed in subparagraphs (3)(b)(R)(i) through (iii) — Fee Class One; 
 
- (W) Metal fabrication and finishing — with none of the operations listed in subparagraphs (2)(b)(W)(i) through (iii) — Fee Class Four; 
+ (T) Metal fabrication and finishing — with none of the operations listed in subparagraphs (3)(b)(R)(i) through (iii) — Fee Class Four; 
 
- (X) Plating and polishing — Fee Class One; 
+ (U) Plating and polishing — Fee Class One; 
 
- (Y) Surface coating operations — Fee Class One; 
+ (V) Surface coating operations — Fee Class One; (V) 
 
- (Z) Paints and allied products manufacturing — Fee Class Two; and 
-
- (AA) Emergency generators and firewater pumps, if a permit is required – Fee Class Two. 
+ (W) Emergency generators and firewater pumps, if a permit is required – Fee Class Five. 
 
  (c) Source assignment procedures: 
 
@@ -212,10 +206,7 @@
 
  (5) Rescission. DEQ may rescind a permittee’s assignment to a General ACDP if the permittee’s source no longer meets the requirements or qualification conditions of the permit. In such case, the permittee must submit an application within 60 days for a Simple or Standard ACDP upon notification by DEQ of DEQ’s intent to rescind the General ACDP. Upon issuance of the Simple or Standard ACDP, or if the permittee fails to submit an application for a Simple or Standard ACDP, DEQ will rescind the permittee’s assignment to the General ACDP. 
 
- [NOTE: This rule is included in the State of Oregon Clean Air Act Implementation Plan as adopted by the EQC under OAR 340-200-0040.] 
-
- [NOTE: All tables are found in OAR 340-216-8010, -8020, -8030.] 
-
+ [NOTE: This rule is included in the State of Oregon Clean Air Act Implementation Plan as adopted by the EQC under OAR 340-200-0040.   All tables are found in OAR 340-216-8010, -8020, - 8030.] 
  
  
  
@@ -226,6 +217,21 @@
  Statutes/Other Implemented:  ORS 468 & 468A 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DEQ 12-2026, amend filed 10/13/2026, effective 10/14/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -455,44 +461,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

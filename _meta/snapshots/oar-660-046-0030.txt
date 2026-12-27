@@ -79,18 +79,20 @@
  
  
  
- 
  Land Conservation and Development Department 
  Chapter 660 
  
  
- 
- 
- 
  Division 46 Middle Housing in Medium and Large Cities 
- 660-046-0030 
- Implementation of Middle Housing Ordinances 
  
+ 
+ 
+ 
+ 
+ 
+ 660-046-0030 
+ 
+ Implementation of Middle Housing Ordinances 
  (1) Before a local government amends an acknowledged comprehensive plan or a land use regulation to allow Middle Housing, the local government must submit the proposed amendment to the Department for review and comment pursuant to OAR chapter 660, division 18. 
 
  (2) In adopting or amending regulations or amending a comprehensive plan to allow Middle Housing, a local government must include findings demonstrating consideration, as part of the post-acknowledgement plan amendment process, of methods to increase the affordability of Middle Housing through ordinances or policies that include but are not limited to: 
@@ -102,7 +104,6 @@
  (c) Assessing a construction tax under ORS 320.192 and ORS 320.195. 
 
  (3) When a local government amends its comprehensive plan or land use regulations to allow Middle Housing, the local government is not required to consider whether the amendments significantly affect an existing or planned transportation facility. 
-
  
  
  
@@ -110,9 +111,24 @@
  Statutory/Other Authority:  ORS 197.040 
  
  
- Statutes/Other Implemented:  ORS 197.758 
+ Statutes/Other Implemented:  ORS 197A.420 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ LCDD 11-2026, amend filed 09/08/2026, effective 09/14/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -129,44 +145,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

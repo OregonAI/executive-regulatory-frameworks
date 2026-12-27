@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 10/17/2026. 
- 
- 
  
  
  
@@ -86,13 +83,16 @@
  Chapter 581 
  
  
- 
- 
- 
  Division 21 SCHOOL GOVERNANCE AND STUDENT CONDUCT 
- 581-021-0665 
- Submission of Coordinator Contact Information 
  
+ 
+ 
+ 
+ 
+ 
+ 581-021-0665 
+ 
+ Submission of Coordinator Contact Information 
  (1) In a time and manner required by the Oregon Department of Education, each district shall provide the department with the contact information of: 
 
  (a) Each civil rights coordinator designated by or for the district pursuant to OAR 581-021-0655; and 
@@ -100,7 +100,6 @@
  (b) Each coordinator designated by the district pursuant to Title IX of the Education Amendments of 1972, Section 504 of the Rehabilitation Act of 1973, and Title II of the Americans with Disabilities Act of 1990. 
 
  (2) The contact information required by subsection (1) of this rule shall include, at a minimum, each coordinator’s name or title, work address, email address, and telephone number. 
-
  
  
  
@@ -111,6 +110,21 @@
  Statutes/Other Implemented:  ORS 332.505, ORS 338.115, ORS 659.855 & ORS 326.051 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ ODE 48-2026, amend filed 10/15/2026, effective 10/16/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -172,44 +186,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

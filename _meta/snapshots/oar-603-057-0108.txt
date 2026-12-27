@@ -79,18 +79,20 @@
  
  
  
- 
  Department of Agriculture 
  Chapter 603 
  
  
- 
- 
- 
  Division 57 PESTICIDE CONTROL 
- 603-057-0108 
- Aerial Applications Generally
  
+ 
+ 
+ 
+ 
+ 
+ 603-057-0108 
+ 
+ Aerial Applications Generally
  
  (1) A person may not spray or otherwise apply a pesticide by aircraft unless the person is an individual that holds a valid aerial pesticide applicator certificate issued by the Oregon Department of Agriculture. 
 
@@ -153,7 +155,6 @@
  (12) An aerial pesticide applicator that was certificated solely on the basis of a public applicator license shall not spray or otherwise apply pesticides by aircraft to any lands beyond those lands that they are authorized to spray or otherwise apply pesticides to from the ground. 
 
  (13) In order to be authorized to make aerial pesticide applications, a pesticide applicator that is also certificated as an aerial pesticide applicator, must be employed by a pesticide operator with an aerial endorsement or other similar specification assigned by the department. 
-
  
  
  
@@ -161,9 +162,24 @@
  Statutory/Other Authority:  ORS 634.106, 634.112, 634.116, 634.122 & 634.126 
  
  
- Statutes/Other Implemented:  ORS 634.128 & HB 4062 (2022) 
+ Statutes/Other Implemented:  ORS 634.124, 634.128 & 634 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DOA 119-2026, minor correction filed 11/30/2026, effective 11/30/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -192,44 +208,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

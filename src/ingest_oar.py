@@ -30,7 +30,7 @@ from unittest import mock
 
 import yaml
 
-from legal_status import bulletin_status_by_rule, resolve
+from legal_status import CATALOG_KEY, bulletin_status_by_rule, resolve
 from oar_current_version import VERSION_URL as _OCV_VERSION_URL
 from oar_watch import NONE, Watch, listing_addresses, texts_taken
 from repo_lib import (REPO_ROOT, SNAPSHOT_DIR, Checks, content_hash, division_status,
@@ -289,7 +289,10 @@ def _write_catalog_merged(cat, my_chapters, clear=None):
 def is_open(row: dict, listed) -> bool:
     """Whether the text of this catalogued rule is still to be taken: it has none here, and either
     nobody has asked for it yet or the state lists it. A number that the site has answered for in
-    another way (renumbered, not served, shared by several rules) is not asked for again until then."""
+    another way (renumbered, not served, shared by several rules) is not asked for again until then.
+    Never on a row marked for the rule held under another number: a new rule would inherit that mark."""
+    if row.get("served_as") and row.get(CATALOG_KEY):
+        return False
     return row["status"] != "ingested" and not row.get("versions") and (
         row["status"] == "not_ingested" or row["number"] in listed)
 
@@ -1066,6 +1069,10 @@ def _proof_rules_are_taken_in_by_division(check) -> None:
 
     got = _ingest(answered, whole("999-001", b), listed=(c,), left=(b,))
     check("...and not one that has left its list again", got.asked == [] and got.rows[b] == answered[1])
+    marked = [{**answered[0], "number": b, "legal_status": "repealed"}]
+    got = _ingest(marked, whole("999-001", b), listed=(b,))
+    check("...nor one whose row is marked out of force for the rule held under another number, which a new rule "
+          "of its own number would inherit", got.asked == [] and got.rows[b] == marked[0])
     got = _ingest(waiting(a), whole("999-001", a), held=(a,))
     check("a rule whose document is here already is closed in its row, and the document stays as it was",
           got.rows[a] == {"number": a, "status": "ingested", "path": f"rules/999/001/oar-{a}.md"}

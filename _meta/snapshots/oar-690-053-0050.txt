@@ -79,19 +79,28 @@
  
  
  
- 
  Water Resources Department 
  Chapter 690 
  
  
- 
- 
- 
  Division 53 HYDROELECTRIC LICENSE, POWER CLAIM AND CERTIFICATE AMENDMENTS 
- 690-053-0050 
- Final Order 
  
- (1) If after the contested case hearing or, if a hearing is not held, after the close of the period allowed to file a protest, the Director determines that the proposed amendment is consistent with the amendment criteria set forth in OAR 690-053-0020, the Director shall issue a final order approving the amendment. The approval shall be on such terms and conditions as are necessary to ensure compliance with the amendment criteria in OAR 690-053-0020.  (2) If the Director finds the proposed amendment does not comply with the amendment criteria set forth in OAR 690-053-0020, the Director shall issue a final order rejecting the application. 
+ 
+ 
+ 
+ 
+ 
+ 690-053-0050 
+ 
+ Final Order on Default
+ 
+ (1) If no protest on a proposed final order that is governed by these rules is timely received, by operation of law, the proposed final order shall become a final order on the date that is 33 days after the close of the time period for submitting a protest, with no further action required by the Department. 
+
+ (2) If all timely filed protests are withdrawn and the withdrawals are not based on a settlement agreement requiring changes to the proposed final order, the Department, if the matter has not been referred to the Office of Administrative Hearings, or the assigned administrative law judge, if the matter has been referred to the Office of Administrative Hearings, shall issue an order dismissing the request for hearing and notifying the parties that the Department’s proposed final order is final, as of the date of the order of dismissal. 
+
+ (3) If a protestant defaults as provided in OAR 137-003-0672(3)(b) or OAR 137-003-0672(3)(c), the assigned administrative law judge shall issue an order dismissing the request for hearing and notifying the parties that the Department’s proposed final order is final, as of the date of the order of dismissal. 
+
+ (4) Notwithstanding subsection (1), not more than 33 days after the close of the time period for submitting a protest, the Department may withdraw a proposed final order for reconsideration and issuance of a superseding proposed final order. 
  
  
  
@@ -99,9 +108,24 @@
  Statutory/Other Authority:  ORS 543.092 & 536.027 
  
  
- Statutes/Other Implemented:  ORS 543.092 & 543A 
+ Statutes/Other Implemented:  ORS 543.092, ORS 183 & 543A 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ WRD 81-2026, amend filed 09/10/2026, effective 10/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -117,42 +141,6 @@
  
  
  
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

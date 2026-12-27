@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 12/01/2026. 
- 
- 
  
  
  
@@ -86,13 +83,16 @@
  Chapter 407 
  
  
- 
- 
- 
  Division 7 CRIMINAL HISTORY AND ABUSE CHECKS 
- 407-007-0220 
- Background Check Required
  
+ 
+ 
+ 
+ 
+ 
+ 407-007-0220 
+ 
+ Background Check Required
  
  (1) An SI must have a background check in the following circumstances: 
 
@@ -162,7 +162,7 @@
 
  (C) A home care worker or a personal support worker as defined in ORS 410.600. 
 
- (b) The approval of a background check application for an SI subject to this section lasts for three years, effective as of the completion of the SI’s first or renewing background check approval after the implementation of ORS 443.004(2)(b) (Or Law 2026 chapter 59), on June 5, 2026. 
+ (b) The approval of a background check application for an SI subject to this section lasts for three years, effective as of the completion of the SI’s first or renewing background check approval. 
 
  (c) A criminal records check, as part of a new background check, may be completed more often only if the Department: 
 
@@ -180,7 +180,7 @@
 
  (ii) The SI is seeking certification, licensure, or some other qualification associated with a position that requires a background check; 
 
- (iii)  The SI needs a recheck for recredentialing which must be submitted and completed before or by the three-year expiration date of the background check approval 
+ (iii)  The SI is getting a recheck for recredentialing which must be submitted and completed before or by the three-year expiration date of the background check approval. 
 
  (d) If the Department determines that a new fitness determination is necessary and a new criminal records check is not allowed, the Department may complete a new abuse check and use information from the most recent criminal records check completed on the SI in the Department’s records.  An example of when a new fitness determination is necessary, and a new criminal records check is not allowed, is when BCU learns of a new potentially disqualifying condition. 
 
@@ -189,7 +189,6 @@
  (f) If the SI is applying for a position that requires a background check under these rules but is not subject to ORS 443.004, the restrictions in this section do not apply and do not count as criminal records checks towards this section. 
 
  (11) Background checks are completed on SIs who otherwise meet the qualifications of the position listed on the background check request, the position description completed by the QE, and the program rules governing the QE and position. A background check may not be used to screen applicants for a position or who do not meet such qualifications. 
-
  
  
  
@@ -200,6 +199,21 @@
  Statutes/Other Implemented:  ORS 181A.200, ORS 409.027, ORS 181A.195, 443.004 & Or. Law 2026 ch. 59 (2026 HB 4115) 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DHS 2-2026, amend filed 11/30/2026, effective 12/02/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -328,44 +342,6 @@ OMAP 8-2004, f. 2-26-04, cert. ef. 3-1-04
  
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

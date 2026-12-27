@@ -79,18 +79,20 @@
  
  
  
- 
  Oregon State Lottery 
  Chapter 177 
  
  
- 
- 
- 
  Division 200 GENERAL VIDEO LOTTERYSM GAME RULES 
- 177-200-0020 
- Payment of Video Lottery Game Cash Slips
  
+ 
+ 
+ 
+ 
+ 
+ 177-200-0020 
+ 
+ Payment of Video Lottery Game Cash Slips
  
  (1) Original Cash Slip: Except as set forth in sections (7) and (8) of this rule, an original cash slip is the only valid receipt for claiming prizes or for redeeming credits remaining on a terminal. A copy of a cash slip has no pecuniary or prize value and does not constitute evidence of a cash slip. 
 
@@ -124,7 +126,7 @@
 
  (4) Limitation on Retailer Validation and Payment of Cash Slip: A retailer must not attempt to validate, and may not pay, a cash slip for any Jackpot Prize. A retailer shall only validate and pay non-Jackpot Prize cash slips issued by Video Lottery game terminals located on its premises. 
 
- (5) Retailer Payment of Cash Slip: Upon validation of a cash slip as set forth in sections (2) and (3) of this rule, a retailer may pay the amount due. A retailer must not pay a cash slip in tokens, chips, or merchandise, or charge a fee for paying a cash slip or for issuing payment. 
+ (5) Retailer Payment of Cash Slip: Upon validation of a cash slip as set forth in sections (2) and (3) of this rule, a retailer must pay the amount due in cash or by check or money order, or any combination thereof. A retailer may not pay a cash slip in tokens, chips, or merchandise, or charge a fee for paying a cash slip or for issuing payment. 
 
  (a) Dishonored Retailer Check: If a retailer’s check is dishonored, the player may seek payment from the Lottery by presenting a copy of the dishonored check using the methods provided in OAR 177-046-0110(2). 
 
@@ -157,7 +159,6 @@
  (10) Withholding of Payment: The Lottery may withhold payment of any cash slip claim presented to it until the expiration of the 28-day prize claim period at the retailer’s location for prizes payable by the retailer or until the completion of any investigation by the Lottery to determine if payment is proper. 
 
  (11) Power of Attorney: The owner of a cash slip may designate in a written power of attorney an agent to act on the owner’s behalf to redeem a cash slip in accordance with the provisions of OAR 177-046-0110(7) for tickets and shares, except that the form of power of attorney to redeem a cash slip must at a minimum: (i) be in written form, (ii) specify the name, address and telephone number of the owner of the ticket or share; (iii) be dated with a date that is later than the date of the cash slip, (iv) specifically identify the cash slip being redeemed, (v) specify the name, address and telephone number of the agent who is authorized to claim the prize for the owner; and (vi) clearly state that the agent may complete a claim form and sign the cash slip, claim form or other documents required to redeem the cash slip in the name of the owner and receive payment of the prize for the owner. The Director, in his or her discretion, may also accept a general power of attorney form for a disabled or incompetent player if the Director determines that the general power of attorney is valid under Oregon law and that payment to the agent of a Lottery prize is within the authority conferred upon the agent under the general power of attorney. 
-
  
  
  
@@ -168,6 +169,21 @@
  Statutes/Other Implemented:  Or Const, Art XV, § 4(4), ORS 316.127, 316.194, 461.560, ORS 461.120, 461.210, 461.215, 461.220, 461.230, 461.240, 461.250, 461.715, 461.719 & Or Laws 2025, ch. 46 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ LOTT 4-2026, amend filed 08/28/2026, effective 09/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -436,44 +452,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

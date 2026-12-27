@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 12/01/2026. 
- 
- 
  
  
  
@@ -86,13 +83,16 @@
  Chapter 123 
  
  
- 
- 
- 
  Division 674 STANDARD EXEMPTION ON TAXABLE ENTERPRISE ZONE PROPERTY 
- 123-674-0200 
- General Employment Terminology and Issues
  
+ 
+ 
+ 
+ 
+ 
+ 123-674-0200 
+ 
+ General Employment Terminology and Issues
  
  As used in this division of administrative rules, especially OAR 123-674-0100 and 123-674-4000 to 123-674-4800, in determining business firm job levels: 
 
@@ -138,7 +138,7 @@
 
  (B) The temporary workers and other potentially available job applicants do not meet reasonable, minimum standards of the firm for permanent hire, such as a high school diploma or equivalency. 
 
- (4) Under ORS 285C.135(5), two or more eligible business firms with 100-percent common ownership may elect to be treated as a single firm for combining zone employment if authorized representative(s) of the firms or a parent company formally notify the local zone manager and county assessor to that effect before or with the initial exemption claim under ORS 285C.220. Such an election affects all applicable provisions under ORS 285C.050 to 285C.250 and this division of administrative rules, including but not limited to rendering moot any inter-firm lease of qualified property (which would then all be simply owned by the Firm/applicant), but it does not carry over to any subsequent authorization except in a terminated zone. 
+ (4) Under ORS 285C.135(4), two or more eligible business firms with 100-percent common ownership may elect to be treated as a single firm for combining zone employment if authorized representative(s) of the firms or a parent company formally notify the local zone manager and county assessor to that effect before or with the initial exemption claim under ORS 285C.220. Such an election affects all applicable provisions under ORS 285C.050 to 285C.250 and this division of administrative rules, including but not limited to rendering moot any inter-firm lease of qualified property (which would then all be simply owned by the Firm/applicant), but it does not carry over to any subsequent authorization except in a terminated zone. 
 
  (5) Only newly created jobs may satisfy required increases in employment levels, as opposed to any employee associated with the merger or acquisition of another business firm or of its existing operations or property, except positions inside the zone that were vacant for 60 or more days at the time of Application, and for whom rehiring or reemployment was otherwise unlikely (for example, a plant had shut down and then a buyer or investor came along and restarts operations). 
 
@@ -151,17 +151,31 @@
  (c) “Temporary or seasonal jobs” are nonpermanent positions, including but not limited to persons recruited and receiving compensation through the firm or an outside agency on a short-term, ad hoc or as-needed basis, or where the firm hires, leases or contractually employs a person for a period expected to be less than 12 consecutive months, even if on a trial or probationary basis that typically leads to the person’s being offered a permanent job. 
 
  (7) There is no necessary relationship between minimum employment requirements and the requisite First Source Hiring Agreement, as addressed in OAR 123-070 and 123-674-7700 to 123-674-7730. 
-
  
  
  
  
- Statutory/Other Authority:  ORS 285A.075 & ORS 285C.060(1) 
+ Statutory/Other Authority:  ORS 285A.075 & 285C.060(1) 
  
  
- Statutes/Other Implemented:  ORS 285C.050, ORS 285C.135, ORS 285C.200 & ORS 285C.210 
+ Statutes/Other Implemented:  ORS 285C.050, 285C.135, 285C.200 & 285C.210 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ OBDD 22-2026, amend filed 11/24/2026, effective 11/24/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -271,44 +285,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

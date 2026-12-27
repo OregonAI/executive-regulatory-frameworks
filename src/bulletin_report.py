@@ -607,8 +607,9 @@ def _body(r: Report, by_chapter: set) -> str:
         L += [f"{NOT_COMPUTED} No chapter listing has been read.", ""]
     elif d.unlisted:
         L += [f"**{len(d.unlisted)} rule(s)** are served here as in force and their chapter's list, as last "
-              "read, does not name them: repealed or suspended, renumbered, or a temporary rule that ran out. A person "
-              "decides: only the Bulletin changes a rule's status (ADR 0006).", ""]
+              "read, does not name them: repealed or suspended, renumbered, or a temporary rule that ran out. "
+              "`src/enrich_oar.py` applies a repeal that the rule's own History holds, from its day on. For the "
+              "others a person decides: only the Bulletin changes their status (ADR 0006).", ""]
         L += _named_or_by_chapter(d.unlisted, "unlisted" in by_chapter) + [""]
     else:
         L += ["None.", ""]
@@ -1408,6 +1409,8 @@ def _proof_the_two_lists_of_the_watch(check) -> None:
           "999-001-0020" in own and "ADR 0006" in own
           and body.index(LOUD_HEADING) < body.index(UNLISTED_HEADING) < body.index(UNCHECKED_HEADING))
     check("...and a suspension is among the causes it names", "repealed or suspended" in own)
+    check("...and says who acts: the enricher on a repeal in the History, a person on the others",
+          "`src/enrich_oar.py` applies a repeal" in own and "For the others a person decides" in own)
     missing = body.split(MISSING_HEADING, 1)[1]
     check("a rule the state lists that has no document here is named with the missing ones",
           "999-001-0030" in missing and "src/ingest_oar.py --ingest" in missing)

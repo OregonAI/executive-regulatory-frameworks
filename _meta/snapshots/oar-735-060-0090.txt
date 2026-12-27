@@ -80,17 +80,19 @@
  
  
  
- 
  Department of Transportation 
  Driver and Motor Vehicle Services Division - Chapter 735 
  
- 
- 
- 
  Division 60 THIRD PARTY TESTING FOR COMMERCIAL DRIVER LICENSES 
- 735-060-0090 
- Qualifications for CDL Third Party Examiner Certificate
  
+ 
+ 
+ 
+ 
+ 
+ 735-060-0090 
+ 
+ Qualifications for CDL Third Party Examiner Certificate
  
  (1) To be eligible for a CDL Third Party Examiner Certificate, or to be allowed to maintain a CDL Third Party Examiner Certificate, an individual must meet the following qualifications: 
 
@@ -98,9 +100,9 @@
 
  (b) Be an employee of or associated with a CDL Third Party Tester or an applicant for a CDL Third Party Tester Certificate. 
 
- (c) Except as provided in subsection (d) of this section, have and maintain a valid Oregon CDL as defined in OAR 735-060-0003(27). 
+ (c) Except as provided in subsection (d) of this section, have and maintain a valid Oregon CDL as defined in OAR 735-060-0003(28). 
 
- (d) If the individual does not have a valid Oregon CDL, the individual must have a valid CDL issued by another jurisdiction, as defined in OAR 735-060-0003(27). An individual who has not held an Oregon CDL for the required three-year period may be required to submit a certified driving record from any jurisdiction that issued the CDL during that period. 
+ (d) If the individual does not have a valid Oregon CDL, the individual must have a valid CDL issued by another jurisdiction, as defined in OAR 735-060-0003(28). An individual who has not held an Oregon CDL for the required three-year period may be required to submit a certified driving record from any jurisdiction that issued the CDL during that period. 
 
  (e) Have the skills and abilities necessary to administer CDL skills tests as described in OAR 735-060-0120. 
 
@@ -131,7 +133,6 @@
  (e) The individual has been terminated from employment with a state driver licensing agency, CDL Third Party Tester or equivalent, a Driver Training School or equivalent in any jurisdiction, for a cause related to fraud or any other reason if DMV determines from the facts and circumstances of the termination that the individual is not fit to perform the duties of an Examiner or poses a risk to the safety of others while performing those duties. 
 
  (f) The individual has engaged in conduct that is substantially related to the person’s fitness to hold a CDL Third Party Examiner Certificate and which demonstrates unfitness and inability to perform the duties of an Examiner. 
-
  
  
  
@@ -142,6 +143,21 @@
  Statutes/Other Implemented:  ORS 807.040 & 807.070 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DMV 34-2026, minor correction filed 10/12/2026, effective 10/12/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -281,44 +297,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

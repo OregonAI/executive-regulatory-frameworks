@@ -80,17 +80,19 @@
  
  
  
- 
  Department of Human Services 
  Self-Sufficiency Programs - Chapter 461 
  
- 
- 
- 
  Division 175 DECISION NOTICES 
- 461-175-0050 
- Notice Period
  
+ 
+ 
+ 
+ 
+ 
+ 461-175-0050 
+ 
+ Notice Period
  
  The notice period is used to determine the effective date for taking action when a decision notice (see OAR 461-001-0000) is sent to the filing group (see OAR 461-110-0310): 
 
@@ -100,7 +102,7 @@
 
  (3) For a timely continuing benefit decision notice (see OAR 461-001-0000), the notice period is the month in which the mailing requirement ends. 
 
- (4) Except as provided under sections (5) of this rule, the timely continuing benefit decision notice mailing requirement is: 
+ (4) Except as provided under section (5) of this rule, the timely continuing benefit decision notice mailing requirement is: 
 
  (a) No later than the first business day following the 15th day of the month: 
 
@@ -108,13 +110,17 @@
 
  (B)  For General Assistance (GA),  Medicare Savings Programs (see OAR 461-001-0000) and Oregon Supplemental Income Program Medical (OSIPM). 
 
- (C) For State Plan Personal Care Services provided under OAR division 411-034. 
-
- (D) For Nursing Facility or Medicaid Home and Community-Based Services received for individuals determined eligible under OAR division 411-015. 
-
  (b) At least fifteen calendar days for individuals in the Address Confidentiality Program (see OAR 461-001-0000) whose cases are maintained in the ODHS mainframe system. 
 
- (c) At least ten calendar days for all other cases maintained in the ODHS mainframe system. 
+ (c) At least ten calendar days for the following: 
+
+ (A) All other cases maintained in the ODHS mainframe system. 
+
+ (B) State Plan Personal Care Services provided under OAR division 411-034. 
+
+ (C) Nursing Facility or Medicaid Home and Community-Based Services received for individuals determined eligible under OAR division 411-015. 
+
+ (D) Oregon Project Independence Medicaid services provided under OAR division 411-016. 
 
  (d) At least 30 calendar days for services provided under the Program of All-Inclusive Care for the Elderly (PACE) under OAR division 411-045 .      
 
@@ -127,7 +133,6 @@
  (B) If the Department  (see OAR 461-001-0000) has fewer than 60 days before the effective date to implement a change to a benefit standard , the mailing requirement is as provided under section (4) of this rule. 
 
  (b) For purposes of this section, the term "change to a benefit standard" means a change to the applicable inflation-adjusted contribution, income, or payment standard. It does not include the annual adjustment to a standard based on a federal or state inflation rate. 
-
  
  
  
@@ -138,6 +143,21 @@
  Statutes/Other Implemented:  ORS 411.060, 411.730, 411.816, 412.049, 411.404, 412.014, 412.049, 192.856, 409.010 & 411.095 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ SSP 35-2026, amend filed 09/28/2026, effective 10/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -250,44 +270,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

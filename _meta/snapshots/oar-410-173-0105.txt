@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 02/15/2027. 
- 
- 
  
  
  
@@ -86,13 +83,18 @@
  Oregon Health Authority 
  Health Systems Division: Medical Assistance Programs - Chapter 410 
  
- 
- 
- 
  Division 173 1915(i) HOME AND COMMUNITY BASED SERVICES STATE PLAN OPTION 
- 410-173-0105 
- 1915(i) In-Home Personal Care  
  
+ 
+ 
+ 
+ 
+ 
+ 410-173-0105 
+ 
+   Temporary rule language in effect until 02/15/2027. 
+ 
+ 1915(i) In-Home Personal Care  
  (1) Except as otherwise provided in this division, OARs 410-172-0774 through 410-172-0845 apply to 1915(i) In-Home Personal Care (IHPC) services authorized under this division to ensure services are administered in a consistent and equitable manner, except where this division provides otherwise.  
 
  (a) For purposes of applying OARs 410-172-0776 and 410-172-0800 through 410-172-0845 to 1915(i) IHPC services:  
@@ -423,7 +425,6 @@
  (23) The Authority may authorize paid in-home services only to the extent necessary to supplement potential or existing resources within an individual's natural supports system.   
 
  (24) Payment by the Authority for Medicaid IHPC services are only made for the tasks described in this rule as ADL or IADL tasks. Services must be authorized to meet the needs of an eligible individual and may not be provided to benefit an entire household.  
-
  
  
  
@@ -441,8 +442,8 @@
  
  
  
- 
  DMAP 36-2026, temporary amend filed 08/20/2026, effective 08/20/2026 through 02/15/2027 
+ 
  
  
  
@@ -465,44 +466,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 10/04/2026. 
- 
- 
  
  
  
@@ -86,13 +83,16 @@
  Department of Consumer and Business Services 
  Workers' Compensation Division - Chapter 436 
  
- 
- 
- 
  Division 15 MANAGED CARE ORGANIZATIONS 
- 436-015-0070 
- Come-along Providers
  
+ 
+ 
+ 
+ 
+ 
+ 436-015-0070 
+ 
+ Come-along Providers
  
  (1) The MCO must authorize a physician, physician associate, or nurse practitioner who is not an MCO panel provider to provide medical services to an enrolled worker if: 
 
@@ -111,7 +111,6 @@
  (5) Any questions or disputes relating to the worker's selection of a physician, physician associate, or nurse practitioner who is not an MCO panel provider must be resolved under OAR 436-015-0110. 
 
  (6) Any disputes relating to a come-along provider’s or other non-MCO provider’s compliance with MCO standards and protocols must be resolved under OAR 436-015-0110. 
-
  
  
  
@@ -122,6 +121,21 @@
  Statutes/Other Implemented:  ORS 656.260 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ WCD 4-2026, amend filed 09/09/2026, effective 10/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -229,44 +243,6 @@ WCD 11-1990(Temp), f. 6-19-90, cert. ef. 7-1-90
  
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

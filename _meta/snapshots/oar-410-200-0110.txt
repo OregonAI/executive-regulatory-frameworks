@@ -80,188 +80,191 @@
  
  
  
- 
  Oregon Health Authority 
  Health Systems Division: Medical Assistance Programs - Chapter 410 
  
- 
- 
- 
  Division 200 ELIGIBILITY FOR HEALTH SYSTEMS DIVISION MEDICAL PROGRAMS 
+ 
+ 
+ 
+ 
+ 
+ 
  410-200-0110 
+ 
  Application and Renewal Processing and Timeliness Standards
  
- 
- (1) General information as it relates to application processing is as follows: 
+ (1) General information as it relates to Application processing is as follows:  
 
- (a) An individual may apply for one or more medical programs administered by the Authority, the Department, or the Federally Facilitated Marketplace (FFM) using a single streamlined application; 
+ (a) An individual may apply for one or more medical programs administered by the Authority, the Department, the Federally Facilitated Marketplace (FFM) through coverage year 2026, or the State-Based Marketplace (SBM) for coverage years 2027 and later using a single streamlined Application;  
 
- (b) An application may be submitted via the Internet, the FFM, by telephone, by mail, in person, or through other commonly available electronic means; 
+ (b) An Application may be submitted via the Internet, the FFM, the SBM, by telephone, by mail, in person, or through other commonly available electronic means;  
 
- (c) The Agency shall ensure that an application form is readily available to anyone requesting one and that community partners or Agency staff are available to assist applicants to complete the application process; 
+ (c) The Agency shall ensure that an Application form is readily available to anyone requesting one and that Community Partners or Agency staff are available to assist Applicants to complete the Application process;  
 
- (d) If the Agency requires additional information to determine eligibility, the Agency shall send the applicant or beneficiary a request for information (RFI) which includes a statement of the specific information needed to determine eligibility and the date by which the applicant or beneficiary shall provide the required information in accordance with section (6) of this rule. 
+ (d) If the Agency requires additional information to determine eligibility, the Agency shall send the Applicant or Beneficiary a Request for Information (RFI) which includes a statement of the specific information needed to determine eligibility and the date by which the Applicant or Beneficiary shall provide the required information in accordance with section (6) of this rule.  
 
- (e) If an application is filed containing the applicant or beneficiary’s name and address, the Agency shall send the applicant or beneficiary a decision notice within the time frame established in section (6) of this rule; 
+ (e) If an Application is filed containing the Applicant or Beneficiary’s name and address, the Agency shall send the Applicant or Beneficiary a Decision Notice within the time frame established in section (6) of this rule;  
 
- (f) An application is complete if all the following requirements are met: 
+ (f) An Application is complete if all the following requirements are met:  
 
- (A) All information necessary to determine all applicant’s eligibility and benefit level is provided on the application for each individual in the EDG; 
+ (A) All information necessary to determine all Applicant’s eligibility and benefit level is provided on the Application for each individual in the EDG;  
 
- (B) The applicant, even if homeless, provides an address where they can receive postal mail;(C) The application is signed in accordance with section (5) of this rule; and 
+ (B) The Applicant, even if homeless, provides an address where they can receive postal mail;  
 
- (D) The application is received by the Agency. 
+ (C) The Application is signed in accordance with section (5) of this rule; and  
 
- (2) General information as it relates to renewal and redetermination processing is as follows: 
+ (D) The Application is received by the Agency.  
 
- (a) The Authority shall review eligibility at assigned intervals, when changes are reported, and whenever a beneficiary’s eligibility becomes questionable; 
+ (2) General information as it relates to Renewal and Redetermination processing is as follows:  
 
- (b) When renewing or redetermining medical benefits, the Agency shall, to the extent feasible, determine eligibility using information found in the beneficiary’s electronic account and electronic data accessible to the Agency; 
+ (a) The Authority shall review eligibility at assigned intervals, when changes are reported, and whenever a Beneficiary’s eligibility becomes questionable;  
 
- (c) At renewal, if the Agency is unable to process an automated renewal, the Agency shall provide a pre-populated renewal form, referred to as an active renewal, to the beneficiary containing information known to the Agency, a statement of the additional information needed to renew eligibility, and the date by which the beneficiary must provide the required information in accordance with section (6) of this rule; 
+ (b) When Renewing or Redetermining medical benefits, the Agency shall, to the extent feasible, determine eligibility using information found in the Beneficiary’s Electronic Account and electronic data accessible to the Agency;  
 
- (d) The Agency shall assist applicants seeking assistance to complete the pre-populated renewal form or gather information necessary to renew eligibility; 
+ (c) At Renewal, if the Agency is unable to process an Automated Renewal, the Agency shall provide a pre-populated Renewal form, referred to as an Active Renewal, to the Beneficiary containing information known to the Agency, a statement of the additional information needed to renew eligibility, and the date by which the Beneficiary must provide the required information in accordance with section (6) of this rule;  
 
- (e) If the Agency provides the individual with a pre-populated renewal form to complete the renewal process, the individual must: 
+ (d) The Agency shall assist Applicants seeking assistance to complete the pre-populated Renewal form or gather information necessary to renew eligibility;  
 
- (A) Complete and sign the form in accordance with section (5) of this rule; 
+ (e) If the Agency provides the individual with a pre-populated Renewal form to complete the Renewal process, the individual must:  
 
- (B) Submit the form via the Internet, by telephone, via mail, in person, and through other commonly available electronic means, and 
+ (A) Complete and sign the form in accordance with section (5) of this rule;  
 
- (C) Provide necessary information to the Agency within the time frame established in section (6) of this rule. 
+ (B) Submit the form via the Internet, by telephone, via mail, in person, and through other commonly available electronic means, and  
 
- (3) A new application is required when: 
+ (C) Provide necessary information to the Agency within the time frame established in section (6) of this rule.  
 
- (a) Except as described in section (4) of this rule, an individual who is not currently receiving HSD Medical Program benefits, and is not being added to an active HSD Medical Program benefits case, requests medical benefits; 
+ (3) A new Application is required when:  
 
- (b) A child turns age 19, is no longer claimed as a tax dependent, and wishes to retain medical benefits; 
+ (a) Except as described in section (4) of this rule, an individual who is not currently receiving Health Systems Division (HSD) Medical Program benefits, and is not being added to an active HSD Medical Program benefits case, requests medical benefits;  
 
- (c) The Authority determines that an application is necessary to complete an eligibility determination. 
+ (b) A Child turns age 19, is no longer claimed as a Tax Dependent, and wishes to retain medical benefits;  
 
- (4) A new application is not required when: 
+ (c) The Authority determines that an Application is necessary to complete an eligibility determination.  
 
- (a) The Agency determines an applicant is not eligible in the month of application and: 
+ (4) A new Application is not required when:  
 
- (A) Is determining if the applicant is eligible the following month; or 
+ (a) The Agency determines an Applicant is not eligible in the month of Application and:  
 
- (B) Is determining if the applicant is eligible retroactively (OAR 410-200-0130). 
+ (A) Is determining if the Applicant is eligible the following month; or  
 
- (b) Determining initial eligibility for HSD Medical Programs via Fast-Track enrollment pursuant to OAR 410-200-0505; 
+ (B) Is determining if the Applicant is eligible retroactively (OAR 410-200-0130).  
 
- (c) Benefits are closed and reopened during the same calendar month; 
+ (b) Determining initial eligibility for HSD Medical Programs via Fast-Track enrollment pursuant to OAR 410-200-0505;  
 
- (d) An individual’s medical benefits were suspended because they became a resident of a public institution and met the requirements of OAR 410-200-0140; 
+ (c) Benefits are closed and reopened during the same calendar month;  
 
- (e) An individual not receiving medical program benefits is added to an existing case where any members of the individual’s EDG are receiving medical program benefits; 
+ (d) An individual’s medical benefits were suspended because they became a Resident of a Public Institution and met the requirements of OAR 410-200-0140;  
 
- (f) Redetermining or renewing eligibility for beneficiaries and the Agency has sufficient evidence to redetermine or renew eligibility for the same or new program; 
+ (e) An individual not receiving medical program benefits is added to an existing case where any members of the individual’s Eligibility Determination Group (EDG) are receiving medical program benefits;  
 
- (g) During the ninety (90) day reconsideration period for eligibility following closure: 
+ (f) Redetermining or renewing eligibility for Beneficiaries and the Agency has sufficient evidence to redetermine or renew eligibility for the same or new program;  
 
- (A) The Authority shall redetermine in a timely manner (OAR 410-200-0110) the eligibility of an individual who: 
+ (g) During the ninety (90) day reconsideration period for eligibility following closure:  
 
- (i) Lost HSD Medical Program eligibility because they did not return the pre-populated renewal form or respond to an RFI, and did not submit the information needed to renew eligibility; and 
+ (A) The Authority shall redetermine in a timely manner (OAR 410-200-0110) the eligibility of an individual who:  
 
- (ii) Within ninety (90) days of the medical closure date, submits the pre-populated renewal form or provides the requested additional information. 
+ (i) Lost HSD Medical Program eligibility because they did not return the pre-populated Renewal form or respond to an Request For Information (RFI), and did not submit the information needed to renew eligibility; and  
 
- (B) The date the pre-populated renewal form or RFI response is submitted within the ninety (90) day reconsideration period establishes a new date of request; 
+ (ii) Within ninety (90) days of the medical closure date, submits the pre-populated Renewal form or provides the requested additional information.  
 
- (C) In the event that the pre-populated renewal form is submitted within the ninety (90) day reconsideration period and an RFI is generated for which the due date lands outside of the ninety (90) day reconsideration period, a new application is not required. 
+ (B) The date the pre-populated Renewal form or RFI response is submitted within the ninety (90) day reconsideration period establishes a new Date of Request;  
 
- (D) If the individual is found to meet HSD Medical Program eligibility based on the completed redetermination, the effective date of medical benefits is as described in OAR 410-200-0115(3) and (4). 
+ (C) In the event that the pre-populated Renewal form is submitted within the ninety (90) day reconsideration period and an RFI is generated for which the due date lands outside of the ninety (90) day reconsideration period, a new Application is not required.  
 
- (5) Signature requirements are as follows: 
+ (D) If the individual is found to meet HSD Medical Program eligibility based on the completed Redetermination, the effective date of medical benefits is as described in OAR 410-200-0115(3) and (4).  
 
- (a) Signatures accepted by the Agency may be: 
+ (5) Signature requirements are as follows:  
 
- (A) Handwritten; 
+ (a) Signatures accepted by the Agency may be:  
 
- (B) Electronic; or 
+ (A) Handwritten;  
 
- (C) Telephonic. 
+ (B) Electronic; or  
 
- (b) An application must be signed by one of the following: 
+ (C) Telephonic.  
 
- (A) The head of household; 
+ (b) An Application must be signed by one of the following:  
 
- (B) An adult in the applicant’s EDG; 
+ (A) The Head of Household;  
 
- (C) An authorized representative; or 
+ (B) An adult in the Applicant’s EDG;  
 
- (D) If the applicant is a child or incapacitated, someone age 18 or older acting responsibly for the applicant. 
+ (C) An Authorized Representative; or  
 
- (c) If the original signor of an application ceases to be a member of the case, the signature of an individual described in (5(b)) of this rule is required. 
+ (D) If the Applicant is a Child or incapacitated, someone age 18 or older acting responsibly for the Applicant.  
 
- (d) Hospital Presumptive Eligibility may be determined without a signature if no electronic data match with the FDSH shall be performed; 
+ (c) If the original signor of an Application ceases to be a member of the case, the signature of an individual described in (5(b)) of this rule is required.  
 
- (e) At renewal, if the Agency is unable to process an automated renewal, a signature is required on the pre-populated active renewal form sent to the beneficiary. 
+ (d) Hospital Presumptive Eligibility may be determined without a signature if no electronic data match with the Federal Data Services Hub (FDSH) shall be performed;  
 
- (6) Application and renewal processing timeliness standards are as follows: 
+ (e) At Renewal, if the Agency is unable to process an automated renewal, a signature is required on the pre-populated active Renewal form sent to the Beneficiary.  
 
- (a) At initial eligibility determination, the Agency shall inform the individual of timeliness standards, make an eligibility determination, and send a decision notice by the 45th calendar day after the Date of Request if: 
+ (6) Application and Renewal processing timeliness standards are as follows:  
 
- (A) All information necessary to determine eligibility is present; 
+ (a) At initial eligibility determination, the Agency shall inform the individual of timeliness standards, make an eligibility determination, and send a Decision Notice by the 45th calendar day after the Date of Request if:  
 
- (B) An RFI has been issued, and the agency does not receive a response by the deadline provided; or 
+ (A) All information necessary to determine eligibility is present;  
 
- (C) A completed application is not received by the agency within 45 days after the Date of Request. 
+ (B) An RFI has been issued, and the agency does not receive a response by the deadline provided; or  
 
- (b) At initial eligibility determination, the Agency may extend the 45-day period described in section (6)(a) if: 
+ (C) A completed Application is not received by the agency within 45 days after the Date of Request.  
 
- (A) The Agency must request additional information or verification, and the due date of such request extends beyond the 45th day; or 
+ (b) At initial eligibility determination, the Agency may extend the 45-day period described in section (6)(a) if:  
 
- (B) There is an administrative or other emergency beyond the control of the Agency. The Agency must document the emergency; 
+ (A) The Agency must request additional information or verification, and the due date of such request extends beyond the 45th day; or  
 
- (c) At periodic renewal of eligibility, if additional information or verification is required, the Authority shall provide the beneficiary at least thirty (30) days from the date of the renewal form to respond and provide necessary information. 
+ (B) There is an administrative or other emergency beyond the control of the Agency. The Agency must document the emergency;  
 
- (7) Individuals may apply through the FFM. If the FFM determines the individual is potentially eligible for Medicaid/CHIP or OHP Bridge, the FFM shall transfer the individual’s electronic account to the Oregon Department of Human Services for eligibility determination. 
+ (c) At periodic Renewal of eligibility, if additional information or verification is required, the Authority shall provide the Beneficiary at least thirty (30) days from the date of the Renewal form to respond and provide necessary information.  
 
- (8) HSD Medical Program eligibility is evaluated in the following order: 
+ (7) Individuals may apply through the FFM or the SBM. If the FFM or SBM determines the individual is potentially eligible for Medicaid/CHIP or OHP Bridge-Basic Health Program, the FFM or SBM shall transfer the individual’s electronic account to the Oregon Department of Human Services for an eligibility determination.  
 
- (a) For a child applicant: 
+ (8) HSD Medical Program eligibility is evaluated in the following order:  
 
- (A) Substitute Care (OAR 410-200-0405); 
+ (a) For a Child Applicant:  
 
- (B) MAGI Parent or Caretaker Relative (OAR 410-200-0420); 
+ (A) Substitute Care (OAR 410-200-0405);  
 
- (C) MAGI Pregnant Woman program (OAR 410-200-0425); 
+ (B) MAGI Parent or Caretaker Relative (OAR 410-200-0420);  
 
- (D) MAGI Child (OAR 410-200-0415); 
+ (C) MAGI Pregnant Woman program (OAR 410-200-0425);  
 
- (E) Extended Medical Assistance (OAR 410-200-0440); 
+ (D) MAGI Child (OAR 410-200-0415);  
 
- (F) MAGI CHIP (OAR 410-200-0410); 
+ (E) Extended Medical Assistance (OAR 410-200-0440);  
 
- (G) FFCYM (OAR 410-200-0407); 
+ (F) MAGI CHIP (OAR 410-200-0410);  
 
- (H) BCCTP (OAR 410-200-0400) 
+ (G) FFCYM (OAR 410-200-0407);  
 
- (b) For an adult applicant: 
+ (H) BCCTP (OAR 410-200-0400)  
 
- (A) Substitute Care (OAR 410-200-0405); 
+ (b) For an Adult Applicant:  
 
- (B) MAGI Parent or Caretaker Relative (OAR 410-200-0420); 
+ (A) Substitute Care (OAR 410-200-0405);  
 
- (C) MAGI Pregnant Woman (OAR 410-200-0425); 
+ (B) MAGI Parent or Caretaker Relative (OAR 410-200-0420);  
 
- (D) FFCYM (OAR 410-200-0407); 
+ (C) MAGI Pregnant Woman (OAR 410-200-0425);  
 
- (E) MAGI Adult (OAR 410-200-0435); 
+ (D) FFCYM (OAR 410-200-0407);  
 
- (F) EXT (OAR 410-200-0440); 
+ (E) MAGI Adult (OAR 410-200-0435);  
 
- (G) YSHCN (OAR 410-200-0455); 
+ (F) EXT (OAR 410-200-0440);  
 
- (H) BCCTP (OAR 410-200-0400); 
+ (G) YSHCN (OAR 410-200-0455);  
 
- (I) OHP Bridge – Basic Medicaid (OAR 410-200-0437) 
+ (H) BCCTP (OAR 410-200-0400);  
 
- (J) OHP Bridge – Basic Health Program (OAR 410-200-0438) 
+ (I) OHP Bridge – Basic Medicaid (OAR 410-200-0437)  
 
- (K) Compact of Free Association (COFA) Dental (OAR 410-200-0445); 
+ (J) OHP Bridge – Basic Health Program (OAR 410-200-0438)  
 
- (L) Veteran Dental (OAR 410-200-0450). 
+ (K) Compact of Free Association (COFA) Dental (OAR 410-200-0445);  
 
+ (L) Veteran Dental (OAR 410-200-0450).  
  
  
  
@@ -272,6 +275,21 @@
  Statutes/Other Implemented:  ORS 411.400, 411.402, 411.404, 411.406, 411.439, 411.443, 413.032, 413.038, 414.025, 414.231, 414.447, 414.534, 414.536 & 414.706 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DMAP 49-2026, amend filed 10/28/2026, effective 11/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -462,44 +480,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

@@ -79,18 +79,20 @@
  
  
  
- 
  Department of Environmental Quality 
  Chapter 340 
  
  
- 
- 
- 
  Division 90 RECYCLING AND WASTE REDUCTION 
- 340-090-0040 
- Local Government Recycling Program Elements
  
+ 
+ 
+ 
+ 
+ 
+ 340-090-0040 
+ 
+ Local Government Recycling Program Elements
  
  (1) In addition to the minimum requirements in OAR 340-090-0030 and 340-090-0042, each city with a population of 4,000 or more and any county responsible for the area between the city limits and the urban growth boundary of that city, or the area outside the city limits but within a metropolitan service district, must implement recycling program elements from section (3) of this rule based on the following requirements: 
 
@@ -403,7 +405,6 @@
  (o) Yamhill wasteshed. 
 
  (5) The opportunity to recycle rigid plastic containers is required within a wasteshed when a stable market price for rigid plastic containers, that equals or exceeds 75 percent of the necessary and reasonable collection costs for those containers, exists for such wasteshed. 
-
  
  
  
@@ -414,6 +415,21 @@
  Statutes/Other Implemented:  ORS 459A.005, 459A.007, 459A.008, 459A.010 & 459A.665 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DEQ 11-2026, temporary amend filed 09/14/2026, effective 07/01/2027 through 12/27/2027 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -517,44 +533,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

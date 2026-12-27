@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 12/14/2026. 
- 
- 
  
  
  
@@ -86,13 +83,16 @@
  Chapter 875 
  
  
- 
- 
- 
  Division 10 PERMITS AND LICENSES 
- 875-010-0031 
- Registration of Veterinary Facilities; Managing Veterinarian; Registration Denial, Suspension, Revocation; Inspection
  
+ 
+ 
+ 
+ 
+ 
+ 875-010-0031 
+ 
+ Registration of Veterinary Facilities; Managing Veterinarian; Registration Denial, Suspension, Revocation; Inspection
  
  (1) Each veterinary medical facility in Oregon as defined in 875-005-0005 must register with the Board and designate a Managing Veterinarian with the following exceptions: 
 
@@ -190,14 +190,13 @@
 
  (11) Facility closure.  In the event that a registered facility will be closed and no longer providing patient care: 
 
- (a) Within 15 days of the closure, the Board must be notified by the facility in writing of the closure, including the effective date, and a plan for the disposition of any patient records, if applicable. 
+ (a) Within 15 days of the closure, the Board must be notified in writing by the facility of the closure, including the effective date, and a plan for the disposition of any patient records, if applicable. 
 
  (b) The facility must notify all clients of the closure, including the effective date, and instructions for obtaining patient records as required by (c), if applicable.    
 
  (c) The facility must make arrangements for any patient records to be made available to clients for a period of three years after clinic closure date.  Patient records may be released directly to clients, transferred to the custody of another veterinary facility, or stored appropriately and released promptly upon receipt of client request as required by OAR 875-011-0010. 
 
  (d) The managing veterinarian at the time of closure shall be responsible for ensuring that all requirements of the Veterinary Practice Act are met. 
-
  
  
  
@@ -208,6 +207,21 @@
  Statutes/Other Implemented:  ORS 686.130 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ VMEB 4-2026, amend filed 07/31/2026, effective 07/31/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -314,44 +328,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

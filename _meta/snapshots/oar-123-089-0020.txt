@@ -79,26 +79,29 @@
  
  
  
- 
  Oregon Business Development Department 
  Chapter 123 
  
  
- 
- 
- 
  Division 89 OREGON INNOVATION FUND 
- 123-089-0020 
- Definitions 
  
+ 
+ 
+ 
+ 
+ 
+ 123-089-0020 
+ 
+ Definitions 
  For the purposes of this division of administrative rules, additional definitions are found in OAR 123-001 (Procedural Rules). As used in this OAR 123 division 89, the following terms have the meanings set forth below, unless the context clearly indicates otherwise. 
 
  (1) “Fund” means the Oregon Innovation Fund established in ORS 284.720. 
 
- (2) “Oregon InC” means the Oregon Innovation Council as established and described in ORS 284.701 to 284.749. 
+ (2) “Innovation-based companies” are those that have high-growth potential that develop novel products, services, processes or business models that can be sold to national and international markets. 
 
- (3) “Traded sector” is defined in Oregon statute as “industries in which member firms sell their goods or services into markets for which national or international competition exists.” 
+ (3) “Oregon InC” means the Oregon Innovation Council as established and described in ORS 284.701 to 284.749. 
 
+ (4) “Traded sector” is defined in Oregon statute as “industries in which member firms sell their goods or services into markets for which national or international competition exists.” 
  
  
  
@@ -109,6 +112,21 @@
  Statutes/Other Implemented:  ORS 284.720 & ORS 284.742 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ OBDD 17-2026, amend filed 08/19/2026, effective 08/19/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -155,44 +173,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

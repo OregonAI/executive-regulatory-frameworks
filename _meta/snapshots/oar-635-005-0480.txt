@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 08/14/2026. 
- 
- 
  
  
  
@@ -86,19 +83,22 @@
  Chapter 635 
  
  
- 
- 
- 
  Division 5 COMMERCIAL SHELLFISH AND MARINE INVERTEBRATE FISHERIES 
- 635-005-0480 
- Dungeness Crab Buoy Tag and Gear Marking Requirements
  
+ 
+ 
+ 
+ 
+ 
+ 635-005-0480 
+ 
+ Dungeness Crab Buoy Tag and Gear Marking Requirements
  
  It is unlawful for commercial purposes to: 
 
  (1) Use commercial Dungeness crab gear in the Columbia River or Pacific Ocean unless the gear is individually marked with a surface buoy bearing, in a visible, legible and permanent manner, the buoy brand and buoy color(s) of the owner, and the Department buoy tag issued for the current season, provided that: 
 
- (a) The buoy brand consists of letters and/or numbers, and the buoy brand and buoy color or color combination are registered with and approved by the Department; [T] t he buoy color or color combination shall be submitted to the Department as a color photograph for registration; 
+ (a) The buoy brand consists of letters and/or numbers, and the buoy brand and buoy color or color combination are registered with and approved by the Department; The buoy color or color combination shall be submitted to the Department as a color photograph for registration; 
 
  (b) Only one unique buoy brand and one buoy color or color combination shall be registered to any one permitted vessel; 
 
@@ -136,7 +136,7 @@
 
  (B) Circumstances beyond the control of the permit holder as defined by undue hardship in OAR 635-005-0240 occurred; 
 
- (C) A request must be in writing and a waiver approved and issued prior to retrieval; and 
+ (C) A Request must be in writing and a waiver approved and issued prior to retrieval; and 
 
  (D) A copy of the waiver must be on board the vessel making the retrieval. 
 
@@ -158,7 +158,7 @@
 
  (f) When operating crab rings in bays or estuaries, only a tag affixed to the individual ring is required. 
 
- (3) From April 1 through August 14, possess on a vessel, use, control, or operate commercial Dungeness crab gear in the Columbia River or Pacific Ocean unless the gear is individually marked with a secondary Department buoy tag issued by the Department to that vessel for the current season in addition to the buoy tag required under section (1) of this rule, provided that: 
+ (3) From May 1 through August 14, possess on a vessel, use, control, or operate commercial Dungeness crab gear in the Columbia River or Pacific Ocean unless the gear is individually marked with a secondary Department buoy tag issued by the Department to that vessel for the current season in addition to the buoy tag required under section (1) of this rule, provided that: 
 
  (a) The primary buoy tag shall remain attached as required per section (1) of this rule; 
 
@@ -166,13 +166,13 @@
 
  (c) The Department shall issue secondary buoy tags to the owner of each commercial crab permit in the amount requested by the permit owner, not to exceed the amount determined by OAR 635-005-0405(10); 
 
- (d) Secondary buoy tags must be purchased from the Department at cost and attached to the gear as of the effective date but no earlier than March 1; 
+ (d) Secondary buoy tags must be purchased from the Department at cost and attached to the gear as of the effective date but no earlier than April 10; 
 
- (e) The exceptions found in sections (2)(b) through (2)(f) of this rule also apply to this section; and 
+ (e) The exceptions found in sections (2)(b) through (2)(g) of this rule also apply to this section; and 
 
- (f) Any commercial Dungeness crab gear found in the ocean or Columbia River without a secondary buoy tag from April 21 through August 14 shall be considered derelict and may be retrieved per OAR 635-005-0490; 
+ (f) Any commercial Dungeness crab gear found in the ocean or Columbia River without a secondary buoy tag from May 21 through August 14 shall be considered derelict and may be retrieved per OAR 635-005-0490; 
 
- (4) From April 1 through August 14, land Dungeness crab into Oregon for commercial purposes unless secondary buoy tags have been purchased from the Department for the Oregon commercial crab permit under which the landing vessel is operating, except vessels that do not have any Dungeness crab gear deployed between 46º 15' 00" North Latitude (Oregon/Washington border) and 42º 00' 00" North Latitude (Oregon/California border) may land crab legally taken from another state into the ports of Astoria or Brookings, Oregon. 
+ (4) From May 1 through August 14, land Dungeness crab into Oregon for commercial purposes unless secondary buoy tags have been purchased from the Department for the Oregon commercial crab permit under which the landing vessel is operating, except vessels that do not have any Dungeness crab gear deployed between 46º 15' 00" North Latitude (Oregon/Washington border) and 42º 00' 00" North Latitude (Oregon/California border) may land crab legally taken from another state into the ports of Astoria or Brookings, Oregon. 
 
  (5) Use Dungeness crab gear with line other than dual-colored yellow and black line, with the majority of strands colored yellow and at least 1/3 of strands colored black, as follows: 
 
@@ -197,7 +197,6 @@
  (ii) For gear with a single buoy or no line other than buoy gangions of less than four feet connecting multiple buoys, line must have one set of marks within six feet of the buoy; and 
 
  (D) Effective December 1, 2028, the 90 feet of line measured from the attachment point of the buoy closest to the crab pot or ring extending toward the crab pot or ring must have at least three sets of marks. Sets of marks shall be distributed such that one set of marks is near each end and one set of marks is near the middle of this 90-foot section of line. 
-
  
  
  
@@ -415,44 +414,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

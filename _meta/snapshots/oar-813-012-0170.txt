@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 01/08/2027. 
- 
- 
  
  
  
@@ -86,23 +83,32 @@
  Chapter 813 
  
  
- 
- 
- 
  Division 12 MULTI-FAMILY RENTAL FINANCING PROGRAM 
+ 
+ 
+ 
+ 
+ 
+ 
  813-012-0170 
+ 
  Disposal of Department-Owned Projects
  
- 
- (1) The Department may transfer ownership of projects acquired through foreclosure or deed in lieu of foreclosure through sale, gift or other lawful manner to a person, persons, or entity whom the Department determines meets the requirements of this program. The Department shall establish written procedures for selling a project prior to any offering of such project, as applicable. 
-(2) The method of transfer of ownership, timing, price, terms, and any other factors pertinent to the transfer of ownership shall be determined by the Department in a manner which, in the opinion of the Department, best preserves the integrity and continuity of the Department's rental programs. Factors the Department may consider include, but are not limited to: 
-(a) The financial investment of the Department in the project; 
-(b) Preservation of existing rental housing; 
-(c) Proposed new owner’s ability to manage, market, maintain and protect the project and any property used as security for the program loan or program contribution relating to the project; 
-(d) Proposed new owner’s capacity to preserve or improve upon the project’s safety, sanitation, durability and livability; 
-(e) Proposed new owner’s ability to preserve units that are affordable and meet the needs of current and future tenants; 
-(f) Continued compliance with state or federal laws, rules and regulations, as applicable to the financing or operation of the project. 
+ (1) The department may transfer ownership of projects acquired through foreclosure or deed in lieu of foreclosure through sale, gift or other lawful manner to a person, persons, or entity whom the Department determines meets the requirements of this program. The department shall establish written procedures for selling a project prior to any offering of such project, as applicable. 
 
+ (2) The method of transfer of ownership, timing, price, terms, and any other factors pertinent to the transfer of ownership shall be determined by the department in a manner which, in the opinion of the department, best preserves the integrity and continuity of the department's rental programs. Factors the department may consider include, but are not limited to: 
+
+ (a) The financial investment of the department in the project; 
+
+ (b) Preservation of existing rental housing; 
+
+ (c) Proposed new owner’s ability to manage, market, maintain and protect the project and any property used as security for the program loan or program contribution relating to the project; 
+
+ (d) Proposed new owner’s capacity to preserve or improve upon the project’s safety, sanitation, durability and livability; 
+
+ (e) Proposed new owner’s ability to preserve units that are affordable and meet the needs of current and future tenants; 
+
+ (f) Continued compliance with state or federal laws, rules and regulations, as applicable to the financing or operation of the project. 
  
  
  
@@ -113,6 +119,21 @@
  Statutes/Other Implemented:  ORS 456.625 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ OHCS 37-2026, amend filed 12/17/2026, effective 12/17/2026 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -167,42 +188,6 @@
  
  
  
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

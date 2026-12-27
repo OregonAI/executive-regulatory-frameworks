@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 12/27/2026. 
- 
- 
  
  
  
@@ -86,21 +83,24 @@
  Department of Consumer and Business Services 
  Building Codes Division - Chapter 918 
  
- 
- 
- 
  Division 674 PREFABRICATED CONSTRUCTION 
- 918-674-0630 
- Transfer of Approvals
  
+ 
+ 
+ 
+ 
+ 
+ 918-674-0630 
+ 
+ Transfer of Approvals
  
  (1) The division may allow the transfer of division-approved plans or a division-approved compliance control program as allowed in this rule. 
 
  (2) When a transfer of approval is necessary because of a change of ownership or name change the manufacturer must: 
 
- (a) Update their registration as specified in OAR 918-674-0250. The updated registration must be approved by the division prior to the request for transfer of approval. 
+ (a) Update their registration as specified in OAR 918-674-0520. The updated registration must be approved by the division prior to the request for transfer of approval. 
 
- (b) Submit a division-approved application form along with the fee specified in this OAR 918-674-0730. 
+ (b) Submit a division-approved application form along with the fee specified in this OAR 918-674-0740. 
 
  (c) Include a cover letter requesting the transfer by identifying the specific approval(s) that are intended to be transferred. The letter must be signed by the owner or officers of the registered manufacturer. 
 
@@ -110,7 +110,7 @@
 
  (a) This allowance is a transfer of a division-approved plan from one manufacturer to another manufacturer. This transfer may not be construed to mean there is a shared approval scenario between the two manufacturers regardless of the legal connection between the two manufacturers. The transfer of a division-approved plan to another manufacturer is a one-time transfer. A transferred plan may not be transferred again even if the request is to transfer it back to the original manufacturer. 
 
- (b) The manufacturer must submit a division-approved application form along with the fee amount specified in OAR 918-674-0730 for each division-approved plan intended to be transferred. 
+ (b) The manufacturer must submit a division-approved application form along with the fee amount specified in OAR 918-674-0740 for each division-approved plan intended to be transferred. 
 
  (c) The manufacturer must include a cover letter requesting the transfer by identifying the specific plan number intended to be transferred. The letter must be signed by the owner or officers of both registered manufacturers. 
 
@@ -121,7 +121,6 @@
  (5) A transfer of approval does not reset a plan’s original approval date. The approval is subject to the validity, renewal, or expiration requirements established in these rules. 
 
  (6) The division reserves the right to invalidate any plans, manuals, and insignias when there is an ownership or name change if the division determines the complexities involved exceed limitations of the division’s processes or procedures, or where the manufacturer is unable to comply with division requirements. 
-
  
  
  
@@ -132,6 +131,21 @@
  Statutes/Other Implemented:  ORS 455.110 & ORS 455.705 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ BCD 15-2026, amend filed 09/30/2026, effective 10/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -184,44 +198,6 @@ DC 9-1982, f. & cert. ef. 3-1-82, Renumbered from 814-050-0095
  
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

@@ -79,18 +79,20 @@
  
  
  
- 
  Department of Transportation 
  Chapter 731 
  
  
- 
- 
- 
  Division 35 STANDARDS TO DETERMINE PROJECT ELIGIBILITY AND APPLICATION PROCEDURES FOR GRANTS UNDER THE CONNECT OREGON FUND PROGRAM 
- 731-035-0170 
- Federal Grant Match Application Awards and Match 
  
+ 
+ 
+ 
+ 
+ 
+ 731-035-0170 
+ 
+ Federal Grant Match Application Awards and Match 
  (1) Once the Commission decides to award funding for an eligible project under OAR 731-035- 0160, the amount of the grant award is considered allocated from Program Funds. 
 
  (a)(A) If the federal agency that administers the federal grant applied for by the Recipient announces a Notice of Grant Award and the Approved Project is not selected, then the Commission’s grant award is rescinded without further act of the Commission and the amount of the Commission’s grant award is no longer allocated from Program Funds. 
@@ -101,18 +103,37 @@
 
  (2) Grants will be awarded only when there are sufficient funds available in the Connect Oregon Fund to meet the grant obligation. 
 
- (a) Grant awards may not exceed 70 percent of the total eligible Project costs or for Class I railroads, 50 percent of the total eligible Project costs. 
+ (3) Match Amounts. 
+
+ (a)  Except as provided in subsection (3)(b), g rant awards may not exceed 70 percent of the total eligible Project costs or for Class I railroads, 50 percent of the total eligible Project costs. 
+
+ (b)  Match amounts for grants for transportation projects awarded to incorporated cities with a population not greater than 20,000 shall be offered as follows, based on population according to the most recent federal decennial census: 
+
+ (A) Incorporated cities with a population not greater than 5,000 may be required to provide match amounts of not greater than: 
+
+ (i) Three percent of the moneys required for a transportation project having a project cost of $100,000 or less. 
+
+ (ii) Five percent of the moneys required for a transportation project having a project cost greater than $100,000. 
+
+ (B) Incorporated cities with a population greater than 5,000 but not greater than 7,500 may be required to provide match amounts not greater than seven percent of the moneys required for the transportation project. 
+
+ (C) Incorporated cities with a population greater than 7,500 but not greater than 10,000 may be required to provide match amounts not greater than nine percent of the moneys required for the transportation project. 
+
+ (D) Incorporated cities with a population greater than 10,000 but not greater than 20,000 may be required to provide match amounts not greater than 12 percent of the moneys required for the transportation project. 
+
+ (4) Matching Funds Requirements. 
+
+ (a) Notwithstanding any other provision of law restricting the use of the grant award moneys, incorporated cities with a population not greater than 20,000 may use grant moneys awarded for capital construction or municipal infrastructure for all phases of a funded project in addition to construction, including, but not limited to, engineering, planning and support. 
 
  (b) Matching funds must be   provided by the Recipient in the form of cash on hand, awarded federal grants for Federal Grant Match Applications , or through monetary outlay for eligible capital project costs that are reasonable, necessary and directly related to the project. Eligible costs may include costs to acquire, construct, or improve property (land, buildings, and fixed equipment) or to adapt the property to a new or different use consistent with the improvements described in the application. 
 
- (A) Monetary outlays for subsection (b) above must have been made within 10 years of the application deadline for Connect Oregon grant fund submittals in order to qualify as eligible matching funds. Monetary outlays for land purchases occurring more than 10 years before the application submission deadline may be considered as matching funds only if the extension of time further serves the goals and objectives of the Program and is approved by the Director consistent with OAR 731-035-0080 (8). 
+ (A) Monetary outlays for subsection (b) above must have been made within 10 years of the application deadline for Connect Oregon grant fund submittals in order to qualify as eligible matching funds. Monetary outlays for land purchases occurring more than 10 years before the application submission deadline may be considered as matching funds only if the extension of time further serves the goals and objectives of the Program and is approved by the Director consistent with OAR 731-035-0080(8). 
 
  (B) The acquisition cost of land for a project may only be counted as 50% of the required project match. 
 
  (C) Land acquisition costs for the same parcel or parcels of land may not be considered project match for more than one awarded Connect Oregon project. 
 
  (D) All project match sources must be identified at the time of application is submitted. 
-
  
  
  
@@ -123,6 +144,21 @@
  Statutes/Other Implemented:  ORS 367.080 – 367.086, Ch. 750 OL 2017 & Ch. 816 OL 2005 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DOT 2-2026, amend filed 12/10/2026, effective 12/10/2026 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -154,44 +190,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

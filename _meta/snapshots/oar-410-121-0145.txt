@@ -80,17 +80,19 @@
  
  
  
- 
  Oregon Health Authority 
  Health Systems Division: Medical Assistance Programs - Chapter 410 
  
- 
- 
- 
  Division 121 PHARMACEUTICAL SERVICES 
- 410-121-0145 
- Prescription Requirements
  
+ 
+ 
+ 
+ 
+ 
+ 410-121-0145 
+ 
+ Prescription Requirements
  
  (1) Division of Medical Assistance Programs (Division) will make payment for covered drugs supplied on drug order or prescription of a licensed practitioner and dispensed by a pharmacist. Dispensings include new prescriptions, refills of existing prescriptions, and over-the-counter (OTC) medications. 
 
@@ -99,7 +101,6 @@
  (a) Be retained in the pharmacy's file at the pharmacy’s place of business; and, 
 
  (b) All drug orders or prescriptions must comply with the Oregon State Board of Pharmacy rules and regulations as listed in OAR 855 Division 041. 
-
  
  
  
@@ -110,6 +111,21 @@
  Statutes/Other Implemented:  ORS 414.065 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DMAP 54-2026, amend filed 12/15/2026, effective 01/01/2027 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -306,44 +322,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

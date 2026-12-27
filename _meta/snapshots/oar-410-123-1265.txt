@@ -80,17 +80,19 @@
  
  
  
- 
  Oregon Health Authority 
  Health Systems Division: Medical Assistance Programs - Chapter 410 
  
- 
- 
- 
  Division 123 DENTAL/DENTURIST SERVICES 
- 410-123-1265 
- Teledentistry 
  
+ 
+ 
+ 
+ 
+ 
+ 410-123-1265 
+ 
+ Teledentistry 
  (1) Teledentistry can take multiple forms, both synchronous and asynchronous, including but not limited to: 
 
  (a) Live video, a two-way interaction between a member and dentist using audiovisual technology; 
@@ -138,7 +140,6 @@
  (c) The provider must report the teledentistry event using the teledentistry billing codes for synchronous (D9995) or asynchronous (D9996), as appropriate; and 
 
  (d) D9995 and D9996 are not eligible for separate reimbursement. 
-
  
  
  
@@ -149,6 +150,21 @@
  Statutes/Other Implemented:  ORS 414.065 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DMAP 59-2026, amend filed 12/17/2026, effective 01/01/2027 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -240,44 +256,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

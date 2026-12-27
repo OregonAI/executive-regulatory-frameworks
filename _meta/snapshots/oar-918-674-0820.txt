@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 12/27/2026. 
- 
- 
  
  
  
@@ -86,20 +83,22 @@
  Department of Consumer and Business Services 
  Building Codes Division - Chapter 918 
  
- 
- 
- 
  Division 674 PREFABRICATED CONSTRUCTION 
+ 
+ 
+ 
+ 
+ 
+ 
  918-674-0820 
+ 
  Inspector Certification Requirements
  
- 
- (1) A prefabricated third-party agency must employ inspectors and plans examiners who possess a valid certification in accordance with OAR 918, divisions 098, 281, and 695 for the scope of work be performing. 
+ (1) A prefabricated third-party agency must employ inspectors and plans examiners who possess a valid certification in accordance with OAR 918, divisions 098, 281, and 695 for the scope of work being performed. 
 
  (2) Plans examiners and inspectors employed by a prefabricated third-party agency must maintain their certification according to OAR 918, divisions 098, 281, and 695. 
 
  (3) A prefabricated third-party agency must submit to the division an amended application within ten days of the day any certified inspection or plans examiner staff is hired or discharged from the employment of that agency. 
-
  
  
  
@@ -110,6 +109,21 @@
  Statutes/Other Implemented:  ORS 455.705 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ BCD 15-2026, amend filed 09/30/2026, effective 10/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -165,44 +179,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 12/01/2026. 
- 
- 
  
  
  
@@ -86,21 +83,22 @@
  Chapter 123 
  
  
- 
- 
- 
  Division 650 ENTERPRISE ZONE CREATION AND AMENDMENT 
+ 
+ 
+ 
+ 
+ 
+ 
  123-650-4400 
+ 
  Documentation with Enterprise Zone Amendments
  
- 
- During the duration that an enterprise zone is designated, a sponsor of the zone may change the zone boundary. A zone change is not final until a positive determination has been made by the Department, and the zone sponsor (including with any new cosponsor) making the change shall provide documentation regarding the requested amendment to the Department (electronically as desired) for the Department to make its determination. For purposes of boundary changes in accordance with ORS 285C.115, the zone sponsor shall submit the documentation to the Department (electronically as desired) as required by ORS 285C.117. 
+ (1) During the duration that an enterprise zone is designated, a sponsor of the zone may change the zone boundary. A zone change is not final until a positive determination has been made by the Department, and the zone sponsor (including with any new cosponsor) making the change shall provide documentation regarding the requested amendment to the Department (electronically as desired) for the Department to make its determination. For purposes of boundary changes in accordance with ORS 285C.115, the zone sponsor shall submit the documentation to the Department (electronically as desired) as required by ORS 285C.117, as well as submit necessary information, materials, items or data, respective to: 
 
- (1) As well as submitting the following necessary information, materials, items or data, respective to: 
+ (a) The submitter and submission including contact information for the sponsor, relevant background about the amendments, and any change in the zone name; 
 
- (a) The submitter–contact for the sponsor, relevant background about the amendments, and any change in the zone name; 
-
- (b) Identifying every current and new (co)sponsor or consenter, along with an executed copy of the resolution adopted by the governing body of each sponsoring jurisdiction according to applicable provisions of OAR 123-650-4800(2), as well as any (re-)consenting jurisdiction, consistent with the charter, by-laws or ordinances of the city, port or county; 
+ (b) Identifying every current and new (co)sponsor or consenter, along with an executed copy of the resolution adopted by the governing body of each sponsoring government according to applicable provisions of OAR 123-650-4800(2), as well as any consenting or reconsenting government, consistent with the charter, by-laws or ordinances of the city, port or county; 
 
  (c) Timely notice to local taxing districts in OAR 123-650-5500 and related matters; 
 
@@ -108,24 +106,23 @@
 
  (e) Data, statistics and so forth on social and economic conditions for OAR 123-650-4500; and 
 
- (f) Other issues, as necessary or appropriate, in OAR 123-650-4600. 
+ (f) Other issues, as necessary or appropriate, including those described in OAR 123-650-4600. 
 
- (2) During the duration that an enterprise zone is designated, a sponsor of the zone may amend eligible industries in the zone in accordance with ORS 285C.135(1)(b), by completing the following documentation and submitting to the Department: 
+ (2) Priority Industry. During the duration that an enterprise zone is designated, a sponsor of the zone may amend eligible industries in the zone in accordance with ORS 285C.135(1)(b), by completing the following documentation and submitting it to the Department: 
 
  (a) The zone sponsors shall adopt a resolution as described in OAR 123-650-4800 identifying the industry sector that is a priority industry that is to be added as eligible within the enterprise zone or the industry sector that is to be no longer eligible within the enterprise zone. 
 
- (b) Submit documentation substantiating that the industry sector is a priority industry under a local or regional economic development strategy for the local area served by the enterprise zone to the governing body to review before the governing body adopts a resolution under (2)(a) of this section. 
+ (b) Submit documentation substantiating that the industry sector is a priority industry under a local or regional economic development strategy for the Local Area served by the enterprise zone to the governing body to review before the governing body adopts a resolution under (2)(a) of this section. 
 
- (3) During the duration that an enterprise zone is designated, a sponsor of the zone may amend business activities allowed to qualify in the zone by establishing a pilot program within the zone in accordance with ORS 285C.135(b), by completing the following documentation to the Department for review and an approval decision: 
+ (3) Pilot Program. During the duration that an enterprise zone is designated, a sponsor of the zone may amend business activities allowed to qualify in the zone by establishing a pilot program within the zone in accordance with ORS 285C.135(3)(b), by completing the following documentation and submitting it to the Department for review and an authorization decision: 
 
  (a) The zone sponsors shall adopt a resolution as described in OAR 123-650-4800, identifying a business activity described in ORS 285C.135(2) that a business firm may be engaged in to qualify as an eligible business firm. 
 
- (b) Submit documentation demonstrating that the business activity proposed to be allowed under the pilot program will provide substantial community benefit, innovation or alignment with local economic development goals as described in OAR 123-662-2100 to the governing body to review before the governing body adopts a resolution under (3)(a) of this section. 
+ (b) Submit documentation demonstrating that the business activity proposed to be allowed under the pilot program will provide substantial community benefit, innovation, or alignment with local economic development goals, as described in OAR 123-674-0250. The documentation submitted to the Department must demonstrate that the sponsor’s governing body reviewed such documentation before the governing body adopted a resolution as required under (3)(a) of this section. 
 
- (4) During the duration that an enterprise zone is designated, a sponsor of the zone may amend the allowable extended exemption period as described in ORS 285C.160(2)(b)(B). The zone sponsors shall adopt a resolution as described in OAR 123-650-4800. 
+ (4) Extended Exemption. During the duration that an enterprise zone is designated, the zone sponsors may amend the allowable extended exemption period as provided in ORS 285C.160(2)(b)(B). The zone sponsors shall adopt a resolution as described in OAR 123-650-4800 to make such an amendment. 
 
- (5) During the duration that an enterprise zone is designated, a sponsor of the zone may establish alternative performance criteria thresholds allowable under ORS 285C.200(2)(b) as described in OAR 123-674-0300(2)(b). The zone sponsors shall adopt a resolution as described in OAR 123-650-4800. 
-
+ (5) Alternative Performance Criteria. During the duration that an enterprise zone is designated, a zone sponsors may establish alternative performance criteria thresholds allowable under ORS 285C.200(2)(b) and as further defined in OAR 123-674-0300(2)(b). The zone sponsors shall adopt a resolution as described in OAR 123-650-4800 to adopt such alternative performance criteria. 
  
  
  
@@ -136,6 +133,21 @@
  Statutes/Other Implemented:  ORS 285C.060, ORS 285C.066, ORS 285C.115, ORS 285C.117 & ORS 285C.200 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ OBDD 22-2026, amend filed 11/24/2026, effective 11/24/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -179,44 +191,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

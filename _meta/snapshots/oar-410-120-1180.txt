@@ -80,17 +80,19 @@
  
  
  
- 
  Oregon Health Authority 
  Health Systems Division: Medical Assistance Programs - Chapter 410 
  
- 
- 
- 
  Division 120 MEDICAL ASSISTANCE PROGRAMS 
- 410-120-1180 
- Medical Assistance Benefits: Out-of-State Services
  
+ 
+ 
+ 
+ 
+ 
+ 410-120-1180 
+ 
+ Medical Assistance Benefits: Out-of-State Services
  
  (1) A provider located in a state other than Oregon whose services are rendered in that state shall be licensed and otherwise certified by the proper agencies in the state of residence as qualified to render the services. Certain cities within 75 miles of the Oregon border may be closer for Oregon residents than major cities in Oregon, and therefore, these areas are considered contiguous areas, and providers are treated as providing in-state services. 
 
@@ -159,7 +161,6 @@
  (9) The Division does not require authorization of non-emergency services for the children covered by section (8) except as specified in the individual provider rules. 
 
  (10) Payment rates for out-of-state providers are established in the individual provider rules through contracts or service agreements and in accordance with OAR 943-120-0350 and 410-120-1340, Payment. 
-
  
  
  
@@ -170,6 +171,21 @@
  Statutes/Other Implemented:  ORS 414.065 & 414.025 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DMAP 56-2026, amend filed 12/16/2026, effective 01/01/2027 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -244,44 +260,6 @@ PWC 683, f. 7-19-74, cert. ef. 8-11-7
  
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

@@ -79,18 +79,20 @@
  
  
  
- 
  Oregon Racing Commission 
  Chapter 462 
  
  
- 
- 
- 
  Division 150 HORSE RACING REQUIREMENTS AND PROCEDURES 
- 462-150-0040 
- Entering for Official Racing; Subscriptions
  
+ 
+ 
+ 
+ 
+ 
+ 462-150-0040 
+ 
+ Entering for Official Racing; Subscriptions
  
  (1) Before a horse is eligible to race, it must be properly entered into that race by the horse's licensed owner (unless the horse is leased), lessee, trainer or authorized agent, unless authorized by the stewards for good cause. Telephone entries will be accepted if the identity of the person entering the horse can be verified.  
 
@@ -98,7 +100,7 @@
 
  (3) No horse may be entered for more than one race on a single day. 
 
- (4) No trainer may enter or start more than two horses in a purse race or overnight race, but may enter more than two horses in a stakes race or high weighted race. Provided, however, in a divided overnight race, a trainer may enter 2 horses in each division. When making a double entry under the same ownership or if the trainer has an ownership interest in either horse, the owner or trainer must express a preference. When a preference system is used, two horses under the same ownership may not start to the exclusion of a single entry except in the case of an "In Today Horse" or a maiden in a winner's race. 
+ (4) No trainer may enter or start more than two horses in a purse race or overnight race but may enter more than two horses in a stakes race or high weighted race. Provided, however, in a divided overnight race, a trainer may enter 2 horses in each division. When making a double entry under the same ownership or if the trainer has an ownership interest in either horse, the owner or trainer must express a preference. When a preference system is used, two horses under the same ownership may not start to the exclusion of a single entry except in the case of an "In Today Horse" or a maiden in a winner's race. 
 
  (5) Entries shall be closed at an advertised time, and no entry will be accepted after that time. The racing secretary may postpone the closing of entries for overnight races. If there is an error in carding a race before entries are drawn, the race may be canceled or opened for more entries. 
 
@@ -106,9 +108,9 @@
 
  (7) No horse may be entered to start unless: 
 
- (a) It has been properly registered with the appropriate horse registry. If a horse's name is changed, its new name must be registered with the appropriate horse registry and both its old and new names must be given in every entry list until it has run three races. Both names must be printed on the official program for those three races. 
+ (a) It has been properly registered with the appropriate horse registry. If a horse's name is changed, its new name must be registered with the appropriate horse registry, and both its old and new names must be given in every entry list until it has run three races. Both names must be printed on the official program for those three races. 
 
- (b) It's breed registration certificate is on file with the racing secretary. (unless the racing secretary has submitted the certificate to the appropriate breed registry for correction), or in the case of Thoroughbred horses foaled in 2018 or thereafter, the horse has a Digital Tattoo; the stewards may waive these requirements if the information contained on the registration certificate is otherwise available and the horse is otherwise correctly identified to the stewards' satisfaction. 
+ (b) Its breed registration certificate is on file with the racing secretary. (unless the racing secretary has submitted the certificate to the appropriate breed registry for correction), or in the case of Thoroughbred horses foaled in 2018 or thereafter, the horse has a Digital Tattoo; the stewards may waive these requirements if the information contained on the registration certificate is otherwise available and the horse is otherwise correctly identified to the stewards' satisfaction. 
 
  (c) All ownerships in the horse, except a trainer's percentage of its winnings, are on file with the racing secretary. All changes in ownership after initial entry must be filed with the racing secretary before a horse may start. 
 
@@ -116,11 +118,11 @@
 
  (e) It is fully identified and is tattooed on the inside of the upper lip, is microchipped with a unique microchip (ISO 11784), freeze brand or identified by any other method approved by the appropriate breed registry and the Commission. The stewards may waive this requirement if the horse has been identified by the tattoo technician, and arrangements have been made to tattoo the horse prior to the race. Tattooing must be done by a person authorized to identify the horse by the appropriate horse registry. Arabians using freeze brands in lieu of tattoos may be entered to race with no freeze brand provided they are branded prior to the race. 
 
- (f) It has been fully identified from its papers, and is entered in the name of its true owner(s). 
+ (f) It has been fully identified from its papers and is entered in the name of its true owner(s). 
 
  (g) It is in the care of a trainer licensed in Oregon. The stewards may waive this requirement for trainers who were previously licensed in Oregon or are currently licensed in another jurisdiction. However, if waived, the trainer must obtain a trainer’s license before the horse(s) may start. 
 
- (h) It has had the required number of official races and/or workouts, including working from the gate and first time starters being gate approved. The stewards may require additional official workouts if they believe they are necessary to enable the public to make a reasonable assessment of the horse's capabilities, or to ensure that the horse will perform satisfactorily. 
+ (h) It has had the required number of official races and/or workouts, including working from the gate and first-time starters being gate approved. The stewards may require additional official workouts if they believe they are necessary to enable the public to make a reasonable assessment of the horse's capabilities, or to ensure that the horse will perform satisfactorily. 
 
  (i) It meets the conditions of the race. 
 
@@ -146,12 +148,11 @@
 
  (9) Entrance Fees and Subscriptions: 
 
- (a) The entrance to a race shall be free, unless otherwise stipulated in the conditions of the race. If the conditions required an entrance fee, the fee must accompany the entry, unless waived by the race meet licensee. Payment of entry fees shall be in cash, certified check, or money order. 
+ (a) The entrance to a race shall be free, unless otherwise stipulated in the conditions of the race. If the conditions require an entrance fee, the fee must accompany the entry, unless waived by the race meet licensee. Payment of entry fees shall be in cash, certified check, or money order. 
 
  (b) Entrance and nomination fees may not be refunded, even if the horse dies, is scratched, or fails to start. Entrance fees shall be refunded if the horse is prevented from starting the race through failure of the starting gate to open or if the gate in front of the horse opened late, and the stewards declare the horse to be a non-starter. 
 
  (c) Nomination to or entry of a horse in a stakes race cannot be withdrawn after the close of entries. Any subscriber to a stakes race may transfer or withdraw the subscription prior to closing. Joint subscriptions and entries may be made by any one of the joint owners of a horse, and each owner shall be jointly and severally liable for all payments due. Death of a horse, or a mistake in its entry when the horse is eligible, does not release the subscriber or transferee from liability for all stakes due. Death of the original subscriber or nominator to a stakes race shall not render void any subscription, entry or right of entry. All rights, privileges, and obligations shall attach to the successor owner, including the legal representatives of the decedent. When a horse is sold or claimed, stake engagements for the horse shall be transferred automatically with the horse to its new owner, except that if the horse is transferred to a person whose license is suspended or who is otherwise ineligible to race or enter the horse, then the subscription shall be void as of the date of the transfer notwithstanding OAR 462-150-0030(25). 
-
  
  
  
@@ -162,6 +163,21 @@
  Statutes/Other Implemented:  ORS 462.270 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ RC 30-2026, minor correction filed 08/18/2026, effective 08/18/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -241,44 +257,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

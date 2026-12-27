@@ -80,17 +80,19 @@
  
  
  
- 
  Oregon Health Authority 
  Health Systems Division: Medical Assistance Programs - Chapter 410 
  
- 
- 
- 
  Division 120 MEDICAL ASSISTANCE PROGRAMS 
- 410-120-0025 
- Administration of Division of Medical Assistance Programs, Regulation and Rule Precedence
  
+ 
+ 
+ 
+ 
+ 
+ 410-120-0025 
+ 
+ Administration of Division of Medical Assistance Programs, Regulation and Rule Precedence
  
  (1) The Oregon Health Authority (Authority) and its Division of Medical Assistance Programs (Division) may adopt reasonable and lawful policies, procedures, rules, and interpretations to promote the orderly and efficient administration of medical assistance programs including the Oregon Health Plan pursuant to ORS 414.065 (generally, fee-for-service), 414.591 (Coordinated Care Organizations), and 414.115 to 414.145 (services contracts), subject to the rulemaking requirements of the Oregon Revised Statutes and Oregon Administrative Rule (OAR) procedures. 
 
@@ -117,7 +119,6 @@
  (A) Nothing in this rule shall be deemed to incorporate into contracts provisions of law not expressly incorporated into such contracts, nor shall this rule be deemed to supersede any rules of construction of such contracts that may be provided for in such contracts; 
 
  (B) Nothing in this rule gives, is intended to give, or shall be construed to give or provide any benefit or right, whether directly or indirectly or otherwise, to any individual or entity unless the individual or entity is identified as a named party to the contract. 
-
  
  
  
@@ -128,6 +129,21 @@
  Statutes/Other Implemented:  ORS 414.065 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DMAP 56-2026, amend filed 12/16/2026, effective 01/01/2027 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -231,44 +247,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

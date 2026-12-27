@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 10/04/2026. 
- 
- 
  
  
  
@@ -86,13 +83,16 @@
  Department of Consumer and Business Services 
  Workers' Compensation Division - Chapter 436 
  
- 
- 
- 
  Division 10 MEDICAL SERVICES 
- 436-010-0240 
- Medical Records and Reporting Requirements for Medical Providers
  
+ 
+ 
+ 
+ 
+ 
+ 436-010-0240 
+ 
+ Medical Records and Reporting Requirements for Medical Providers
  
  (1) Medical Records and Reports. 
 
@@ -169,7 +169,6 @@
  (a) The attending physician or the MCO must promptly notify the insurer of the request for the consultation and provide the consultant with all relevant medical records. However, if the consultation is for diagnostic studies performed by radiologists or pathologists, no such notification is required. 
 
  (b) The consultant must submit a copy of the consultation report to the insurer and the attending physician or MCO within 10 days of the date of the exam or chart review. The consultation fee includes the fee for this report. 
-
  
  
  
@@ -180,6 +179,21 @@
  Statutes/Other Implemented:  ORS 656.245, ORS 656.252 & ORS 656.254 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ WCD 4-2026, amend filed 09/09/2026, effective 10/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -316,44 +330,6 @@ WCD 5-1982, f. 2-23-82, cert. ef. 3-1-82
  
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

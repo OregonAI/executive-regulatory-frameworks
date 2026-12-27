@@ -80,21 +80,23 @@
  
  
  
- 
  Department of Human Services 
  Aging and People with Disabilities and Developmental Disabilities - Chapter 411 
  
- 
- 
- 
  Division 54 RESIDENTIAL CARE AND ASSISTED LIVING FACILITIES 
- 411-054-0070 
- Staffing Requirements and Training
  
+ 
+ 
+ 
+ 
+ 
+ 411-054-0070 
+ 
+ Staffing Requirements and Training
  
  (1) STAFFING REQUIREMENTS. Facilities must consistently have qualified awake direct care staff, sufficient in number to meet the 24-hour scheduled and unscheduled needs of each resident. Direct care staff provide services for residents that include assistance with activities of daily living, medication administration, resident-focused activities, supervision, and support. 
 
- (a) If a facility employs universal workers whose duties include other tasks (e.g., housekeeping, laundry, food service), in addition to direct resident care, staffing must be increased to maintain adequate resident care and services. 
+ (a) If a facility employs universal workers whose assigned duties include other tasks (e.g., scheduled housekeeping, laundry, food service), in addition to direct resident care, staffing must be increased to maintain adequate resident care and services. 
 
  (b) Prior to providing care and services to residents, direct care staff must be trained as required in sections (2) - (4) of this rule. 
 
@@ -126,27 +128,25 @@
 
  (2) REQUIREMENTS APPLICABLE TO ALL TRAINING. The facility shall: 
 
- (a) Have a training program that includes methods to determine competency of direct care staff through evaluation, observation, or written testing. Facility shall also maintain documentation regarding each direct care staff’s demonstrated competency. 
+ (a) Have a training program that includes methods to determine competency of direct care staff through evaluation, observation, or written testing. Facility must also maintain documentation regarding the demonstrated competency of each direct care staff. 
 
  (b) Maintain written documentation of all trainings completed by each employee. 
 
+ (c) Have an orientation process to ensure all staff contracted through staffing agencies have reviewed resident service plans and are oriented to building layout and the facility’s policies and procedures for fire and life safety. 
+
  (3) PRE-SERVICE ORIENTATION FOR ALL EMPLOYEES. Prior to beginning their job responsibilities, all employees must complete orientation training regarding: 
 
- (a) A review of their written position description with their job responsibilities. 
+ (a) A written position description including their job responsibilities. 
 
- (b) RESIDENTS’ RIGHTS. Residents' rights and the values of community-based care, including the Department-approved LGBTQIA2S+ trainings. 
-
- (A) Effective December 31, 2024, all staff must have completed the required training. All new staff, hired on and after January 1, 2025, must complete the required training prior to beginning job responsibilities. 
-
- (B) The Department-approved LGBTQIA2S+ trainings shall address the elements described in paragraph (6)(b) of this rule. 
+ (b) RESIDENTS’ RIGHTS. Prior to beginning their job responsibilities, unless the employee provides documented evidence of having completed the required training within the 24 months preceding the hire date, all employees must complete training addressing the residents' rights and the values of community-based care, including the Department-approved LGBTQIA2S+ and HIV trainings. The Department-approved LGBTQIA2S+ and HIV trainings shall address the elements described in paragraph (7)(b) of this rule. 
 
  (c) Abuse and reporting requirements. 
 
- (d) Fire safety and emergency procedures. 
+ (d) Fire safety and emergency procedures per OAR 411-054-0090 and 411-054-0093. 
 
- (e) INFECTIOUS DISEASE PREVENTION. Prior to beginning their job responsibilities, unless the employee received the training described below within the 24-month period prior to the time of hiring, all employees must complete training addressing the prevention, recognition, control and reporting of the spread of infectious disease. 
+ (e) INFECTIOUS DISEASE PREVENTION. Prior to beginning their job responsibilities, unless the employee can provide documented evidence they received the training described below within the 24-month period prior to the time of hiring, all employees must complete training addressing the prevention, recognition, control and reporting of the spread of infectious disease. 
 
- (A) The Department, in consultation with the Oregon Health Authority, has determined this training must address the following curricula: 
+ (A) The Department, in consultation with the Oregon Health Authority, determined training must address the following curricula: 
 
  (i) Transmission of communicable disease and infections, including development of a policy with criteria directing staff to stay home when ill with a communicable disease, so as not to transmit disease. 
 
@@ -160,7 +160,7 @@
 
  (vi) Cleaning of physical environment, including, but not limited to disinfecting high-touch surfaces and equipment, and handling, storing, processing and transporting linens to prevent the spread of infection. 
 
- (vii) Isolating and cohorting of residents during a disease outbreak. 
+ (vii) Isolating and cohosting of residents during a disease outbreak. 
 
  (viii) Employees must also receive training on the rights and responsibilities of employees to report disease outbreaks under ORS 433.004 and safeguards for employees who report disease outbreaks. 
 
@@ -170,15 +170,35 @@
 
  (ii) Facilities or other entities that want to provide training curriculum to facilities must first present that curriculum to the Department for review and approval. 
 
- (f) HOME AND COMMUNITY-BASED SERVICES (HCBS) TRAINING. All staff are required to complete the Department-approved HCBS training, as provided below: 
+ (f) HOME AND COMMUNITY-BASED SERVICES (HCBS) TRAINING. All staff are required to complete the Department-approved HCBS training, unless the employee provides documented evidence of having received the required training within the 12months preceding the hire date. 
 
- (A) Effective March 31, 2024, all staff must have completed the required training. 
+ (g) FOOD HANDLING. If the staff member's duties include preparing food, they must have a current Oregon food handler's certificate. 
 
- (B) All new staff, hired on or after April 1, 2024, must complete the required training prior to beginning job responsibilities. 
+ (h) All pre-service training documentation must be signed and dated by the new employee upon completion, unless the facility has a means of documenting training electronically which includes the date training was completed. If a certificate of completion is not issued for the training, the trainer must sign and date the training document. 
 
- (g) FOOD HANDLING. If the staff member's duties include preparing food, they must have a food handler's certificate. 
+ (4) REQUIREMENTS APPLICABLE TO ADMINISTRATOR TRAINING. The administrator must complete a facility-specific orientation within 30 days of hire. The facility shall maintain documentation of the completed orientation. The orientation must include the facility policies and procedures as outlined in OAR 411-054-0025 and the following: 
 
- (4) PRE-SERVICE TRAINING FOR ALL DIRECT CARE STAFF. 
+ (a) Medication and treatment administration 
+
+ (b) Investigating and reporting abuse or suspected abuse 
+
+ (c) Grievance process 
+
+ (d) Quality Assurance Program 
+
+ (e) Admission and involuntary move outs 
+
+ (f) ABST and staffing requirements 
+
+ (g) Evaluation and Service planning 
+
+ (h) Quality Measurement Program 
+
+ (i) Fire and life safety 
+
+ (j) Any administrator of an endorsed memory care has additional training requirements outlined in OAR 411-057-0140. 
+
+ (5) PRE-SERVICE TRAINING FOR ALL DIRECT CARE STAFF. 
 
  (a) DEMENTIA. Prior to providing care to residents, all direct care staff must complete an approved pre-service dementia training. 
 
@@ -198,7 +218,7 @@
 
  (ii) Techniques for understanding, communicating, and responding to distressful behavioral symptoms, including, but not limited to, reducing the use of antipsychotic medications for non-standard uses. 
 
- (iii) Strategies for addressing social needs of persons with dementia and engaging them with meaningful activities. 
+ (iii) Strategies for addressing social needs of residents with dementia and engaging them with meaningful activities. 
 
  (iv) Information concerning specific aspects of dementia care and ensuring the safety of residents with dementia, including, but not limited to, how to: 
 
@@ -216,11 +236,15 @@
 
  (B) Direct care staff members must be directly supervised by a qualified person until they have successfully demonstrated satisfactory performance in any task assigned and the provision of individualized resident services, as applicable. 
 
- (5) TRAINING WITHIN 30 DAYS OF HIRE FOR DIRECT CARE STAFF. 
+ (c) All pre-service dementia training must be signed and dated by the new direct care staff, unless the facility has a means of electronic documentation which includes the date the direct care staff completed the training. If a certificate of completion is not issued for the training, the trainer must sign and date the training document. 
 
- (a) The facility is responsible to verify that direct care staff have demonstrated satisfactory performance in any duty they are assigned. 
+ (6) TRAINING WITHIN 30 DAYS OF HIRE FOR DIRECT CARE STAFF. 
 
- (b) Knowledge and performance must be demonstrated in all areas within the first 30 days of hire, including, but not limited to: 
+ (a) The facility is responsible to verify that direct care staff have demonstrated competency in any duty they are assigned. 
+
+ (b) Prior to providing resident care unsupervised, all new direct care staff must physically demonstrate assistance with activities of daily living. The demonstration documentation must be signed and dated by the new direct care staff and the trained and experienced staff who are verifying the new direct care staff’s competency. 
+
+ (c) The competency evaluation of the new direct care staff must be demonstrated by written testing, physical demonstration or verbal testing for the following areas and all other assigned duties: 
 
  (A) The role of service plans in providing individualized resident care. 
 
@@ -228,15 +252,15 @@
 
  (C) Changes associated with normal aging. 
 
- (D) Identification of changes in the resident's physical, emotional and mental functioning and documentation and reporting on the resident's changes of condition. 
+ (D) Identification of changes of condition in the resident's physical, emotional and mental functioning, including evaluation, documentation, and observation; referral to the facility nurse when necessary; and determination and documentation of actions or interventions for short-term changes. 
 
- (E) Conditions that require assessment, treatment, observation and reporting. 
+ (E) General food safety, serving and sanitation. 
 
- (F) General food safety, serving and sanitation. 
+ (F) If the direct care staff person’s duties include the administration of medication or treatments, appropriate facility staff, in accordance with OAR 411-054-0055 (Medications and Treatments) must document that they have observed and evaluated the individual's ability to perform safe medication and treatment administration unsupervised. 
 
- (G) If the direct care staff person’s duties include the administration of medication or treatments, appropriate facility staff, in accordance with OAR 411-054-0055 (Medications and Treatments) must document that they have observed and evaluated the individual's ability to perform safe medication and treatment administration unsupervised. 
+ (d) Each of the individual tasks must be demonstrated by written testing, physical demonstration or verbal testing. Both the new direct care staff and the experienced trained staff must sign and date the competency training document verifying the completion of testing and demonstrated knowledge. 
 
- (6) ANNUAL AND BIENNIAL INSERVICE FOR ALL STAFF. 
+ (7) ANNUAL AND BIENNIAL INSERVICE FOR ALL STAFF. 
 
  (a) Annual infectious disease training requires the following: 
 
@@ -244,21 +268,21 @@
 
  (B) Annual in-service training must be documented in the employee record. 
 
- (b) Biennial LGBTQIA2S+ training requires the following: 
+ (b) Biennial LGBTQIA2S+ and HIV training requires the following: 
 
- (A) Administrators and employees shall be required to complete biennial training addressing LGBTQIA2S+ protections, as described in this section. The facility is responsible for the cost of providing this training to all facility staff. 
+ (A) Administrators and employees shall be required to complete biennial training addressing LGBTQIA2S+ and HIV protections, as described in this section. The facility is responsible for the cost of providing this training to all facility staff. 
 
- (i) Each facility shall designate two employees, one who represents management and one who represents direct care staff by July 1, 2024. It is acceptable for the designated employee representing management to generally be housed offsite, but the direct care representative must be onsite. 
+ (i) Each facility shall designate two employees, one who represents management and one who represents direct care staff. It is acceptable for the designated employee representing management to generally be housed off-site, but the direct care representative must be onsite. 
 
  (ii) The designated employees shall serve as points of contact for the facility regarding compliance with the preservice and biennial training requirements. These individuals shall develop a general training plan for the facility. 
 
- (B) Facilities must select the LGBTQIA2S+ training to be used by the facility by either: 
+ (B) Facilities must select the LGBTQIA2S+ and HIV training to be used by the facility by either: 
 
- (i) Choosing to use the standard Department-approved biennial LGBTQIA2S+ training, or 
+ (i) Choosing to use the standard Department-approved biennial LGBTQIA2S+ and HIV training, or 
 
- (ii) Applying to the Department to request approval of a biennial LGBTQIA2S+ training to be provided by the facility. 
+ (ii) Applying to the Department to request approval of a biennial LGBTQIA2S+ and HIV training to be provided by the facility. 
 
- (C) ORS 441.116 requires all LGBTQIA2S+ trainings address: 
+ (C) ORS 441.116 requires all LGBTQIA2S+ and HIV trainings address: 
 
  (i) Caring for LGBTQIA2S+ residents and residents living with human immunodeficiency virus. 
 
@@ -296,54 +320,45 @@
 
  (B) Annual in-service training must be documented in the employee record. 
 
- (C) These annual trainings will be required as of April 1, 2025. 
+ (8) ANNUAL IN-SERVICE TRAINING FOR DIRECT CARE STAFF. 
 
- (7) ANNUAL IN-SERVICE TRAINING FOR DIRECT CARE STAFF. 
-
- (a) All direct care staff must complete and document a minimum of 12 hours of in-service training annually on topics related to the provision of care for persons in a community-based care setting, including training on chronic diseases in the facility population, LGBTQIA2S+ and dementia training. Annual in-service training hours are based on the anniversary date of hire. 
+ (a) All direct care staff must complete and document a minimum of 12 hours of in-service training annually on topics related to the provision of care for persons in a community-based care setting, including training on chronic diseases in the facility population, LGBTQIA2S+ and HIV, and dementia training. Annual in-service training hours are based on the anniversary date of hire. 
 
  (b) Requirements for annual in-service dementia training: 
 
- (A) Except as provided in paragraph (B) of this section, each direct care staff must complete 6 hours of annual in-service training on dementia care. 
+ (A) Each direct care staff must complete 6 hours of annual in-service training on dementia care. 
 
- (B) Exception: Staff hired prior to January 1, 2019 must complete 6 hours of dementia care in-service training by the anniversary of their hire date in 2020 and annually thereafter. 
+ (B) Dementia care training may be included in the required minimum 12 hours of annual in-service training described in subsection (a) above. 
 
- (C) Dementia care training may be included in the required minimum 12 hours of annual in-service training described in subsection (a) above. 
+ (C) Dementia care training must reflect current standards for dementia care and be informed by the best evidence in the care and treatment of dementia. 
 
- (D) Dementia care training must reflect current standards for dementia care and be informed by the best evidence in the care and treatment of dementia. 
+ (D) The facility must determine the competency of direct care staff in dementia care in the following ways: 
 
- (E) The facility shall determine the competency of direct care staff in dementia care in the following ways: 
+ (i) Utilize approved dementia care training for its direct care staff, coupled with methods to perform a competency evaluation as defined in OAR 411-054-0005(21). 
 
- (i) Utilize approved dementia care training for its direct care staff, coupled with methods to perform a competency assessment as defined in OAR 411-054-0005(19). 
+ (ii) Ensure direct care staff have demonstrated competency in any duty they are assigned. Facility staff in a supervisory role shall perform a competency evaluation of each direct care staff. 
 
- (ii) Ensure direct care staff have demonstrated competency in any duty they are assigned. Facility staff in a supervisory role shall perform assessment of each direct care staff. 
+ (iii) Maintain written documentation of all dementia care training completed by each direct care staff and must maintain documentation regarding each staff’s evaluated competency. 
 
- (iii) Maintain written documentation of all dementia care training completed by each direct care staff and shall maintain documentation regarding each employee’s assessed competency. 
+ (9) APPROVAL OF DEMENTIA TRAINING CURRICULUM. All dementia care training provided to direct care staff must be approved by a private or non-profit organization that is approved by the Department through a "Request for Application" (RFA) process. 
 
- (8) APPROVAL OF DEMENTIA TRAINING CURRICULUM. All dementia care training provided to direct care staff must be approved by a private or non-profit organization that is approved by the Department through a "Request for Application" (RFA) process. 
-
- (9) ADDITIONAL REQUIREMENTS. Staff: 
+ (10) ADDITIONAL REQUIREMENTS. Staff: 
 
  (a) Under 18 years of age may not perform medication administration or delegated nursing tasks. Staff under the age of 18 must be directly supervised when providing bathing, toileting, incontinence care or transferring services. 
 
- (b) Must be trained in the use of the abdominal thrust and First Aid. Cardiopulmonary resuscitation (CPR) training is recommended, but not required. 
+ (b) Must be trained in the use of abdominal thrust and First Aid. Cardiopulmonary resuscitation (CPR) training is recommended but not required. 
 
  (c) Must have sufficient communication and language skills to enable them to perform their duties and communicate with residents, other staff, family members, and health care professionals, as needed. 
 
- (10) Contractors who provide services or supports directly to residents must complete the required LGBTQIA2S+ trainings outlined in paragraph (6)(b)(C) of this rule. 
+ (11) Contractors who provide services or supports directly to residents must complete the required LGBTQIA2S+ and HIV trainings outlined in paragraph (7)(b)(C) of this rule. 
 
- (a) Contractors who must be trained include, but are not limited to, RN and administrative consultants, housekeeping services, dietary services, beauticians, barbers, or other contractors who provide services or supports directly to residents. 
+ (a) Contractors who must be trained include, but are not limited to, RN and consultants, housekeeping services, dietary services, beauticians, barbers, or other contractors who provide services or supports directly to residents. 
 
- (b) Exempt from this training requirement are contractors who contract directly with the resident or the resident’s representative, and contractors who do not generally provide services or supports directly to residents, including, but not limited to, contractors for landscaping, pest control, deliveries and building repairs. 
+ (b) Exempt from this training requirement are contractors who contract directly with the resident or the designated representative, and contractors who do not generally provide services or supports directly to residents, including, but not limited to, contractors for landscaping, pest control, deliveries and building repairs. 
 
- (c) By December 31, 2024, facilities shall ensure that all contracts entered into with entities described in paragraph (a) of this section shall include language requiring contractors provide Department-approved LGBTQIA2S+ training to their employees within 12 months of entering into the contract with the facility and every two years thereafter. 
+ (c) For contracts, facilities shall require contractors provide the Department-approved LGBTQIA2S+ and HIV training to employees within 12 months of entering into the contract with the facility, and every two years thereafter. 
 
- (d) For existing contracts in effect January 1, 2025, facilities shall require the contractor provide Department-approved LGBTQIA2s+ training to employees by December 31, 2025, and every two years thereafter. 
-
- (e) For new contracts created after January 1, 2025, facilities shall require contractors provide the Department-approved LGBTQIA2S+ training to employees within 12 months of entering into the contract with the facility, and every two years thereafter. 
-
- (f) Facilities must inform contractors that the cost of all LGBTQIA2S+ trainings for contracted employees shall be paid by the contractor. 
-
+ (d) Facilities must inform contractors that the cost of all LGBTQIA2S+ and HIV trainings for contracted employees shall be paid by the contractor. 
  
  
  
@@ -354,6 +369,36 @@
  Statutes/Other Implemented:  ORS 441.116, 443.400 - 443.455 & 443.991 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ APD 30-2026, amend filed 11/20/2026, effective 12/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ APD 21-2026, temporary amend filed 08/03/2026, effective 08/10/2026 through 02/05/2027 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -490,44 +535,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

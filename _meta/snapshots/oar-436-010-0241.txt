@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 10/04/2026. 
- 
- 
  
  
  
@@ -86,13 +83,16 @@
  Department of Consumer and Business Services 
  Workers' Compensation Division - Chapter 436 
  
- 
- 
- 
  Division 10 MEDICAL SERVICES 
- 436-010-0241 
- Form 827, Worker’s and Health Care Provider’s Report for Workers’ Compensation Claims
  
+ 
+ 
+ 
+ 
+ 
+ 436-010-0241 
+ 
+ Form 827, Worker’s and Health Care Provider’s Report for Workers’ Compensation Claims
  
  (1) First Visit . 
 
@@ -109,7 +109,6 @@
  (a) Whether the patient has suffered a worsened condition attributable to the compensable injury under the criteria in ORS 656.273; and 
 
  (b) Whether the patient is unable to work as a result of the compensable worsening. [Forms referenced are available from the agency.] 
-
  
  
  
@@ -120,6 +119,21 @@
  Statutes/Other Implemented:  ORS 656.245, ORS 656.252, ORS 656.254 & ORS 656.273 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ WCD 4-2026, amend filed 09/09/2026, effective 10/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -166,44 +180,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 12/27/2026. 
- 
- 
  
  
  
@@ -86,15 +83,17 @@
  Department of Human Services 
  Aging and People with Disabilities and Developmental Disabilities - Chapter 411 
  
- 
- 
- 
  Division 3 HOME AND COMMUNITY-BASED SERVICES CAREGIVER QUALIFICATIONS AND REGISTRY 
- 411-003-0040 
- Enforcement 
  
+ 
+ 
+ 
+ 
+ 
+ 411-003-0040 
+ 
+ Enforcement 
  Employers who fail to comply with these administrative rules will be referred to their licensing authority for review and corrective action. 
-
  
  
  
@@ -105,6 +104,21 @@
  Statutes/Other Implemented:  ORS 441.705 - 441.745, 443.400 - 443.455 & 443.991 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ APD 32-2026, adopt filed 12/18/2026, effective 12/24/2026 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -123,42 +137,6 @@
  
  
  
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

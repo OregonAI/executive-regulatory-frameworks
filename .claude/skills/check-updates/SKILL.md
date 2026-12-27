@@ -67,22 +67,26 @@ changes.
 
        corpus-validate-frontmatter --config _meta/corpus.yml
        corpus-verify-provenance --config _meta/corpus.yml
-       python3 src/link_graph.py     # relationship edges + _meta/graph.json — run FIRST,
-                                      # most generators below read the graph
+       # THE BULLETIN'S CLAIM ABOUT FORCE, BEFORE THE STAMP THAT CARRIES IT, AND BOTH BEFORE THE
+       # GRAPH, which holds every status. `--mark` derives each held rule's legal status from
+       # `_meta/bulletin-worklist.yml` onto its OAR catalog row and NAMES every rule whose force
+       # changed, and with its day every rule whose repeal or suspension takes effect later: a
+       # repeal or suspension reaches a person (ADR 0006). `enrich_oar.py` then stamps the
+       # documents from the catalog and from their own History and names each status it changes.
+       # Nothing is deleted: a repealed rule is marked and kept, because citations point at it.
+       # After `src/check_bulletin.py` has read a Bulletin, `python3 src/reingest_oar.py --run`
+       # comes after these two: it reads the texts the Bulletin changed, one request for each
+       # division, and stores the repeals and suspensions that are still ahead.
+       python3 src/legal_status.py --mark
+       python3 src/enrich_oar.py
+       python3 src/link_graph.py     # relationship edges + _meta/graph.json — before the
+                                      # generators below, most of them read the graph
 
        # CI gates ~20 generated artifacts, not three. Regenerating only link_graph and
        # review_queue produces a PR that fails on a dozen staleness checks, so run the
-       # rest too. Order matters only in that link_graph comes first.
+       # rest too.
        python3 src/build_ors_disposition.py      # repeal dispositions (feeds resolve_citation)
        python3 src/enrich_statutes.py
-       # THE BULLETIN'S CLAIM ABOUT FORCE, BEFORE THE STAMP THAT CARRIES IT. `--mark`
-       # derives each held rule's legal status from `_meta/bulletin-worklist.yml` onto its
-       # OAR catalog row and NAMES every rule whose force changed — a repeal or suspension
-       # reaches a person (ADR 0006). `enrich_oar.py` then stamps the documents from the
-       # catalog, so it must run after. Nothing is deleted: a repealed rule is marked and
-       # kept, because citations point at it.
-       python3 src/legal_status.py --mark
-       python3 src/enrich_oar.py
        python3 src/review_queue.py               # REVIEW.md
        python3 src/build_llms.py                 # llms.txt
        python3 src/build_agency_index.py
@@ -93,8 +97,17 @@ changes.
        python3 src/build_freshness_data.py && python3 src/build_freshness.py
        python3 src/build_policy_age_data.py && python3 src/build_policy_age.py
        python3 src/build_governor_priorities_data.py && python3 src/build_governor_priorities.py
+       # Reads freshness.json; the conflict candidates read what it finds.
+       python3 src/detect_mechanical.py --write  # _meta/catalog/mechanical-findings.yml
        python3 src/build_conflict_candidates_data.py && python3 src/build_conflict_candidates.py
+       python3 src/build_conflict_coverage.py
        python3 src/build_topic_map.py            # reads the committed UMAP projection
+       python3 src/scan_external_citations.py    # _meta/catalog/external-citations.yml
+       python3 src/scan_ors_citations.py         # _meta/catalog/ors-citation-gap.yml
+       corpus-generate-status --config _meta/corpus.yml --output STATUS.md
+       # The figures CONTEXT.md states: this names each one that is out of date and what is
+       # measured now.
+       python3 src/stated_census.py --check CONTEXT.md src/record_name_basis.py
 
        # NOT run here: the semantic index. The Docker image builds its own from the
        # content it holds (Dockerfile stage 1), so there is nothing to rebuild by hand.

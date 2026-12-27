@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 08/14/2026. 
- 
- 
  
  
  
@@ -86,26 +83,28 @@
  Chapter 635 
  
  
- 
- 
- 
  Division 5 COMMERCIAL SHELLFISH AND MARINE INVERTEBRATE FISHERIES 
- 635-005-0460 
- Harvest Areas — Dungeness Crab Fishery
  
+ 
+ 
+ 
+ 
+ 
+ 635-005-0460 
+ 
+ Harvest Areas — Dungeness Crab Fishery
  
  (1) Oregon Dungeness crab permits are valid only in Oregon state waters and the Pacific Ocean in federal waters south of an east-west line extending westward at 46º 15' 00" North Latitude (Oregon/Washington border) and north of an east-west line at 42º 00' 00" North Latitude (Oregon/California border). 
 
- (2) From April 1 through August 14 it is unlawful to place, operate, or leave commercial Dungeness crab gear seaward of the 40 fathom depth contour (defined by latitude and longitude) as shown in Title 50 Code of Federal Regulations Part 660 Section 71. Any commercial Dungeness crab gear found seaward of the 40 fathom depth contour from April 21 through August 14 shall be considered derelict and may be retrieved per 635-005-0490. 
-
+ (2) From May 1 through August 14 it is unlawful to place, operate, or leave commercial Dungeness crab gear seaward of the 40 fathom depth contour (defined by latitude and longitude) as shown in Title 50 Code of Federal Regulations Part 660 Section 71. Any commercial Dungeness crab gear found seaward of the 40 fathom depth contour from May 21 through August 14 shall be considered derelict and may be retrieved per 635-005-0490. 
  
  
  
  
- Statutory/Other Authority:  ORS 506.036, ORS 506.119 & ORS 506.129 
+ Statutory/Other Authority:  ORS 506.036, 506.119 & 506.129 
  
  
- Statutes/Other Implemented:  ORS 506.129 & ORS 506.109 
+ Statutes/Other Implemented:  506.129 & ORS 506.109 
  
  History: 
  
@@ -202,44 +201,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

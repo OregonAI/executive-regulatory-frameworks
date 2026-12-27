@@ -80,17 +80,19 @@
  
  
  
- 
  Oregon Health Authority 
  Health Systems Division: Medical Assistance Programs - Chapter 410 
  
- 
- 
- 
  Division 120 MEDICAL ASSISTANCE PROGRAMS 
- 410-120-1990 
- Telehealth 
  
+ 
+ 
+ 
+ 
+ 
+ 410-120-1990 
+ 
+ Telehealth 
  (1) The following definitions apply to the Oregon Health Authority (Authority) administrative rules applicable to the medical assistance programs: 
 
  ( a ) “Asynchronous” means not simultaneous or concurrent in time. For the purpose of this general rule, asynchronous telecommunication technologies for telehealth services may include audio and video, audio without video, client or member portal and may include remote monitoring. “Asynchronous” does not include voice messages, facsimile, electronic mail or text messages ; 
@@ -209,7 +211,6 @@
   
 
    
-
  
  
  
@@ -220,6 +221,21 @@
  Statutes/Other Implemented:  ORS 414.025, 414.065 & 414.723 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DMAP 56-2026, amend filed 12/16/2026, effective 01/01/2027 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -311,44 +327,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

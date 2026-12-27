@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 10/04/2026. 
- 
- 
  
  
  
@@ -86,13 +83,16 @@
  Department of Consumer and Business Services 
  Workers' Compensation Division - Chapter 436 
  
- 
- 
- 
  Division 35 DISABILITY RATING STANDARDS 
- 436-035-0380 
- Cardiovascular System
  
+ 
+ 
+ 
+ 
+ 
+ 436-035-0380 
+ 
+ Cardiovascular System
  
  (1) Impairments of the cardiovascular system are determined based on objective findings that result in the following conditions: valvular heart disease, coronary heart disease, hypertensive cardiovascular disease, cardiomyopathies, pericardial disease, or cardiac arrhythmias. Each of these conditions will be described and quantified. In most circumstances, the provider should observe the patient during exercise testing. 
 
@@ -109,13 +109,9 @@
  (7) Arrythmias: Impairment resulting from work related cardiac arrhythmias* is rated according to the following classes: [See attached class descriptions.] 
 
  (8) For heart transplants an impairment value of 50% is given. This value is combined with any other findings of impairment of the heart. 
-
  
  
- 
- 
- 
- [ED. NOTE: To view attachments referenced in rule text, click here for PDF copy.] 
+ [ED. NOTE: To view attachments referenced in rule text, click here to view rule.] 
  
  
  
@@ -125,6 +121,21 @@
  Statutes/Other Implemented:  ORS 656.726, ORS 656.005, ORS 656.214 & ORS 656.268 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ WCD 4-2026, amend filed 09/09/2026, effective 10/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -287,44 +298,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

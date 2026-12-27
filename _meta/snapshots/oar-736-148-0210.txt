@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 10/19/2026. 
- 
- 
  
  
  
@@ -86,13 +83,16 @@
  Chapter 736 
  
  
- 
- 
- 
  Division 148 CONSULTANT SELECTION: ARCHITECTURAL, ENGINEERING, LAND SURVEYING AND RELATED SERVICES CONTRACTS 
- 736-148-0210 
- Intermediate Selection Procedure 
  
+ 
+ 
+ 
+ 
+ 
+ 736-148-0210 
+ 
+ Intermediate Selection Procedure 
  (1) The department may use the intermediate selection procedure to obtain a contract if the estimated fee is expected to be greater than $100,000 but not to exceed $500,000. 
 
  (2) The department using the intermediate selection procedure for services, on the basis of price and qualifications shall: 
@@ -150,7 +150,6 @@
  (4) The department shall, in writing, formally terminate negotiations with the highest ranked proposer, if the department and the proposer are unable for any reason to reach agreement on a contract within a reasonable amount of time. The department may thereafter negotiate with the second ranked proposer, and if necessary, with the third ranked proposer, in accordance with section (3) of this rule, until negotiations result in a contract. If negotiations with any of the top three proposers do not result in a contract within a reasonable amount of time, the department may end the particular intermediate solicitation and thereafter may proceed with a new Intermediate solicitation under this rule or proceed with formal selection procedure. 
 
  (5) The department shall terminate the intermediate selection procedure and proceed with the formal selection procedure if the scope of the anticipated contract is revised during negotiations so that the estimated fee will exceed $500,000. 
-
  
  
  
@@ -168,6 +167,21 @@
  
  
  
+ PRD 8-2026, adopt filed 10/01/2026, effective 10/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
  PRD 2-2026, temporary adopt filed 04/23/2026, effective 04/24/2026 through 10/19/2026 
  
  
@@ -177,44 +191,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

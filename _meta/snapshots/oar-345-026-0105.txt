@@ -80,18 +80,23 @@
  
  
  
- 
  Department of Energy 
  Energy Facility Siting Council - Chapter 345 
  
- 
- 
- 
  Division 26 CONSTRUCTION AND OPERATION RULES FOR FACILITIES 
- 345-026-0105 
- Correspondence With Other State or Federal Agencies 
  
- The certificate holder and the Department of Energy shall exchange copies of all correspondence or summaries of correspondence related to compliance with statutes, rules and local ordinances on which the Council determined compliance, except for material withheld from public disclosure under state or federal law or under Council rules. The certificate holder may submit abstracts of reports in place of full reports; however, the certificate holder shall provide full copies of abstracted reports and any summarized correspondence at the request of the Department.. 
+ 
+ 
+ 
+ 
+ 
+ 345-026-0105 
+ 
+ Reliance on Federal or Other State Agencies
+ 
+ (1) If a certificate holder relies on a permit, approval, report, correspondence, or other document from another federal, state, or local agency to demonstrate compliance with a site certificate condition, Council standard, Council rule, or Council order, the certificate holder must provide the document or relevant excerpt to the Department upon request. The Department may rely on another agency’s permit, approval, inspection, or compliance determination when the Department determines that the other agency’s action provides sufficient information to demonstrate compliance with the applicable site certificate condition, Council standard, Council rule, or Council order. 
+
+ (2) If a certificate holder asserts that state or federal law restricts the certificate holder from submitting information requested by the Department, including geospatial data or security-sensitive facility information, the certificate holder must identify the specific information, the legal basis for the restriction, and an alternative form of information sufficient for the Department to determine compliance, if available. The Department may approve an alternative form, scale, format, or level of detail for geospatial data or other facility information when necessary to comply with state or federal confidentiality, security, or critical infrastructure information requirements, provided the alternative submission allows the Department to determine compliance. 
  
  
  
@@ -99,9 +104,24 @@
  Statutory/Other Authority:  ORS 469.470 
  
  
- Statutes/Other Implemented:  ORS 469.310, 469.410, 469.430 & 469.507 
+ Statutes/Other Implemented:  ORS 469.310, ORS 469.410, ORS 469.430 & ORS 469.507 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ EFSC 12-2026, amend filed 11/30/2026, effective 11/30/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -163,44 +183,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

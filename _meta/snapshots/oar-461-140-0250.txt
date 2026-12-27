@@ -80,17 +80,19 @@
  
  
  
- 
  Department of Human Services 
  Self-Sufficiency Programs - Chapter 461 
  
- 
- 
- 
  Division 140 GENERAL FINANCIAL ELIGIBILITY 
- 461-140-0250 
- Determining The Uncompensated Value of a Transferred Asset
  
+ 
+ 
+ 
+ 
+ 
+ 461-140-0250 
+ 
+ Determining The Uncompensated Value of a Transferred Asset
  
  (1) The uncompensated value of a disqualifying transfer of an asset is used in OAR 461-140-0260 to 461-140-0300 to calculate the ineligibility period of the financial group (see OAR 461-110-0530). 
 
@@ -108,7 +110,7 @@
 
  (C) The value of the compensation received for an asset to which an individual is entitled and chooses to pursue (see OAR 461-140-0242) includes the amount received plus the costs associated with obtaining the asset, such as a personal injury attorney's contingency fee. 
 
- (b) In all other programs, the value of the compensation received for the resource is subtracted from the fair market value of the resource. The remainder is added to the other countable resources at the time of the transfer. The amount by which the sum exceeds the resource limit is the uncompensated value. 
+ (b) In all other programs, the value of the compensation received for the resource is subtracted from the fair market value of the resource. The remainder, called the uncompensated amount, is added to the other countable resources at the time of the transfer. The amount by which the sum exceeds the resource limit is the disqualifying amount. 
 
  (c) The compensation received for a transferred asset includes all of the following; 
 
@@ -117,7 +119,6 @@
  (B) Any costs associated with the transfer, including but not limited to negotiated closing costs, escrow fees, and title fees; and 
 
  (C) Goods or services provided to the individual, limited to their true value, if there was a prior agreement to exchange the asset for the goods or services. 
-
  
  
  
@@ -128,6 +129,21 @@
  Statutes/Other Implemented:  ORS 409.010, 409.050, 410.020, 411.060, 411.070, 411.404, 411.632, 411.706, 411.816, 412.049, 413.085, 414.685 & 414.839 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ SSP 36-2026, amend filed 09/28/2026, effective 10/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -258,44 +274,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

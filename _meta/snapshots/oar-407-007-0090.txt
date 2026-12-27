@@ -79,35 +79,36 @@
  
  
  
- 
  Department of Human Services 
  Chapter 407 
  
  
- 
- 
- 
  Division 7 CRIMINAL HISTORY AND ABUSE CHECKS 
+ 
+ 
+ 
+ 
+ 
+ 
  407-007-0090 
+ 
  Record Keeping, Confidentiality
  
- 
- (1) All LEDS reports are confidential and the Department shall maintain the reports in accordance with applicable OSP requirements in ORS chapter 181 and OAR chapter 257, division 15.    
+ (1) All name-based criminal records check results are confidential and the Department shall maintain the results in accordance with applicable OSP requirements in ORS chapter 181A and OAR chapter 257, divisions 10 and 15.    
 
- (a) LEDS reports may only be shared with approved Department authorized designees if there is a need to know consistent with these rules.    
+ (a) Name-based criminal records check results may only be shared with approved Department authorized designees if there is a need to know consistent with these rules.    
 
- (b) The LEDS report and any photocopies may not be shown or given to the SI.    
+ (b) Name-based criminal records check results may not be shown or given to the SI.    
 
- (2) The results of a national criminal records check provided by the FBI or through OSP are confidential and may not be disseminated by the Department except:    
+ (2) The results of a fingerprint-based criminal records check provided by the FBI or through OSP are confidential and may not be disseminated by the Department except:    
 
- (a) If a fingerprint-based criminal records check was conducted on the SI, the SI shall be provided a copy of the results upon request.    
+ (a) If an SI requests the results of their fingerprint-based criminal records check received by BCU, BCU shall provide a copy of the results to the SI.    
 
- (b) During the contested case hearing, the Department shall provide state and national criminal offender information as exhibits.    
+ (b) During a contested case hearing under these rules, the Department shall provide the information provided by the Department and the SI in the application, the fingerprint-based state and national criminal offender information, any documents gathered for a weighing test, and notifications to the SI as exhibits.    
 
- (3) All completed criminal records check requests, other criminal history information, and other records collected or developed during the criminal records check process shall be kept confidential and disseminated only on a need-to-know basis.    
+ (3) All submitted criminal records check requests whether completed with a final fitness determination or closed without a final fitness determination, other criminal history information, and other records collected or developed during the criminal records check process shall be kept confidential.  The Department may only release de-identified, anonymized and aggregate data regarding criminal records checks.    
 
  (4) The Department shall retain and destroy all criminal records check documents pursuant to federal law and records retention schedules published by Oregon State Archives.   
-
  
  
  
@@ -118,6 +119,21 @@
  Statutes/Other Implemented:  ORS 181A.195, 181A.200 & 409.010 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DHS 3-2026, amend filed 12/02/2026, effective 12/02/2026 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -209,44 +225,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

@@ -80,17 +80,19 @@
  
  
  
- 
  Department of Energy 
  Energy Facility Siting Council - Chapter 345 
  
- 
- 
- 
  Division 29 NOTICE OF VIOLATION, CIVIL PENALTIES, REVOCATION OR SUSPENSION 
- 345-029-0020 
- Notice of Violation
  
+ 
+ 
+ 
+ 
+ 
+ 345-029-0020 
+ 
+ Notice of Violation
  
  (1) The Department has discretion to issue a notice of violation, except that the Council may instruct the Department to issue a notice of violation. Factors the Council or Department must consider in deciding whether conditions or circumstances warrant issuing a notice of violation are: 
 
@@ -100,7 +102,7 @@
 
  (c) Are the conditions or circumstances the result of ambiguous language in the requirement in question? 
 
- (d) Are the conditions or circumstances the result of a change to the design, construction, operation or retirement of a facility for which a site certificate has been issued, and did the certificate holder decide that no amendment of the site certificate was required, based on a reasonable analysis of the criteria in OAR 345-027-0350(2)? 
+ (d) Are the conditions or circumstances the result of a change to the design, construction, operation or retirement of a facility for which a site certificate has been issued, and did the certificate holder decide that no amendment of the site certificate was required, based on a reasonable analysis of the criteria in OAR 345-027-0350(4)? 
 
  (e) Has the violation in question been cited by any other state agency having jurisdiction? 
 
@@ -114,7 +116,7 @@
 
  (b) A statement of the facts upon which the Department based its determination that a violation occurred, including the date of discovery; 
 
- (c) A requirement for the responsible party to provide a written response to the notice of violation within 30 days or other specified time; 
+ (c) A requirement for the responsible party to provide a written response to the notice of violation within 30 days or another specified time; 
 
  (d) A statement of the responsible party's right to a hearing as provided for in OAR 345-029-0070 if the Department later issues a notice of assessment of civil penalty as described under OAR 345-029-0060; and 
 
@@ -127,7 +129,6 @@
  (C) Any adverse impact of the violation on public health and safety; and 
 
  (D) For a violation of the terms or conditions of a site certificate, any adverse impact of the violation on resources protected by Council standards or site certificate conditions. 
-
  
  
  
@@ -135,9 +136,24 @@
  Statutory/Other Authority:  ORS 469.470 
  
  
- Statutes/Other Implemented:  ORS 469.085, 469.440 & 469.992 
+ Statutes/Other Implemented:  ORS 469.085, ORS 469.440 & ORS 469.992 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ EFSC 12-2026, amend filed 11/30/2026, effective 11/30/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -214,44 +230,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

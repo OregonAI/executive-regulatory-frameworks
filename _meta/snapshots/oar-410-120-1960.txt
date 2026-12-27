@@ -80,17 +80,19 @@
  
  
  
- 
  Oregon Health Authority 
  Health Systems Division: Medical Assistance Programs - Chapter 410 
  
- 
- 
- 
  Division 120 MEDICAL ASSISTANCE PROGRAMS 
- 410-120-1960 
- Payment of Private Insurance Premiums
  
+ 
+ 
+ 
+ 
+ 
+ 410-120-1960 
+ 
+ Payment of Private Insurance Premiums
  
  (1) Private Insurance Premium (PHI) and Health Insurance Premium Payment (HIPP) are cost saving programs administered by the Authority and the Department for Medicaid enrollees. When a Medicaid client or eligible enrollee is covered by employer sponsored group health insurance or private health insurance, the Authority or Department may choose to reimburse all or a portion of the insurance premium, if it is determined to be cost effective for the Authority or Department. 
 
@@ -191,7 +193,6 @@
  (c) Other reasons determined by the Authority or Department. 
 
  (15) Payment of premiums is a reimbursement and not a medical benefit; therefore, clients do not have hearing rights for a denial of private insurance premium payment. The Authority or Department’s decision to place a client in the PHI/HIPP program is a reimbursement and not an eligibility determination nor denial of a medical program benefit. 
-
  
  
  
@@ -202,6 +203,21 @@
  Statutes/Other Implemented:  ORS 414.025, 414.065, 414.115, 414.125, 414.135 & 414.145 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DMAP 56-2026, amend filed 12/16/2026, effective 01/01/2027 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -350,44 +366,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

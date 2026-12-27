@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 09/11/2026. 
- 
- 
  
  
  
@@ -86,13 +83,16 @@
  Department of Transportation 
  Driver and Motor Vehicle Services Division - Chapter 735 
  
- 
- 
- 
  Division 63 COMMERCIAL DRIVING PRIVILEGE PROVISIONS 
- 735-063-0340 
- Cancellation or Suspension of CDP Due to No Valid Proof of Medical Qualification or Failure to Have Restriction on the CDL or CLP when Required 
  
+ 
+ 
+ 
+ 
+ 
+ 735-063-0340 
+ 
+ Cancellation or Suspension of CDP Due to No Valid Proof of Medical Qualification or Failure to Have Restriction on the CDL or CLP when Required 
  (1) DMV shall cancel a person’s CDP when the person’s proof of medical qualification, as described in OAR 735-063-0220, is denied, rescinded, voided or revoked. 
 
  (2) DMV shall cancel a person’s CDP when the person’s proof of medical qualification, as described in OAR 735-063-0220, is not updated through the National Registry when requested by DMV.  
@@ -107,10 +107,11 @@
 
  (7) After DMV cancels a person’s CDP under sections (6) of this rule, the person may apply to regain an Oregon CDP. DMV will issue CDP to the person only if the CDLIS driver record indicates a “K” restriction has been added to the CDP credential or the intrastate only restriction is no longer required and all other requirements for issuance of CDP are met. 
 
- (8) A person whose limited term CDP is cancelled under sections (1) or (2) of this rule is also cancelled under OAR 735-063-0269. 
+ (8) A person whose limited term CDP is cancelled under sections (1) or (2) of this rule is also cancelled under OAR 735-063-0269. 
 
- (9) A person whose CDP has been cancelled under sections (1) (2) (4) or (6) of this rule may be issued a Class C noncommercial driver license described in ORS 807.031(5) or an identification card described in ORS 807.400, if all other requirements for issuance are met. 
+ (9) A citizen of a nation with a Compact of Free Association with the United States whose CDP is cancelled under sections (1) or (2) of this rule is also cancelled under OAR 735-063-0269. 
 
+ (10) A person whose CDP has been cancelled under sections (1) (2) (4) or (6) of this rule may be issued a Class C noncommercial driver license described in ORS 807.031(5) or an identification card described in ORS 807.400, if all other requirements for issuance are met. 
  
  
  
@@ -121,6 +122,21 @@
  Statutes/Other Implemented:  ORS 807.040, 807.100 & 91 Fed Reg 7044 (February 13, 2026) 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DMV 31-2026, amend filed 08/13/2026, effective 08/18/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -233,44 +249,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

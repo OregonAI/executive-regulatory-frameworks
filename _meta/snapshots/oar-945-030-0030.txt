@@ -80,17 +80,19 @@
  
  
  
- 
  Oregon Health Authority 
  Health Insurance Marketplace - Chapter 945 
  
- 
- 
- 
  Division 30 ADMINISTRATIVE CHARGE FOR OPERATING EXPENSES 
- 945-030-0030 
- Administrative Charge on Insurers and Health Care Service Contractors
  
+ 
+ 
+ 
+ 
+ 
+ 945-030-0030 
+ 
+ Administrative Charge on Insurers and Health Care Service Contractors
  
  (1) Effective January 1, 2015, each health insurer or health care service contractor offering: 
 
@@ -157,7 +159,6 @@
  (a) Qualified health plans through the Marketplace shall pay a monthly administrative charge equal to $6.85 times the number of members enrolled through the Marketplace in that month. 
 
  (b) Stand alone dental plans through the Marketplace shall pay a monthly administrative charge equal to $0.45 times the number of members enrolled through the Marketplace in that month. 
-
  
  
  
@@ -168,6 +169,21 @@
  Statutes/Other Implemented:  ORS 741.105 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ HMP 1-2026, amend filed 09/30/2026, effective 01/01/2027 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -390,44 +406,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

@@ -79,18 +79,20 @@
  
  
  
- 
  Board of Licensed Social Workers 
  Chapter 877 
  
  
- 
- 
- 
  Division 20 PROCEDURE FOR CERTIFICATION OF CLINICAL SOCIAL WORK ASSOCIATES AND LICENSING OF LICENSED CLINICAL SOCIAL WORKERS 
- 877-020-0010 
- Plan of Practice and Supervision
  
+ 
+ 
+ 
+ 
+ 
+ 877-020-0010 
+ 
+ Plan of Practice and Supervision
  
  (1) After a person submits an application described in OAR 877-020-0009, the board will inform the person whether the application, including the plan of practice and supervision, is approved. 
 
@@ -126,16 +128,21 @@
 
  (B) The associate has completed the requirements of the plan. 
 
- (4) An associate may request in writing a reduction of the requirement for at least two supervision meetings per month, as required in subsection (3)(b)(A) of this rule, to one supervision meeting per month. 
+ (4) An associate may have a temporary reduction of the requirement for supervision meetings per month, as required in paragraph (3)(b) of this rule and the associate’s approved plan, when the board has received written notiﬁcation of the reduction in accordance with the following: 
 
- (a) The board will consider the following in deciding whether to approve the reduction: 
+ (a) The associate will submit written notification of reduced supervision hours or direct service hours in a manner directed by the Board 
 
- (A) the circumstances supporting a reduction in supervision, for example reduced work hours or illness or family responsibilities; and 
+ (b) The associate has circumstances that reasonably interfere with or prevent the associate from continuing supervision meetings as required under the approved plan and this rule, such as reduced work hours, serious illness to the associate or a close family member or signiﬁcant other, a change in family responsibilities, or an extended time away from work as an associate; and 
 
- (B) the estimated time period. 
+ (c) The time period of the reduced supervision meetings is continuous and for no more than 100 days in duration within a 12-month period. 
 
- (b) A reduction in required supervision meetings alone will not require a change to the associate’s approved plan of supervision. 
+ (5) An associate may have only one temporary reduction under paragraph (4) of this rule within a 12-month period. 
 
+ (6) Supervision hours completed by the associate during a period of reduced supervision meetings  under paragraph (4) of this rule may be counted toward the supervision hours required by paragraph  (3) of this rule and the associate’s approved plan. 
+
+ (7) A reduction in required supervision meetings under paragraph (4) of this rule does not require a change to the associate’s approved plan. 
+
+   
  
  
  
@@ -146,6 +153,36 @@
  Statutes/Other Implemented:  ORS 675.510-675-600 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ BLSW 6-2026, amend filed 09/22/2026, effective 09/23/2026 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ BLSW 4-2026, amend filed 09/22/2026, effective 09/23/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -390,44 +427,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

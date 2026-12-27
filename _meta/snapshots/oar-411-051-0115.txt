@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 01/27/2027. 
- 
- 
  
  
  
@@ -86,13 +83,16 @@
  Department of Human Services 
  Aging and People with Disabilities and Developmental Disabilities - Chapter 411 
  
- 
- 
- 
  Division 51 ADULT FOSTER HOMES FOR OLDER ADULTS OR ADULTS WITH PHYSICAL DISABILITIES - STANDARDS OF CARE 
- 411-051-0115 
- Care Plan 
  
+ 
+ 
+ 
+ 
+ 
+ 411-051-0115 
+ 
+ Care Plan 
  (1) During the initial 14 calendar days following the resident's admission to the home, the licensee or administrator must continue to assess and document the resident's preferences and care needs. The assessment and care plan must be completed by the licensee or administrator and documented within the initial 14-day period. The care plan must describe the resident's needs, preferences, capabilities, what assistance the resident requires for various tasks, and must include: 
 
  (a) By whom, when, and how often care and services shall be provided. 
@@ -109,21 +109,23 @@
 
  (g) Cognitive, emotional, or other impairments relevant to care and services. 
 
- (h) Treatments, procedures, or therapies. 
+ (h) Elopement risk or elopement history. 
 
- (i) Registered nurse consultation, teaching, delegation, or assessment. 
+ (i) Treatments, procedures, or therapies. 
 
- (j) Behavioral interventions. 
+ (j) Registered nurse consultation, teaching, delegation, or assessment. 
 
- (k) Social, spiritual, and emotional needs, including lifestyle preferences, name, pronouns, legal name, gender identity, activities, and significant others involved. 
+ (k) Behavioral interventions. 
 
- (l) The ability to exit in an emergency, including assistance and equipment needed. 
+ (l) Social, spiritual, and emotional needs, including lifestyle preferences, name, pronouns, legal name, gender identity, activities, and significant others involved. 
 
- (m) Any use of physical restraints or psychotropic medications. 
+ (m) The ability to exit in an emergency, including assistance and equipment needed. 
 
- (n) Dietary needs and preferences. 
+ (n) Any use of physical restraints or psychotropic medications. 
 
- (o) Any individually-based limitations according to OAR 411-051-0105(3). 
+ (o) Dietary needs and preferences. 
+
+ (p) Any individually-based limitations according to OAR 411-051-0105(3). 
 
  (A) The licensee or administrator must identify any individually-based limitations to the use of restraints or the HCBS rights as listed in OAR 411-051-0105(2). 
 
@@ -140,7 +142,6 @@
  (c) Document in the resident's record at the time of each review and include the date of the review and the licensee or administrator 's signature. If a care plan contains many changes and becomes less legible, a new care plan must be written. 
 
  (3) The licensee or administrator is responsible for ensuring implementation of the resident’s care plan and, if applicable, the behavioral support plan with suggested interventions. 
-
  
  
  
@@ -151,6 +152,21 @@
  Statutes/Other Implemented:  ORS 409.050, 410.070, 413.085, 441.111, 441.114, 441.373, 443.001 - 443.004, 443.705 - 443.825, 443.875 & 443.991 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ APD 29-2026, amend filed 11/20/2026, effective 12/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -227,44 +243,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

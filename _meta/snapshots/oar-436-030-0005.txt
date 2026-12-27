@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 10/04/2026. 
- 
- 
  
  
  
@@ -86,13 +83,16 @@
  Department of Consumer and Business Services 
  Workers' Compensation Division - Chapter 436 
  
- 
- 
- 
  Division 30 CLAIM CLOSURE AND RECONSIDERATION 
- 436-030-0005 
- Definitions
  
+ 
+ 
+ 
+ 
+ 
+ 436-030-0005 
+ 
+ Definitions
  
  Unless a term is defined in these rules or the context otherwise requires, the definitions of ORS chapter 656 are incorporated by reference and made part of these rules. 
 
@@ -129,7 +129,6 @@
  (13) "Statutory appeal period" means the time frame for appealing a Notice of Closure or Order on Reconsideration. 
 
  (14) "Work disability," for purposes of determining permanent disability, means the separate factoring of impairment as modified by age, education, and adaptability to perform the job at which the worker was injured. 
-
  
  
  
@@ -140,6 +139,21 @@
  Statutes/Other Implemented:  ORS 656.268, 656.726 & 656.005 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ WCD 4-2026, amend filed 09/09/2026, effective 10/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -210,44 +224,6 @@ WCD 8-1978, f. 6-30-78, cert. ef. 7-10-78
  
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

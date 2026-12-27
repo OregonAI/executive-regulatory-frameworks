@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 12/27/2026. 
- 
- 
  
  
  
@@ -86,13 +83,16 @@
  Department of Consumer and Business Services 
  Building Codes Division - Chapter 918 
  
- 
- 
- 
  Division 674 PREFABRICATED CONSTRUCTION 
- 918-674-0500 
- Application, Scope and Purpose
  
+ 
+ 
+ 
+ 
+ 
+ 918-674-0500 
+ 
+ Application, Scope, and Purpose
  
  (1) The provisions of OAR 918-674-0500 through 918-674-0910 apply to all prefabricated structures as defined in ORS 455.010. 
 
@@ -100,12 +100,11 @@
 
  (3) These rules apply to: 
 
- (a) The design and construction of all prefabricated structures that are intended to be sold, rented, leased or installed in Oregon. 
+ (a) The design and construction of all prefabricated structures that are intended to be sold, rented, leased or installed in Oregon; and 
 
  (b) The alteration of Oregon-approved prefabricated buildings that are offered for rent, sale, lease or installation in Oregon. 
 
  (4) Prefabricated structures that used the exemption specified ORS 455.312 cannot subsequently become Oregon-approved prefabricated structures. 
-
  
  
  
@@ -116,6 +115,21 @@
  Statutes/Other Implemented:  ORS 455.110 & ORS 455.705 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ BCD 15-2026, amend filed 09/30/2026, effective 10/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -184,44 +198,6 @@ DC 9-1982, f. & cert. ef. 3-1-82, Renumbered from 814-050-0005
  
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

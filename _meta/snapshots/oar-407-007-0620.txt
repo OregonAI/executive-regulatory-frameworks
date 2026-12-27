@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 12/01/2026. 
- 
- 
  
  
  
@@ -86,13 +83,16 @@
  Chapter 407 
  
  
- 
- 
- 
  Division 7 CRIMINAL HISTORY AND ABUSE CHECKS 
- 407-007-0620 
- Background Check Registry
  
+ 
+ 
+ 
+ 
+ 
+ 407-007-0620 
+ 
+ Background Check Registry
  
  (1) The background check registry includes SIs who work or seek to work as:  
 
@@ -108,7 +108,7 @@
 
  (A) A citation of the Oregon Administrative Rules that govern the certification, licensure, or regulation of the agency by the Department or the Authority; and 
 
- (B)  The number of years of the SI’s background check may be used for portability before a recheck is required. 
+ (B) The number of years of the SI’s background check may be used for portability before a recheck is required. 
 
  (2) The background check registry does not include SIs who work or seek to work as an employee or volunteer for:  
 
@@ -152,7 +152,7 @@
 
  (B) T he last day of work for the position into which the QE has hired the SI once the SI leaves the position. 
 
- (5) The approval of a background check application for an SI subject to this section lasts for three years, effective for any completion of an SI’s first or renewing background check approval on or after June 5, 2026 with the implementation of ORS 443.004(2)(b) (Or Law 2026 ch. 59, section 1 (2026 HB 4115)). A criminal records check, as part of a new background check, may be completed more often only if the Department:  
+ (5) The approval of a background check application for an SI subject to this section lasts for three years, effective for any completion of an SI’s first or renewing background check approval after the implementation of ORS 443.004(2)(b) (Or Law 2026 ch. 59) on June 5, 2026. A criminal records check, as part of a new background check, may be completed more often only if the Department:  
 
  (a) Receives credible evidence of a new criminal conviction;  
 
@@ -187,7 +187,6 @@
  (B) In the new background check request, the Department finds no information that would lead to a revocation of the SI working pursuant to OAR 407-007-0315.  
 
  (8) If the SI is required to have a Provider Enrollment Agreement filed with the Department, the SI must have a completed background check pursuant to OAR 407-007-0200 to 407-007-0370 with an outcome of approved or approved with restrictions within the expiration requirements of the Provider Enrollment Agreement.    
-
  
  
  
@@ -198,6 +197,21 @@
  Statutes/Other Implemented:  ORS 181A.195, 181A.200, 409.025, 409.027, 411.060, 443.006, 409.010, 443.004 & Or. Law 2026 ch. 59 (2026 HB 4115) 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DHS 2-2026, amend filed 11/30/2026, effective 12/02/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -313,44 +327,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

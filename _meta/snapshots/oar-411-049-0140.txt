@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 01/27/2027. 
- 
- 
  
  
  
@@ -86,13 +83,16 @@
  Department of Human Services 
  Aging and People with Disabilities and Developmental Disabilities - Chapter 411 
  
- 
- 
- 
  Division 49 ADULT FOSTER HOMES FOR OLDER ADULTS OR ADULTS WITH PHYSICAL DISABILITIES - PURPOSE, DEFINITIONS, AND LICENSURE 
- 411-049-0140 
- Local Licensing Authority Action and Inspections 
  
+ 
+ 
+ 
+ 
+ 
+ 411-049-0140 
+ 
+ Local Licensing Authority Action and Inspections 
  (1) The LLA shall inspect all AFHs including pending applicants prior to the issuance of a license issuance of a license or renewal. 
 
  (a) INITIAL LICENSE. 
@@ -154,7 +154,6 @@
  (b) Maintain the most recent inspection reports in a binder that is readily accessible and post the location of the facility binder with other required postings. 
 
  (c) Upon request, provide a copy of the reports to each resident, person applying for admission to the home, or the legal representative, guardian, or conservator of a resident. 
-
  
  
  
@@ -165,6 +164,21 @@
  Statutes/Other Implemented:  ORS 409.050, 410.070, 413.085, 443.001 - 443.004, 443.705 - 443.825, 443.875 & 443.991 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ APD 29-2026, amend filed 11/20/2026, effective 12/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -226,44 +240,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

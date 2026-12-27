@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 12/27/2026. 
- 
- 
  
  
  
@@ -86,13 +83,16 @@
  Department of Consumer and Business Services 
  Building Codes Division - Chapter 918 
  
- 
- 
- 
  Division 674 PREFABRICATED CONSTRUCTION 
- 918-674-0510 
- Definitions
  
+ 
+ 
+ 
+ 
+ 
+ 918-674-0510 
+ 
+ Definitions
  
  The following definitions are in addition to those included in ORS 455.010 and ORS 455.705. Definitions in other rules adopted by the division or in Oregon adopted specialty codes apply where applicable to prefabricated structure construction provisions. Where a conflict exists, the specific provision applies over a general provision. 
 
@@ -130,11 +130,11 @@
 
  (17) “Notice of plan review” means an official document created by the division or a prefabricated third-party agency during plan review that is attached to an approved set of plans for a prefabricated building. This document is part of the approved plans and must remain attached to the approved plans. 
 
- (18) “Oregon-approved prefabricated building” is a prefabricated building that when first manufactured complied with the following: 
+ (18) “Oregon-approved prefabricated building” is a prefabricated building that: 
 
- (a) Applicable Oregon laws and adopted specialty codes; 
+ (a) Complied with applicable Oregon laws and adopted specialty codes when first constructed; 
 
- (b) Constructed and inspected according to division-approved plans for the occupancy classification and intended use; 
+ (b) Was constructed and inspected to division-approved plans for the occupancy classification and intended use; 
 
  (c) Has Oregon insignia of compliance affixed to the building; and 
 
@@ -148,10 +148,11 @@
 
  (22) “Prefabricated Structure” has the meaning given in ORS 455.010 and includes the following types of structures and components: 
 
- (a) “Prefabricated Component” means any structural subassembly or component such as wall, floor or roof panels; sandwich panels; and reinforced concrete components or subassemblies, provided that they are built at an off-site location using closed construction, but do not contain concealed systems that require inspection prior to concealment. It does not include roof trusses, open wall panels and similar subassemblies that are built at an off-site location using open construction. 
+ (a) “Prefabricated Component” means any structural subassembly or component such as wall, floor or roof panels; sandwich panels; and reinforced concrete components or subassemblies, provided they are built at an off-site location using closed construction, but do not contain concealed systems that require inspection prior to concealment. It does not include roof trusses, open wall panels and similar subassemblies that are built at an off-site location using open construction. 
 
  (b) “Prefabricated Component Building” means a building consisting of prefabricated components and shipped to a building site for assembly. 
-(c) “Prefabricated Building” means either one of the following: 
+
+ (c) “Prefabricated Building” means either one of the following: 
 
  (A) “Prefabricated Permanent Building” means a prefabricated structure built as one unit that may be divided into transportable sections and is designed to be permanently installed on a building site. 
 
@@ -178,7 +179,6 @@
  (29) “System” means a specific part of the construction, structural, plumbing, electrical or mechanical. 
 
  [Publications: Publications referenced are available from the agency.] 
-
  
  
  
@@ -186,9 +186,24 @@
  Statutory/Other Authority:  ORS 455.100 & ORS 455.110 
  
  
- Statutes/Other Implemented:  ORS 455.010 & ORS 455.705 
+ Statutes/Other Implemented:  ORS 455.110 & ORS 455.705 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ BCD 15-2026, amend filed 09/30/2026, effective 10/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -242,44 +257,6 @@ DC 9-1982, f. & cert. ef. 3-1-82, Renumbered from 814-050-0015
  
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

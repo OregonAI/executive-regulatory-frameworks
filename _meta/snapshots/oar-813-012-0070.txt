@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 01/08/2027. 
- 
- 
  
  
  
@@ -86,16 +83,18 @@
  Chapter 813 
  
  
- 
- 
- 
  Division 12 MULTI-FAMILY RENTAL FINANCING PROGRAM 
+ 
+ 
+ 
+ 
+ 
+ 
  813-012-0070 
+ 
  Insurance and Guarantees
  
- 
- The borrower shall be responsible for obtaining any required HUD/FHA mortgage insurance or other payment guarantees satisfactory to the Department. 
-
+ The borrower shall be responsible for obtaining any required HUD/FHA mortgage insurance or other payment guarantees satisfactory to the department. 
  
  
  
@@ -106,6 +105,21 @@
  Statutes/Other Implemented:  ORS 456.625 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ OHCS 37-2026, amend filed 12/17/2026, effective 12/17/2026 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -158,44 +172,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

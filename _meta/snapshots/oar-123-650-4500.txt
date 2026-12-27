@@ -79,19 +79,44 @@
  
  
  
- 
  Oregon Business Development Department 
  Chapter 123 
  
  
- 
- 
- 
  Division 650 ENTERPRISE ZONE CREATION AND AMENDMENT 
- 123-650-4500 
- Economic Conditions for Areas Added by Boundary Changes 
  
- Under ORS 285C.115(2)(c), an area may be added to an enterprise zone only if it and adjoining residential areas are economically comparable to the original enterprise zone:  (1) Economic statistics or data for the original enterprise zone and an area to be added shall be either:  (a) From a given data source as most recently available; or  (b) From the time of the latest re-/designation of the zone based on the data source used at the time for purposes of ORS 285C.090.  (2) As part of the boundary change documentation, general commentary shall suffice for this issue if it is readily apparent that any area added to the zone:  (a) Is virtually devoid of and geographically removed from residential areas; or  (b) Contains and borders only residential areas with signs of economic blight or a preponderance of markedly low-income households.  (3) If circumstances are less plain than in section (2) of this rule, then the documentation shall include a suitable comparison based on one or more economic measures of the original enterprise zone to Census Statistical Units that contain, overlap or appropriately abut areas added to the zone.  (4) The comparison in section (3) of this rule must show that such Census Statistical Units in aggregate, based on the most recently available data, have:  (a) Less than 25 percent of their land zoned or used for residential development; or  (b) Generally the same or a lower household or personal income, or a higher unemployment rate, or otherwise equivalent or more severe economic conditions, compared to the original enterprise zone. 
+ 
+ 
+ 
+ 
+ 
+ 123-650-4500 
+ 
+ Change of Enterprise Zone Boundaries
+ 
+ (1) The sponsor of an enterprise zone may change the boundary of the enterprise zone by resolution of the governing body of the sponsor and meeting the requirements of ORS 285C.115.  A sponsor adding land to a designated zone territory by the boundary change shall also submit evidence that the land added demonstrates a need for economic development as required by ORS 285C.090(1) and OAR 123-6500-4200. That evidence shall be submitted under ORS 285C.117(1)(b)(C), and in accordance with OAR 123-650-4400.  
+
+ (2) Under ORS 285C.115(2)(c), an area may be added to an enterprise zone by a boundary change only if it and adjoining residential areas are economically comparable to the original enterprise zone. Economic statistics or data for the original enterprise zone and an area to be added to make the required comparison shall be either: 
+
+ (a)  From a given data source as most recently available; or 
+
+ (b)  From the time of the latest designation or re-designation of the zone based on the data source used at the time for purposes of ORS 285C.090. 
+
+ (3) As part of the change in boundary documentation, general commentary shall suffice to meet the requirements in section (2) of this rule if it is readily apparent that any area added to the zone: 
+
+ (a) Is virtually devoid of and geographically removed from residential areas; or 
+
+ (b) Contains and borders only residential areas that demonstrate need for economic development consistent with ORS 285C.090(1). 
+
+ (4) If circumstances are less plain than as described in section (3) of this rule, then the documentation shall include a suitable comparison based on one or more economic measures of the original enterprise zone to Census Statistical Units that contain, overlap or appropriately abut areas added to the zone or are similarly encompassed by the Local Area. 
+
+ (5) For avoidance of doubt, zones that were designated before June 5th, 2026, (i.e. those that were not required to establish the economic development need criteria for their original enterprise zone designation as required by ORS 285C.090, as amended by chapter 50, 2026 Oregon Laws), and to which the zone sponsor is seeking a boundary change adding land to a designated zone territory after June 5, 2026, shall submit documentation that the territory added to the zone area by the boundary change demonstrates a need for economic development as required by ORS 285C.090(1) and OAR 123-650-4200, and that evidence is submitted under ORS 285C.117(1)(b)(C), and in accordance with OAR 123-650-4400. 
+
+ (6) The comparison in subsection (4) of this rule must show that such area in aggregate, based on the most recently available data, have: 
+
+ (a) Less than 25 percent of their land zoned or used for residential development; or 
+
+ (b) Generally the same or a lower household or personal income, or a higher unemployment rate, or otherwise equivalent economic development need conditions, compared to the original enterprise zone. 
  
  
  
@@ -99,9 +124,24 @@
  Statutory/Other Authority:  ORS 285A.075 & 285C.060(1) 
  
  
- Statutes/Other Implemented:  ORS 285C.060, 285C.115 & 285C.117 
+ Statutes/Other Implemented:  ORS 285C.060, 285C.115, 285C.117 & 285C.090 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ OBDD 22-2026, amend filed 11/24/2026, effective 11/24/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -127,44 +167,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

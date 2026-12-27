@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 10/19/2026. 
- 
- 
  
  
  
@@ -86,19 +83,21 @@
  Chapter 736 
  
  
- 
- 
- 
  Division 148 CONSULTANT SELECTION: ARCHITECTURAL, ENGINEERING, LAND SURVEYING AND RELATED SERVICES CONTRACTS 
- 736-148-0230 
- Ties Among Proposers 
  
+ 
+ 
+ 
+ 
+ 
+ 736-148-0230 
+ 
+ Ties Among Proposers 
  If the department is selecting a consultant on the basis of price alone, or on the basis of price and qualifications, and determines after ranking the proposals that two or more are identical in terms of price or are identical in terms of price and qualifications, then the department shall use the following procedure to select the consultant. 
 
  (1) Tiebreaker Preference and Award When Offers Are Identical. When the department receives offers identical in price, fitness, availability and quality, and chooses to award a contract, the department shall award the contract to the offeror among those submitting identical offers whose main corporate office or primary business location is in Oregon and who is offering services that are to be performed in Oregon. 
 
  (2) Determining if Offers are Identical. For purposes of this rule, the department shall consider offers identical if proposals received are identical in price, fitness, availability and quality, if they are responsive, and achieve equal scores when scored in accordance with the evaluation criteria set forth in the request for proposals. 
-
  
  
  
@@ -116,6 +115,21 @@
  
  
  
+ PRD 8-2026, adopt filed 10/01/2026, effective 10/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
  PRD 2-2026, temporary adopt filed 04/23/2026, effective 04/24/2026 through 10/19/2026 
  
  
@@ -125,44 +139,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

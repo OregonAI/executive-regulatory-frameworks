@@ -80,17 +80,19 @@
  
  
  
- 
  Oregon Health Authority 
  Public Health Division - Chapter 333 
  
- 
- 
- 
  Division 67 REMEDIATION OF LEAD-BASED PAINT HAZARDS IN TARGET HOUSING AND CHILD-OCCUPIED FACILITIES 
- 333-067-0110 
- Required Remediation of Lead-Based Paint Hazards; Identification of a Third Party; Stop-Work Order 
  
+ 
+ 
+ 
+ 
+ 
+ 333-067-0110 
+ 
+ Required Remediation of Lead-Based Paint Hazards; Identification of a Third Party; Stop-Work Order 
  (1) The Authority may issue an order described in section (2) of this rule to: 
 
  (a) A person who has violated ORS 431A.358 or a rule adopted under ORS 431A.355; or 
@@ -130,7 +132,6 @@
  (b) It is a violation of these rules to continue work in violation of a stop work order or to otherwise violate a stop work order. Any person who continues any work after a stop work order is served, except work performed in accordance with the conditions in the stop work order, shall be subject to penalties prescribed in these rules. 
 
  (c) To request a hearing, a written request for a hearing on the propriety of the stop work order must be received by the Authority within 10 calendar days of the date on which the order was served. The Authority shall grant a hearing as soon as practicable after receipt of the hearing request and shall conduct the hearing as provided for contested cases under ORS chapter 183. 
-
  
  
  
@@ -141,6 +142,21 @@
  Statutes/Other Implemented:  ORS 431A.355, ORS 431A.363 & ORS 431A.365 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ PH 32-2026, amend filed 10/01/2026, effective 01/10/2027 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -172,44 +188,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

@@ -79,29 +79,55 @@
  
  
  
- 
  Department of Environmental Quality 
  Chapter 340 
  
  
- 
- 
- 
  Division 230 INCINERATOR REGULATIONS 
+ 
+ 
+ 
+ 
+ 
+ 
  340-230-0210 
- Crematory Incinerators: Design and Operation 
  
- (1) Temperature and Residence Time:  (a) For a crematory incinerator installed on or after March 13, 1993, the temperature at the final combustion chamber must be equal to or greater than 1800º F with a residence time of at least 0.5 seconds. The temperature in the final chamber must be equal to or greater than 1400º F prior to igniting the primary burner.  (b) For a crematory incinerator installed prior to March 13, 1993, the temperature at the final combustion chamber must be equal to or greater than 1600º F with a residence time of at least 0.5 seconds. The temperature in the final chamber must be equal to or greater than 1200º F prior to igniting the primary burner.  (2) Operator Training and Certification. Each crematory incinerator shall be operated at all times under the direction of individuals who have received training necessary for proper operation. The following shall be available on-site at all times for Department inspection:  (a) A description of a Department-approved training program; and  (b) A written statement signed by each operator stating that the operator has undergone and understood the training program.  (3) As defined in OAR 340-230-0030(10), crematory incinerators may only be used for incineration of human and animal bodies, and appropriate containers. No waste, including infectious waste as defined in OAR 340-230-0030, may be incinerated unless specifically authorized in the Department's Air Contaminant Discharge Permit. 
+ Crematory Incinerators: Design and Operation
+ 
+ (1) Temperature and Residence Time: For a crematory incinerator, the temperature at the final combustion chamber must be at least 1600o F with a residence time of at least 0.5 seconds. The temperature in the final chamber must be equal to or greater than 1200o F prior to igniting the primary burner. 
+
+ (2) Operator Training and Certification. Each crematory incinerator shall be operated at all times under the direction of individuals who have received training necessary for proper operation. The following shall be available on-site at all times for Department inspection: 
+
+ (a) A description of a Department-approved training program; and 
+
+ (b) A written statement signed by each operator stating that the operator has undergone and understood the training program. 
+
+ (3) As defined in OAR 340-230-0030(5), crematory incinerators may only be used for incineration of human and animal bodies, and appropriate containers. No waste, including infectious waste as defined in OAR 340-230-0030, may be incinerated unless specifically authorized in the Department's Air Contaminant Discharge Permit. 
  
  
  
  
- Statutory/Other Authority:  ORS 468.020 
+ Statutory/Other Authority:  ORS 468.020 & ORS 468A.865 
  
  
- Statutes/Other Implemented:  ORS 468A.025 
+ Statutes/Other Implemented:  ORS 468A.025 & ORS 468A.865 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DEQ 12-2026, amend filed 10/13/2026, effective 10/14/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -127,44 +153,6 @@ DEQ 9-1990, f. & cert. ef. 3-13-90
  
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

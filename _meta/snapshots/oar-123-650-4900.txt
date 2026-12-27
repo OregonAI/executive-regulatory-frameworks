@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 12/01/2026. 
- 
- 
  
  
  
@@ -86,17 +83,20 @@
  Chapter 123 
  
  
- 
- 
- 
  Division 650 ENTERPRISE ZONE CREATION AND AMENDMENT 
- 123-650-4900 
- Agency Determinations
  
+ 
+ 
+ 
+ 
+ 
+ 123-650-4900 
+ 
+ Agency Determinations
  
  The Department shall thoroughly review the documentation submitted with an enterprise zone designation, re-designation or zone amendment including but not limited to a boundary change, as described in OAR 123-650-4100 or 123-650-4400, and shall notify the submitter as soon as possible of the determination under ORS 285C.074 or 285C.117 or ORS 285C.135, such that: 
 
- (1) Subject to procedural matters’ being in order and satisfaction of statutory requirements according to applicable parts of these administrative rules, the Department shall issue a notice of positive determination, which will establish salient features of the (amended) enterprise zone, including but not limited to hotel/resort eligibility, as well as the date that the re-/designation or boundary change takes effect, which shall be: 
+ (1) Subject to procedural matters being in order and satisfaction of statutory requirements according to applicable parts of these administrative rules, the Department shall issue a notice of positive determination, which will establish salient features of the (amended) enterprise zone, including but not limited to hotel/resort eligibility, as well as the date that the designation, re-designation or boundary change takes effect, which shall be: 
 
  (a) The date that the last resolution of consent or sponsorship was adopted for a designation; 
 
@@ -120,32 +120,41 @@
 
  (3) The Department shall promptly issue a formal explanation (at least by email) to the Sponsoring Government(s) or zone sponsor subject to a negative determination, regarding unmet requirements or deficiencies with documentation, as well as what might be done for resubmission that entails either: 
 
- (a) More or less minor revisions or additions to documentation, with which the Department may assist, and for which a relatively quick resolution would allow the re-/designation or boundary change to take effect as described in subsection (1) to (c) of this rule; or 
+ (a) More or less minor revisions or additions to documentation, with which the Department may assist, and for which a relatively quick resolution would allow the designation, re-designation or boundary change to take effect as described in subsection (1) to (c) of this rule; or 
 
- (b) Fundamental modifications to the re-/designated or amended zone or its associated documentation, which could also necessitate redoing otherwise faultless steps or documentation with respect to the time limits in section (4) of this rule. 
+ (b) Fundamental modifications to the designated, re-designated or amended zone or its associated documentation, which could also necessitate redoing otherwise faultless steps or documentation with respect to the time limits in section (4) of this rule. 
 
- (4) Relative to when complete documentation is re/submitted to the Department or the effective date in section (1) of this rule, whichever is later, the following are not acceptable for purposes of a positive determination: 
+ (4) Relative to when complete documentation is submitted or resubmitted to the Department or the effective date in section (1) of this rule, whichever is later, the following are not acceptable for purposes of a receiving a positive determination: 
 
  (a) Economic data, statistics and so forth that have been superseded by the release or availability of the very same but newer/annually updated data or statistics; 
 
  (b) The notice to local taxing districts and any consequent consultative activities described in OAR 123-650-5000 to 123-650-5500, if the notice was sent more than a year prior; 
 
- (c) Any sponsoring or consent resolution older than nine months in the case of a boundary change or six months in the case of zone re-/designation; or 
+ (c) Any sponsoring or consent resolution older than nine months in the case of a boundary change or six months in the case of zone designation or re-designation; or 
 
- (d) Documentation for school support fee that does not (newly) re/establish the fee rate with any school district inside the enterprise zone after the advisory in OAR 123-650-4000 and before adoption of a resolution by any Sponsoring Government. 
+ (d) Documentation for school support fee that does not provide for the fee rate with any school district inside the enterprise zone after the advisory in OAR 123-650-4000 and before adoption of a resolution by any Sponsoring Government. 
 
- (5) For zone re-/designation, nothing in this rule overrides that the actions in subsections (4)(b) and (c) of this rule and related steps must commence in due order only after the advisory to and consultation with the Department under ORS 285C.074 and 285C.078, which shall occur for re-designations only within six months of when the zone will be Terminated-by-Statute. 
+ (5) For zone designation or re-designation, nothing in this rule overrides that the actions in subsections (4)(b) and (c) of this rule and related steps must commence in due order only after the advisory to and consultation with the Department under ORS 285C.074 and 285C.078, which shall occur for re-designations only within six months of when the zone will be Terminated-by-Statute. 
 
- (6) For the purposes of waivers or pilot program authorized by zone sponsors described in OAR 123-662-2100, zone sponsors must submit the required documentation under OAR 123-650-4400 and OAR 123-650-4800 to the Department for review and approval. 
+ (6) For the purposes of a waiver or a pilot program authorized by zone sponsors described in OAR 123-674-0250, zone sponsors must submit the required documentation under OAR 123-650-4400 and OAR 123-650-4800 to the Department for review. 
 
- (a) The Department will review the submitted documentation to ensure that all relevant procedural requirements described in OAR 123-662-2100 are addressed satisfactorily. If all requirements are satisfied, the Department will approve the waiver or pilot program as authorized by resolution. Approval issued by the Department will confirm requirements were satisfied and the effective date of the approved waiver or pilot program. 
+ (a) The Department will review the submitted documentation to ensure that all requirements, including but not limited to those described in OAR 123-674-0250 are addressed satisfactorily. If all requirements are satisfied, the Department will approve the waiver or authorize the pilot program as provided by the submitted resolution. 
 
- (b) If the Department finds that the provided documentation is unsatisfactory, the Department shall issue a prompt notice to the zone sponsors with details regarding unmet requirements or deficiencies with documentation, as well as what might be done for resubmission. 
+ (b) If the Department concludes that the respective requirements were satisfied, the Department will also confirm the effective date of the waiver or pilot program as provided in (7) below. 
 
- (c) The waiver or pilot program is not in effect until a final approval has been issued by the Department. 
+ (c) If the Department finds that the documentation provided is unsatisfactory, the Department shall issue a prompt notice to the zone sponsors with details regarding unmet requirements or deficiencies with documentation, as well as what might be done for resubmission. 
 
- (d) Authorizations for business firms seeking exemption under the allowable business activities authorized by waiver or pilot program under ORS 285C.135(3)(b) cannot be approved until the Department issues an approval for the waiver or pilot program. 
+ (d) Business firms seeking exemption under the allowable business activities pursuant to a waiver or pilot program under ORS 285C.135(3)(b) cannot be approved until the Department issues an approval for the waiver or authorizes a pilot program. 
 
+ (7)  Subject to procedural matters being in order and satisfaction of statutory requirements according to applicable parts of these administrative rules, the Department shall issue, as applicable, notices of authorization and notice of approval, which will establish salient features of the enterprise zone, including but not limited to a waiver or a pilot program, as well as the date that the feature takes effect, which shall be: 
+
+ (a) The date that the last resolution of consent or sponsorship was adopted (in completed documentation submitted to the Department); or 
+
+ (b) For any resubmission of documentation: 
+
+ (A) The date coinciding with the Department’s receipt of a complete resubmission (in terms of all items needing to be revised, modified or redone), inasmuch as the Department deems the extent of necessary revisions or the amount of time that has elapsed to have been significant; or 
+
+ (B) The date of adoption of the last applicable resolution replacing or supplementing prior resolutions. 
  
  
  
@@ -156,6 +165,21 @@
  Statutes/Other Implemented:  ORS 285C.060, ORS 285C.065, ORS 285C.066, ORS 285C.067, ORS 285C.070, ORS 285C.074, ORS 285C.078, ORS 285C.090, ORS 285C.115, ORS 285C.117 & ORS 285C.250 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ OBDD 22-2026, amend filed 11/24/2026, effective 11/24/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -211,44 +235,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 10/27/2026. 
- 
- 
  
  
  
@@ -86,98 +83,110 @@
  Department of Human Services 
  Aging and People with Disabilities and Developmental Disabilities - Chapter 411 
  
- 
- 
- 
  Division 20 ADULT PROTECTIVE SERVICES — GENERAL 
+ 
+ 
+ 
+ 
+ 
+ 
  411-020-0100 
- Community Investigation, Documentation, and Notification
  
+ APS Investigations -- Community
  
- (1) Community investigations shall be objective, professional, and thorough. 
+ (1) Community investigation is the Adult Protective Services (APS) activity of investigating allegations in the settings or locations defined in OAR 411-020-0002(17). By investigation the Department determines if reported allegations of abuse or self-neglect as defined in these rules are substantiated, unsubstantiated, inconclusive, or require administrative closure. 
 
- (2) A community abuse investigation shall be conducted and documented when the alleged perpetrator is reported to have abused: 
+ (2) Community APS investigations must be objective, professional, thorough, and documented in the Centralized Abuse Management System (CAM). 
 
- (a) An older adult or adult with a physical disability residing in a non-facility setting. 
+ (3) APS workers must ask for Race, Ethnicity, Language, and Disability (REALD) and Sexual Orientation and Gender Identity (SOGI) from alleged victims in Community investigations and enter the data into CAM every calendar year. 
 
- (b) An adult residing in an APD licensed facility setting when the alleged perpetrator is not employed by, volunteers for, or is contracted personnel with the facility. 
+ (4) When conducting a Community APS investigation, the APS worker must use due diligence in the following: 
 
- (c) An adult with Medicaid services who receives services from a regulated provider. 
+ (a) Identifying the alleged victim, any alleged perpetrators, and any other parties (including the reporter) that may have information relevant to the allegations. 
 
- (3) A community self-neglect investigation shall be conducted and documented when an adult eligible for Adult Protective Services is reported to be unable to understand the consequences of their actions or inaction, and that inability leads to, or may lead to, harm or endangerment to themselves. Assessment is a key element of self-neglect investigations. 
+ (b) Conducting interviews with the parties described in section (a) of this section to gather all available evidence. All interviews must be private unless the individual being interviewed requests the presence of someone else. Any individual who listens to the interview must be advised of the confidential nature of the investigation and have their presence documented in the interview. Deviation from this contact may be approved when: 
 
- (4) In completing a community investigation, the APS worker must: 
+ (A) The relevant witness cannot be identified. 
 
- (a) Identify the alleged victim, any alleged perpetrators, and any other parties reported to have information relevant to proving or disproving the allegations. 
+ (B) The relevant witness has unknown whereabouts. 
 
- (b) Conduct interviews with the parties described in section (a) of this section to gather all relevant available evidence. All interviews must be private unless the individual being interviewed requests the presence of someone else. Any individuals listening to the interview must be advised of the confidential nature of the investigation. 
+ (C) Law enforcement or district attorney request. 
 
- (c) Interview the alleged victim and any alleged perpetrators unannounced and in-person, unless a deviation under OAR 411-020-0040(4) is required for the safety of any party, an in-person interview is unable to be obtained, or at the request of law enforcement. Key witnesses should be interviewed in person. 
+ (c) Alleged victims must be interviewed unannounced and in person, face-to-face, unless a deviation is applicable. In addition, for accurate assessment of the alleged victim’s safety, alleged victims must be interviewed on-site, preferably at their residence. Deviations from these requirements may be approved when: 
 
- (d) Obtain and review all available documentary or physical evidence relevant to reaching a finding, including any information establishing the severity of the incident under investigation. 
+ (A) The alleged victim is not accessible in person, has unknown whereabouts, or declines in-person contact. 
 
- (e) The Department may photograph, or cause to have photographed, any alleged victim for the purposes of preserving evidence of the alleged victim's condition observed at the time of the investigation. The photographs shall be considered records and subject to confidentiality rules. 
+ (B) Substantive safety concerns exist for either the alleged victim or the APS worker, or 
 
- (f) Gather and include evidence relevant to determining the conduct of any alleged perpetrators and the severity of the risk or outcome to the alleged victim. 
+ (C) Law enforcement request. 
 
- (g) Create additional investigatory aids, such as maps or drawings that may aid in proving or disproving the allegations. 
+ (d) Alleged perpetrators must be interviewed unannounced and in person, face-to-face, and be advised of their status as an alleged perpetrator and the nature of the allegation, unless a deviation is applicable. Deviations from these requirements may be approved when: 
 
- (h) Maintain a record of interviews and evidentiary review, in notes, recordings, records, photographs, scanned documents, or other appropriate means. 
+ (A) The alleged perpetrator is not accessible in person, has unknown whereabouts, or declines in-person contact. 
 
- (i) Determine the facts of the case based on a fair and objective review of the available relevant evidence. 
+ (B) Substantive safety concerns exist for either the alleged victim or the APS worker, or 
 
- (j) Conclude whether the preponderance of the evidence indicates whether abuse or self-neglect is substantiated or unsubstantiated, that the evidence is inconclusive, or that the investigation will be closed administratively without a determination. 
+ (C) Law enforcement request. 
 
- (5) Investigations must be documented and closed in the Centralized Abuse Management (CAM) system. 
+ (e) Obtaining and reviewing all available evidence relevant to reaching a finding, including any information that exists to establish the severity of the incident under investigation. 
 
- (6) The local office must complete community investigations on or before 120 days from date of screening decision (unless delayed by a concurrent criminal investigation or otherwise by policy) and prepare a final report that includes, but is not limited to, the following information: 
+ (f) Photographing, or requesting to have photographed, any alleged victim for the purposes of preserving evidence of the alleged victim's condition observed at the time of the investigation, with the alleged victim’s consent. Any photographs taken must be considered records and subject to confidentiality laws. 
 
- (a) The dates, locations, and description of the initial reported abuse. 
+ (g) Gathering and including evidence relevant to determining the conduct of any alleged perpetrators and the severity of the risk or outcome to the alleged victim. 
 
- (b) The date that the investigation was commenced and completed, and by whom. 
+ (h) Creating additional investigatory aids, such as maps or drawings that may aid in proving or disproving the allegations. 
 
- (c) Characteristics of the alleged victim including identified language, race, and ethnicity. 
+ (i) Entering or uploading all evidence collected during an investigation, including, but not limited to, interviews, observations, and documents, to CAM by the end of ten Business Days following the day it was obtained, or sooner as needed to support emergency regulatory or law enforcement actions. 
 
- (d) Relationship of the alleged victim to the reporter, witnesses, and any alleged perpetrators. 
+ (j) Determining the facts of the investigation based on a fair and objective review of all available relevant evidence. 
 
- (e) A statement of the specific allegations investigated. 
+ (k) Concluding whether the preponderance of the evidence indicates that abuse or self-neglect is substantiated or unsubstantiated, that the evidence is inconclusive, or that the investigation will be administratively closed without an evidence-based conclusion. 
 
- (f) The statements of all parties interviewed regarding the allegations. 
+ (5) RECORDING INTERVIEWS. 
 
- (g) A description of the documents and records reviewed during the investigation, summarizing their content to the extent necessary to explain their relevance to the investigation and support the findings of fact. 
+ (a) Interviews in APS investigations may be recorded (audio or video) by APS staff when verbal notice is provided to the interviewee and all participants. Verbal permission must be requested prior to recording. If permission is granted, re-confirm the permission with all participants on the recording. 
 
- (h) A summary of any direct observations by the investigator that are relevant to the investigation and its findings. 
+ (b) The interview must not be recorded if the interviewee declines to be recorded. 
 
- (i) A statement of the factual basis for any findings and a summary of the findings made as a result of the investigation, including attributions to witness statements, documents, or observations that support each finding of fact. 
+ (c) APS staff must use an agency-approved recording device to record an APS interview. 
 
- (j) A conclusion. 
+ (d) APS staff must also allow interviewees to record interviews when requested. 
 
- (k) A summary of protective services offered to the alleged victim, with outcomes, if known. 
+ (6) INVESTIGATIVE COMPLETION TIMELINES. 
 
- (l) A summary of referrals to other agencies or authorities resulting from the investigation, with outcomes, if known. 
+ (a) Timelines for completing APS investigative activities begin from the date of the screening decision. 
 
- (m) Reasons for any deviations from required timelines or standard practices. 
+ (b) The end of APS investigative activities is captured when the investigation completion date field in CAM is completed. 
 
- (7) When a community complaint investigation has been completed, the alleged victim and the alleged perpetrators may be informed (verbally, unless notification in writing is requested) that: 
+ (c) The timeline for completion of Community APS investigative activities is 120 Business Days. 
 
- (a) There was an allegation of abuse or self-neglect and the type of abuse or self-neglect being investigated. 
+ (7) Allowable deviations for investigative timelines are: 
 
- (b) Appropriate action is being taken. 
+ (a) A critical witness has been identified and additional time is needed to interview them. 
 
- (c) The outcome of the investigation as one of the following: 
+ (b) Additional time is needed for forensic consultation. 
 
- (A) No abuse or self-neglect was found (unsubstantiated). 
+ (c) Coordination with law enforcement causing a delay. 
 
- (B) Abuse or self-neglect was found (substantiated). 
+ (d) Additional time is needed to coordinate with another investigative agency. 
 
- (C) The investigation was 'inconclusive'. 
+ (e) Safety concerns for a victim or an APS worker are causing a delay (or delays). 
 
- (D) The investigation was closed without a determination of whether abuse or self-neglect occurred (Administrative Closure). 
+ (f) Reassignment of investigation. 
 
- (8) When the community investigation is closed, the local office must retain case records for a period of 15 years after last activity. Final community APS records are maintained and distributed by the local office, as appropriate. 
+ (8) Timeline deviations must not be used for overall difficulty in meeting timelines due to the volume of referrals or staffing issues. 
 
- (9) The Department must collect statewide data on all aspects of Adult Protective Services as specified by Department policy and procedure. As reasonably requested, the local offices shall provide data not otherwise available through centralized Department data systems. 
+ (9) Timeline deviations must be approved by a supervisor and documented in CAM with enough case specific detail to explain the reason for the deviation. 
 
+ (10) When a Community APS investigation has been through all final review processes and has been marked as “Final” (“finalized”) in CAM, notifications may occur: 
+
+ (a) For all finalized cases, the local office may inform the alleged victim of the outcome verbally, unless notification in writing is requested. 
+
+ (b) For substantiated cases, all notifications to alleged perpetrators are done by Central APS as described in OAR 411-020-0105. 
+
+ (c) Local offices may inform the alleged perpetrator of unsubstantiated, inconclusive, and administratively closed outcomes verbally (or in writing if requested) once a case is finalized in CAM. 
+
+ (11) When the investigation is finalized, the case records are maintained in CAM for a period of 15 years after last activity. 
  
  
  
@@ -188,6 +197,21 @@
  Statutes/Other Implemented:  ORS 124.050 - 124.095, 409.010, 410.020, 410.040, 410.070, 411.060, 411.116, 443.500 & 443.767 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ APD 25-2026, amend filed 09/30/2026, effective 10/15/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -306,44 +330,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

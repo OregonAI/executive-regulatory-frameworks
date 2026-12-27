@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 12/27/2026. 
- 
- 
  
  
  
@@ -86,24 +83,26 @@
  Department of Consumer and Business Services 
  Building Codes Division - Chapter 918 
  
- 
- 
- 
  Division 674 PREFABRICATED CONSTRUCTION 
- 918-674-0620 
- Revisions to Approved Plans
  
+ 
+ 
+ 
+ 
+ 
+ 918-674-0620 
+ 
+ Revisions to Approved Plans
  
  (1) When a manufacturer intends to revise any portion of a division-approved plan, or when a change is required by the division, the manufacturer must comply with the following: 
 
- (a) Revised plans must be submitted with a division-approved application form along with the plan review fee established in OAR 918-674-0730. 
+ (a) Revised plans must be submitted with a division-approved application form along with the plan review fee established in OAR 918-674-0740. 
 
  (b) Include a cover letter explaining the revisions along with the revised plan pages and any other associated construction documents for division review. Unless otherwise required, only the revised plan pages need to be submitted. Changes on the plan pages must be clearly identified. 
 
- (c) If the manufacturer submits an entire plan package, the submission will be treated as a full comprehensive plan review. This may require additional plan review time and may require additional plan review fees to be submitted as established in OAR 918-674-0730. 
+ (c) If the manufacturer submits an entire plan package, the submission will be treated as a full comprehensive plan review. This may require additional plan review time and may require additional plan review fees to be submitted as established in OAR 918-674-0740. 
 
  (2) Any construction related to a plan revision must be inspected as required in applicable Oregon adopted specialty code prior to any work being covered. Any costs or delays associated with opening concealed construction for the purposes of determining code compliance is the responsibility of the manufacturer, building owner, or applicant. 
-
  
  
  
@@ -114,6 +113,21 @@
  Statutes/Other Implemented:  ORS 455.110 & ORS 455.705 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ BCD 15-2026, amend filed 09/30/2026, effective 10/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -167,44 +181,6 @@ DC 9-1982, f. & cert. ef. 3-1-82, Renumbered from 814-050-0090
  
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

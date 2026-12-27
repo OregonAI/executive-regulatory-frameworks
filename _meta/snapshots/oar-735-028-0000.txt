@@ -80,18 +80,19 @@
  
  
  
- 
  Department of Transportation 
  Driver and Motor Vehicle Services Division - Chapter 735 
  
- 
- 
- 
  Division 28 ODOMETERS 
+ 
+ 
+ 
+ 
+ 
+ 
  735-028-0000 
- Definitions Relating to Odometer Disclosures
  
- 
+ Definitions Relating to Odometer Disclosures 
  As used in OAR 735-028-0000 through 735-028-0100 the following terms apply: 
 
  (1) “Actual Mileage” means the distance a vehicle has traveled while in operation. 
@@ -106,7 +107,7 @@
 
  (6) “Odometer Reading” means the mileage indicated on the odometer, excluding any tenths of a mile or kilometer. 
 
- (7) “Odometer Disclosure” is a written statement required by state or federal law upon a transfer of an interest in motor vehicle, which contains: 
+ (7) “Odometer Disclosure” is a statement required by state or federal law upon a transfer of an interest in motor vehicle, which contains: 
 
  (a) A vehicle description, the odometer reading and a certification as to whether, to the best of the person's knowledge, the reading reflects the actual mileage, mileage in excess of the designed mechanical limit or does not reflect actual mileage; and 
 
@@ -116,8 +117,11 @@
 
  (9) “Nonconforming Title” means a certificate of title issued by any state that does not contain spaces for odometer information required under 49 CFR, Part 580. Any Oregon title issued prior to January 1, 1992, is a nonconforming title. 
 
- (10) “Secure Form” refers to an odometer disclosure and reassignment form or a power of attorney form that includes odometer information, issued by DMV or another jurisdiction that meets or exceeds federal requirements on form and content. The forms incorporate security features to deter and detect counterfeiting or unauthorized reproduction, and make alterations visible to the naked eye. 
+ (10) “Secure Form” refers to an odometer disclosure and reassignment form or a power of attorney form that includes odometer information, issued by DMV or another jurisdiction that meets or exceeds federal requirements on form and content, and: 
 
+ (a) When issued or submitted in a paper format, incorporates security features that deter and detect counterfeiting or unauthorized reproduction, and makes any alterations visible to the naked eye. 
+
+ (b) When issued or submitted electronically, provides security by means of an electronic signature, as defined in ORS 84.004. 
  
  
  
@@ -128,6 +132,21 @@
  Statutes/Other Implemented:  ORS 803.102, 803.120, 803.122, 803.124, 803.126 & 49 CFR Part 580 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DMV 26-2026, amend filed 08/13/2026, effective 09/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -246,44 +265,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

@@ -76,34 +76,34 @@
  
  
  
-   Temporary rule language in effect until 11/11/2026. 
- 
- 
  
  
  
  
  Oregon Health Authority 
- Health Systems Division: Behavioral Health Services - Chapter 309 
- 
- 
- 
+ Behavioral Health Services - Chapter 309 
  
  Division 45 BEHAVIORAL HEALTH AGENCY WITH CHOICE 
- 309-045-1020 
- Application for Licensure 
  
- (1) An entity or organization that establishes, conducts, or represents itself to the public as an Agency with Choice or as providing a self-directed service delivery model to “individuals” defined in OAR 410-173-0005 , must be licensed as an Agency with Choice by the Authority. 
+ 
+ 
+ 
+ 
+ 
+ 309-045-1020 
+ 
+ Application for Licensure 
+ (1) An entity or organization that establishes, conducts, or represents itself to the public as an Agency with Choice or as providing a self-directed service delivery model to “individuals” defined in OAR 410-173-0005, must be licensed as an Agency with Choice by the Authority. 
 
  (2) Each applicant must submit a written application, provided by the Division for a license to operate an Agency with Choice. The application is not complete until all information required to make a decision is received by the Division. The Division will notify the applicant within seven days if the application is found to be incomplete. If an applicant does not provide the missing information, the application will be voided 60 days after initial receipt by the Division. 
 
  (3) The application must include all required information and documentation as specified by the Division including, but not limited to: 
 
- (a) The application form must be signed and dated by the applicant’s legally authorized representative; 
+ (a) The application form must be signed and dated by the applicant’s legally authorized representative. 
 
  (b) Comprehensive description of the Agency with Choice, services offered, supports delivered, administrative control, and lines of authority and responsibility from the licensee to the individual level; 
 
- (c) Identification of any person, including owners and partners, with a financial interest representing more than five percent of ownership in the applicant. Identification includes the person’s name, role, date of birth, and, where applicable, social security number. The person’s date of birth and social security number shall be withheld from public viewing. For an Agency with Choice managed by a Board of Directors, the Authority is required under 42 USC §405(c)(2)(C)(i) (United States Code), 42 CFR §455.104 (United States Code of Federal Regulation) and 26 CFR §301-6109-1 to obtain a social security number and date of birth for each board member; 
+ (c) Identification of any person, including owners and partners, with a financial interest representing more than five percent of ownership in the applicant. Identification includes the person’s name, role, date of birth, and, where applicable, social security number. The person’s date of birth and social security number shall be withheld from public viewing. For an Agency with Choice managed by a Board of Directors, the Authority is required under 42 USC §405(c)(2)(C)(i) (United States Code), 42 CFR §455.104 (United States Code of Federal Regulation) and 26 CFR §301-6109-1 to obtain a social security number and date of birth for each board member. 
 
  (d) Completed background check request forms for the applicant(s), administrator, and for each person with five percent or more incident of ownership, regardless of the person's effect on the operation of the agency; 
 
@@ -115,7 +115,7 @@
 
  (C) Any other method satisfactory to the Division. 
 
- (f)   Prior to initial licensure or renewal of licensure, the provider and each owner, as defined in ORS 60.470, that has at least 20 percent ownership interest of a program must: 
+ (f) Prior to initial licensure or renewal of licensure, the provider and each owner, as defined in ORS 60.470, that has at least 20 percent ownership interest of a program must: 
 
  (A) Certify in writing, under penalty of perjury, that to the best of the person’s knowledge the provider or owner is not in violation of any tax laws described in ORS 305.380; and  
 
@@ -157,7 +157,7 @@
 
  (10) Applicants must comply with ORS 652.220 and must not unlawfully discriminate against an employee in the payment of wages or other compensation for work of comparable character based on an employee’s membership in a protected class. 
 
- (11) Applicants must comply with ORS 656.017 and provide workers compensation insurance coverage for those workers, unless they meet the requirement for an exemption under ORS 656.126(2) . 
+ (11) Applicants must comply with ORS 656.017 and provide workers compensation insurance coverage for those workers, unless they meet the requirement for an exemption under ORS 656.126(2). 
 
  (12) The Division may deny or not renew the license if an applicant fails to provide complete, accurate, and truthful information during the application, licensing or renewal processes. 
 
@@ -168,7 +168,6 @@
  (15) No Agency with Choice may use the term “in-home care agency” in its advertising, publicity, or any other form of communication. 
 
  (16) A cost report may be required earlier than annually if there is a change of ownership or termination of the Agency with Choice’s license. 
-
  
  
  
@@ -179,6 +178,21 @@
  Statutes/Other Implemented:  ORS 430.731 & Oregon Law 2024, Chapter 37 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ BHS 27-2026, amend filed 11/06/2026, effective 11/06/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -210,44 +224,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

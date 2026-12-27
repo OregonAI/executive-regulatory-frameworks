@@ -80,17 +80,19 @@
  
  
  
- 
  Oregon Health Authority 
  Health Systems Division: Medical Assistance Programs - Chapter 410 
  
- 
- 
- 
  Division 120 MEDICAL ASSISTANCE PROGRAMS 
- 410-120-1360 
- Requirements for Financial, Clinical and Other Records
  
+ 
+ 
+ 
+ 
+ 
+ 410-120-1360 
+ 
+ Requirements for Financial, Clinical and Other Records
  
  (1) The Authority shall analyze, monitor, audit, and verify the accuracy and appropriateness of payment, utilization of services, medical necessity, medical appropriateness, quality of care, and access to care of the Medical Assistance Programs and the Children's Health Insurance Program. 
 
@@ -157,7 +159,6 @@
  (5) Failure to comply with requests for documents within the specified time-frames means that the records subject to the request may be deemed by the Authority not to exist for purposes of verifying appropriateness of payment, medical appropriateness, the quality of care, and the access to care in an audit or overpayment determination may subject the provider to possible denial or recovery of payments made by the Division or to sanctions. 
 
  [Publications: Publications referenced are available from the agency.] 
-
  
  
  
@@ -168,6 +169,21 @@
  Statutes/Other Implemented:  ORS 414.025, 414.065, 414.115, 414.125, 414.135 & 414.145 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DMAP 56-2026, amend filed 12/16/2026, effective 01/01/2027 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -222,44 +238,6 @@ PWC 683, f. 7-19-74, cert. ef. 8-11-74
  
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 10/04/2026. 
- 
- 
  
  
  
@@ -86,13 +83,16 @@
  Department of Consumer and Business Services 
  Workers' Compensation Division - Chapter 436 
  
- 
- 
- 
  Division 60 CLAIMS ADMINISTRATION 
- 436-060-0010 
- Employer Responsibilities
  
+ 
+ 
+ 
+ 
+ 
+ 436-060-0010 
+ 
+ Employer Responsibilities
  
  (1) General. A subject employer must accept notice of a claim for workers’ compensation benefits from a worker or the worker’s attorney under ORS 656.265. 
 
@@ -147,7 +147,6 @@
  (b) Intentionally or repeatedly pays compensation instead of reporting claims or accidents that may result in a compensable injury to its insurer. 
 
  (6) Worker’s right to choose medical service provider. The worker may choose a medical service provider or attending physician under ORS 656.245, 656.260, OAR 436-010 and 436-015. Except as provided under ORS 656.260 and OAR 436-015, if an employer restricts the worker’s choice of medical service provider the director may impose a civil penalty of up to $2,000. 
-
  
  
  
@@ -158,6 +157,21 @@
  Statutes/Other Implemented:  ORS 656.745, 656.245, 656.260, 656.262 & 656.265 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ WCD 4-2026, amend filed 09/09/2026, effective 10/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -264,44 +278,6 @@ WCD 1-1980, f. & cert. ef. 1-11-80
  
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

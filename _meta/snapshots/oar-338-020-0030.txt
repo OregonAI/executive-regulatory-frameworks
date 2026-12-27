@@ -80,21 +80,23 @@
  
  
  
- 
  Oregon Health Authority 
  Health Licensing Office, Environmental Health Registration Board - Chapter 338 
  
- 
- 
- 
  Division 20 CONTINUING EDUCATION FOR ENVIRONMENTAL HEALTH SPECIALISTS AND WASTE WATER SPECIALISTS 
- 338-020-0030 
- Continuing Education Requirements
  
+ 
+ 
+ 
+ 
+ 
+ 338-020-0030 
+ 
+ Continuing Education Requirements
  
  (1) To maintain registration, environmental health specialists and waste water specialists must complete 10 hours of continuing education every registration year. 
 
- (2) Continuing education hours in excess of those required for the one-year reporting period cannot not be carried forward or used to reinstate an inactive registration. 
+ (2) Continuing education hours in excess of those required for the one-year reporting period cannot be carried forward or used to reinstate an inactive registration. 
 
  (3) Each registrant must report compliance with the continuing education requirement through attestation on the registration renewal document. Registrants are subject to OAR 338-020-0050 pertaining to periodic audit of continuing education. 
 
@@ -105,7 +107,6 @@
  (6) Continuing education requirements remain in effect during the time the registration is inactive. If an inactive registration is renewed, the holder must attest to having fulfilled all continuing education hours required during the inactive period. 
 
  (7) Records of attendance must be maintained for four years. 
-
  
  
  
@@ -116,6 +117,21 @@
  Statutes/Other Implemented:  ORS 676.560, ORS 700.005-700.240, ORS 700.995 & Senate Bill 844 (2025) 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ EHRB 3-2026, amend filed 10/06/2026, effective 10/19/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -225,44 +241,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

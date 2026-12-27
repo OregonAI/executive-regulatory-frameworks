@@ -80,17 +80,19 @@
  
  
  
- 
  Oregon Health Authority 
  Health Systems Division: Medical Assistance Programs - Chapter 410 
  
- 
- 
- 
  Division 123 DENTAL/DENTURIST SERVICES 
- 410-123-1060 
- Definitions and Acronyms
  
+ 
+ 
+ 
+ 
+ 
+ 410-123-1060 
+ 
+ Definitions and Acronyms
  
  The acronyms and definitions within this rule specifically pertain to dental services. This rule does not include an exhaustive list of acronyms and definitions that apply to dental services. All Authority rules are intended to be used in conjunction with the General Rules for Oregon Health Plan (OHP) OAR 410 division 120 and the OAR 410 division 141. Other acronyms and definitions that apply to dental services are found in OARs 410-141-3500, 410-120-0000, 410-200-0015, and Chapter 410, Division 130. 
 
@@ -287,7 +289,6 @@
  (80) “Veterans Dental Program” is a dental-only enrollment type under the Oregon Health Plan (OHP) as defined in OAR 410-200-0450. 
 
  (81) "Young Adults with Special Health Care Needs (YSHCN)” is a benefit eligibility program as defined in OAR 410-200-0455. 
-
  
  
  
@@ -298,6 +299,21 @@
  Statutes/Other Implemented:  ORS 414.065 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DMAP 59-2026, amend filed 12/17/2026, effective 01/01/2027 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -452,44 +468,6 @@ HR 3-1994, f. & cert. ef. 2-1-94
  
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

@@ -80,17 +80,19 @@
  
  
  
- 
  Oregon Health Authority 
  Public Health Division - Chapter 333 
  
- 
- 
- 
  Division 61 DRINKING WATER 
- 333-061-0060 
- Plan Submission and Review Requirements
  
+ 
+ 
+ 
+ 
+ 
+ 333-061-0060 
+ 
+ Plan Submission and Review Requirements
  
  (1) Plan Submission: 
 
@@ -112,7 +114,7 @@
 
  (d) Prior to drilling a well, a site plan shall be submitted which shows the site location, topography, drainage, surface water sources, specifications for well drilling, location of the well relative to sanitary hazards, dimensions of the area reserved to be kept free of potential sources of contamination, evidence of ownership or control of the reserve area and the anticipated depth of the aquifer from which the water is to be derived. The Authority will review well reports from the area and in consultation with the local watermaster and the well constructor as appropriate will recommend the depth of placement of the casing seal. After the well is drilled, the following documents shall be submitted to the Authority for review and approval: Well driller's report, report of the pump test which indicates that the well has been pumped for a sufficient length of time to establish the reliable yield of the well on a sustained basis, including data on the static water level, the pumping rate(s), the changes in drawdown over the duration of the test, the rate of recovery after the pump was turned off, reports on physical, chemical and microbiological quality of the well water, performance data on the well pump, a plan of the structure for protecting above-ground controls and appurtenances, and a plan showing how the well will be connected to the water system. (See OAR 333-061-0050(2)). 
 
- (e) Any community, non-transient non-community (NTNC), or transient non-community (TNC) water system where treatment for surface water or groundwater under the influence of surface water is applied, and where the water supplier desires to make a significant change to its disinfection treatment process as defined by paragraphs (1)(e)(A) through (1)(e)(D) of this rule, water suppliers are required to develop a disinfection profile and calculate a disinfection benchmark according to OAR 333-061-0036(4)(e). The water system must consult with and provide any additional information requested by the Authority prior to making such a change. The water system must develop a disinfection profile for Giardia lamblia and viruses, calculate a disinfection benchmark, describe the proposed change in the disinfection process, and analyze the effect(s) of the proposed change on current levels of disinfection according to the U.S. EPA Disinfection Profiling and Benchmarking Guidance Manual or the U.S. EPA LT1-ESWTR Disinfection Profiling and Benchmarking Technical Guidance Manual and submit the information to the Authority for review and approval. Significant changes to the disinfection treatment process include: 
+ (e) Any community, non-transient non-community (NTNC), or transient non-community (TNC) water system where treatment for surface water or groundwater under the influence of surface water is applied, and where the water supplier desires to make a significant change to its disinfection treatment process as defined by paragraphs (1)(e)(A) through (1)(e)(D) of this rule, water suppliers are required to develop a disinfection profile and calculate a disinfection benchmark according to OAR 333-061-0036(4)(l). The water system must consult with and provide any additional information requested by the Authority prior to making such a change. The water system must develop a disinfection profile for Giardia lamblia and viruses, calculate a disinfection benchmark, describe the proposed change in the disinfection process, and analyze the effect(s) of the proposed change on current levels of disinfection according to the U.S. EPA Disinfection Profiling and Benchmarking Guidance Manual or the U.S. EPA LT1-ESWTR Disinfection Profiling and Benchmarking Technical Guidance Manual and submit the information to the Authority for review and approval. Significant changes to the disinfection treatment process include: 
 
  (A) Changes to the point of application: 
 
@@ -181,13 +183,9 @@
  (iii) The mitigation plan may encompass a 50-year planning horizon and include recommendations to minimize water loss from each critical facility, capital improvements or recommendations for further study or analysis. 
 
  (b) The implementation of any portion of a water system master plan must be consistent with OAR 333-061 (Public Drinking Water Systems, Oregon Health Authority), OAR 660-011 (Public Facilities Planning, Department of Land Conservation and Development) and OAR 690-086 (Water Management and Conservation Plans, Water Resources Department). 
-
  
  
- 
- 
- 
- [ED. NOTE: To view attachments referenced in rule text, click here for PDF copy.] 
+ [ED. NOTE: To view attachments referenced in rule text, click here to view rule.] 
  
  
  
@@ -197,6 +195,21 @@
  Statutes/Other Implemented:  ORS 448.131 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ PH 34-2026, minor correction filed 10/26/2026, effective 10/26/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -542,44 +555,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

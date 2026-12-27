@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 10/19/2026. 
- 
- 
  
  
  
@@ -86,13 +83,16 @@
  Chapter 736 
  
  
- 
- 
- 
  Division 149 GENERAL PROVISIONS RELATED TO PUBLIC CONTRACTS FOR CONSTRUCTION SERVICES 
- 736-149-0245 
- Modification or Cancellation of Solicitation Process 
  
+ 
+ 
+ 
+ 
+ 
+ 736-149-0245 
+ 
+ Modification or Cancellation of Solicitation Process 
  (1) Modification: The department may modify or cancel a solicitation document as follows: 
 
  (a) Modification Issuance: Any changes to the solicitation document will be by written addenda. 
@@ -107,10 +107,7 @@
 
  (b) The department will document reasons for cancellations in its files. 
 
- (c) The department will retain any proposal it receives in accordance with applicable law. The department will not return offers unless explicitly requested by the offeror 
-
-   
-
+ (c) The department will retain any proposal it receives in accordance with applicable law. The department will not return offers unless explicitly requested by the offeror. 
  
  
  
@@ -128,6 +125,21 @@
  
  
  
+ PRD 8-2026, adopt filed 10/01/2026, effective 10/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
  PRD 2-2026, temporary adopt filed 04/23/2026, effective 04/24/2026 through 10/19/2026 
  
  
@@ -137,44 +149,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

@@ -79,26 +79,28 @@
  
  
  
- 
  Department of Environmental Quality 
  Chapter 340 
  
  
- 
- 
- 
  Division 210 STATIONARY SOURCE NOTIFICATION REQUIREMENTS 
- 340-210-0240 
- Notice of Construction and Approval of Plans: Construction Approval 
  
+ 
+ 
+ 
+ 
+ 
+ 340-210-0240 
+ 
+ Notice of Construction and Approval of Plans: Construction Approval 
  
  (1) Approval to Construct: 
 
  (a) For Type 1 changes: 
 
- (A) Under OAR 230-210-0225(1)(b), the owner or operator of a source may proceed with the construction or modification immediately after notifying DEQ. 
+ (A) Under OAR 340-210-0225(1)(b), the owner or operator of a source may proceed with the construction or modification immediately after notifying DEQ. 
 
- (B) Under OAR 230-210-0225(1)(a), the owner or operator of a source may proceed with the construction or modification immediately after notifying DEQ unless they request confirmation that the proposed construction or modification qualifies as a Type 1 change. DEQ has 30 calendar days from receipt of the written request, with a complete notice application, to provide written approval of the proposed construction or modification, or notify the owner or operator in writing that the proposed construction or modification does not qualify as a Type 1 change. 
+ (B) Under OAR 340-210-0225(1)(a), the owner or operator of a source may proceed with the construction or modification immediately after notifying DEQ unless they request confirmation that the proposed construction or modification qualifies as a Type 1 change. DEQ has 30 calendar days from receipt of the written request, with a complete notice application, to provide written approval of the proposed construction or modification, or notify the owner or operator in writing that the proposed construction or modification does not qualify as a Type 1 change. 
 
  (b) For Type 2 changes, the owner or operator of a source may proceed with the construction or modification 60 calendar days after DEQ receives the complete notice application and fees required in OAR 340-210-0230 or on the date that DEQ approves the proposed construction or modification in writing, whichever is sooner, unless DEQ notifies the owner or operator in writing that the proposed construction or modification does not qualify as a Type 2 change. 
 
@@ -110,7 +112,7 @@
 
  (d) For Type 4 changes, the owner or operator of a source must obtain either a Construction ACDP or a new or modified Standard ACDP in accordance with OAR chapter 340, division 216 before proceeding with the construction or modification. 
 
- (2) Upon DEQ approval, the owner or operator of a source must construct or modify and operate the source in accordance with the approved plans and specifications, including any corrections or revisions approved by DEQ, previously submitted in the application required under OAR 340-210-0230. 
+ (2) Upon DEQ approval, the owner or operator of a source must construct or modify and operate the source in accordance with the approved plans and specifications, including any corrections or revisions approved by DEQ, previously submitted in the application required under OAR 340- 210-0230. 
 
  (3) Approval to construct or modify does not relieve the owner or operator of a source of the obligation of complying with applicable requirements. 
 
@@ -145,7 +147,6 @@
  (7) Hearing. An owner or operator of a source against whom an order prohibiting construction or modification is directed may request a contested case hearing within 20 days from the date of mailing the order. The request must be in writing, state the grounds for hearing, and be mailed to the Director of DEQ. The hearing will be conducted pursuant to the applicable provisions of ORS chapter 183 and OAR chapter 340, division 11. 
 
  [NOTE: This rule is included in the State of Oregon Clean Air Act Implementation Plan that EQC adopted under OAR 340-200-0040.] 
-
  
  
  
@@ -156,6 +157,21 @@
  Statutes/Other Implemented:  ORS 468A. 025, 468A.035, 468A.040, 468A.050, 468A.055, 468A.070 & 468A.310 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DEQ 12-2026, amend filed 10/13/2026, effective 10/14/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -211,44 +227,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

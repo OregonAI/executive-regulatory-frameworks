@@ -79,24 +79,26 @@
  
  
  
- 
  Oregon Racing Commission 
  Chapter 462 
  
  
- 
- 
- 
  Division 160 HORSE MEDICATION AND MISCELLANEOUS PROVISIONS 
- 462-160-0130 
- Medications and Prohibited Substances
  
+ 
+ 
+ 
+ 
+ 
+ 462-160-0130 
+ 
+ Medications and Prohibited Substances
  
  (1) No horse may be administered any substance, other than foods, by any route or method less than 24 hours before the original post time for the race in which the horse is entered except furosemide (by the manner described in these rules) unless approved by a commission veterinarian: 
 
  (a) Any licensee of the commission, including veterinarians, found to be responsible for the improper or intentional administration of any drug resulting in a positive test may, after proper notice and hearing, be subject to the same penalties set forth for the licensed trainer; 
 
- (b) The licensed trainer is responsible for notifying the licensed owner, veterinarian or any other licensed party involved in a positive laboratory finding of any hearings and any resulting action. In addition their presence may be required at any and all hearings relative to the case; 
+ (b) The licensed trainer is responsible for notifying the licensed owner, veterinarian or any other licensed party involved in a positive laboratory finding of any hearings and any resulting action. In addition, their presence may be required at any and all hearings relative to the case; 
 
  (c) Any veterinarian found to be involved in the administration of any drug with an RCI Classification of 1, 2, or 3, involved in a prohibited practice as outlined in OAR 462-160-0120, or involved in an ORS 462 violation shall be referred to the State Licensing Board of Veterinary Medicine for consideration of further disciplinary action and/or license revocation. This is in addition to any penalties issued by the stewards or the commission; 
 
@@ -122,7 +124,7 @@
 
  (a) No person on association grounds where horses are lodged or kept, excluding licensed veterinarians and licensed veterinary technician,  shall have in or upon association grounds which that person occupies or has the right to occupy, or in that person's personal property or effects or vehicle in that person's care, custody or control, a drug, medication, chemical, foreign substance or other substance that is prohibited in a horse on a race day unless the product is labeled in accordance with this subsection; 
 
- (b) Any drug or medication which is used or kept on association grounds and which, by federal or state law, requires a prescription must have been validly prescribed by a duly licensed veterinarian, and in compliance with the applicable state statutes. All such allowable medications must have a prescription label which is securely attached and clearly ascribed to show the following: 
+ (b) Any drug or medication which is used or kept on association grounds and which, by federal or state law, requires a prescription must have been validly prescribed by a duly licensed veterinarian, and in compliance with the applicable state Statutes. All such allowable medications must have a prescription label which is securely attached and clearly ascribed to show the following: 
 
  (A) The name of the product; 
 
@@ -152,7 +154,7 @@
 
  (b) Any horse shall be subject to having a blood and/or urine sample(s) taken at the direction of a commission veterinarian to determine the quantitative NSAID level(s) and/or the presence of other drugs which may be present in the blood or urine sample(s); 
 
- (c) If the same horse has three (3) overages of any NSAID during a 365 day period a commission veterinarian may rule the horse off all NSAIDs for a period of one year (365 days); 
+ (c) If the same horse has three (3) overages of any NSAID during a 365-day period a commission veterinarian may rule the horse off all NSAIDs for a period of one year (365 days); 
 
  (d) Stacking violation may occur when two or more non-steroidal anti-inflammatory drugs are present at detectable levels. 
 
@@ -214,9 +216,9 @@
 
  (A) First incident — 14 days; 
 
- (B) Second incident within 365 day period — 30 days; 
+ (B) Second incident within 365-day period — 30 days; 
 
- (C) Third incident within 365 day period — 180 days; 
+ (C) Third incident within 365-day period — 180 days; 
 
  (D) Fourth incident within 365-day period — barred for racing lifetime. 
 
@@ -343,7 +345,6 @@
  (a) The use of Clenbuterol shall be permitted under the following conditions: A test sample shall not exceed 2 picograms/milliliter (ml) of Clenbuterol in the blood or serum or 140 pg/ml in urine. 
 
  (b) Notwithstanding (11)(a), the use of Clenbuterol, albuterol, zilpateral, ractopamine or any analogues thereof in American Quarter Horse racing at recognized race tracks in Oregon is prohibited. All horses entering an official Quarter Horse race will be subject to testing by any biologic method including but not limited to hair, blood and urine. 
-
  
  
  
@@ -354,6 +355,21 @@
  Statutes/Other Implemented:  ORS 462.270 & 462.415 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ RC 24-2026, minor correction filed 08/18/2026, effective 08/18/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -535,44 +551,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

@@ -80,17 +80,19 @@
  
  
  
- 
  Department of Transportation 
  Rail Division - Chapter 741 
  
- 
- 
- 
  Division 30 STANDARDS TO DETERMINE PROJECT ELIGIBILITY AND APPLICATION PROCECURES FOR SHORTLINE RAILROAD REHABILITATION TAX CREDITS 
- 741-030-0050 
- Preliminary Certification Review and Calculation of Potential Tax Credit 
  
+ 
+ 
+ 
+ 
+ 
+ 741-030-0050 
+ 
+ Preliminary Certification Review and Calculation of Potential Tax Credit 
  (1) Project applications will be reviewed for compliance with the requirements of ORS 315.591 - 315.603 and the administrative rules of Chapter 741, Division 30. Upon receipt of an application for preliminary certification, the Department will determine whether the proposed project is eligible for a Short Line Railroad Rehabilitation Tax credit. 
 
  (2) No later than 60 days after receipt of an application for preliminary certification, the Department will: 
@@ -103,16 +105,32 @@
 
  (3) The department will use the procedure provided in ORS 315.595 to calculate the potential amount of the tax credit when issuing a preliminary certification. The department will use the tax credit allocation method provided in ORS 315.595 if the total amount of potential tax credits exceeds the total amount of potential tax credits allowed for any biennium. 
 
+ (4) Because one biennium ends on June 30 of an odd-numbered year, and the new biennium begins on July 1, the preliminary certification may distinguish the amount of eligible tax credit for the first half of the odd-numbered year and the amount of eligible tax credit for the second half of that year. 
  
  
  
  
- Statutory/Other Authority:  ORS 184.619, 823.011, 315.593 & 315.597 
+ Statutory/Other Authority:  ORS 184.619, 315.593, 315.597 & 823.011 
  
  
  Statutes/Other Implemented:  ORS 315.591 - 315.603 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ RD 1-2026, amend filed 08/13/2026, effective 08/13/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -189,44 +207,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

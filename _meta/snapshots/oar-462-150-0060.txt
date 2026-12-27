@@ -79,18 +79,20 @@
  
  
  
- 
  Oregon Racing Commission 
  Chapter 462 
  
  
- 
- 
- 
  Division 150 HORSE RACING REQUIREMENTS AND PROCEDURES 
- 462-150-0060 
- Weighing Out; Equipment; Paddock Procedures
  
+ 
+ 
+ 
+ 
+ 
+ 462-150-0060 
+ 
+ Weighing Out; Equipment; Paddock Procedures
  
  (1) All jockeys in a race must be weighed out by the clerk of scales prior to going to the paddock for that race. 
 
@@ -120,11 +122,11 @@
 
  (C) Minimum diameter of the shaft of three-eighths inch; and 
 
- (D) Shaft contact area must be smooth, with no protrusions or raised surface, and covered by shock absorbing material that gives a compression factor of at least one-millimeter throughout its circumference. 
+ (D) Shaft contact area must be smooth, with no protrusions or raised surface, and covered by shock absorbing material that gives a compression factor of at least one millimeter throughout its circumference. 
 
  (d) The flap is the only allowable attachment to the shaft and must meet these specifications: 
 
- (A) Length beyond the end of the shaft a maximum of one inch; 
+ (A) Length beyond the end of the shaft is a maximum of one inch; 
 
  (B) Width a minimum of 0.8 inch and a maximum of 1.6 inches;  
 
@@ -190,14 +192,13 @@
 
  (N) No. 12 — Lime with Black. 
 
- (j) All jockeys must wear white color pants in any race on which pari-mutuel wagering is conducted, unless otherwise approved by the board of stewards. 
+ (j) All jockeys must wear white colored pants in any race on which pari-mutuel wagering is conducted, unless otherwise approved by the board of stewards. 
 
  (k) Racing plates must be of a type and design approved by the board of stewards and the commission veterinarian. Front toe grabs shall not exceed 4 mm. 
 
- (l) No training devices, such as iron halters, shall be used to approve a horse from the gate, to be schooled from the Starter's List, to get removed from the Paddock List, to work for time, to be removed from the Stewards' List or used during the running of a race. 
+ (l) No training devices, such as iron halters, shall be used to approve a horse from the gate, to be schooled from the Starter's List, to get removed from the Paddock List, to work for time, to be removed from the Steward's List or used during the running of a race. 
 
  (9) Paddock: Horses must be in the paddock at least 15 minutes before scheduled post time unless otherwise authorized by the stewards. Every horse must be saddled in the paddock by, or supervised by, the horse's trainer or assistant trainer as shown in the program unless expressly authorized by the stewards, in which case a licensed trainer or assistant trainer approved by the stewards may saddle the horse. 
-
  
  
  
@@ -208,6 +209,21 @@
  Statutes/Other Implemented:  ORS 462.270 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ RC 28-2026, minor correction filed 08/18/2026, effective 08/18/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -272,44 +288,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

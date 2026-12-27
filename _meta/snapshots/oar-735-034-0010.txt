@@ -80,25 +80,28 @@
  
  
  
- 
  Department of Transportation 
  Driver and Motor Vehicle Services Division - Chapter 735 
  
- 
- 
- 
  Division 34 VEHICLE PERMITS 
+ 
+ 
+ 
+ 
+ 
+ 
  735-034-0010 
- Procedures for Issuance of Trip Permits
  
- 
+ Procedures for Issuance of Trip Permits 
  (1) This rule describes the procedures and requirements for vehicle trip permits issued under the authority of ORS 803.600. Vehicle trip permits may be issued by: 
 
  (a) A trip permit agent pursuant to ORS 803.600 and OAR 735-034-0005; 
 
- (b) A vehicle dealer pursuant to ORS 802.031 and OAR 735-150-0040, including a vehicle dealer who issues 10-day trip permits as described under ORS 803.600; or 
+ (b) A vehicle dealer pursuant to ORS 802.031 and OAR 735-150-0040, including a vehicle dealer who issues 10-day trip permits as described under ORS 803.600; 
 
- (c) A towing business that issues 10-day trip permits as described under ORS 803.600. 
+ (c) A towing business that issues 10-day trip permits as described under ORS 803.600; or 
+
+ (d) A vehicle dealer that issues 30-day recreational vehicle trip permits under ORS 803.600. 
 
  (2) A person described under section (1) of this rule must comply with the following requirements for the issuance of trip permits: 
 
@@ -120,7 +123,7 @@
 
  (G) For a registration weight trip permit, the registration weight of the vehicle. 
 
- (c) For a light vehicle trip permit, the person who issues the permit must require the applicant to submit proof that the vehicle is covered by an insurance policy that meets the requirements of ORS 806.080 and will continue to be covered by the policy for as long as the permit is valid.  The applicant submits the required proof by either: 
+ (c) For a light vehicle trip permit, the person who issues the permit must require the applicant to submit proof that the vehicle is covered by an insurance policy that meets the requirements of ORS 806.080 and will continue to be covered by the policy for as long as the permit is valid. The applicant submits the required proof by either: 
 
  (A) Submitting the insurance company name and policy number and certifying that the motor vehicle is covered by an insurance policy that meets the requirements of ORS 806.080, and that the vehicle will continue to be covered as long as the permit is valid; or 
 
@@ -140,11 +143,11 @@
 
  (B) May not issue more than two permits for the same motor vehicle; and 
 
- (C) Must require the person applying for the permit to submit proof that the vehicle is covered by an insurance policy that meets the requirements of ORS 806.080 and will continue to be covered by the policy for as long as the permit is valid.  The applicant submits the required proof by either: 
+ (C) Must require the person applying for the permit to submit proof that the vehicle is covered by an insurance policy that meets the requirements of ORS 806.080 and will continue to be covered by the policy for as long as the permit is valid. The applicant submits the required proof by either: 
 
  (i) Submitting the insurance company name and policy number and certifying that the motor vehicle is covered by an insurance policy that meets the requirements of ORS 806.080 and will continue to be covered as long as the permit is valid; or 
 
- (ii) Submitting a vehicle insurance identification card for the trip permit agent to make a paper copy or electronic copy that contains the required information.  The vehicle insurance identification card must provide: 
+ (ii) Submitting a vehicle insurance identification card for the trip permit agent to make a paper copy or electronic copy that contains the required information. The vehicle insurance identification card must provide: 
 
  (I) The insurance company name; 
 
@@ -154,11 +157,11 @@
 
  (IV) The policy effective date and expiration date. 
 
- (e) For a recreational vehicle trip permit for a motor vehicle, that is, a “motor home” as defined in ORS 801.350, the person who issues the permit must require the applicant to: 
+ (e) For a recreational vehicle trip permit for a motor vehicle that is a “motor home” as defined in ORS 801.350, the person who issues the permit must require the applicant to: 
 
  (A) Submit proof of ownership as described in OAR 735-034-0050; and 
 
- (B) Submit proof that the recreational vehicle is covered by an insurance policy that meets the requirements of ORS 806.080 and will continue to be covered by the policy for as long as the permit is valid.  The applicant submits the required proof by either: 
+ (B) Submit proof that the recreational vehicle is covered by an insurance policy that meets the requirements of ORS 806.080 and will continue to be covered by the policy for as long as the permit is valid. The applicant submits the required proof by either: 
 
  (i) Submitting the insurance company name and policy number and certifying that the recreational vehicle is covered by an insurance policy that meets the requirements of ORS 806.080 and will continue to be covered as long as the permit is valid; or 
 
@@ -170,9 +173,29 @@
 
  (III) The vehicle identification number (VIN) of the vehicle for which the recreational vehicle trip permit will be issued; and 
 
- (IV) The policy effective date and expiration date.  
+ (IV) The policy effective date and expiration date. 
 
- (f) A person authorized to issue a trip permit under section (1) of this rule: 
+ (f) For a 30-day recreational vehicle trip permit, the vehicle dealer that issues the permit must require the applicant to: 
+
+ (A) Submit information that indicates the applicant does not reside in Oregon; 
+
+ (B) Indicate on the purchase agreement that the applicant intends to title the recreational vehicle in a state other than Oregon; and 
+
+ (C) For motorhomes as defined in ORS 801.350, submit proof that the recreational vehicle is covered by an insurance policy that meets the requirements of ORS 806.080 and will continue to be covered by the policy for as long as the permit is valid. The applicant submits the required proof by either: 
+
+ (i) Submitting the insurance company name and policy number, and certifying that the motorhome is covered by an insurance policy that meets the requirements of ORS 806.080 and will continue to be covered as long as the permit is valid; or 
+
+ (ii) Submitting a vehicle insurance identification card for the vehicle dealer to make a paper copy or electronic copy that contains the required information. The vehicle insurance identification card must provide: 
+
+ (I) The insurance company name; 
+
+ (II) The policy number; 
+
+ (III) The vehicle identification number (VIN) of the vehicle for which the recreational vehicle trip permit will be issued; and 
+
+ (IV) The policy effective date and expiration date. 
+
+ (g) A person authorized to issue a trip permit under section (1) of this rule: 
 
  (A) Must send DMV's copy of the permit to DMV within seven (7) days of the date a permit is issued; and 
 
@@ -197,7 +220,6 @@
  (c) A change in state or federal law or regulation prohibits the issuance of trip permits as described under this rule or OAR Chapter 735, Division 034. 
 
  (7) The failure of a trip permit agent, vehicle dealer or towing business to comply with the provisions of this rule may result in the revocation of the authority to issue trip permits. 
-
  
  
  
@@ -208,6 +230,21 @@
  Statutes/Other Implemented:  ORS 803.565, 803.600, 803.602, 803.645 & 806.080 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DMV 36-2026, amend filed 12/10/2026, effective 12/10/2026 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -356,44 +393,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

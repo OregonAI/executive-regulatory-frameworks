@@ -80,17 +80,19 @@
  
  
  
- 
  Department of Energy 
  Energy Facility Siting Council - Chapter 345 
  
- 
- 
- 
  Division 29 NOTICE OF VIOLATION, CIVIL PENALTIES, REVOCATION OR SUSPENSION 
- 345-029-0530 
- Classification of Violations Involving the Transport or Disposal of Radioactive Materials or Wastes 
  
+ 
+ 
+ 
+ 
+ 
+ 345-029-0530 
+ 
+ Classification of Violations Involving the Transport or Disposal of Radioactive Materials or Wastes 
  Violations involving the transport or disposal of radioactive materials or wastes are classified as follows: 
 
  (1) Class I Violations include: 
@@ -107,14 +109,13 @@
 
  (a) A failure to route shipments of spent nuclear fuel or placarded shipments of radioactive materials as required by ORS 469.606 or OAR 345-060-0040; 
 
- (b) Any violation of OAR 345-060 or an Oregon Radioactive Materials Transport Permit not otherwise described in this rule; and 
+ (b) Any violation of OAR 345, division 060 or an Oregon Radioactive Materials Transport Permit not otherwise described in this rule. 
 
  (3) Class III violations include: 
 
  (a) A failure to give notice for inspection or schedule change as required by OAR 345-060-0005; 
 
  (b) A failure to maintain packaging, placarding, labeling, or shipment documentation as required by OAR 345-060-0025. 
-
  
  
  
@@ -122,9 +123,24 @@
  Statutory/Other Authority:  ORS 469.470 
  
  
- Statutes/Other Implemented:  ORS 469.085, 469.540 & 469.992 
+ Statutes/Other Implemented:  ORS 469.085, ORS 469.540 & ORS 469.992 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ EFSC 12-2026, amend filed 11/30/2026, effective 11/30/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -141,44 +157,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

@@ -80,17 +80,19 @@
  
  
  
- 
  Oregon Health Authority 
  Public Health Division - Chapter 333 
  
- 
- 
- 
  Division 61 DRINKING WATER 
- 333-061-0087 
- Product Acceptability Criteria
  
+ 
+ 
+ 
+ 
+ 
+ 333-061-0087 
+ 
+ Product Acceptability Criteria
  
  (1) Any pipe, solder, or flux used in the installation or repair of a public water system or any plumbing in a residential or nonresidential facility providing water for human consumption must be lead free as defined in OAR 333-061-0020 except for leaded joints necessary for the repair of cast iron pipes. 
 
@@ -102,12 +104,11 @@
 
  (5) Materials and products which come into contact with drinking water supplied by public water systems or which come into contact with drinking water treatment chemicals used at public water systems must be certified to NSF Standard 61: Drinking Water System Components - Health Effects or equivalent. These materials and products include but are not limited to process media, protective materials, joining and sealing materials, pipes and related products, and mechanical devices used in treatment, transmission, and distribution systems. 
 
- (6) Products added to public water systems for treatment, purposes including but not limited to disinfection, oxidation, filtration, scale control, corrosion control, pH adjustment, softening, precipitation, sequestering, fluoridation, coagulation, flocculation, and water well treatment shall meet the requirements of NSF Standard 60: Drinking Water Treatment Chemicals - Health Effects or equivalent. 
+ (6) Products added to public water systems for treatment purposes, including but not limited to disinfection, oxidation, filtration, scale control, corrosion control, pH adjustment, softening, precipitation, sequestering, fluoridation, coagulation, flocculation, and water well treatment shall meet the requirements of NSF Standard 60: Drinking Water Treatment Chemicals - Health Effects or equivalent. 
 
  (7) Point-of-use reverse osmosis drinking water treatment systems, materials or components used in these systems designed to be used for the reduction of specific contaminants from public water supplies shall meet the requirements of NSF Standard 58: Reverse Osmosis Drinking Water Treatment Systems or equivalent. 
 
  (8) Point-of-use and point-of-entry drinking water treatment units, other than reverse osmosis units, designed to be used for the reduction of specific contaminants from public water supplies shall meet the requirements of NSF Standard 53: Drinking Water Treatment Units - Health Effects or equivalent. 
-
  
  
  
@@ -118,6 +119,21 @@
  Statutes/Other Implemented:  ORS 448.131 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ PH 35-2026, minor correction filed 10/26/2026, effective 10/26/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -245,44 +261,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

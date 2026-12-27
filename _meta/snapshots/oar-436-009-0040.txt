@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 10/04/2026. 
- 
- 
  
  
  
@@ -86,13 +83,16 @@
  Department of Consumer and Business Services 
  Workers' Compensation Division - Chapter 436 
  
- 
- 
- 
  Division 9 OREGON MEDICAL FEE AND PAYMENT 
- 436-009-0040 
- Fee Schedule 
  
+ 
+ 
+ 
+ 
+ 
+ 436-009-0040 
+ 
+ Fee Schedule 
  (1) Fee Schedule Table. 
 
  (a) Unless otherwise provided by contract or fee discount agreement allowed by these rules, insurers must pay according to the following table: [See attached table.] 
@@ -168,13 +168,9 @@
  (b) If the insurer asks the medical service provider to review the IME report and respond, the medical service provider must bill for the time spent reviewing and responding using OSC D0019. The bill should include documentation of time spent. 
 
  (8) Nurse Practitioners and Physician Associates. Services provided by nurse practitioners or physician associates must be paid at 85 percent of the amount calculated in section (1) of this rule. 
-
  
  
- 
- 
- 
- [ED. NOTE: To view attachments referenced in rule text, click here for PDF copy.] 
+ [ED. NOTE: To view attachments referenced in rule text, click here to view rule.] 
  
  
  
@@ -184,6 +180,21 @@
  Statutes/Other Implemented:  ORS 656.248 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ WCD 4-2026, amend filed 09/09/2026, effective 10/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -899,44 +910,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

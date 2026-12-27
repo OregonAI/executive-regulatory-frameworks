@@ -79,18 +79,20 @@
  
  
  
- 
  Water Resources Department 
  Chapter 690 
  
  
- 
- 
- 
  Division 77 INSTREAM WATER RIGHTS 
- 690-077-0020 
- State Agency Instream Water Right Applications: Application Requirements
  
+ 
+ 
+ 
+ 
+ 
+ 690-077-0020 
+ 
+ State Agency Instream Water Right Applications: Application Requirements
  
  (1) Only ODFW, DEQ and Parks are authorized to submit applications to the Department to establish instream water rights. Applications may be submitted at any time. 
 
@@ -145,7 +147,6 @@
  (6) Any request for an instream water right to be supplied from stored water shall refer to the reservoir for a supply of water and shall show by documentary evidence that an agreement has been entered into with the owners of the reservoir for a sufficient interest in the reservoir to impound enough water for the purposes set forth in the request. 
 
  (7) Within 60 days after the applicant notifies the Department to proceed with the application as provided in OAR 690-077-0031, the Department shall complete the application review and issue a proposed final order approving or denying the application or approving the application with modifications or conditions. The Department may request the applicant to provide additional information needed to complete the review. If the Department requests additional information, the request shall be specific and shall be sent to the applicant by electronic means, unless the applicant has requested mailing or other sending in written form. The Department shall specify a date by which the information must be returned, which shall be not less than 10 days after the Department mails the request to the applicant. If the Department does not receive the information or a request for a time extension under OAR 690-077-0052(2) by the date specified in the request, the Department may reject the application. The time period specified by the Department in a request for additional information shall allow the Department to comply with the 60-day time limit established by this section. 
-
  
  
  
@@ -153,9 +154,24 @@
  Statutory/Other Authority:  ORS 197, ORS 536.025, ORS 536.027, ORS 537.153, ORS 536.220, ORS 536.300, ORS 536.310, ORS 537.336, ORS 537.338 & ORS 537.356 - 537.358 
  
  
- Statutes/Other Implemented:  ORS 537.332 - 537.360 & Or Laws 2025, ch 282 
+ Statutes/Other Implemented:  ORS 537.332 - 537.360, ORS 536.045 & ORS 537.150 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ WRD 65-2026, minor correction filed 08/11/2026, effective 08/11/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -247,44 +263,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

@@ -1,32 +1,32 @@
 note: 'Conflict candidates decidable BY CODE — no model involved. A hand-labelled taxonomy of the 137
   frontier-pilot candidates found 29% of them were of these four deterministic types, and a regex finds
   far more of them than the models did: the pilot reported 21 dead citations in total, this scan finds
-  1,956 DISTINCT dead targets, cited 5,502 times across 4,535 documents. READ THE DISTINCT COUNT, NOT
+  1,945 DISTINCT dead targets, cited 5,483 times across 4,529 documents. READ THE DISTINCT COUNT, NOT
   THE OCCURRENCES: they differ by ~2.7x because a single repealed section is cited by many rules — ORS
   184.616 alone is cited by 727 of them. Occurrences are the blast radius; distinct targets are the number
   of things to actually resolve, and they are heavily concentrated, so the top handful clear thousands
   of documents. The magnitude is expected: Oregon has renumbered wholesale (ORS 181 to 181A in 2015, ORS
   279 split into 279A/B/C in 2003, the 2015 higher-education restructuring), and every rule written before
-  those still cites the old numbers. A decades-spanning corpus of 42,904 rules showing NO stale citations
+  those still cites the old numbers. A decades-spanning corpus of 43,115 rules showing NO stale citations
   would be the surprising result. Verified against the live source: six sampled flagged sections were
   all genuinely absent, and a live control section was correctly not flagged. Everything here is a CANDIDATE,
   not a finding, and not legally reviewed. The model''s budget belongs on the other 71% — what a rule
   omits, adds without authority, or redefines — which SYSTEM_V3 enumerates and which explicitly disqualifies
   these four types so the two passes do not overlap.'
-scanned_rules: 42904
+scanned_rules: 43115
 counts:
-  distinct_dead_targets: 1956
-  dead_citation_occurrences: 5502
-  documents_affected: 4535
-  dead_citations: 5502
+  distinct_dead_targets: 1945
+  dead_citation_occurrences: 5483
+  documents_affected: 4529
+  dead_citations: 5483
   corpus_gap_not_ingested: 0
   lapsed_but_current: 66
-  rule_predates_statute_amendment: 4354
+  rule_predates_statute_amendment: 4312
   malformed_citations: 66
 dead_citations_by_cause:
   chapter_absent: 86
-  oar_unclassified: 1032
-  renumbered_or_repealed: 4384
+  oar_unclassified: 1003
+  renumbered_or_repealed: 4394
 cause_meanings:
   renumbered_or_repealed: the chapter is current, but this section has left its table of contents
   chapter_absent: no such ORS chapter page exists upstream
@@ -36,17 +36,17 @@ corpus_gap_note: 0 citations point at ORS sections that ARE catalogued upstream 
   reported as an agency's citation error.
 most_cited_dead_targets:
 - cites: ORS 184.616
-  cited_by_rules: 736
+  cited_by_rules: 724
 - cites: ORS 192.410
-  cited_by_rules: 163
+  cited_by_rules: 164
 - cites: ORS 181.534
   cited_by_rules: 104
+- cites: ORS 279.025
+  cited_by_rules: 93
 - cites: ORS 480.110
   cited_by_rules: 84
 - cites: ORS 192.440
   cited_by_rules: 60
-- cites: ORS 279.025
-  cited_by_rules: 49
 - cites: ORS 342.950
   cited_by_rules: 41
 - cites: ORS 192.430
@@ -61,8 +61,8 @@ most_cited_dead_targets:
   cited_by_rules: 36
 - cites: ORS 183.545
   cited_by_rules: 32
-- cites: ORS 197.758
-  cited_by_rules: 31
+- cites: ORS 414.635
+  cited_by_rules: 30
 - cites: ORS 701.350
   cited_by_rules: 25
 - cites: ORS 197.150
@@ -485,12 +485,12 @@ dead_citations:
 - rule: oar-123-662-1200
   cites: OAR 123-662-1100
   cause: oar_unclassified
+- rule: oar-123-668-2300
+  cites: ORS 285C.402
+  cause: renumbered_or_repealed
 - rule: oar-123-668-4200
   cites: ORS 285C.075
   cause: renumbered_or_repealed
-- rule: oar-123-674-0600
-  cites: OAR 123-065-0200
-  cause: oar_unclassified
 - rule: oar-123-674-5050
   cites: OAR 123-674-9500
   cause: oar_unclassified
@@ -571,9 +571,6 @@ dead_citations:
   cause: renumbered_or_repealed
 - rule: oar-125-035-0070
   cites: ORS 279.822
-  cause: renumbered_or_repealed
-- rule: oar-125-045-0205
-  cites: ORS 195.145
   cause: renumbered_or_repealed
 - rule: oar-125-050-0100
   cites: ORS 283.060
@@ -1787,9 +1784,6 @@ dead_citations:
 - rule: oar-166-400-0035
   cites: ORS 192.502
   cause: renumbered_or_repealed
-- rule: oar-166-400-0060
-  cites: ORS 192.496
-  cause: renumbered_or_repealed
 - rule: oar-166-450-0005
   cites: ORS 192.501
   cause: renumbered_or_repealed
@@ -2990,14 +2984,11 @@ dead_citations:
 - rule: oar-309-035-0130
   cites: OAR 410-172-0045
   cause: oar_unclassified
-- rule: oar-309-035-0156
-  cites: OAR 309-035-0157
-  cause: oar_unclassified
-- rule: oar-309-035-0170
-  cites: OAR 309-035-0280
-  cause: oar_unclassified
 - rule: oar-309-035-0215
   cites: ORS 689.684
+  cause: renumbered_or_repealed
+- rule: oar-309-038-0220
+  cites: ORS 430.957
   cause: renumbered_or_repealed
 - rule: oar-309-039-0570
   cites: OAR 413-210-0100
@@ -3041,21 +3032,21 @@ dead_citations:
 - rule: oar-309-072-0160
   cites: OAR 410-180-0305
   cause: oar_unclassified
-- rule: oar-309-073-0025
-  cites: OAR 309-073-0160
-  cause: oar_unclassified
-- rule: oar-309-073-0035
-  cites: OAR 309-073-0130
-  cause: oar_unclassified
 - rule: oar-309-073-0060
   cites: ORS 689.684
   cause: renumbered_or_repealed
 - rule: oar-309-073-0095
   cites: ORS 192.410
   cause: renumbered_or_repealed
-- rule: oar-309-073-0110
-  cites: OAR 309-073-0160
-  cause: oar_unclassified
+- rule: oar-309-073-0145
+  cites: ORS 689.684
+  cause: renumbered_or_repealed
+- rule: oar-309-073-0180
+  cites: ORS 192.410
+  cause: renumbered_or_repealed
+- rule: oar-309-073-0190
+  cites: ORS 183.746
+  cause: renumbered_or_repealed
 - rule: oar-309-081-0010
   cites: OAR 309-081-0000
   cause: oar_unclassified
@@ -4016,6 +4007,12 @@ dead_citations:
 - rule: oar-333-200-0080
   cites: ORS 181.640
   cause: renumbered_or_repealed
+- rule: oar-333-256-0010
+  cites: OAR 333-256-0065
+  cause: oar_unclassified
+- rule: oar-333-256-0040
+  cites: OAR 333-256-0065
+  cause: oar_unclassified
 - rule: oar-333-260-0000
   cites: ORS 682.205
   cause: renumbered_or_repealed
@@ -4736,9 +4733,6 @@ dead_citations:
 - rule: oar-340-172-0130
   cites: ORS 466.895
   cause: renumbered_or_repealed
-- rule: oar-340-210-0240
-  cites: OAR 230-210-0225
-  cause: oar_unclassified
 - rule: oar-340-212-0130
   cites: OAR 340-224-0200
   cause: oar_unclassified
@@ -4751,9 +4745,6 @@ dead_citations:
 - rule: oar-340-216-0025
   cites: OAR 340-211-0040
   cause: oar_unclassified
-- rule: oar-340-216-0082
-  cites: ORS 183.468
-  cause: renumbered_or_repealed
 - rule: oar-340-222-0035
   cites: OAR 340-222-0043
   cause: oar_unclassified
@@ -4939,9 +4930,6 @@ dead_citations:
   cause: renumbered_or_repealed
 - rule: oar-345-025-0006
   cites: OAR 345-027-0410
-  cause: oar_unclassified
-- rule: oar-345-026-0080
-  cites: OAR 345-027-0050
   cause: oar_unclassified
 - rule: oar-345-027-0210
   cites: OAR 345-027-0510
@@ -5430,9 +5418,6 @@ dead_citations:
   cites: ORS 414.610
   cause: renumbered_or_repealed
 - rule: oar-410-141-3920
-  cites: OAR 141-136-3000
-  cause: oar_unclassified
-- rule: oar-410-141-3920
   cites: ORS 414.625
   cause: renumbered_or_repealed
 - rule: oar-410-141-3925
@@ -5612,12 +5597,6 @@ dead_citations:
 - rule: oar-411-017-0010
   cites: OAR 411-004-0017
   cause: oar_unclassified
-- rule: oar-411-020-0010
-  cites: OAR 411-050-0665
-  cause: oar_unclassified
-- rule: oar-411-020-0010
-  cites: ORS 443.435
-  cause: renumbered_or_repealed
 - rule: oar-411-027-0150
   cites: OAR 411-027-0010
   cause: oar_unclassified
@@ -5653,9 +5632,6 @@ dead_citations:
   cause: renumbered_or_repealed
 - rule: oar-411-050-0745
   cites: OAR 333-019-1010
-  cause: oar_unclassified
-- rule: oar-411-054-0005
-  cites: OAR 333-675-0000
   cause: oar_unclassified
 - rule: oar-411-054-0025
   cites: ORS 181.534
@@ -6464,9 +6440,6 @@ dead_citations:
 - rule: oar-415-050-0130
   cites: OAR 410-180-0305
   cause: oar_unclassified
-- rule: oar-415-054-0464
-  cites: OAR 943-007-0010
-  cause: oar_unclassified
 - rule: oar-415-054-0479
   cites: ORS 181.533
   cause: renumbered_or_repealed
@@ -6980,6 +6953,9 @@ dead_citations:
 - rule: oar-461-196-0080
   cites: OAR 461-196-0200
   cause: oar_unclassified
+- rule: oar-462-135-0090
+  cites: ORS 82.101
+  cause: renumbered_or_repealed
 - rule: oar-471-008-0000
   cites: ORS 192.410
   cause: renumbered_or_repealed
@@ -7934,9 +7910,6 @@ dead_citations:
 - rule: oar-581-022-2505
   cites: OAR 581-022-1110
   cause: oar_unclassified
-- rule: oar-581-022-2515
-  cites: ORS 329.545
-  cause: renumbered_or_repealed
 - rule: oar-581-023-0006
   cites: OAR 581-022-1210
   cause: oar_unclassified
@@ -8026,6 +7999,12 @@ dead_citations:
   cause: renumbered_or_repealed
 - rule: oar-581-075-0020
   cites: ORS 339.700
+  cause: renumbered_or_repealed
+- rule: oar-581-075-0200
+  cites: ORS 327.103
+  cause: renumbered_or_repealed
+- rule: oar-581-075-0205
+  cites: ORS 327.103
   cause: renumbered_or_repealed
 - rule: oar-582-010-0015
   cites: OAR 309-047-0000
@@ -8151,12 +8130,6 @@ dead_citations:
   cites: OAR 584-017-1100
   cause: oar_unclassified
 - rule: oar-584-420-0425
-  cites: OAR 584-017-1100
-  cause: oar_unclassified
-- rule: oar-584-420-0440
-  cites: OAR 584-017-1100
-  cause: oar_unclassified
-- rule: oar-584-420-0460
   cites: OAR 584-017-1100
   cause: oar_unclassified
 - rule: oar-584-420-0480
@@ -9335,9 +9308,6 @@ dead_citations:
 - rule: oar-660-006-0015
   cites: ORS 308.370
   cause: renumbered_or_repealed
-- rule: oar-660-006-0025
-  cites: ORS 477.490
-  cause: renumbered_or_repealed
 - rule: oar-660-006-0026
   cites: OAR 660-060-0025
   cause: oar_unclassified
@@ -9602,9 +9572,6 @@ dead_citations:
 - rule: oar-660-025-0175
   cites: ORS 195.145
   cause: renumbered_or_repealed
-- rule: oar-660-025-0185
-  cites: ORS 197.296
-  cause: renumbered_or_repealed
 - rule: oar-660-025-0210
   cites: OAR 125-600-7550
   cause: oar_unclassified
@@ -9722,9 +9689,6 @@ dead_citations:
 - rule: oar-660-033-0130
   cites: ORS 197.247
   cause: renumbered_or_repealed
-- rule: oar-660-033-0130
-  cites: ORS 477.490
-  cause: renumbered_or_repealed
 - rule: oar-660-033-0135
   cites: ORS 197.247
   cause: renumbered_or_repealed
@@ -9820,117 +9784,6 @@ dead_citations:
   cause: renumbered_or_repealed
 - rule: oar-660-044-0060
   cites: ORS 197.301
-  cause: renumbered_or_repealed
-- rule: oar-660-046-0000
-  cites: ORS 197.758
-  cause: renumbered_or_repealed
-- rule: oar-660-046-0010
-  cites: ORS 197.307
-  cause: renumbered_or_repealed
-- rule: oar-660-046-0010
-  cites: ORS 197.758
-  cause: renumbered_or_repealed
-- rule: oar-660-046-0020
-  cites: ORS 197.758
-  cause: renumbered_or_repealed
-- rule: oar-660-046-0030
-  cites: ORS 197.758
-  cause: renumbered_or_repealed
-- rule: oar-660-046-0040
-  cites: ORS 197.758
-  cause: renumbered_or_repealed
-- rule: oar-660-046-0050
-  cites: ORS 197.758
-  cause: renumbered_or_repealed
-- rule: oar-660-046-0100
-  cites: ORS 197.758
-  cause: renumbered_or_repealed
-- rule: oar-660-046-0105
-  cites: ORS 197.758
-  cause: renumbered_or_repealed
-- rule: oar-660-046-0110
-  cites: ORS 197.307
-  cause: renumbered_or_repealed
-- rule: oar-660-046-0110
-  cites: ORS 197.758
-  cause: renumbered_or_repealed
-- rule: oar-660-046-0115
-  cites: OAR 660-007-0015
-  cause: oar_unclassified
-- rule: oar-660-046-0115
-  cites: ORS 197.307
-  cause: renumbered_or_repealed
-- rule: oar-660-046-0115
-  cites: ORS 197.758
-  cause: renumbered_or_repealed
-- rule: oar-660-046-0120
-  cites: ORS 197.758
-  cause: renumbered_or_repealed
-- rule: oar-660-046-0125
-  cites: ORS 197.758
-  cause: renumbered_or_repealed
-- rule: oar-660-046-0130
-  cites: ORS 197.758
-  cause: renumbered_or_repealed
-- rule: oar-660-046-0200
-  cites: ORS 197.758
-  cause: renumbered_or_repealed
-- rule: oar-660-046-0205
-  cites: ORS 197.758
-  cause: renumbered_or_repealed
-- rule: oar-660-046-0210
-  cites: ORS 197.307
-  cause: renumbered_or_repealed
-- rule: oar-660-046-0210
-  cites: ORS 197.758
-  cause: renumbered_or_repealed
-- rule: oar-660-046-0215
-  cites: OAR 660-007-0015
-  cause: oar_unclassified
-- rule: oar-660-046-0215
-  cites: ORS 197.307
-  cause: renumbered_or_repealed
-- rule: oar-660-046-0215
-  cites: ORS 197.758
-  cause: renumbered_or_repealed
-- rule: oar-660-046-0220
-  cites: ORS 197.758
-  cause: renumbered_or_repealed
-- rule: oar-660-046-0225
-  cites: ORS 197.758
-  cause: renumbered_or_repealed
-- rule: oar-660-046-0230
-  cites: ORS 197.758
-  cause: renumbered_or_repealed
-- rule: oar-660-046-0235
-  cites: ORS 197.758
-  cause: renumbered_or_repealed
-- rule: oar-660-046-0300
-  cites: ORS 197.758
-  cause: renumbered_or_repealed
-- rule: oar-660-046-0310
-  cites: ORS 197.758
-  cause: renumbered_or_repealed
-- rule: oar-660-046-0320
-  cites: ORS 197.758
-  cause: renumbered_or_repealed
-- rule: oar-660-046-0330
-  cites: ORS 197.296
-  cause: renumbered_or_repealed
-- rule: oar-660-046-0330
-  cites: ORS 197.758
-  cause: renumbered_or_repealed
-- rule: oar-660-046-0340
-  cites: ORS 197.758
-  cause: renumbered_or_repealed
-- rule: oar-660-046-0350
-  cites: ORS 197.758
-  cause: renumbered_or_repealed
-- rule: oar-660-046-0360
-  cites: ORS 197.758
-  cause: renumbered_or_repealed
-- rule: oar-660-046-0370
-  cites: ORS 197.758
   cause: renumbered_or_repealed
 - rule: oar-661-010-0014
   cites: ORS 279.545
@@ -10067,9 +9920,6 @@ dead_citations:
 - rule: oar-690-051-0240
   cites: ORS 273.705
   cause: renumbered_or_repealed
-- rule: oar-690-052-0010
-  cites: OAR 690-015-0005
-  cause: oar_unclassified
 - rule: oar-690-076-0005
   cites: ORS 536.325
   cause: renumbered_or_repealed
@@ -10081,6 +9931,12 @@ dead_citations:
   cause: renumbered_or_repealed
 - rule: oar-690-077-0015
   cites: ORS 547.346
+  cause: renumbered_or_repealed
+- rule: oar-690-077-0043
+  cites: ORS 537.077
+  cause: renumbered_or_repealed
+- rule: oar-690-077-0054
+  cites: ORS 536.153
   cause: renumbered_or_repealed
 - rule: oar-690-078-0040
   cites: OAR 690-014-0150
@@ -10160,6 +10016,9 @@ dead_citations:
 - rule: oar-690-320-0030
   cites: OAR 690-340-0220
   cause: oar_unclassified
+- rule: oar-690-330-0060
+  cites: OAR 690-340-0220
+  cause: oar_unclassified
 - rule: oar-690-340-0020
   cites: OAR 690-011-0020
   cause: oar_unclassified
@@ -10168,6 +10027,12 @@ dead_citations:
   cause: oar_unclassified
 - rule: oar-690-340-0060
   cites: ORS 537.017
+  cause: renumbered_or_repealed
+- rule: oar-690-380-4030
+  cites: ORS 536.620
+  cause: renumbered_or_repealed
+- rule: oar-690-380-5050
+  cites: ORS 536.623
   cause: renumbered_or_repealed
 - rule: oar-690-400-0000
   cites: ORS 536.430
@@ -10925,9 +10790,6 @@ dead_citations:
 - rule: oar-732-040-0025
   cites: ORS 184.658
   cause: renumbered_or_repealed
-- rule: oar-732-040-0035
-  cites: ORS 184.658
-  cause: renumbered_or_repealed
 - rule: oar-732-040-0040
   cites: ORS 184.658
   cause: renumbered_or_repealed
@@ -10965,9 +10827,6 @@ dead_citations:
   cites: ORS 184.658
   cause: renumbered_or_repealed
 - rule: oar-732-044-0035
-  cites: ORS 184.658
-  cause: renumbered_or_repealed
-- rule: oar-732-044-0040
   cites: ORS 184.658
   cause: renumbered_or_repealed
 - rule: oar-732-044-0045
@@ -11603,9 +11462,6 @@ dead_citations:
 - rule: oar-735-016-0070
   cites: ORS 184.616
   cause: renumbered_or_repealed
-- rule: oar-735-018-0000
-  cites: ORS 184.616
-  cause: renumbered_or_repealed
 - rule: oar-735-018-0020
   cites: ORS 192.410
   cause: renumbered_or_repealed
@@ -11681,19 +11537,10 @@ dead_citations:
 - rule: oar-735-024-0050
   cites: ORS 801.405
   cause: renumbered_or_repealed
-- rule: oar-735-024-0070
-  cites: ORS 184.616
-  cause: renumbered_or_repealed
 - rule: oar-735-024-0110
   cites: ORS 184.616
   cause: renumbered_or_repealed
 - rule: oar-735-024-0120
-  cites: ORS 184.616
-  cause: renumbered_or_repealed
-- rule: oar-735-024-0130
-  cites: ORS 184.616
-  cause: renumbered_or_repealed
-- rule: oar-735-024-0170
   cites: ORS 184.616
   cause: renumbered_or_repealed
 - rule: oar-735-028-0020
@@ -11792,9 +11639,6 @@ dead_citations:
 - rule: oar-735-042-0010
   cites: ORS 184.616
   cause: renumbered_or_repealed
-- rule: oar-735-042-0020
-  cites: ORS 184.616
-  cause: renumbered_or_repealed
 - rule: oar-735-042-0050
   cites: ORS 184.616
   cause: renumbered_or_repealed
@@ -11832,9 +11676,6 @@ dead_citations:
   cites: ORS 184.616
   cause: renumbered_or_repealed
 - rule: oar-735-050-0062
-  cites: ORS 184.616
-  cause: renumbered_or_repealed
-- rule: oar-735-050-0064
   cites: ORS 184.616
   cause: renumbered_or_repealed
 - rule: oar-735-050-0080
@@ -12176,12 +12017,6 @@ dead_citations:
 - rule: oar-735-150-0050
   cites: ORS 184.616
   cause: renumbered_or_repealed
-- rule: oar-735-150-0070
-  cites: ORS 184.616
-  cause: renumbered_or_repealed
-- rule: oar-735-150-0140
-  cites: ORS 184.616
-  cause: renumbered_or_repealed
 - rule: oar-735-150-0205
   cites: ORS 184.616
   cause: renumbered_or_repealed
@@ -12248,12 +12083,6 @@ dead_citations:
 - rule: oar-735-170-0035
   cites: ORS 184.616
   cause: renumbered_or_repealed
-- rule: oar-735-170-0040
-  cites: ORS 184.616
-  cause: renumbered_or_repealed
-- rule: oar-735-170-0050
-  cites: ORS 184.616
-  cause: renumbered_or_repealed
 - rule: oar-735-170-0090
   cites: ORS 184.616
   cause: renumbered_or_repealed
@@ -12264,12 +12093,6 @@ dead_citations:
   cites: ORS 184.616
   cause: renumbered_or_repealed
 - rule: oar-735-170-0110
-  cites: ORS 184.616
-  cause: renumbered_or_repealed
-- rule: oar-735-170-0115
-  cites: ORS 184.616
-  cause: renumbered_or_repealed
-- rule: oar-735-170-0120
   cites: ORS 184.616
   cause: renumbered_or_repealed
 - rule: oar-735-170-0130
@@ -12515,8 +12338,107 @@ dead_citations:
 - rule: oar-736-140-0006
   cites: OAR 137-050-0052
   cause: oar_unclassified
+- rule: oar-736-146-0022
+  cites: ORS 279.025
+  cause: renumbered_or_repealed
+- rule: oar-736-146-0110
+  cites: ORS 279.025
+  cause: renumbered_or_repealed
 - rule: oar-736-146-0120
-  cites: ORS 279A.0656
+  cites: ORS 279.025
+  cause: renumbered_or_repealed
+- rule: oar-736-146-0130
+  cites: ORS 279.025
+  cause: renumbered_or_repealed
+- rule: oar-736-147-0000
+  cites: ORS 279.025
+  cause: renumbered_or_repealed
+- rule: oar-736-147-0255
+  cites: ORS 279.025
+  cause: renumbered_or_repealed
+- rule: oar-736-147-0260
+  cites: ORS 279.025
+  cause: renumbered_or_repealed
+- rule: oar-736-147-0265
+  cites: ORS 279.025
+  cause: renumbered_or_repealed
+- rule: oar-736-147-0270
+  cites: ORS 279.025
+  cause: renumbered_or_repealed
+- rule: oar-736-147-0275
+  cites: ORS 279.025
+  cause: renumbered_or_repealed
+- rule: oar-736-147-0300
+  cites: ORS 279.025
+  cause: renumbered_or_repealed
+- rule: oar-736-147-0310
+  cites: OAR 137-047-0485
+  cause: oar_unclassified
+- rule: oar-736-147-0310
+  cites: ORS 279.025
+  cause: renumbered_or_repealed
+- rule: oar-736-147-0330
+  cites: ORS 279.025
+  cause: renumbered_or_repealed
+- rule: oar-736-147-0400
+  cites: ORS 279.025
+  cause: renumbered_or_repealed
+- rule: oar-736-147-0420
+  cites: ORS 279.025
+  cause: renumbered_or_repealed
+- rule: oar-736-147-0430
+  cites: ORS 279.025
+  cause: renumbered_or_repealed
+- rule: oar-736-147-0440
+  cites: ORS 279.025
+  cause: renumbered_or_repealed
+- rule: oar-736-147-0450
+  cites: ORS 279.025
+  cause: renumbered_or_repealed
+- rule: oar-736-147-0460
+  cites: ORS 279.025
+  cause: renumbered_or_repealed
+- rule: oar-736-147-0470
+  cites: ORS 279.025
+  cause: renumbered_or_repealed
+- rule: oar-736-147-0485
+  cites: ORS 279.025
+  cause: renumbered_or_repealed
+- rule: oar-736-147-0500
+  cites: ORS 279.025
+  cause: renumbered_or_repealed
+- rule: oar-736-147-0560
+  cites: ORS 279.025
+  cause: renumbered_or_repealed
+- rule: oar-736-147-0575
+  cites: ORS 279.025
+  cause: renumbered_or_repealed
+- rule: oar-736-147-0600
+  cites: ORS 279.025
+  cause: renumbered_or_repealed
+- rule: oar-736-147-0610
+  cites: ORS 279.025
+  cause: renumbered_or_repealed
+- rule: oar-736-147-0620
+  cites: ORS 279.025
+  cause: renumbered_or_repealed
+- rule: oar-736-147-0640
+  cites: ORS 279.025
+  cause: renumbered_or_repealed
+- rule: oar-736-147-0660
+  cites: ORS 279.025
+  cause: renumbered_or_repealed
+- rule: oar-736-147-0700
+  cites: ORS 279.025
+  cause: renumbered_or_repealed
+- rule: oar-736-147-0800
+  cites: ORS 279.025
+  cause: renumbered_or_repealed
+- rule: oar-736-147-0810
+  cites: ORS 279.025
+  cause: renumbered_or_repealed
+- rule: oar-736-147-0850
+  cites: ORS 279.025
   cause: renumbered_or_repealed
 - rule: oar-736-148-0100
   cites: ORS 279.025
@@ -12561,9 +12483,6 @@ dead_citations:
   cites: ORS 279.025
   cause: renumbered_or_repealed
 - rule: oar-736-149-0120
-  cites: OAR 736-149-1040
-  cause: oar_unclassified
-- rule: oar-736-149-0120
   cites: ORS 279.025
   cause: renumbered_or_repealed
 - rule: oar-736-149-0130
@@ -12578,9 +12497,9 @@ dead_citations:
 - rule: oar-736-149-0210
   cites: ORS 279.025
   cause: renumbered_or_repealed
-- rule: oar-736-149-0230
-  cites: OAR 736-149-1035
-  cause: oar_unclassified
+- rule: oar-736-149-0220
+  cites: ORS 279.025
+  cause: renumbered_or_repealed
 - rule: oar-736-149-0230
   cites: ORS 279.025
   cause: renumbered_or_repealed
@@ -12648,6 +12567,36 @@ dead_citations:
   cites: ORS 279.025
   cause: renumbered_or_repealed
 - rule: oar-736-149-0460
+  cites: ORS 279.025
+  cause: renumbered_or_repealed
+- rule: oar-736-149-0600
+  cites: ORS 279.025
+  cause: renumbered_or_repealed
+- rule: oar-736-149-0620
+  cites: ORS 279.025
+  cause: renumbered_or_repealed
+- rule: oar-736-149-0630
+  cites: ORS 279.025
+  cause: renumbered_or_repealed
+- rule: oar-736-149-0640
+  cites: ORS 279.025
+  cause: renumbered_or_repealed
+- rule: oar-736-149-0645
+  cites: ORS 279.025
+  cause: renumbered_or_repealed
+- rule: oar-736-149-0650
+  cites: ORS 279.025
+  cause: renumbered_or_repealed
+- rule: oar-736-149-0660
+  cites: ORS 279.025
+  cause: renumbered_or_repealed
+- rule: oar-736-149-0670
+  cites: ORS 279.025
+  cause: renumbered_or_repealed
+- rule: oar-736-149-0690
+  cites: ORS 279.025
+  cause: renumbered_or_repealed
+- rule: oar-736-149-0820
   cites: ORS 279.025
   cause: renumbered_or_repealed
 - rule: oar-736-149-0830
@@ -13828,12 +13777,6 @@ dead_citations:
   cause: renumbered_or_repealed
 - rule: oar-813-027-0010
   cites: ORS 90.815
-  cause: renumbered_or_repealed
-- rule: oar-813-030-0010
-  cites: ORS 465.535
-  cause: renumbered_or_repealed
-- rule: oar-813-030-0010
-  cites: ORS 91.886
   cause: renumbered_or_repealed
 - rule: oar-813-030-0046
   cites: ORS 91.886
@@ -15986,6 +15929,9 @@ dead_citations:
 - rule: oar-855-139-0155
   cites: ORS 689.686
   cause: renumbered_or_repealed
+- rule: oar-855-139-0305
+  cites: OAR 855-006-0054
+  cause: oar_unclassified
 - rule: oar-855-139-0460
   cites: ORS 495A.218
   cause: chapter_absent
@@ -16364,55 +16310,10 @@ dead_citations:
 - rule: oar-918-550-0010
   cites: ORS 820.510
   cause: renumbered_or_repealed
-- rule: oar-918-674-0520
-  cites: OAR 918-674-0730
-  cause: oar_unclassified
-- rule: oar-918-674-0560
-  cites: OAR 918-674-0730
-  cause: oar_unclassified
-- rule: oar-918-674-0570
-  cites: OAR 918-674-0730
-  cause: oar_unclassified
-- rule: oar-918-674-0580
-  cites: OAR 918-674-0730
-  cause: oar_unclassified
-- rule: oar-918-674-0590
-  cites: OAR 918-674-0730
-  cause: oar_unclassified
-- rule: oar-918-674-0610
-  cites: OAR 918-674-0730
-  cause: oar_unclassified
-- rule: oar-918-674-0620
-  cites: OAR 918-674-0730
-  cause: oar_unclassified
-- rule: oar-918-674-0630
-  cites: OAR 918-674-0250
-  cause: oar_unclassified
-- rule: oar-918-674-0630
-  cites: OAR 918-674-0730
-  cause: oar_unclassified
-- rule: oar-918-674-0670
-  cites: OAR 918-674-0730
-  cause: oar_unclassified
 - rule: oar-918-674-0700
   cites: OAR 918-674-0730
   cause: oar_unclassified
-- rule: oar-918-674-0720
-  cites: OAR 918-674-0730
-  cause: oar_unclassified
-- rule: oar-918-674-0800
-  cites: OAR 918-674-0130
-  cause: oar_unclassified
-- rule: oar-918-674-0810
-  cites: OAR 918-674-0730
-  cause: oar_unclassified
 - rule: oar-918-674-0860
-  cites: OAR 918-674-0730
-  cause: oar_unclassified
-- rule: oar-918-674-0870
-  cites: OAR 918-674-0730
-  cause: oar_unclassified
-- rule: oar-918-674-0910
   cites: OAR 918-674-0730
   cause: oar_unclassified
 - rule: oar-918-695-0000
@@ -16556,10 +16457,34 @@ dead_citations:
 - rule: oar-950-060-0040
   cites: ORS 414.635
   cause: renumbered_or_repealed
+- rule: oar-950-060-0045
+  cites: ORS 414.635
+  cause: renumbered_or_repealed
+- rule: oar-950-060-0046
+  cites: ORS 414.635
+  cause: renumbered_or_repealed
+- rule: oar-950-060-0047
+  cites: ORS 181.537
+  cause: renumbered_or_repealed
+- rule: oar-950-060-0047
+  cites: ORS 414.635
+  cause: renumbered_or_repealed
+- rule: oar-950-060-0048
+  cites: ORS 414.635
+  cause: renumbered_or_repealed
+- rule: oar-950-060-0049
+  cites: ORS 414.635
+  cause: renumbered_or_repealed
 - rule: oar-950-060-0050
   cites: ORS 414.635
   cause: renumbered_or_repealed
+- rule: oar-950-060-0055
+  cites: ORS 414.635
+  cause: renumbered_or_repealed
 - rule: oar-950-060-0060
+  cites: ORS 414.635
+  cause: renumbered_or_repealed
+- rule: oar-950-060-0065
   cites: ORS 414.635
   cause: renumbered_or_repealed
 - rule: oar-950-060-0070
@@ -16574,6 +16499,9 @@ dead_citations:
 - rule: oar-950-060-0110
   cites: ORS 414.635
   cause: renumbered_or_repealed
+- rule: oar-950-060-0115
+  cites: ORS 414.635
+  cause: renumbered_or_repealed
 - rule: oar-950-060-0120
   cites: ORS 414.635
   cause: renumbered_or_repealed
@@ -16581,6 +16509,21 @@ dead_citations:
   cites: ORS 414.635
   cause: renumbered_or_repealed
 - rule: oar-950-060-0140
+  cites: ORS 414.635
+  cause: renumbered_or_repealed
+- rule: oar-950-060-0141
+  cites: ORS 414.635
+  cause: renumbered_or_repealed
+- rule: oar-950-060-0142
+  cites: ORS 414.635
+  cause: renumbered_or_repealed
+- rule: oar-950-060-0143
+  cites: ORS 414.635
+  cause: renumbered_or_repealed
+- rule: oar-950-060-0144
+  cites: ORS 414.635
+  cause: renumbered_or_repealed
+- rule: oar-950-060-0155
   cites: ORS 414.635
   cause: renumbered_or_repealed
 - rule: oar-950-060-0160
@@ -17057,12 +17000,15 @@ rule_predates_statute_amendment_top:
 - rule: oar-137-020-0025
   statute: ors-646.608
   lag_years: 45
-- rule: oar-603-014-0035
-  statute: ors-604.021
+- rule: oar-603-024-0584
+  statute: ors-621.060
   lag_years: 45
 - rule: oar-603-051-0803
   statute: ors-633.620
   lag_years: 45
+- rule: oar-274-020-0290
+  statute: ors-407.205
+  lag_years: 44
 - rule: oar-471-031-0120
   statute: ors-657.045
   lag_years: 44
@@ -17221,7 +17167,4 @@ rule_predates_statute_amendment_top:
   lag_years: 40
 - rule: oar-603-052-0185
   statute: ors-561.510
-  lag_years: 40
-- rule: oar-603-056-0400
-  statute: ors-633.680
   lag_years: 40

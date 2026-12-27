@@ -79,19 +79,28 @@
  
  
  
- 
  Water Resources Department 
  Chapter 690 
  
  
- 
- 
- 
  Division 53 HYDROELECTRIC LICENSE, POWER CLAIM AND CERTIFICATE AMENDMENTS 
- 690-053-0035 
- Issuance of Amendment Order 
  
- After the close of the public comment periods, or the public hearing if one is held, and upon a finding that the proposed amendment meets standards in OAR 690-053-0020, the Department shall issue a proposed order within 120 days.  (1) In developing the proposed order, the Department shall consider all comments received under OAR-690-053-0015 and 0030, but the proposed order need not separately address each comment received.  (2) The proposed order shall include findings of fact and conclusions of law that show the standards in OAR 690-053-0020 and 0025 are met.  (3) The Department shall send by regular mail, or with the consent of the recipient, by electronic means, copies of the proposed order to the applicant and to persons who have requested copies. Within 15 days after issuing the proposed order, the Department shall publish notice of the order in the weekly notice published by the Department. 
+ 
+ 
+ 
+ 
+ 
+ 690-053-0035 
+ 
+ Issuance of Proposed Final Order
+ 
+ After the close of the public comment periods, or the public hearing if one is held, and upon a finding that the proposed amendment meets standards in OAR 690-053-0020, the Department shall issue a proposed final order within 120 days.  
+
+ (1) In developing the proposed final order, the Department shall consider all comments received under OAR-690-053-0015 and 0030, but the proposed final order need not separately address each comment received. 
+
+ (2) The proposed final order shall include findings of fact and conclusions of law that show the standards in OAR 690-053-0020 and 0025 are met. 
+
+ (3) The Department shall send the proposed final order to the applicant by registered or certified mail in accordance with ORS 183.415. The Department shall send copies of the proposed final order to persons who have requested copies by electronic means unless the recipient has requested that notice be sent by regular mail. Within 15 days after issuing the proposed final order, the Department shall publish notice of the order in the weekly notice published by the Department. 
  
  
  
@@ -99,9 +108,24 @@
  Statutory/Other Authority:  ORS 543.092 & 536.027 
  
  
- Statutes/Other Implemented:  ORS 543.092 & 543A 
+ Statutes/Other Implemented:  ORS 543.092, ORS 183.415, 543A & ORS 536.045 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ WRD 81-2026, amend filed 09/10/2026, effective 10/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -126,44 +150,6 @@
  
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

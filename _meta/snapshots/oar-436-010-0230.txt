@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 10/04/2026. 
- 
- 
  
  
  
@@ -86,13 +83,16 @@
  Department of Consumer and Business Services 
  Workers' Compensation Division - Chapter 436 
  
- 
- 
- 
  Division 10 MEDICAL SERVICES 
- 436-010-0230 
- Medical Services and Treatment Guidelines
  
+ 
+ 
+ 
+ 
+ 
+ 436-010-0230 
+ 
+ Medical Services and Treatment Guidelines
  
  (1) Medical services provided to the worker must not be more than the nature of the compensable injury or the process of recovery requires. Services that are unnecessary or inappropriate according to accepted professional standards are not reimbursable. 
 
@@ -215,13 +215,7 @@
  (H) Prior lumbar fusion at a different level than the proposed artificial disc replacement; or 
 
  (I) Psychosocial disorders – diagnosed as significant to severe. 
-
  
- 
- 
- 
- 
- [ED. NOTE: To view attachments referenced in rule text, click here for PDF copy.] 
  
  
  
@@ -231,6 +225,21 @@
  Statutes/Other Implemented:  ORS 656.245, 656.248 & 656.252 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ WCD 4-2026, amend filed 09/09/2026, effective 10/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -375,44 +384,6 @@ WCD 5-1982, f. 2-23-82, cert. ef. 3-1-82
  
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

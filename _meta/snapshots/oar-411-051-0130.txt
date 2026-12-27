@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 01/27/2027. 
- 
- 
  
  
  
@@ -86,13 +83,16 @@
  Department of Human Services 
  Aging and People with Disabilities and Developmental Disabilities - Chapter 411 
  
- 
- 
- 
  Division 51 ADULT FOSTER HOMES FOR OLDER ADULTS OR ADULTS WITH PHYSICAL DISABILITIES - STANDARDS OF CARE 
- 411-051-0130 
- Standards for Medications, Treatments, and Therapies 
  
+ 
+ 
+ 
+ 
+ 
+ 411-051-0130 
+ 
+ Standards for Medications, Treatments, and Therapies 
  (1) MEDICATIONS. The licensee and caregivers must demonstrate an understanding of each resident's medication administration regimen, including the reason for the medication, specific instructions, the medication’s actions, and common side effects. Medication resource material must be readily available at the home and include: 
 
  (a) The product or drug information sheet; 
@@ -101,11 +101,13 @@
 
  (c) Internet access to a drug reference website that is readily available for all caregivers. 
 
- (2) WRITTEN ORDERS. The licensee or administrator must obtain and place a signed order in the resident's record for any medications, dietary supplements, treatments, or therapies that have been ordered by a prescribing practitioner. The written orders must be carried out as prescribed unless the resident or the resident's legal representative refuses to consent. The prescribing practitioner must be notified if the resident refuses to consent to an order. 
+ (2) WRITTEN SIGNED ORDERS. For the purpose of these rules, “written signed orders,” “signed orders,” or “orders” means a medication, dietary supplement, treatment or therapy order that has a signature from a prescribing practitioner. The signature must be handwritten, electronic, or contain a computer-generated image indicating it has been “digitally signed.” 
 
- (a) CHANGED ORDERS. Changes to a written order may not be made without a prescribing practitioner order. The prescribing practitioner must be notified if the resident refuses to consent to the change order. Changes to medical orders obtained by telephone must be followed-up with signed orders within seven calendar days. Changes in the dosage or frequency of an existing medication require a new properly labeled and dispensed medication container. If a new properly labeled and dispensed medication container is not obtained, the change must be written on an auxiliary label attached to the medication container, not to deface the existing original pharmacy label, and must match the new medication order. Attachment of the auxiliary label must be documented in the residents' record. (See section (6)(d) of this rule). 
+ (a) The licensee or administrator must obtain and place a signed order in the resident's record for any medications, dietary supplements, treatments, or therapies that have been ordered by a prescribing practitioner. The written orders must be carried out as prescribed unless the resident or the resident's legal representative refuses to consent. The prescribing practitioner must be notified if the resident refuses to consent to an order. 
 
- (b) DOCUMENTATION OF CHANGED ORDERS. Attempts to obtain the signed written changes must be documented and readily available for review in the resident's record. The resident's medications, including medications that are prescribed, over-the-counter medications, and home remedies, must be reviewed by the resident's prescribing practitioner or pharmacist at least annually. The review must be in writing, include the date of the review, and contain the signature of the prescribing practitioner or a pharmacist. 
+ (b) CHANGED ORDERS. Changes to a written order may not be made without a prescribing practitioner order. The prescribing practitioner must be notified if the resident refuses to consent to the change order. Changes to medical orders obtained by telephone must be followed up with signed orders within seven calendar days. Changes in the dosage or frequency of an existing medication require a new properly labeled and dispensed medication container. If a new properly labeled and dispensed medication container is not obtained, the change must be written on an auxiliary label attached to the medication container, not to deface the existing original pharmacy label, and must match the new medication order. Attachment of the auxiliary label must be documented in the residents' record. (See section (6)(d) of this rule). 
+
+ (c) DOCUMENTATION OF CHANGED ORDERS. Attempts to obtain the signed written changes must be documented and readily available for review in the resident's record. The resident's medications, including medications that are prescribed, over-the-counter medications, and home remedies, must be reviewed by the resident's prescribing practitioner or pharmacist at least annually. The review must be in writing, include the date of the review, and contain the signature of the prescribing practitioner or a pharmacist. 
 
  (3) MEDICATION SUPPLIES. The licensee or administrator must have all currently prescribed medications, including PRN medications, and all prescribed over-the-counter medications available in the home for administration. Refills must be obtained before depletion of current medication supplies. Attempts to order refills must be documented in the resident's record. 
 
@@ -217,7 +219,7 @@
 
  (12) SELF-ADMINISTRATION OF MEDICATION. The licensee or administrator must have a prescribing practitioner written approval for a resident to self-medicate. A resident able to handle his or her own medical regimen may keep his or her medications in his or her own room in a lockable storage area or device. Medications must be kept locked except those medications on the residents' own person. The licensee or administrator must notify the prescriber of the medication if the resident shows signs of no longer being able to self-medicate safely. 
 
- (13) INJECTIONS. Subcutaneous, intramuscular, and intravenous injections may be self-administered by a resident if the resident is fully independent in the task or may be administered by a relative of the resident or an Oregon licensed registered nurse (RN). An Oregon licensed practical nurse (LPN) may give subcutaneous and intramuscular injections. A caregiver who has been delegated and trained by a registered nurse under provision of the OSBN (OAR 851-047-0000 to 851-047-0040) may give subcutaneous injections and intramuscular injections. Intravenous injections may not be delegated. (See OAR 411-050-0720(15) for storage and disposal requirements of sharps, including, but not limited to used needles and lancets). 
+ (13) INJECTIONS. Subcutaneous, intramuscular, and intravenous injections may be self-administered by a resident if the resident has a prescribing practitioner’s written approval. The resident must be fully independent in the task or may be administered by a relative of the resident or an Oregon licensed registered nurse (RN). An Oregon licensed practical nurse (LPN) may give subcutaneous and intramuscular injections. A caregiver who has been delegated and trained by a registered nurse under provision of the OSBN (OAR 851-047-0000 to 851-047-0040) may give subcutaneous injections and intramuscular injections. Intravenous injections may not be delegated. (See OAR 411-050-0720(15) for storage and disposal requirements of sharps, including, but not limited to used needles and lancets). 
 
  (14) PHYSICAL RESTRAINTS. Physical restraints may only be used when required to treat a resident's medical symptoms or to maximize a resident's physical functioning. Physical restraints may only be used after a written assessment is completed as described below and all alternatives have been exhausted. 
 
@@ -258,7 +260,6 @@
  (j) If any physical restraints are used in an AFH, the restraints must allow for quick release at all times. Use of restraints may not impede the three-minute evacuation of all occupants of the home. 
 
  (k) Physical restraints may not be used for the discipline of a resident or for the convenience of the AFH. 
-
  
  
  
@@ -269,6 +270,21 @@
  Statutes/Other Implemented:  ORS 409.050, 410.070, 413.085, 441.373, 443.001 - 443.004, 443.705 - 443.825, 443.875 & 443.991 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ APD 29-2026, amend filed 11/20/2026, effective 12/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -332,42 +348,6 @@
  
  
  
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

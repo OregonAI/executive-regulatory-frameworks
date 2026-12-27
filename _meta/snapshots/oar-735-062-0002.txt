@@ -80,18 +80,19 @@
  
  
  
- 
  Department of Transportation 
  Driver and Motor Vehicle Services Division - Chapter 735 
  
- 
- 
- 
  Division 62 DRIVER LICENSING 
+ 
+ 
+ 
+ 
+ 
+ 
  735-062-0002 
- Definitions
  
- 
+ Definitions 
  As used in these OAR 735, division 62, rules the following definitions apply: 
 
  (1) “AAMVA” means the American Association of Motor Vehicle Administrators. 
@@ -106,30 +107,31 @@
 
  (6) “First-time Real ID” means the first time DMV issues an Oregon Real ID to an applicant and may be issued as an original, renewal or replacement driver license, driver permit or identification card, depending on the privilege that the applicant possesses. 
 
- (7) “Lawful status,” for the purpose of applying for a Real ID driver license, driver permit or identification card, has the meaning set forth in 6 CFR §37.3. 
+ (7) “Identification Card” means a document bearing personal data used to verify identity, issued by DMV under ORS 807.400 or by a state driver licensing agency in another jurisdiction. 
 
- (8) “LexisNexis Database” means a database of personal information provided by the LexisNexis corporation that is used to verify the identification of an individual. 
+ (8) “Lawful status,” for the purpose of applying for a Real ID driver license, driver permit or identification card, has the meaning set forth in 6 CFR §37.3. 
 
- (9) “NDR” means National Driver Register, a division in the National Center for Statistics and Analysis under the National Highway Traffic Safety Administration. 
+ (9) “LexisNexis Database” means a database of personal information provided by the LexisNexis corporation that is used to verify the identification of an individual. 
 
- (10) “PDPS” means the Problem Driver Pointer System, a database operated by NDR. 
+ (10) “NDR” means National Driver Register, a division in the National Center for Statistics and Analysis under the National Highway Traffic Safety Administration. 
 
- (11) “Proctor” means a caregiver of the applicant who is at least 21 years of age and whose identity (name, date of birth and address) has been verified through the LexisNexis database. 
+ (11) “PDPS” means the Problem Driver Pointer System, a database operated by NDR. 
 
- (12) “Real ID” has the meaning set forth in ORS 807.450, and is marked with the distinguishing feature of a star in the upper right corner. 
+ (12) “Proctor” means a caregiver of the applicant who is at least 21 years of age and whose identity (name, date of birth and address) has been verified through the LexisNexis database. 
 
- (13) “S2S” means State to State Verification Services operated by AAMVA. 
+ (13) “Real ID” has the meaning set forth in ORS 807.450, and is marked with the distinguishing feature of a star in the upper right corner. 
 
- (14) “SAVE” means Systemic Alien Verification for Entitlements program, administered by the United States Citizenship and Immigration Services, a component of the Department of Homeland Security. 
+ (14) “S2S” means State to State Verification Services operated by AAMVA. 
 
- (15) “SPEXS” means the State Pointer Exchange Services, the platform that supports S2S and CDLIS. 
+ (15) “SAVE” means Systemic Alien Verification for Entitlements program, administered by the United States Citizenship and Immigration Services, a component of the Department of Homeland Security. 
 
- (16) “SSA” means the Social Security Administration. 
+ (16) “SPEXS” means the State Pointer Exchange Services, the platform that supports S2S and CDLIS. 
 
- (17) “SSN” means Social Security number. 
+ (17) “SSA” means the Social Security Administration. 
 
- (18) “USPVS” means United States Passport Verification Services which allows licensing agencies to verify US Passport document data against the Department of Homeland Security’s backend systems and is operated by AAMVA. 
+ (18) “SSN” means Social Security number. 
 
+ (19) “USPVS” means United States Passport Verification Services which allows licensing agencies to verify US Passport document data against the Department of Homeland Security’s backend systems and is operated by AAMVA. 
  
  
  
@@ -140,6 +142,21 @@
  Statutes/Other Implemented:  ORS 801.163, 802.200, 807.021, 807.024, 807.050 & 807.450 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DMV 29-2026, amend filed 08/13/2026, effective 08/13/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -234,44 +251,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

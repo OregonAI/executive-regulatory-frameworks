@@ -79,18 +79,20 @@
  
  
  
- 
  Oregon Public Employees Retirement System 
  Chapter 459 
  
  
- 
- 
- 
  Division 5 ADMINISTRATION 
- 459-005-0020 
- Determination of Employee Status 
  
+ 
+ 
+ 
+ 
+ 
+ 459-005-0020 
+ 
+ Determination of Employee Status 
  (1) Definitions. For purposes of this rule: 
 
  (a) “Employee” means: 
@@ -103,7 +105,7 @@
 
  (c) “Third-party firm or service provider” means a business that provides individuals to a public employer who provide services to the public employer as part of a service contract. 
 
- (2) Reporting Requirement. Public employers shall report all employees to PERS as required under OAR 459-070-0100. 
+ (2) Reporting Requirement. Public employers shall report all employees to PERS as required under OAR 459-009-0100. 
 
  (3) Determination of whether an individual is an employee of a public employer eligible for PERS benefits is made under common-law rules. 
 
@@ -234,7 +236,6 @@
  (B) If a public employer is not able to obtain information regarding the employee’s wages from the third-party firm or service provider, the employee shall submit to the board any payroll and tax records relating to the services provided to the public employer. The employee may also submit any public contracting wage and benefits analysis data performed by the public employer under ORS 279B.030-279B.036. Upon review of the submission, the board shall fix a wage which shall be the basis for computing the amounts of the contributions. If the employee provided services to multiple employers, adjustments will be made to reflect the actual hours of service provided to the public employer responsible for the PERS contributions. 
 
  (d) For purposes of determining whether an individual provides services as an independent contractor, the creation or use of a business entity, such as a corporation or limited liability company, by an individual for the purpose of providing services does not, by itself, establish that the individual provides services as an independent contractor. When the individual provides services through a business entity, such as a corporation or a limited liability company, services as an independent contractor may be satisfied by the individual or the business entity. 
-
  
  
  
@@ -245,6 +246,21 @@
  Statutes/Other Implemented:  ORS 238.005 & 238A.005 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ PERS 14-2026, minor correction filed 09/16/2026, effective 09/16/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -276,44 +292,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

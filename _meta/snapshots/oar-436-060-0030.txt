@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 10/04/2026. 
- 
- 
  
  
  
@@ -86,13 +83,16 @@
  Department of Consumer and Business Services 
  Workers' Compensation Division - Chapter 436 
  
- 
- 
- 
  Division 60 CLAIMS ADMINISTRATION 
- 436-060-0030 
- Payment of Temporary Partial Disability Compensation
  
+ 
+ 
+ 
+ 
+ 
+ 436-060-0030 
+ 
+ Payment of Temporary Partial Disability Compensation
  
  (1) Rate of temporary partial disability. The amount of temporary partial disability compensation due a worker must be determined by multiplying the worker’s rate of compensation for temporary total disability by the percentage of wages lost by the worker post injury. 
 
@@ -162,29 +162,7 @@
 
  (v) The offer is not consistent with an existing shift change provision of an applicable union contract; and 
 
- (G) The following notice in bold and formatted as follows: 
-
- 
- If you refuse this offer of work for any of the reasons listed in this notice, you should: 
-
-   
-
-           - Write to the insurer or employer, and 
-
-           - Tell them your reasons for refusing the job. 
-
-   
-
- If the insurer reduces or stops your temporary total disability, you may appeal by requesting a hearing. To request a hearing, send a letter objecting to the insurer’s actions to: 
-
-   
-
-           Worker’s Compensation Board 
-
-           2601 25th Street SE, Suite 150 
-
-           Salem OR 97302-1280 
- 
+ (G) The following notice in bold and formatted as follows: [SEE ATTACHMENT.] 
 
  (4) If the worker has been terminated from employment. The insurer must stop paying temporary total disability compensation and start paying temporary partial disability compensation as if the worker had begun the employment from the date the worker’s attending physician approves employment in a modified job that would have been offered to the worker if the worker had not been terminated from employment for violation of work rules or other disciplinary reasons, under the following conditions: 
 
@@ -233,8 +211,9 @@
  (c) Advise the worker of their reinstatement rights under ORS chapter 659A. 
 
  (9) Changes in the rate of compensation. When the insurer stops paying temporary total disability compensation and starts paying temporary partial disability compensation, or changes the compensation rate or the method of computation of benefits under this rule, the insurer must send written notice to the worker and worker’s attorney, if any, under OAR 436-060-0015. 
-
  
+ 
+ [ED. NOTE: To view attachments referenced in rule text, click here to view rule.] 
  
  
  
@@ -244,6 +223,21 @@
  Statutes/Other Implemented:  ORS 656.212, 656.704, 656.726(4), 656.268 & 656.325(5) 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ WCD 4-2026, amend filed 09/09/2026, effective 10/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -348,44 +342,6 @@ WCD 6-1978, f. & cert. ef. 4-27-78
  
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

@@ -80,17 +80,19 @@
  
  
  
- 
  Department of Human Services 
  Self-Sufficiency Programs - Chapter 461 
  
- 
- 
- 
  Division 140 GENERAL FINANCIAL ELIGIBILITY 
- 461-140-0296 
- Length of Disqualification Due to an Asset Transfer; Nursing Facility Services or Home and Community-Based Care
  
+ 
+ 
+ 
+ 
+ 
+ 461-140-0296 
+ 
+ Length of Disqualification Due to an Asset Transfer; Nursing Facility Services or Home and Community-Based Care
  
  (1) This rule applies to individuals applying for or receiving Department-paid nursing facility services or home and community-based care (see OAR 461-001-0030). 
 
@@ -120,7 +122,9 @@
 
  (l) If the initial month is on or after October 1, 2022 and prior to October 1, 2024--- $10,342. 
 
- (m) If the initial month is on or after October 1, 2024--- $14,585. 
+ (m) If the initial month is on or after October 1, 2024 and prior to October 1, 2026--- $14,585. 
+
+ (n)  If the initial month is on or after October 1, 2026--- $16,760. 
 
  (3) For transfers by an individual and the spouse (see OAR 461-001-0000) of an individual: 
 
@@ -143,7 +147,6 @@
  (6) If there is a potential disqualifying transfer under section (11) of OAR 461-145-0022, and the only requirement that is not met is that the annuity pays benefits beyond the actuarial life expectancy of the annuitant, as determined by the Period Life Table of the Office of the Chief Actuary of the Social Security Administration, a disqualification period is assessed for the value of the annuity beyond the actuarial life expectancy of the annuitant. 
 
  (7) Effective January 1, 2023, the Department ends the disqualifications previously established under this rule based on an income cap trust. 
-
  
  
  
@@ -154,6 +157,21 @@
  Statutes/Other Implemented:  42 USC 1396p, ORS 409.010, 411.060, 411.704 & 411.706 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ SSP 35-2026, amend filed 09/28/2026, effective 10/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -650,44 +668,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

@@ -80,47 +80,69 @@
  
  
  
- 
  Department of Human Services 
  Aging and People with Disabilities and Developmental Disabilities - Chapter 411 
  
- 
- 
- 
  Division 54 RESIDENTIAL CARE AND ASSISTED LIVING FACILITIES 
- 411-054-0105 
- Inspections and Investigations
  
+ 
+ 
+ 
+ 
+ 
+ 411-054-0105 
+ 
+ Inspections and Investigations
  
  (1) The facility must cooperate with Department personnel in inspections, complaint investigations, planning for resident care, application procedures, and other necessary activities. 
 
- (a) Records must be made available to the Department upon request. Department personnel must have access to all resident and facility records and may conduct private interviews with residents. Failure to comply with this requirement shall result in regulatory action. 
+ (a) Records must be provided to the Department within the timeframe requested. This includes making records available promptly during any onsite inspection or investigation, unless the Department extends the timeframe. The Department must have access to all resident and facility records and may conduct private interviews with residents and staff. Failure to comply with this requirement may result in regulatory action. 
 
- (b) The State Long Term Care Ombudsman must have access to all resident and facility records that relate to an investigation. Certified Ombudsman volunteers may have access to facility records that relate to an investigation and access to resident records with written permission from the resident or guardian. 
+ (b) The Long Term Care Ombudsman must have access to all resident and facility records that relate to an investigation. Certified Ombudsman volunteers may have access to facility records that relate to an investigation and access to resident records with written permission from the resident or resident’s legal representative. 
 
  (c) The State Fire Marshal or authorized representative must be permitted access to the facility and records pertinent to resident evacuation and fire safety. 
 
  (d) The Oregon Health Authority and appropriate Local Public Health Authority must be permitted access to the facility and records pertinent to investigation of illness or outbreak, as authorized by law. 
 
- (2) The facility shall not interfere with a good faith disclosure of information by an employee or volunteer concerning abuse or other action affecting a resident’s safety or welfare, as described in OAR 411-054-0028(4). 
+ (e) Upon request of the Department, the facility must implement and submit a facility safety plan with recommendations related to Department investigations or notification of resident safety concerns. The Department will review the facility’s safety plan to ensure the safety concerns are addressed. 
 
- (3) Staff of the Department shall visit and inspect every facility at least but not limited to once every two years for a full in-person survey to determine whether the facility is maintained and operated in accordance with these rules. 
+ (2) The facility must not interfere with a good faith disclosure of information by an employee, volunteer, resident, or anyone concerning abuse or other action affecting a resident’s safety or welfare, as described in OAR 411-054-0028(4). 
 
- (a) For each year during which a facility does not have a full survey, the Department shall conduct an in-person inspection of the kitchen and other areas where food is prepared for residents. 
+ (3) The Department must visit and inspect every licensed facility to determine whether the facility is maintained and operated in accordance with these rules. 
 
- (b) Subsection (a) will not go into effect until July 1, 2022. 
+ (a) The Department must inspect every facility at a minimum: 
 
- (c) Facilities not in compliance with these rules must submit, within ten days of receipt of the inspection report, a plan of correction that satisfies the Department. 
+ (A) No less than 90 days and no more than 120 days after an initial license is issued or after a change in ownership of a facility. 
 
- (d) The Department may impose sanctions for failure to comply with these rules. 
+ (B) Upon receipt of a license renewal application and fee. 
+
+ (C) For each year during which a facility does not have a full survey, the Department must conduct an in-person inspection of the kitchen and other areas where food is prepared for residents. 
+
+ (b) Inspections may be conducted at other times as determined by the Department. 
+
+ (c) Facilities not in compliance with these rules must submit a plan of correction that satisfies the Department within 10 business days of receipt of the inspection report. 
+
+ (d) Facilities must correct deficiencies within timeframes outlined in the accepted plan of correction. 
+
+ (e) Failure to be in substantial compliance upon reinspection may result in regulatory action to compel compliance. 
+
+ (f) Achieving substantial compliance is ultimately the facility’s responsibility, whether or not a plan of correction was followed. 
+
+ (g) The Department may impose sanctions for failure to comply with these rules. 
 
  (4) Department staff may consult with and advise the facility administrator concerning methods of care, records, housing, equipment, and other areas of operation. 
 
  (5) A copy of the most current inspection report and any conditions placed upon the license must be posted with the facility's license in public view near the main entrance to the facility. 
 
- (6) ABUSE OR RULE VIOLATION. Upon completion of substantiation of abuse or rule violation, the Division shall immediately provide written notification to the facility. 
+ (6) ABUSE INVESTIGATION. Adult Protective Services investigate allegations of abuse as outlined in OAR chapter 411, division 20. 
 
- (a) WRITTEN NOTICE. The written notice shall: 
+ (a) TIMEFRAME. 
+
+ (A) Investigations of abuse at a facility must be completed within 60 days of the initial intake date. The completed report of the investigation and all related documentation must be submitted to the Department’s corrective action team. 
+
+ (B) The Department’s corrective action team has 60 days not to exceed 120 days from the initial abuse intake date to assess any needed corrective action and complete corrective action documentation. This includes the written notice and notifying the individuals as required in paragraph (f) of this rule of the Department’s final decision. 
+
+ (b) WRITTEN NOTICE. Upon completion of an abuse investigation, the Department must provide written notification to the facility. The written notice must: 
 
  (A) Explain the nature of each allegation; 
 
@@ -130,68 +152,117 @@
 
  (D) For each substantiated allegation, state whether the violation was abuse or another rule violation; 
 
- (E) Include a copy of the complaint investigation report; 
+ (E) Include a copy of the final investigation report; 
 
- (F) State that the complainant, any person reported to have committed wrongdoing, and the facility have 15 days to provide additional or different information; and 
+ (F) State that the reporter, when applicable, and the facility have 10 calendar days to provide additional or different information; and 
 
  (G) For each allegation, explain the applicable appeal rights available. 
 
- (b) APPORTIONMENT. If the Department determines there is substantiated abuse, the Department may determine that the facility, an individual, or both the facility and an individual are responsible for the abuse. In determining responsibility, the Department shall consider intent, knowledge and ability to control, and adherence to professional standards as applicable. 
+ (c) APPORTIONMENT. If the Department determines there is substantiated abuse in a facility, the Department may determine that the facility, facility staff, or both the facility and a staff person are responsible for the abuse. In determining responsibility, the Department must consider intent, knowledge and ability to control, and adherence to professional standards as applicable. 
 
- (A) FACILITY. Examples of when the Department shall determine the facility is responsible for the abuse include but are not limited to: 
+ (d) DUE PROCESS RIGHTS. 
 
- (i) Failure to provide minimum staffing in accordance with these rules without reasonable effort to correct; 
+ (A) FACILITY STAFF. When an allegation of abuse is substantiated against a facility staff person, the Department must provide written notice that explains the staff person’s right to: 
 
- (ii) Failure to check for or act upon relevant information available from a licensing board; 
+ (i) File a Petition for Reconsideration (form APD 825) pursuant to OAR 137-004-0080. 
 
- (iii) Failure to act upon information from any source regarding a possible history of abuse by any staff or prospective staff; 
+ (ii) File a petition for judicial review pursuant to ORS 183.484. 
 
- (iv) Failure to adequately provide oversight, training, or orientation of staff; 
+ (B) FACILITY. When an allegation of abuse is substantiated against a facility, written notice must advise the facility of the facility's due process rights as appropriate. 
 
- (v) Failure to allow sufficient time to accomplish assigned tasks; 
+ (e) DISTRIBUTION. Written notification of the investigation results must be distributed to the facility and facility staff substantiated for abuse. 
 
- (vi) Failure to provide adequate services; 
+ (f) DEPARTMENT RECORD RETENTION. A copy of the written notice must be retained in the Department's facility complaint record. 
 
- (vii) Failure to provide adequate equipment or supplies; or 
+ (g) NOTIFICATIONS. Upon receipt of a notice of substantiated abuse finding for victims as defined in ORS 430.735, the facility must provide written notification to the individual substantiated for abuse, the residents of the facility, designated contact persons and the residents’ case manager and guardian, if applicable. 
 
- (viii) Failure to follow orders for treatment or medication. 
+ (7) LICENSING RULE VIOLATION. The Licensing Complaint Unit (LCU) must investigate allegations of licensing violations, other than abuse, that allege harm, potential for harm or insufficient number of direct care staff. 
 
- (B) INDIVIDUAL. Examples of when the Department shall determine the individual is responsible for the abuse include but are not limited to: 
+ (a) The Department will complete timely investigations. 
 
- (i) Intentional acts against a resident including assault, rape, kidnapping, murder, sexual abuse, or verbal or mental abuse; 
+ (A) LCU will initiate an on-site investigation within 24 hours or before the end of the next business day for complaints that allege a potential licensing violation which resulted in a resident’s death. 
 
- (ii) Acts contradictory to clear instructions from the facility, unless the act is determined by the Department to be caused by the facility as identified in paragraph (A) above; 
+ (B) Investigations of alleged licensing violations for harm, potential for harm or insufficient direct care staff will initiate an investigation without undue delay. 
 
- (iii) Callous disregard for resident rights or safety; or 
+ (b) A licensing complaint investigation is separate from and not a replacement for an adult protective services investigation as outlined in OAR chapter 411, division 020. To make determinations, LCU will base findings on the following factors, including but not limited to: 
 
- (iv) Intentional acts against a resident's property (e.g., theft, misuse of funds). 
+ (A) Obtain and review all available documents and records relevant to the allegation. 
 
- (C) An individual may not be considered responsible for the abuse if the individual demonstrates the abuse was caused by factors beyond the individual's control. "Factors beyond the individual's control" are not intended to include such factors as misuse of alcohol or drugs or lapses in sanity. 
+ (B) Objective observations, if applicable to the investigation. 
 
- (c) DUE PROCESS RIGHTS. 
+ (C) Conduct interviews with all relevant witnesses who have been identified by any source as having personal knowledge relevant to the complaint, including but not limited to: 
 
- (A) NON-NURSING ASSISTANT. The written notice in cases of substantiated abuse by a person other than a nursing assistant shall explain the person's right to: 
+ (i) Identified resident(s), 
 
- (i) File a petition for reconsideration pursuant to OAR 137-004-0080; and 
+ (ii) Facility staff, 
 
- (ii) Petition for judicial review pursuant to ORS 183.484. 
+ (iii) Providers, 
 
- (B) NURSING ASSISTANT. The written notice in cases of substantiated abuse by a nursing assistant shall explain: 
+ (iv) Complainant, or 
 
- (i) The Department's intent to enter the finding of abuse into the Nursing Assistant Registry following the procedure set out in OAR 411-089-0140; and 
+ (v) Long Term Care Ombudsman, including volunteers. 
 
- (ii) The nursing assistant's right to provide additional information and request a contested case hearing as provided in OAR 411-089-0140. 
+ (D) Interviews will be conducted in private, unless requested by the individual to not be conducted privately. 
 
- (C) FACILITY. The written notice shall advise the facility of the facility's due process rights as appropriate. 
+ (E) Department will assess whether the facility has qualified awake direct care staff in sufficient numbers to consistently meet the scheduled and unscheduled needs of all residents 24 hours a day when: 
 
- (d) DISTRIBUTION. 
+ (i) A complaint involves an allegation of insufficient staffing, 
 
- (A) The written notice shall be mailed to the facility, any person reported to have committed wrongdoing, the complainant (if known), and the Department or Type B AAA office; and 
+ (ii) A complaint qualifies for an Acuity-Based Staffing Tool review as outlined in OAR 411-054-0037, or 
 
- (B) A copy of the written notice shall be placed in the Department's facility complaint file. 
+ (iii) An LCU investigation determines that insufficient direct care staff may have contributed to the alleged licensing violation. 
 
- (7) Upon receipt of a notice of abuse for victims covered by ORS 430.735, the facility shall provide written notice of the findings to the person found to have committed abuse, the residents of the facility, the residents' case managers, and the residents' guardians. 
+ (c) LCU investigations include the following, but are not limited to: 
 
+ (A) Conducting an unannounced site visit to the facility. 
+
+ (B) Upon complainant request, the complainant, a designee of the complainant, or both, shall be allowed to accompany LCU to the facility as outlined in ORS 441.690. 
+
+ (C) Notifying the Department’s corrective action team if a situation requires the Department to provide an immediate regulatory response. 
+
+ (D) Meeting with facility administration or designee to review preliminary investigation findings. 
+
+ (E) Based on evidence gathered during the investigation, LCU must make a determination as to whether a licensing violation occurred. LCU will use the following determinations: 
+
+ (i) Substantiated. 
+
+ (ii) Unsubstantiated. 
+
+ (iii) Inconclusive. 
+
+ (d) The Department will complete complaint investigations within 90 days of receiving the initial complaint. 
+
+ (e) INVESTIGATION REPORT. Following completion of the licensing complaint investigation, the investigator must write a report supporting the findings. The report must include, at a minimum: 
+
+ (A) The investigator’s observations. 
+
+ (B) A review of documents and records. 
+
+ (C) A summary of witness statements. 
+
+ (D) A statement of the factual basis for the findings. 
+
+ (E) For reviews regarding insufficient direct care staff, a statement containing the basis for the findings, including the investigator’s assessment of staffing levels and whether the facility has qualified awake direct care staff in sufficient numbers to consistently meet the scheduled and unscheduled needs of each resident 24 hours a day. 
+
+ (f) DUE PROCESS RIGHTS. The Department’s written notice based on the complaint investigation report must advise the facility of their due process rights as appropriate, including a statement that the complainant and the facility have 10 calendar days from the mail date to provide additional evidence. 
+
+ (g) DISTRIBUTION. If a complaint investigation under these rules results in a substantiated finding of a rule violation, the Department shall: 
+
+ (A) Immediately notify the facility and the Long-Term Care Ombudsman in writing of the Department’s findings and any license condition or other sanction imposed by the Department as a result of the violation; and 
+
+ (B) Provide the facility and the Long-Term Care Ombudsman with a written notice of the Department’s findings. The notice may not include any identifiable information about the resident, except that the report may not be redacted in a way that fails to disclose that death or injury occurred. The written notice must, at a minimum: 
+
+ (i) Be written in clear, concise language that is readily comprehensible by the average person; and 
+
+ (ii) Include the nature of the complaint, the type of violation found by the investigator in the course of the investigation, the nature of the harm experienced by any resident as a result of the violation, whether the violation led to death or physical injury of a resident or staff member and any license condition or other sanction imposed on the facility as a result of the violation. 
+
+ (h) A copy of the findings must be retained in the Department's facility complaint record. 
+
+ (8) IMMEDIATE JEOPARDY 
+
+ (a) When a situation of immediate jeopardy (IJ) has been determined during a licensing complaint investigation or inspection, a written plan of correction must be submitted and accepted while the Department is still at the facility. 
+
+ (b) Before the Department may make a preliminary finding of immediate jeopardy, the Department must, at a minimum, provide an opportunity for the facility to provide initial information or evidence to the Department during an investigation regarding the allegation in the complaint. 
  
  
  
@@ -199,9 +270,39 @@
  Statutory/Other Authority:  ORS 410.070, 443.417 & 443.450 
  
  
- Statutes/Other Implemented:  ORS 443.400 - 443.455 & 443.991 
+ Statutes/Other Implemented:  ORS 443.400-443.455 & 443.991 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ APD 30-2026, amend filed 11/20/2026, effective 12/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ APD 21-2026, temporary amend filed 08/03/2026, effective 08/10/2026 through 02/05/2027 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -353,44 +454,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

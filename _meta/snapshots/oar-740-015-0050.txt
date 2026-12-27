@@ -80,24 +80,27 @@
  
  
  
- 
  Department of Transportation 
  Commerce and Compliance Division - Chapter 740 
  
- 
- 
- 
  Division 15 MOTOR CARRIER ELECTRONIC COMMERCE AND ONLINE TRANSACTIONS 
- 740-015-0050 
- Certifications
  
+ 
+ 
+ 
+ 
+ 
+ 740-015-0050 
+ 
+   Temporarily suspended until 02/20/2027. This rule language is not currently in effect. 
+ 
+ Certifications
  
  Pursuant to ORS 802.012(2), if a motor carrier submits information to CCD via an authorized system to comply with statute or rule, the submission shall: 
 
  (1) Constitute a certification, including but not limited to a certification as to the truth and accuracy of the document or information submitted in the electronic record; and 
 
  (2) Be considered received whether or not the information submitted is signed by the person or organization that submits the information. 
-
  
  
  
@@ -108,6 +111,21 @@
  Statutes/Other Implemented:  ORS 802.012 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ MCTD 5-2026, temporary suspend filed 08/25/2026, effective 08/25/2026 through 02/20/2027 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -151,44 +169,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

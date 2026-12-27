@@ -80,17 +80,19 @@
  
  
  
- 
  Department of Transportation 
  Public Transportation Division - Chapter 732 
  
- 
- 
- 
  Division 40 STATEWIDE TRANSPORTATION IMPROVEMENT FUND - GENERAL INFORMATION 
- 732-040-0005 
- Definitions 
  
+ 
+ 
+ 
+ 
+ 
+ 732-040-0005 
+ 
+ Definitions 
  The following definitions apply to rules in Chapter 732, Divisions 40, 42, and 44: 
 
  (1) “Advisory Committee” means either a committee formed by a Qualified Entity to assist the Qualified Entity in carrying out the purposes of the STIF Formula Fund and the Advisory Committee requirements specified in ORS 184.761(1) or a joint committee formed by two or more Qualified Entities for the same purposes, pursuant to ORS 184.761(5). 
@@ -110,6 +112,12 @@
  (c) For a Qualified Entity that is a Mass Transit or Transportation District that does not share continuous jurisdictional boundaries with a county, the Area of Responsibility is the geographic area within the jurisdictional boundaries of the county or counties in which any part of the District is located. 
 
  (d) For a Qualified Entity that is an Indian Tribe, the Area of Responsibility is the geographic area on which the Indian Tribe’s Tribal Enterprises are located. 
+
+ (e) For a Qualified Intergovernmental Entity, the Area of Responsibility includes: 
+
+ (A) Where the Qualified Intergovernmental Entity provides public transportation services for a county, the geographic area of that county or counties; or 
+
+ (B) Where the Qualified Intergovernmental Entity provides public transportation services for an Indian Tribe, the geographic area on which the Tribal Enterprises of that Indian Tribe or that Indian Tribes is located. 
 
  (6) “Biennium” (plural, “Biennia”) means a two-year period which runs from July 1 of an odd-numbered year to June 30 of the next odd-numbered year. 
 
@@ -131,7 +139,7 @@
 
  (13) “Fiscal Year” means the Agency’s fiscal year which begins on July 1 and ends on June 30. 
 
- (14) “Governing Body” means the decision-making body or board of a Qualified Entity. 
+ (14) “Governing Body” means the decision-making body or board of a Qualified Entity or a Qualified Intergovernmental Entity. 
 
  (15) “Indexed Minimum” means the smallest amount to be distributed under the Population-Based Formula and Payroll-Based Formula to any one Qualified Entity. This amount is tied to the minimum distribution of the STIF Formula program in the 2023-2025 Biennium, adjusted biennially by the rate of growth in the overall STIF Fund. 
 
@@ -139,7 +147,7 @@
 
  (17) “Intercommunity Discretionary Fund” means up to four percent of STIF funds to be disbursed to Public Transportation Service Providers through a competitive grant funding process, pursuant to ORS 184.758(2)(c). 
 
- (18) “Intergovernmental Entity” means entities organized under ORS 190.010. 
+ (18) “Intergovernmental Entity” means an entity created pursuant to an intergovernmental agreement entered into between units of local government or between units of local government and an Indian Tribe or Tribes and subject to ORS 190.003 through 190.110. 
 
  (19) “Local Plan” means a local or regional public transportation plan(s), which may include adopted policy(ies) that is developed and approved by the Governing Body of a Qualified Entity, Public Transportation Service Provider, or Metropolitan Planning Organization and which includes, at a minimum: 
 
@@ -163,17 +171,17 @@
 
  (21) “Mass Transit District” means a district organized under ORS 267.010 to 267.390. 
 
- (22) “Operations Reserve Project funds" refer to funds set aside for a use as described in OAR 732-042-0015(4). 
+ (22) “Operations Reserve Project funds" refer to funds set aside for a use as described in OAR 732-042-0015(4). 
 
  (23) “Payroll-Based Formula” means the portion of STIF Formula Funds disbursed per ORS 184.758(5). 
 
- (24) “Plan Contingency Project funds" refer to funds set aside for contingency use as described in OAR 732-042-0015(5). 
+ (24) “Plan Contingency Project funds" refer to funds set aside for contingency use as described in OAR 732-042-0015(5). 
 
- (25) “Planned Carry Forward Project funds" refer to funds set aside for use in a future STIF Plan as described in OAR 732-042-0015(6). 
+ (25) “Planned Carry Forward Project funds" refer to funds set aside for use in a future STIF Plan as described in OAR 732-042-0015(6). 
 
  (26) “Population-Based Formula” means the portion of STIF Formula Funds disbursed per ORS 184.758(3). 
 
- (27) “Prior STIF Plan Period funds" refer to Planned Carry Forward Project funds, Plan Contingency Project funds, Operation Reserve Project funds and Unused Project funds disbursed to a Qualified Entity that were not spent during the STIF Plan Period in which they were disbursed.  For STIF Plans with an effective date prior to July 1, 2027, Prior STIF Plan Period funds also refer to any STIF Formula Fund moneys budgeted for a task categorized in the STIF Plan as a "Program Reserve/Contingency" and any STIF Formula Fund moneys budgeted for a Project described in the STIF Plan as a "Project using planned carry forward funding" that were not spent during the STIF Plan Period in which they were disbursed. 
+ (27) “Prior STIF Plan Period funds" refer to Planned Carry Forward Project funds, Plan Contingency Project funds, Operation Reserve Project funds and Unused Project funds disbursed to a Qualified Entity that were not spent during the STIF Plan Period in which they were disbursed. For STIF Plans with an effective date prior to July 1, 2027, Prior STIF Plan Period funds also refer to any STIF Formula Fund moneys budgeted for a task categorized in the STIF Plan as a "Program Reserve/Contingency" and any STIF Formula Fund moneys budgeted for a Project described in the STIF Plan as a "Project using planned carry forward funding" that were not spent during the STIF Plan Period in which they were disbursed. 
 
  (28) “Project” means a public transportation improvement or maintenance activity or group of activities eligible for STIF moneys and a plan or proposal for which is included in a STIF Plan or in a grant application to a Qualified Entity or the Agency. Examples of project types include, but are not limited to: discrete activities, such as purchasing transit vehicles, planning, or operations; and groups of activities for a particular geographic area or new service, such as a new route that includes purchase of a transit vehicle, and maintenance and operations on the new route. 
 
@@ -185,7 +193,11 @@
 
  (32) “Public Transportation Services” means any form of passenger transportation by car, bus, or other conveyance, either publicly or privately owned, which provides service to the general public (not including charter, sightseeing, or exclusive school bus service) on a regular and continuing basis. Such transportation may include services designed to meet the needs of a specific user group, including for older adults and individuals with disabilities, for purposes such as health care, shopping, education, employment, public services, personal business, or recreation. Public Transportation Services must be designed and advertised as Shared-Ride Service. 
 
- (33) “Qualified Entity” means, a county in which no part of a Mass Transit District or Transportation District exists, a Mass Transit District, a Transportation District or an Indian Tribe. 
+ (33) A “Qualified Entity” and a “Qualified Intergovernmental Entity” refer to the following: 
+
+ (a) “Qualified Entity” means, a county in which no part of a Mass Transit District or Transportation District exists, a Mass Transit District, a Transportation District, an Indian Tribe, or a Qualified Intergovernmental Entity. 
+
+ (b) “Qualified Intergovernmental Entity” means an Intergovernmental Entity that provides public transportation services on behalf of a county in which no part of a Mass Transit District or Transportation District exists or an Indian Tribe. A Qualified Intergovernmental Entity may act on behalf of any combination of one or more counties or Indian Tribes. 
 
  (34) “Recipient” means a Qualified Entity that has a STIF Plan approved by the Commission and enters into an agreement with the Agency or a Public Transportation Service Provider that enters into an agreement directly with the Agency to receive STIF funds. 
 
@@ -209,7 +221,7 @@
 
  (44) “Student Transit Services” means Public Transportation Services within the Qualified Entity's area of responsibility that can feasibly and efficiently be used by students in grades 9 through 12. 
 
- (45) “Sub-Recipient” means any entity, including but not limited to a Public Transportation Service Provider, that has entered into an agreement with a Recipient in order to complete one or more tasks specified in the agreement between the Agency and the Recipient. A Sub-Recipient does not include an entity or person that a Recipient has identified as a contractor pursuant to OAR 732-042-0055.  
+ (45) “Sub-Recipient” means any entity, including but not limited to a Public Transportation Service Provider, that has entered into an agreement with a Recipient in order to complete one or more tasks specified in the agreement between the Agency and the Recipient. A Sub-Recipient does not include an entity or person that a Recipient has identified as a contractor pursuant to OAR 732-042-0055. 
 
  (46) “These Rules” means OAR Chapter 732 Divisions 40, 42, and 44. 
 
@@ -217,10 +229,9 @@
 
  (48) “Tribal Enterprise” means a commercial activity or business managed or controlled by an Indian Tribe. 
 
- (49) “Unused Project funds” are STIF Formula Fund moneys that a Qualified Entity included in the budget for a Project during a STIF Plan Period but did not spend during that STIF Plan Period. Unused Project funds do not include Planned Carry Forward Project funds, Plan Contingency Project funds or Operations Reserve Project funds.  For STIF Plans with an effective date prior to July 1, 2027, Unused Project funds also do not include any STIF Formula Fund moneys budgeted for a task categorized in the Plan as a "Program Reserve/Contingency" and any STIF Formula Fund moneys budgeted for a Project described in the STIF Plan as a "Project using planned carry forward funding" that a Qualified Entity did not spend during the STIF Plan Period in which they were disbursed. 
+ (49) “Unused Project funds” are STIF Formula Fund moneys that a Qualified Entity included in the budget for a Project during a STIF Plan Period but did not spend during that STIF Plan Period. Unused Project funds do not include Planned Carry Forward Project funds, Plan Contingency Project funds or Operations Reserve Project funds. For STIF Plans with an effective date prior to July 1, 2027, Unused Project funds also do not include any STIF Formula Fund moneys budgeted for a task categorized in the Plan as a "Program Reserve/Contingency" and any STIF Formula Fund moneys budgeted for a Project described in the STIF Plan as a "Project using planned carry forward funding" that a Qualified Entity did not spend during the STIF Plan Period in which they were disbursed. 
 
  (50) “Work Group” means a subcommittee formed by a Qualified Entity's Governing Body or Advisory Committee for the purpose of providing additional input on STIF Formula Fund projects. 
-
  
  
  
@@ -228,9 +239,24 @@
  Statutory/Other Authority:  ORS 184.619, 184.758 & 184.761 
  
  
- Statutes/Other Implemented:  ORS 184.751-184.766 
+ Statutes/Other Implemented:  ORS 184.751-184.766 & 2026 Oregon Laws, Ch 84, Section 3 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ PTD 4-2026, amend filed 10/08/2026, effective 10/08/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -292,44 +318,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

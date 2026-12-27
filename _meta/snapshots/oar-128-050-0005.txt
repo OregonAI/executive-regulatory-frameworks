@@ -80,40 +80,52 @@
  
  
  
- 
  Department of Administrative Services 
  Office of the State Chief Information Officer - Chapter 128 
  
- 
- 
- 
  Division 50 Identity Authentication/Electronic Signatures 
- 128-050-0005 
- Guidelines for Use of Electronic Signatures by State Agencies
  
+ 
+ 
+ 
+ 
+ 
+ 128-050-0005 
+ 
+ Guidelines for Use of Electronic Signatures by State Agencies
  
  (1) The purpose of this rule is to implement the electronic signature provisions of the Uniform Electronic Signatures Act (UETA). The rule is not intended to apply to the other provisions of the act. 
 
- (2) This rule applies prospectively to new software applications with electronic transactions requiring signatures that are implemented after the effective date of this rule. 
+ (2) This rule applies prospectively to new applications of electronic transactions requiring signatures that are implemented after the effective date of this rule. 
 
- (3) Agencies shall follow the Information Resources Management Division policy which adopts the federal E-authentication process. The IRMD policy requires that agencies using electronic signatures: 
+ (3) A state agency shall use only those tools and software applications approved by office of Enterprise Information Services for use as electronic signatures. The control processes and procedures for state agency use of electronic signatures are set forth in the current statewide information technology policy for information technology investment oversight, and the statewide information technology policy for cyber and information security to mitigate the risks identified and provide the level of authentication needed. 
 
- (a) Determine the level of assurance the agency needs that the party signing an electronic transaction is authentic. 
-
- (b) Use only those tools and software applications approved by NIST and the Department of Administrative Services, Information Resources Management Services Division to mitigate the risks identified and provide the level of authentication needed. 
-
- (4) Agencies may request an exemption from these rules from the Department of Administrative Services. 
-
+ (4) Agencies may request an exemption from these rules from the State Chief Information Officer. 
  
  
  
  
- Statutory/Other Authority:  ORS 184.305, 291.038, 84, 84.052, 84.055, 84.064 & 84.049 
+ Statutory/Other Authority:  ORS 276A.206 & 84.064 
  
  
- Statutes/Other Implemented:  Portions of 2001 HB 2112 
+ Statutes/Other Implemented:  ORS 84.064 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ OSCIO 1-2026, amend filed 11/09/2026, effective 12/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -156,42 +168,6 @@
  
  
  
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

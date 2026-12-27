@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 10/04/2026. 
- 
- 
  
  
  
@@ -86,13 +83,16 @@
  Department of Consumer and Business Services 
  Workers' Compensation Division - Chapter 436 
  
- 
- 
- 
  Division 10 MEDICAL SERVICES 
- 436-010-0290 
- Medical Care After Medically Stationary
  
+ 
+ 
+ 
+ 
+ 
+ 436-010-0290 
+ 
+ Medical Care After Medically Stationary
  
  (1) A worker is found medically stationary when no further material improvement would reasonably be expected from medical treatment or the passage of time. Medical services after a worker’s condition is medically stationary are compensable only when services are: 
 
@@ -134,31 +134,7 @@
 
  (b) Palliative care may begin after the attending physician submits the request to the insurer. If the insurer approves the request, palliative care services are payable from the date service begins. However, if the request is ultimately disapproved, the insurer is not liable for payment of the palliative care services. 
 
- (c) Insurers must date stamp all palliative care requests upon receipt. Within 30 days of receiving the request, the insurer must send written notice approving or disapproving the request to the attending physician, the provider who will provide the care, the worker, and the worker’s attorney. If the request is disapproved, the notice must include the following in bold text and be formatted as follows: 
-
- 
- Notice to worker, worker’s attorney, and attending physician: 
-
- If you want to appeal this decision, you must do so within 90 days from the mailing date of this notice. To appeal you must: 
-
-           - Notify the Department of Consumer and Business Services (DCBS) in writing. 
-
-           - Send your written request for review to: 
-
-                     DCBS Workers’ Compensation Division 
-
-                     Medical Resolution Team 
-
-                     350 Winter Street NE 
-
-                     PO Box 14480 
-
-                     Salem OR 97309-0405 
-
- If you do not notify DCBS in writing within 90 days, you will lose all rights to appeal the decision. 
-
- For help, call the Workers’ Compensation Division’s toll-free hotline at 800-452-0288 and ask to speak with a benefit consultant. 
- 
+ (c) Insurers must date stamp all palliative care requests upon receipt. Within 30 days of receiving the request, the insurer must send written notice approving or disapproving the request to the attending physician, the provider who will provide the care, the worker, and the worker’s attorney. If the request is disapproved, the notice must include the following in bold text and be formatted as follows: [SEE ATTACHMENT.] 
 
  (d) If the insurer disapproves the request, the insurer must explain the reason why in writing. Reasons to disapprove a palliative care request may include: 
 
@@ -191,8 +167,9 @@
  (d) Provide an explanation, based on sound medical principles, as to how and why the care will improve the worker’s condition; and 
 
  (e) Describe why the care is otherwise justified by the circumstances of the claim. 
-
  
+ 
+ [ED. NOTE: To view attachments referenced in rule text, click here to view rule.] 
  
  
  
@@ -202,6 +179,21 @@
  Statutes/Other Implemented:  ORS 656.245 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ WCD 4-2026, amend filed 09/09/2026, effective 10/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -443,44 +435,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

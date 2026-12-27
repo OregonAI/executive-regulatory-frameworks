@@ -80,17 +80,19 @@
  
  
  
- 
  Oregon Health Authority 
- Health Systems Division: Behavioral Health Services - Chapter 309 
- 
- 
- 
+ Behavioral Health Services - Chapter 309 
  
  Division 35 RESIDENTIAL TREATMENT FACILITIES AND RESIDENTIAL TREATMENT HOMES FOR ADULTS WITH MENTAL HEALTH DISORDERS 
- 309-035-0175 
- Rights, Freedoms, and Protections
  
+ 
+ 
+ 
+ 
+ 
+ 309-035-0175 
+ 
+ Rights, Freedoms, and Protections
  
  (1) Each resident must be assured the same civil and human rights accorded to other citizens, except as otherwise limited by a court, OHA, CMHP, or PSRB order. These rights must be assured unless expressly limited by a court in the case of a resident who has been adjudicated incompetent and not restored to legal capacity. The rights described in paragraphs (2) and (3) of this section are in addition to and do not limit all other statutory and constitutional rights that are afforded to citizens including, but not limited to, the right to vote, marry, have or not have children, own and dispose of property, enter into contracts, and execute documents. 
 
@@ -112,15 +114,17 @@
 
  (f) Be free of discrimination in regard to race, color, national origin, gender, religion, sexual orientation, or disability; 
 
- (g)Have religious freedom; 
+ (g) Have religious freedom; 
 
  (h) Be free from seclusion and restraint except as outlined in OAR 309-035-0205. 
 
  (i) To review the program's policies and procedures; 
 
- (j) Not participate in research without informed voluntary written consent; and 
+ (j) Not participate in research without informed voluntary written consent; 
 
- (k) Not be required to perform labor, except personal housekeeping duties, without reasonable and lawful compensation as outlined in ORS 430.210. 
+ (k) Not be required to perform labor, except personal housekeeping duties, without reasonable and lawful compensation as outlined in ORS 430.210; and 
+
+ (l) Complete privacy when receiving medication assistance, therapeutic services, or personal care. 
 
  (5) A resident also has the following HCBS rights: 
 
@@ -170,7 +174,7 @@
 
  (9) A provider may modify or limit the rights identified in sections (1), (3), and (5) of this rule when providing services to a resident, who is placed with the provider by a court, OHA, CMHP, or PSRB order under ORS chapters 161 or 426 when the order specifically identifies required limitations. The provider is not required to seek an individually-based limitation for such a resident to comply with these rules. The limitations must be included in the resident’s person-centered service plan, if applicable, and the residential service plan. 
 
- (10) For the purpose of this section, these terms have the following meanings: 
+ (10) For the purpose of this section, these terms have the following meanings for secure settings: 
 
  (a) “Fresh air” means the inflow of air from outside the program where the resident is receiving services. “Fresh air” may be accessed through an open window or similar method as well as through access to the outdoors; 
 
@@ -187,7 +191,6 @@
  (e) If a provider determines that its existing physical setting prevents the provision of access to fresh air and the outdoors in a safe manner, the provider must make a good faith effort at the time of any significant renovation to the physical setting that involves renovation of the unit or relocation of where residents are treated to include changes to the physical setting or location that allows access to fresh air and the outdoors, so long as such changes do not add an unreasonable amount to the cost of the renovation. 
 
  (11) The program must have and implement written policies and procedures that protect residents' rights and freedoms and encourage and assist residents to understand and exercise their rights and freedoms. The program must post a listing of resident rights and freedoms under these rules in a place readily accessible to all residents and visitors. 
-
  
  
  
@@ -198,6 +201,21 @@
  Statutes/Other Implemented:  ORS 413.032, 443.400 - 443.465 & 443.991 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ BHS 30-2026, amend filed 11/25/2026, effective 11/25/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -388,44 +406,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

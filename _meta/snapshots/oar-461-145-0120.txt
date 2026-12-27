@@ -80,17 +80,19 @@
  
  
  
- 
  Department of Human Services 
  Self-Sufficiency Programs - Chapter 461 
  
- 
- 
- 
  Division 145 TREATMENTS OF SPECIFIC ASSETS 
- 461-145-0120 
- Earned Income; Defined
  
+ 
+ 
+ 
+ 
+ 
+ 461-145-0120 
+ 
+ Earned Income; Defined
  
  Earned income is income received in exchange for an individual's physical or mental labor. Earned income includes all of the following: 
 
@@ -106,7 +108,9 @@
 
  (a) The Supplemental Nutrition Assistance Program (SNAP), cafeteria plan (see OAR 461-001-0000) benefits, and funds placed in a flexible spending account. 
 
- (b) All programs except the SNAP program, cafeteria plan benefits that an employee takes as cash, and funds placed in a flexible spending account. 
+ (b) The Medicare Savings Programs (see OAR 461-001-0000) and Oregon Supplemental Income Program Medical (OSIPM), cafeteria plan benefits that an employee takes as cash. Funds placed in a flexible spending account are treated in accordance with OAR 461-145-0528. 
+
+ (c) All programs except the Medicare Savings Programs , OSIPM, and SNAP program, cafeteria plan benefits that an employee takes as cash, and funds placed in a flexible spending account. 
 
  (6) Income from work-study. 
 
@@ -119,7 +123,6 @@
  (10) The income a principal (see OAR 461-145-0089 ) earns working for a corporation, unless the individual can be considered self-employed under OAR 461-145-0910 or OAR 461-145-0915. 
 
  (11) For  Medicare Savings Programs  and OSIPM, a non-business expenditure — including, but not limited to, a personal car or housing payment — paid by an individual's corporation or business entity (see OAR 461-145-0089) that benefits the individual. 
-
  
  
  
@@ -130,6 +133,21 @@
  Statutes/Other Implemented:  ORS 329A.500, ORS 409.010, 411.060, 411.070, 411.404, 411.706, 411.816, 412.049, 413.085, 414.685 & 414.839 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ SSP 35-2026, amend filed 09/28/2026, effective 10/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -410,44 +428,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

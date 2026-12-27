@@ -80,17 +80,19 @@
  
  
  
- 
  Oregon Health Authority 
  Public Health Division - Chapter 333 
  
- 
- 
- 
  Division 67 REMEDIATION OF LEAD-BASED PAINT HAZARDS IN TARGET HOUSING AND CHILD-OCCUPIED FACILITIES 
- 333-067-0100 
- Definitions 
  
+ 
+ 
+ 
+ 
+ 
+ 333-067-0100 
+ 
+ Definitions 
  (1) For the purposes of OAR 333-067-0100 to 333-067-0120, unless otherwise defined therein, the words and phrases used in these rules have the same meanings as given to them in 40 Code of Federal Regulations (CFR) 745 Subparts D, E and L. 
 
  (2) In addition to the definitions from section (1), the following definitions apply to OAR 333-067-0100 to 333-067-0120 unless the context indicates otherwise: 
@@ -110,7 +112,6 @@
  (D) Any circumstances that otherwise satisfies the definition of a lead-based paint hazard where the x-ray fluorescence (XRF) results are inconclusive. Inconclusive XRF results demonstrate the presence of lead-based paint. 
 
  (d) "Third party" means a person or entity who performs a renovation, as defined in OAR 333-070-0200, or a lead-based paint activity, as defined in OAR 333-069-0100, on behalf of another person or entity. 
-
  
  
  
@@ -121,6 +122,21 @@
  Statutes/Other Implemented:  ORS 431A.355, ORS 431A.363 & ORS 431A.365 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ PH 32-2026, amend filed 10/01/2026, effective 01/10/2027 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -152,44 +168,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

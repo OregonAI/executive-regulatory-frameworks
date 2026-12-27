@@ -80,17 +80,19 @@
  
  
  
- 
  Oregon Health Authority 
  Health Systems Division: Medical Assistance Programs - Chapter 410 
  
- 
- 
- 
  Division 123 DENTAL/DENTURIST SERVICES 
- 410-123-1160 
- Prior Authorization 
  
+ 
+ 
+ 
+ 
+ 
+ 410-123-1160 
+ 
+ Prior Authorization 
  (1) The Authority covers the following services only with Prior Authorization (PA) approval: 
 
  (a) Crowns: 
@@ -240,7 +242,6 @@
  (b) Shall deny PA if the consultant decides that the clinical information furnished does not support the treatment of services. 
 
  (9) CDT billing codes are in accordance with Current Dental Terminology, © 2025 American Dental Association. All rights reserved. 
-
  
  
  
@@ -251,6 +252,21 @@
  Statutes/Other Implemented:  ORS 414.065 & 414.707 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DMAP 59-2026, amend filed 12/17/2026, effective 01/01/2027 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -372,44 +388,6 @@ HR 3-1994, f. & cert. ef. 2-1-94
  
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

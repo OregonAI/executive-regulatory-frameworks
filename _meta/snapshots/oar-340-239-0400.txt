@@ -79,21 +79,23 @@
  
  
  
- 
  Department of Environmental Quality 
  Chapter 340 
  
  
- 
- 
- 
  Division 239 LANDFILL GAS EMISSIONS 
- 340-239-0400 
- Permanent Shutdown and Removal of the Gas Collection and Control System 
  
- When a landfill owner or operator has installed a gas collection and control system pursuant to OAR 340-239-0110, the owner or operator may permanently shutdown and remove the system only as provided in this rule. 
+ 
+ 
+ 
+ 
+ 
+ 340-239-0400 
+ 
+ Permanent Shutdown and Removal of the Gas Collection and Control System 
+ When an owner or operator has installed a gas collection and control system pursuant to OAR 340-239-0110, the owner or operator may permanently shutdown and remove the system only as provided in this rule. 
 
- (1) The gas collection and control system at a closed landfill, or at a closed area of a landfill, may be capped or removed provided all of the following requirements are met: 
+ (1) The gas collection and control system at a closed landfill, or at a closed area of a landfill, may be capped or removed provided all the following requirements are met: 
 
  (a) The gas collection and control system was in operation for at least 15-years, unless the owner or operator can demonstrate to the satisfaction of DEQ that due to declining methane rates the owner or operator of the landfill will be unable to operate the gas collection and control system for a 15-year period. 
 
@@ -112,7 +114,6 @@
  (b) If there is no measured concentration of methane of 200 ppmv or greater from the surface of the closed landfill in any of these measurement events, the owner or operator must submit a final gas collection and control system Closure Notification to DEQ pursuant to OAR 340-239-0700(3)(a); and 
 
  (c) If there is any measured concentration of methane of 200 ppmv or greater in any of these measurement events, other than nonrepeatable, momentary readings, as determined by instantaneous surface emissions monitoring, from the surface of the closed landfill, the owner or operator must comply with OAR 340-239-0110 through 340-239-0800. 
-
  
  
  
@@ -130,6 +131,21 @@
  
  
  
+ DEQ 12-2026, amend filed 10/13/2026, effective 10/14/2026 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
  DEQ 16-2021, adopt filed 10/04/2021, effective 10/04/2021 
  
  
@@ -139,44 +155,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

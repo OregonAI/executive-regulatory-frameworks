@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 09/26/2026. 
- 
- 
  
  
  
@@ -86,13 +83,16 @@
  Department of Human Services 
  Child Welfare Programs - Chapter 413 
  
- 
- 
- 
  Division 80 SUBSTITUTE CARE — TYPES OF SERVICES 
- 413-080-0050 
- Definitions
  
+ 
+ 
+ 
+ 
+ 
+ 413-080-0050 
+ 
+ Definitions
  
  Unless the context indicates otherwise, the following definitions apply to OAR chapter 413, division 080: 
 
@@ -110,68 +110,75 @@
 
  (5) "Conditions for return" means a written statement of the specific behaviors, conditions, or circumstances that must exist within a child's home before a child can safely return and remain in the home with an in-home initial safety plan or in-home ongoing safety plan . 
 
- (6) "Contact" means any communication between Child Welfare staff and a child , young adult , parent or guardian , resource  parent or relative caregiver , provider , or other individual involved in a Child Welfare safety plan or case. "Contact" includes, but is not limited to, communication in person, by telephone, by video-conferencing, or in writing. "Contact" may occur, for instance, during a face-to-face visit; a treatment review meeting for a child , young adult , parent , or guardian ; a court or Citizen Review Board hearing; or a family meeting. 
+ (6) “Confidential shelter home or safe house” means a place of temporary refuge for survivors of family, domestic, or teen dating violence and their families, subject to ORS 409.290 through 409.300. 
 
- (7) "Department" means the Oregon Department of Human Services. 
+ (7) "Contact" means any communication between Child Welfare staff and a child , young adult , parent ,  guardian or Indian custodian , resource  parent or relative caregiver , provider , or other individual involved in a Child Welfare safety plan or case. "Contact" includes, but is not limited to, communication in person, by telephone, by video-conferencing, or in writing. "Contact" may occur, for instance, during a face-to-face visit; a treatment review meeting for a child , young adult , parent ,  guardian or Indian custodian ; a court or Citizen Review Board hearing; or a family meeting. 
 
- (8) "Face-to-face" means an in-person interaction between individuals. When the parent, guardian, or Indian Custodian is an adult in custody at an Oregon Department of Corrections facility, a face-to-face contact includes virtual/video contact when in-person contact is prevented by the facility. 
+ (8) "Department" means the Oregon Department of Human Services. 
 
- (9) "Guardian" means an individual who has been granted guardianship of a child or young adult through a judgment of the court. 
+ (9) "Face-to-face" means an in-person interaction between individuals. When the parent, guardian, or Indian custodian is an adult in custody at an Oregon Department of Corrections facility, a face-to-face contact includes virtual/video contact when in-person contact is prevented by the facility. 
 
- (10) "ICPC" means the Interstate Compact for the Placement of Children (see ORS 417.200). 
+ (10) “Family Care Plan” means a written plan for an infant with prenatal substance exposure and the infant’s family, focused on meeting health needs and substance disorder treatment needs and developed in collaboration with the family, the healthcare provider, community agencies and child welfare when appropriate. 
 
- (11) "Impending danger safety threat" means a family behavior, condition, or circumstance that meets all five safety threshold criteria. When it is occurring, this type of threat is not immediate, obvious, or occurring at the onset of the CPS intervention. This threat is identified and understood more fully by evaluating and understanding individual and family functioning. 
+ (11) "Guardian" means an individual who has been granted guardianship of a child or young adult through a judgment of the court. 
 
- (12) "Indian child" means any unmarried person who is under age 18 and either: 
+ (12) "ICPC" means the Interstate Compact for the Placement of Children (see ORS 417.200). 
+
+ (13) "Impending danger safety threat" means a family behavior, condition, or circumstance that meets all five safety threshold criteria. When it is occurring, this type of threat is not immediate, obvious, or occurring at the onset of the CPS intervention. This threat is identified and understood more fully by evaluating and understanding individual and family functioning. 
+
+ (14) "Indian child" means any unmarried person who is under age 18 and either: 
 
  (a) Is a member or citizen of an Indian tribe; or 
 
  (b) Is eligible for membership or citizenship in an Indian tribe and is the biological child of a member or citizen of an Indian tribe. 
 
- (13) "Initial safety plan" means a documented set of actions or interventions sufficient to protect a child or, if applicable, a young adult from an impending danger safety threat in order to allow for completion of the CPS assessment. 
+ (15) “Infant with prenatal substance exposure” means an infant, regardless of whether abuse is suspected, for whom prenatal substance exposure is indicated at birth. This includes any of the following circumstances: 
 
- (14) “Located” means a caseworker has discovered the exact place of a missing child or young adult and has made physical contact with them in the place where they are living. 
+ (a) There is credible information the birthing parent used substance s during the pregnancy or at the time of birth; 
 
- (15) “Missing” means a the child or young adult is absent from an approved placement and their whereabouts are unknown. 
+ (b) Prenatal substance exposure is determined by a positive toxicology screen from the infant or the birthing parent at delivery; or 
 
- (16) "Monthly face-to-face contact" means in-person interaction between individuals at least once each and every full calendar month. 
+ (c) An infant whose health care provider has identified signs of substance withdrawal, a Fetal Alcohol Spectrum Disorder diagnosis, or detectable physical, developmental, cognitive, or emotional delay or harm associated with prenatal substance exposure. 
 
- (17) "Ongoing safety plan" means a documented set of actions or interventions that manage the safety of a child or, when applicable, a young adult after the Department has identified one or more impending danger safety threats at the conclusion of a CPS assessment or anytime during ongoing work with a family. 
+ (16) "Initial safety plan" means a documented set of actions or interventions sufficient to protect a child or, if applicable, a young adult from an impending danger safety threat in order to allow for completion of the CPS assessment. 
 
- (18) “Plan of care” means a written plan for a substance affected infant and the infant’s family, focused on meeting health needs and substance disorder treatment needs and developed in collaboration with the family, the healthcare provider, community agencies and child welfare when appropriate. 
+ (17) “Located” means a caseworker has discovered the exact place of a missing child or young adult and has made physical contact with them in the place where they are living. 
 
- (19) "Parent” means the genetic or adoptive mother and the legal parent of the child. A legal parent is a person who has adopted the child or whose parentage has been established or declared under ORS 109.065. In cases involving an Indian child, "parent" means a biological parent of an Indian child, an Indian who has lawfully adopted an Indian child, including adoptions made under tribal law or custom, or a father whose parentage has been acknowledged or established under ORS 109.065(1) to (6) or (9) or 419B.609. Parent also includes an alleged genetic parent who has demonstrated a direct and significant commitment to the child by assuming or attempting to assume responsibilities normally associated with parenthood, unless a court finds that the alleged genetic parent is not the legal or genetic parent of the child. 
+ (18) “Missing” means a the child or young adult is absent from an approved placement and their whereabouts are unknown. 
 
- (20) "Present danger safety threat" means an immediate, significant, and clearly observable family behavior, condition or circumstance occurring in the present tense, already endangering or threatening to endanger a child or, when applicable, a young adult . The family behavior, condition, or circumstance is happening now and it is currently in the process of actively placing a child or, when applicable, a young adult in peril. 
+ (19) "Monthly face-to-face contact" means in-person interaction between individuals at least once each and every full calendar month. 
 
- (21) “Proctor foster home” means a foster home certified by a child-caring agency that is not subject to ORS 418.625 to 418.470. 
+ (20) "Ongoing safety plan" means a documented set of actions or interventions that manage the safety of a child or, when applicable, a young adult after the Department has identified one or more impending danger safety threats at the conclusion of a CPS assessment or anytime during ongoing work with a family. 
 
- (22) "Protective action plan" means an immediate, same day, short-term plan, lasting a maximum of 10 calendar days, sufficient to protect from a present danger safety threat . 
+ (21) "Parent” means the genetic or adoptive mother and the legal parent of the child. A legal parent is a person who has adopted the child or whose parentage has been established or declared under ORS 109.065. In cases involving an Indian child, "parent" means a biological parent of an Indian child, an Indian who has lawfully adopted an Indian child, including adoptions made under tribal law or custom, or a father whose parentage has been acknowledged or established under ORS 109.065(1) to (6) or (9) or 419B.609. Parent also includes an alleged genetic parent who has demonstrated a direct and significant commitment to the child by assuming or attempting to assume responsibilities normally associated with parenthood, unless a court finds that the alleged genetic parent is not the legal or genetic parent of the child. 
 
- (23) "Protective capacity" means behavioral, cognitive, and emotional characteristics that can specifically and directly be associated with a person's ability and willingness to care for and keep a child or, when applicable, a young adult safe. 
+ (22) "Present danger safety threat" means an immediate, significant, and clearly observable family behavior, condition or circumstance occurring in the present tense, already endangering or threatening to endanger a child or, when applicable, a young adult . The family behavior, condition, or circumstance is happening now and it is currently in the process of actively placing a child or, when applicable, a young adult in peril. 
 
- (24) "Provider" means an employee of a child-caring agency approved to provide care for a child or young adult or a proctor foster parent. 
+ (23) “Proctor foster home” means a foster home certified by a child-caring agency that is not subject to ORS 418.625 to 418.470. 
 
- (25) "Relative caregiver" means a person who operates a home that has been approved by the Department to provide care for a related child or young adult who is placed in the home by the Department. 
+ (24) "Protective action plan" means an immediate, same day, short-term plan, lasting a maximum of 10 calendar days, sufficient to protect from a present danger safety threat . 
 
- (26) " Resource parent" means a person who operates a home that has been approved by the Department to provide care for an unrelated child or young adult placed in the home by the Department. 
+ (25) "Protective capacity" means behavioral, cognitive, and emotional characteristics that can specifically and directly be associated with a person's ability and willingness to care for and keep a child or, when applicable, a young adult safe. 
 
- (27) "Safety service provider" means a participant in a protective action plan, initial safety plan , or ongoing safety plan whose actions, assistance, or supervision help a family in managing safety. 
+ (26) "Provider" means an employee of a child-caring agency approved to provide care for a child or young adult or a proctor foster parent. 
 
- (28) "Safety services" means the actions, assistance, and supervision provided by safety service providers to manage the identified present danger safety threats or impending danger safety threats. 
+ (27) "Relative caregiver" means a person who operates a home that has been approved by the Department to provide care for a related child or young adult who is placed in the home by the Department. 
 
- (29) "Screener" means a Department employee with training required to provide screening services. 
+ (28) " Resource parent" means a person who operates a home that has been approved by the Department to provide care for an unrelated child or young adult placed in the home by the Department. 
 
- (30) "Sex trafficking" means the recruitment, harboring, transportation, provision, obtaining, patronizing, or soliciting of a person under the age of 18 for the purpose of a commercial sex act or the recruitment, harboring, transportation, provision, or obtaining of a person over the age of 18 using force, fraud, or coercion for the purpose of a commercial sex act. 
+ (29) "Safety provider" means a participant in a protective action plan, initial safety plan , or ongoing safety plan whose actions, assistance, or supervision help a family in managing safety. 
 
- (31) "Social service assistant" means a Department employee with training required to provide services to assist a caseworker on an open case. 
+ (30) "Safety services" means the actions, assistance, and supervision provided by safety service providers to manage the identified present danger safety threats or impending danger safety threats. 
 
- (32) “Substance affected infant” means an infant, regardless of whether abuse is suspected, for whom prenatal substance exposure is indicated at birth and subsequent assessment by a health care provider identifies signs of substance withdrawal, a Fetal Alcohol Spectrum Disorder diagnosis, or detectable physical, developmental, cognitive, or emotional delay or harm that is associated with prenatal substance exposure. Prenatal substance exposure is determined by a positive toxicology screen from the infant or the mother at delivery or credible information the mother had an active untreated substance use disorder, during the pregnancy or at the time of birth. 
+ (31) "Screener" means a Department employee with training required to provide screening services. 
 
- (33) "Substitute care" means the out-of-home placement of a child or young adult who is in the legal or physical custody and care of the Department. 
+ (32) "Sex trafficking" means the recruitment, harboring, transportation, provision, obtaining, patronizing, or soliciting of a person under the age of 18 for the purpose of a commercial sex act or the recruitment, harboring, transportation, provision, or obtaining of a person over the age of 18 using force, fraud, or coercion for the purpose of a commercial sex act. 
 
- (34) "Young adult" means a person aged 18 through 20 years. 
+ (33) "Social service assistant" means a Department employee with training required to provide services to assist a caseworker on an open case. 
 
+ (34) "Substitute care" means the out-of-home placement of a child or young adult who is in the legal or physical custody and care of the Department. 
+
+ (35) "Young adult" means a person aged 18 through 20 years. 
  
  
  
@@ -182,6 +189,21 @@
  Statutes/Other Implemented:  ORS 418.005 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ CWP 67-2026, amend filed 08/19/2026, effective 09/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -471,44 +493,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

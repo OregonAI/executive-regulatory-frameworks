@@ -79,18 +79,20 @@
  
  
  
- 
  Board of Optometry 
  Chapter 852 
  
  
- 
- 
- 
  Division 10 GENERAL 
- 852-010-0015 
- Application for Examination and Licensure
  
+ 
+ 
+ 
+ 
+ 
+ 852-010-0015 
+ 
+ Application for Examination and Licensure
  
  (1) Each applicant must meet educational qualifications and must comply with the requirements of ORS 683.040 before the applicant will be accepted for examination and licensure. 
 
@@ -100,7 +102,7 @@
 
  (a) A completed online application; 
 
- (b) A mailed official final transcript from an Accreditation Council on Optometric Education (ACOE) accredited college of optometry indicating receipt of the doctor of optometry degree mailed directly to the Board from the college or university; 
+ (b) An official final transcript from an Accreditation Council on Optometric Education (ACOE) accredited college of optometry indicating receipt of the doctor of optometry degree mailed or emailed directly to the Board from the college or university; 
 
  (c) A copy of the record establishing satisfactory completion of a course in pharmacology as it applies to optometry from an institution approved under ORS 683.040(2) when applicable; 
 
@@ -120,8 +122,9 @@
 
  (k) Satisfactory results of a criminal records background check as defined in OAR 852-050-0025. 
 
- (4) Any application received from an optometrist who has been sanctioned by another optometric licensing jurisdiction is individually reviewed and considered by the Board at their next regularly scheduled meeting. Any applicant with a felony conviction will be individually reviewed and considered by the Board at their next regularly scheduled meeting. 
+ (l) Verification of pre-education determination decision, if applicable. 
 
+ (4) Any application received from an optometrist who has been sanctioned by another optometric licensing jurisdiction is individually reviewed and considered by the Board at their meeting. Any applicant with a felony conviction will be individually reviewed and considered by the Board at their next regularly scheduled meeting. 
  
  
  
@@ -132,6 +135,21 @@
  Statutes/Other Implemented:  ORS 683.140, 683.060, 683.270 & 182.466 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ OPT 3-2026, amend filed 11/12/2026, effective 11/12/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -355,44 +373,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

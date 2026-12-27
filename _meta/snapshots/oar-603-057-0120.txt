@@ -79,18 +79,20 @@
  
  
  
- 
  Department of Agriculture 
  Chapter 603 
  
  
- 
- 
- 
  Division 57 PESTICIDE CONTROL 
- 603-057-0120 
- General Standards of Commercial Applicator, Public Applicator and Noncommercial Applicator Competence
  
+ 
+ 
+ 
+ 
+ 
+ 603-057-0120 
+ 
+ General Standards of Commercial Applicator, Public Applicator and Noncommercial Applicator Competence
  
  (1) Competence in the use or handling of pesticides shall be determined on the basis of written examinations which, in addition to the requirements of OAR 603-057-0125, shall include the following general standards: 
 
@@ -113,17 +115,31 @@
  (4) If an applicant for a commercial, public, or noncommercial applicator license has passed a current written examination accredited by another state with which the Department has a reciprocal agreement on certification or licensing, and submits evidence of the same to the Department at the time of submitting an initial license application with applicable fee, the license examination may be waived. 
 
  (5) In the event an applicant for a commercial, public, or noncommercial applicator license fails the written examination or re-examination, the applicant shall be eligible to take the examination again. 
-
  
  
  
  
- Statutory/Other Authority:  HB 2058, ORS 634.122, ORS 561 & 634 
+ Statutory/Other Authority:  ORS 634, ORS 634.122 & ORS 561 
  
  
- Statutes/Other Implemented:  ORS 634.306(5) & HB 4062 (2022) 
+ Statutes/Other Implemented:  ORS 634 & ORS 634.306(5) 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DOA 130-2026, minor correction filed 11/30/2026, effective 11/30/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -230,44 +246,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

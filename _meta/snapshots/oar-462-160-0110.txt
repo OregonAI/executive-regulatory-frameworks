@@ -79,18 +79,20 @@
  
  
  
- 
  Oregon Racing Commission 
  Chapter 462 
  
  
- 
- 
- 
  Division 160 HORSE MEDICATION AND MISCELLANEOUS PROVISIONS 
- 462-160-0110 
- Veterinary Practices
  
+ 
+ 
+ 
+ 
+ 
+ 462-160-0110 
+ 
+ Veterinary Practices
  
  (1) Veterinarians under Authority of Commission Veterinarians: 
 
@@ -110,9 +112,9 @@
 
  (C) A non-injectable non-prescription medication or substance. 
 
- (c) No person shall possess a hypodermic needle, syringe or injectable of any kind on association grounds, unless otherwise approved by the commission. At any location under the jurisdiction of the commission, veterinarians may use only one-time disposable needles, and shall dispose of them in a manner approved by the commission. If a person has a medical condition which makes it necessary to have a syringe at any location under the jurisdiction of the commission, that person may request permission of the stewards and/or the commission in writing, furnish a letter from a licensed physician explaining why it is necessary for the person to possess a syringe, and must comply with any conditions and restrictions set by the stewards and/or the commission; 
+ (c) No person shall possess a hypodermic needle, syringe or injectable of any kind on association grounds, unless otherwise approved by the commission. At any location under the jurisdiction of the commission, veterinarians may use only one-time disposable needles and shall dispose of them in a manner approved by the commission. If a person has a medical condition which makes it necessary to have a syringe at any location under the jurisdiction of the commission, that person may request permission of the stewards and/or the commission in writing, furnish a letter from a licensed physician explaining why it is necessary for the person to possess a syringe, and must comply with any conditions and restrictions set by the stewards and/or the commission; 
 
- (d) Veterinarians shall not treat an entered horse within the 24 hours prior to the original post time in which the horse is entered except for the administration of furosemide under the guidelines set forth in OAR 462-160-0130(5) unless approved by a commission veterinarian and if so treated, that horse shall be scratched from racing on that day. 
+ (d) Veterinarians shall not treat an entered horse within 24 hours prior to the original post time in which the horse is entered except for the administration of furosemide under the guidelines set forth in OAR 462-160-0130(5) unless approved by a commission veterinarian and if so treated, that horse shall be scratched from racing on that day. 
 
  (e) Any horse entered for racing must be present on the grounds 5-hours prior to the post time of the race they are entered in unless that horse is not entered to race with furosemide in which case that horse must be on the grounds no later than one hour prior to the post time of the race for which the horse is entered. 
 
@@ -122,9 +124,9 @@
 
  (b) The Medication Report Form shall be signed by the practicing veterinarian; 
 
- (c) The Medication Report Form must be filed by the treating veterinarian within 48-hours of any treatments in section (a) and not later than post time of the race for which the horse is entered. Any such report is confidential and its content shall not be disclosed except in the course of an investigation of a possible violation of these rules or in a proceeding before the stewards or the commission, or to the trainer or owner of record at the time of treatment; 
+ (c) The Medication Report Form must be filed by the treating veterinarian within 48 hours of any treatments in section (a) and not later than post time of the race for which the horse is entered. Any such report is confidential and its content shall not be disclosed except in the course of an investigation of a possible violation of these rules or in a proceeding before the stewards or the commission, or to the trainer or owner of record at the time of treatment; 
 
- (d) A timely and accurate filing of a Medication Report Form that is consistent with the analytical results of a positive test may be used as a mitigating factor in determining the nature and extent, if any, of a rules violation. 
+ (d) A timely and accurate filing of a Medication Report Form that is consistent with the analytical results of a positive test may be used as a mitigating factor in determining the nature and extent, if any, of a rule violation. 
 
  (4) Veterinary Licenses. Any veterinarian licensed by the Oregon Racing Commission to practice veterinary medicine on a racecourse shall be prohibited from concurrently holding any other license at any location under the jurisdiction of the commission unless otherwise approved by the board of stewards. 
 
@@ -133,7 +135,6 @@
  (6) Intra-articular injections are prohibited on race day, within 14 days prior to post time , and within 7 days prior to any timed and reported workout. 
 
    
-
  
  
  
@@ -144,6 +145,21 @@
  Statutes/Other Implemented:  ORS 462.270 & 462.415 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ RC 25-2026, minor correction filed 08/18/2026, effective 08/18/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -259,44 +275,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

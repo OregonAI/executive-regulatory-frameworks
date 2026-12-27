@@ -80,18 +80,20 @@
  
  
  
- 
  Department of Human Services 
  Aging and People with Disabilities and Developmental Disabilities - Chapter 411 
  
- 
- 
- 
  Division 50 ADULT FOSTER HOMES FOR OLDER ADULTS OR ADULTS WITH PHYSICAL DISABILITIES - STANDARDS OF OPERATION 
- 411-050-0725 
- Emergency Preparedness 
  
- (1) ORIENTATION TO EMERGENCY PROCEDURES. Within 24 hours of arrival, any new resident or caregiver must be shown how to respond to a smoke and carbon monoxide alarm, shown how to participate in an emergency evacuation drill, and receive an orientation to basic fire safety, including the location of designated smoking areas, if applicable. New caregivers must also be oriented in how to conduct an evacuation. 
+ 
+ 
+ 
+ 
+ 
+ 411-050-0725 
+ 
+ Emergency Preparedness 
+ (1) ORIENTATION TO EMERGENCY PROCEDURES. Within 24 hours of arrival, any new resident or caregiver must be shown how to respond to a smoke and carbon monoxide alarm, shown how to participate in an emergency evacuation drill, and receive an orientation to basic fire safety, including the location of designated smoking or vaping areas, if applicable. New caregivers must also be oriented in how to conduct an evacuation. 
 
  (2) EVACUATION PLAN. An emergency evacuation plan must be developed and revised as necessary to reflect the current condition of the residents in the home. The evacuation plan must be rehearsed with all occupants. 
 
@@ -115,7 +117,7 @@
 
  (c) STAIRS. Stairs must have a riser height of between 6 to 8 inches and tread width of between 8 to 10.5 inches. Lifts or elevators are not an acceptable substitute for a resident's capability to ambulate stairs. (See also section 411-050-0720(6)). 
 
- (5) EXIT WAYS. All exit ways must be barrier free and the corridors and hallways must be a minimum of 36 inches wide or as approved by the State Fire Marshal or the State Fire Marshal's designee. 
+ (5) EXIT WAYS. All exit ways must be barrier free, and the corridors and hallways must be a minimum of 36 inches wide or as approved by the State Fire Marshal or the State Fire Marshal's designee. 
 
  (a) Interior doorways used by the residents must be wide enough to accommodate residents' wheelchairs and walkers, and beds that are used by residents for evacuation purposes. 
 
@@ -162,7 +164,6 @@
  (b) The licensee or administrator must notify the Department or the LLA of the home's status in the event of an emergency that requires evacuation and during any emergent situation when requested. 
 
  (c) The licensee or administrator must re-evaluate the emergency preparedness plan at least annually and whenever there is a significant change in the home. 
-
  
  
  
@@ -173,6 +174,21 @@
  Statutes/Other Implemented:  ORS 409.050, 410.070, 413.085, 443.001 - 443.004, 443.705 - 443.825, 443.875 & 443.991 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ APD 29-2026, amend filed 11/20/2026, effective 12/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -219,44 +235,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

@@ -80,17 +80,19 @@
  
  
  
- 
  Oregon Health Authority 
  Health Systems Division: Medical Assistance Programs - Chapter 410 
  
- 
- 
- 
  Division 121 PHARMACEUTICAL SERVICES 
- 410-121-0000 
- Foreword and Definition of Terms
  
+ 
+ 
+ 
+ 
+ 
+ 410-121-0000 
+ 
+ Foreword and Definition of Terms
  
  (1) The Health Systems Division (Division) Oregon Administrative Rules (OAR) are designed to assist providers in preparing claims for services provided to the Division’s fee-for-service clients. Providers must use Pharmaceutical OARs in conjunction with the General Rules OARs (chapter 410, division 120) for Oregon Medical Assistance Programs. 
 
@@ -243,7 +245,6 @@
  NOTE: Publications referenced are available from the agency. 
 
    
-
  
  
  
@@ -254,6 +255,21 @@
  Statutes/Other Implemented:  ORS 414.065 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DMAP 54-2026, amend filed 12/15/2026, effective 01/01/2027 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -317,44 +333,6 @@ HR 29-1990, f. 8-31-90, cert. ef. 9-1-90
  
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

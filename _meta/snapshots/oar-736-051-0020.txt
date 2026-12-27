@@ -79,20 +79,22 @@
  
  
  
- 
  Parks and Recreation Department 
  Chapter 736 
  
  
- 
- 
- 
  Division 51 ARCHAEOLOGICAL PERMITS 
+ 
+ 
+ 
+ 
+ 
+ 
  736-051-0020 
+ 
  Disputes Covered by the Dispute Resolution Process
  
- 
- OAR 736-051-0000 through 736-051-0050 cover disputes among or between persons or entities that have statutory authority to: approve or object to the issuance of an archaeological permit, approve or object to a proposed curatorial facility, approve or object to the disposition of human remains, funerary objects, sacred objects, or objects of cultural patrimony; apply for an archaeological permit. 
+ OAR 736-051-0000 through 736-051-0050 cover disputes among or between persons or entities that have statutory authority to: approve or object to the issuance of an archaeological permit, approve or object to a proposed curatorial facility, approve or object to the disposition of human remains, funerary objects, sacred objects, or objects of cultural patrimony; or apply for an archaeological permit. 
 
  (1) Beginning July 1, 2023, after a permit application is sent for review, disputes may arise among or between entities with approval authority and applicants over terms, conditions, or objections, where: 
 
@@ -106,18 +108,19 @@
 
  (D) Due to a known prior violation of ORS 390.235 by the applicant for failing to obtain a permit, on or after July 1, 2023. 
 
- (b) The applicant disagrees with any terms or conditions of a permit; 
+ (b) The applicant disagrees with any terms or conditions of a permit up to 30 days after its issuance, if fieldwork authorized under the permit has not started; 
 
  (c) The applicant disagrees with an objection to their permit application under subsection (a). 
 
  (2) Disputes may arise over the selection of curatorial facilities for the removal of archaeological objects on public lands where: 
 
- (a) An entity that has approval authority objects to the choice of an alternate curatorial facility; or 
+ (a) An entity with approval authority objects to the choice of an alternate curatorial facility; or 
 
  (b) The applicant disagrees with the choice of an alternate curatorial facility made by an entity with approval authority. 
 
- (3) Disputes may arise over the disposition of human remains, funerary objects, sacred objects, or objects of cultural patrimony as described in ORS 97.740. 
+ (3) Disputes over the disposition of human remains, funerary objects, sacred objects, or objects of cultural patrimony as described in ORS 97.740. 
 
+ (4) An applicant may withdraw their application or request a cancelation of their issued permit at any time during dispute resolution prior to the start of fieldwork, including the excavation or alteration of an archaeological site, exploratory excavation, or removal of archaeological objects. 
  
  
  
@@ -128,6 +131,21 @@
  Statutes/Other Implemented:  ORS 97.750, ORS 390.235 & ORS 97.740 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ PRD 6-2026, amend filed 09/25/2026, effective 09/25/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -156,44 +174,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

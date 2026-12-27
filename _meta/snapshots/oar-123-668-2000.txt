@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 12/01/2026. 
- 
- 
  
  
  
@@ -86,24 +83,27 @@
  Chapter 123 
  
  
- 
- 
- 
  Division 668 LOCAL ENTERPRISE ZONE SPONSORSHIP 
- 123-668-2000 
- REQUIREMENTS ON BUSINESSES — Applicable Situations 
  
+ 
+ 
+ 
+ 
+ 
+ 123-668-2000 
+ 
+ REQUIREMENTS ON BUSINESSES — Applicable Situations 
  OAR 123-668-2000 to 123-668-2500 cover situations described in sections (1) and (2) of this rule, in which a business firm shall satisfy additional, locally imposed conditions or requirements in an enterprise zone: 
 
- (1) Under ORS 285C.403(4)(c) and a written agreement by a certified business firm with the zone sponsor for the long-term rural abatement of property taxes on a facility, as described in OAR 123-690; or 
+ (1) Under ORS 285C.403(4)(c) and a written agreement by a certified business firm with the zone sponsor for the long-term rural abatement of property taxes on a facility, as described in OAR Chapter 123, Division 690; or 
 
- (2) For standard property tax exemptions in OAR 123-674 involving: 
+ (2) For standard property tax exemptions in OAR Chapter 123, Division 674 involving: 
 
  (a) A written agreement for the extended abatement of a period more than the standard 3-year exemption period but no more than 10 consecutive years under ORS 285C.160(2) between the zone sponsor and an authorized business firm consistent with OAR 123-674-0700; 
 
- (b) A written agreement for establishing a flexible hiring timeline or alternative performance criteria consistent with ORS 285C.200(2) and OAR 123-674-0400 and OAR 123-674-0300; 
+ (b) A written agreement for establishing a flexible hiring timeline or alternative performance criteria consistent with ORS 285C.200(2) and OAR 123-674-0300 through OAR 123-674-0400; 
 
- (c) Adoption of zone sponsor resolution(s), by which the statutorily required increase in zone employment of the firm is waived under ORS 285C.155 and 285C.200(3), in accordance with OAR 123-674-4300, including applicable criteria under ORS 285C.205, and that the requisite minimum level of employment is established; 
+ (c) Adoption of zone sponsor resolution(s), by which the statutorily required increase in zone employment of the firm under ORS 285C.200(1)(c) is instead subject to ORS 285C.155 and 285C.200(3), in accordance with OAR 123-674-4300, including applicable criteria under ORS 285C.205, and that the requisite minimum level of employment is established; 
 
  (d) A policy and standards adopted by the zone sponsor of an urban enterprise zone under ORS 285C.150 affecting all authorized business firms, consistent with OAR 123-668-2500, as documented with approval of the application for authorization; or 
 
@@ -132,7 +132,6 @@
  (c) Minimum number of employees of the firm that the zone sponsor has set under ORS 285C.155 or 285C.203 in lieu of provisions under ORS 285C.200(1) or 285C.210. 
 
  (5) Consistent with OAR 123-668-1100(1)(d) and (2), the sponsor of an enterprise zone shall inform and update the county assessor, Department of Revenue, local publicly funded job training providers or their contact agency for first source hiring agreements as relevant, as well as the Department, regarding any such condition or additional requirement in section (2) of this rule that is normally sought, including but not limited to any change in an adopted policy, criteria or methods to be used in implementing ORS 285C.150, 285C.155, 285C.160, 285C.203 or 285C.205. 
-
  
  
  
@@ -143,6 +142,21 @@
  Statutes/Other Implemented:  ORS 285C.105, ORS 285C.150, ORS 285C.155, ORS 285C.160, ORS 285C.203, ORS 285C.225, ORS 285C.230, ORS 285C.235, ORS 285C.240 & ORS 285C.403 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ OBDD 22-2026, amend filed 11/24/2026, effective 11/24/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -243,44 +257,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

@@ -80,25 +80,27 @@
  
  
  
- 
  Department of Human Services 
  Child Welfare Programs - Chapter 413 
  
- 
- 
- 
  Division 80 SUBSTITUTE CARE — TYPES OF SERVICES 
+ 
+ 
+ 
+ 
+ 
+ 
  413-080-0055 
+ 
  Monitoring an In-home Ongoing Safety Plan
  
- 
- (1) To manage an in-home ongoing safety plan and monitor the child's safety when the child is in the home of the parent or guardian, Department staff must contact the following individuals, as described below: 
+ (1) To manage an in-home ongoing safety plan and monitor the child's safety when the child is in the home of the parent, guardian or Indian custodian, Department staff must contact the following individuals, as described below: 
 
  (a) Face-to-face contact with the child, or review the documentation of the contact made by Department staff under OAR 413-080-0054; 
 
- (b) Face-to-face contact with the child's parents or guardians in the home of the parents or guardians; 
+ (b) Face-to-face contact with the child's parents or guardians in the home of the parents or guardians except as provided in OAR 413-080-0054(2)(b); 
 
- (c) Contact with the child's non-custodial parent or guardian, except as provided in OAR 413-080-0054(2); and 
+ (c) Contact with the child's non-custodial parent, guardian or Indian custodian, except as provided in OAR 413-080-0054(2); and 
 
  (d) Contact with each participant in the ongoing safety plan. 
 
@@ -106,13 +108,13 @@
 
  (a) Contact each participant in the ongoing safety plan and assess the documented information regarding all contacts made in section (1) of this rule. 
 
- (b) Look for and assess any changes in the protective capacity of parents or guardians, including changes in the ability or willingness of a parent or guardian to keep the child safe. 
+ (b) Look for and assess any changes in the protective capacity of parents or guardians, including changes in the ability or willingness of a parent, guardian or Indian custodian to keep the child safe. 
 
  (c) Assess whether the in-home ongoing safety plan keeps the child safe by determining: 
 
  (A) Whether the home environment is stable enough for safety service providers to be in the home and be safe; and 
 
- (B) Whether the parent or guardian is: 
+ (B) Whether the parent, guardian or Indian custodian is: 
 
  (i) Agreeable to the safety services in the ongoing safety plan; 
 
@@ -160,13 +162,13 @@
 
  (b) Reduce the level of intervention whenever -- 
 
- (A) The improved protective capacity of the parent or guardian is sufficient to impact his or her ability to cooperate with the ongoing safety plan to control impending danger safety threats as they are occurring within the family; and 
+ (A) The improved protective capacity of the parent, guardian or Indian custodian   is sufficient to impact their ability to cooperate with the ongoing safety plan to control impending danger safety threats as they are occurring within the family; and 
 
  (B) An impending danger safety threat can be managed with less intrusive actions or services. 
 
  (c) Increase the level of intervention whenever -- 
 
- (A) A parent or guardian is unable or unwilling to cooperate with the ongoing safety plan to control the impending danger safety threats to the child as they are occurring within the family with the ongoing safety plan ; or 
+ (A) A parent, guardian or Indian custodian   is unable or unwilling to cooperate with the ongoing safety plan to control the impending danger safety threats to the child as they are occurring within the family with the ongoing safety plan ; or 
 
  (B) Any identified impending danger safety threat cannot be managed with the current ongoing safety plan . 
 
@@ -182,7 +184,7 @@
 
  (7) Department staff must document in the Department's electronic information system: 
 
- (a) The date, type, and location of each contact with the child, parents, or guardians; 
+ (a) The date, type, and location of each contact with the child, parent, guardian or Indian custodian; 
 
  (b) The date and type of each contact with each participant in the in-home ongoing safety plan; 
 
@@ -191,7 +193,6 @@
  (d) How the ongoing safety plan continues to manage the impending danger safety threats as they are occurring within the family, or any revised ongoing safety plan and the facts supporting that revision; and 
 
  (e) Any protective action plan if required to assure the safety of the child. 
-
  
  
  
@@ -202,6 +203,21 @@
  Statutes/Other Implemented:  ORS 418.005 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ CWP 67-2026, amend filed 08/19/2026, effective 09/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -317,44 +333,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

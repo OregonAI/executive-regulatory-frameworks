@@ -79,18 +79,20 @@
  
  
  
- 
  Department of Agriculture 
  Chapter 603 
  
  
- 
- 
- 
  Division 57 PESTICIDE CONTROL 
- 603-057-0500 
- Definitions
  
+ 
+ 
+ 
+ 
+ 
+ 603-057-0500 
+ 
+ Definitions
  
  In addition to the definitions set forth in ORS 634.006 and OAR 603-057-0001, the following shall apply to OAR 603-057-0500 to 603-057-0532 : 
 
@@ -127,7 +129,6 @@
  (13) “Willful misconduct” means an act or omission that is characterized by or resulting from calculation and consideration of effects and consequences, and with awareness that the act or omission will be incompatible with any purpose of the State Pesticide Control Act. 
 
  (14) “School” has the meaning defined in ORS 634.700. 
-
  
  
  
@@ -135,9 +136,24 @@
  Statutory/Other Authority:  ORS 561, 634, 183.335 & 634.006 
  
  
- Statutes/Other Implemented:  ORS 183.745, 634.006, HB 4062 (2022), 634.322, 634.372, 634.900 - 634.915, 634.306 & HB 2687 (2023) 
+ Statutes/Other Implemented:  ORS 183.745, 634.006, 634.116, 634.322, 634.372, 634.900 - 634.915, 634.306 & 634 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DOA 127-2026, minor correction filed 11/30/2026, effective 11/30/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -217,44 +233,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

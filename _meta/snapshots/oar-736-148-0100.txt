@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 10/19/2026. 
- 
- 
  
  
  
@@ -86,17 +83,19 @@
  Chapter 736 
  
  
- 
- 
- 
  Division 148 CONSULTANT SELECTION: ARCHITECTURAL, ENGINEERING, LAND SURVEYING AND RELATED SERVICES CONTRACTS 
- 736-148-0100 
- Purpose 
  
+ 
+ 
+ 
+ 
+ 
+ 736-148-0100 
+ 
+ Purpose 
  (1) In addition to the rules set forth in Division 146 and 147, these Division 148 rules apply to the screening and selection of architects, engineers, photogrammetrists, transportation planners, land surveyors and providers of related services contracts and set forth the following procedures through which the department may select consultants to perform architectural, engineering, photogrammetric mapping, transportation planning or land surveying services, or related services. 
 
  (2) The dollar threshold amounts that are applicable to the selection procedures are independent from and have no effect on the dollar threshold amounts that trigger the legal sufficiency review requirement for the department under ORS 291.047. 
-
  
  
  
@@ -114,6 +113,21 @@
  
  
  
+ PRD 8-2026, adopt filed 10/01/2026, effective 10/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
  PRD 2-2026, temporary adopt filed 04/23/2026, effective 04/24/2026 through 10/19/2026 
  
  
@@ -123,44 +137,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

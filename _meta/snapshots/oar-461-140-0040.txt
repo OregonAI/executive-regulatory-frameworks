@@ -80,17 +80,19 @@
  
  
  
- 
  Department of Human Services 
  Self-Sufficiency Programs - Chapter 461 
  
- 
- 
- 
  Division 140 GENERAL FINANCIAL ELIGIBILITY 
- 461-140-0040 
- Determining Availability of Income
  
+ 
+ 
+ 
+ 
+ 
+ 461-140-0040 
+ 
+ Determining Availability of Income
  
  (1) This rule describes the date income is considered available, what amount of income is considered available, and situations in which income is considered unavailable. 
 
@@ -128,7 +130,7 @@
 
  (d) In the Supplemental Nutrition Assistance Program (SNAP), the portion of a payment from the TANF program counted as disqualifying income under OAR 461-145-0105. 
 
- (4) The amount of income considered available is the gross before deductions, such as garnishments, taxes, or other payroll deductions including flexible spending accounts. 
+ (4) Unless exclusions under another rule in chapter 461 apply, the amount of income considered available is the gross before deductions, such as garnishments, taxes, or other payroll deductions including flexible spending accounts. 
 
  (5) The following income is not considered available: 
 
@@ -173,7 +175,6 @@
  (h) In the REF, REFM, SNAP, and TANF programs, income controlled by the individual's abuser if the individual is a survivor of domestic violence (see OAR 461-001-0000), the individual's abuser controls the income and will not make the money available to the filing group (see OAR 461-110-0310), and the abuser is not in the individual’s filing group . 
 
  (6) The availability of lump-sum income (see OAR 461-001-0000) is covered in OAR 461-140-0120. 
-
  
  
  
@@ -184,6 +185,21 @@
  Statutes/Other Implemented:  ORS 409.050, 411.060, 411.070, 411.404, 411.816, 412.049, 413.085, 414.619, ORS 409.010, 411.706, 414.117 & 412.072 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ SSP 35-2026, amend filed 09/28/2026, effective 10/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -653,44 +669,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

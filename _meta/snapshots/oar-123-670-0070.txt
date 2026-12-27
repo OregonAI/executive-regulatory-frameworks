@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 12/01/2026. 
- 
- 
  
  
  
@@ -86,13 +83,16 @@
  Chapter 123 
  
  
- 
- 
- 
  Division 670 JOBS CREATION TAX CREDIT 
- 123-670-0070 
- Net New Job Calculation 
  
+ 
+ 
+ 
+ 
+ 
+ 123-670-0070 
+ 
+ Net New Job Calculation 
  (1) Purpose. This rule establishes the methodology for calculating net new jobs for purposes of determining a taxpayer's eligibility and credit amount under these rules. The calculation is based on the change in a taxpayer's average annual covered employment between two consecutive 12-month measurement periods ending June 30, measured as the average monthly count of qualifying covered employees. 
 
  (2) Measurement Periods. The net new job calculation uses two consecutive 12-month measurement periods. These measurement periods apply to all taxpayers regardless of whether the taxpayer uses a calendar or fiscal tax year. 
@@ -122,7 +122,6 @@
  (9) Source Records. Taxpayers shall calculate average annual covered employment using any reliable business records that accurately reflect monthly covered employee counts and hourly rates of compensation per covered employee during the measurement period. Reliable business records include but are not limited to payroll system reports, monthly payroll summaries, quarterly unemployment insurance reports, or other employer records maintained in the ordinary course of business. Taxpayers must retain source records in accordance with OAR 123-670-0030(8). 
 
  (10) Worksheet. Taxpayers shall report their net new job calculation using the employment and wage worksheet required under OAR 123-670-0030(5)(e). The worksheet shall reflect the calculations described in this rule. 
-
  
  
  
@@ -140,6 +139,21 @@
  
  
  
+ OBDD 23-2026, adopt filed 11/24/2026, effective 11/24/2026 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
  OBDD 9-2026, temporary adopt filed 06/02/2026, effective 06/05/2026 through 12/01/2026 
  
  
@@ -149,44 +163,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

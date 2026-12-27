@@ -79,20 +79,22 @@
  
  
  
- 
  Oregon Business Development Department 
  Chapter 123 
  
  
- 
- 
- 
  Division 668 LOCAL ENTERPRISE ZONE SPONSORSHIP 
+ 
+ 
+ 
+ 
+ 
+ 
  123-668-2300 
+ 
  Reasonableness
  
- 
- This rule offers guidance for evaluating whether local additional enterprise zone requirements are reasonable, such that: 
+ This rule provides the following criteria for evaluating whether a local government’s additional enterprise zone requirements are reasonable conditions as provided by ORS 285C.155: 
 
  (1) The requirements shall not vary dramatically or erratically over time for business firms interested in investing in the zone and seeking special benefits or waivers. 
 
@@ -106,7 +108,7 @@
 
  (c) Related to an apparent or expressed public purpose. 
 
- (4) The requirements may entail economic costs to the firm because of payments to the sponsor or other entities, or of actions undertaken by the firm, but these costs (less any other consequent, material benefit to the firm) in relation to OAR 123-668-2000(2)(b) to (d) shall not exceed 25 percent of the tax savings associated with the entire property tax abatement, before the effect of school support fees under ORS 285C.162 or 285C.405. With a written agreement, however, in the case of OAR 123-668-2000(1) or (2)(a) the firm may accept higher costs based on its own considerations. 
+ (4) The requirements may entail economic costs to the firm because of payments to the sponsor or other entities, or of actions undertaken by the firm, but these costs imposed on the firm (less any other consequent, material benefit to the firm) in relation to OAR 123-668-2000(2)(c) to (e) shall not exceed 25 percent of the tax savings associated with the entire property tax abatement, before the effect of school support fees under ORS 285C.162 or 285C.405 are imposed. However, the requirements agreed to by a business firm through a  written agreement may exceed 25% of the tax savings associated with the entire property tax abatements, in the following cases: a long-term rural abatement pursuant to ORS 285C.402(4) (see OAR 123-668-2000(1)), where an extended term of abatement is provided for a standard enterprise zone exemption pursuant to ORS 285C.160(2)  (see also OAR 123-668-2000(2)(a)) or where a flexible timeline or alternative performance criteria are provided pursuant to ORS 285C.200(3)  (see also OAR 123-668-2000(2)(b)); the costs of the requirements imposed will be considered reasonable based upon the business firm’s consent. 
 
  (5) The requirements shall not demand procedures, practices or investments in excess of anything undertaken in the firm’s industry or related industries throughout the world, such that the sponsor shall be prepared to show that such a demand has been accomplished in the normal course of business elsewhere without apparent, extenuating circumstances. 
 
@@ -119,7 +121,6 @@
  (c) Publicizing information unrelated to the administration of a local requirement that is otherwise proprietary, confidential, or threatening to the firm’s market competitiveness or contractual obligations or to that of any third party. 
 
  (7) The criteria in this rule will typically concern a zone sponsor’s underlying policy, hence the recommendations in OAR 123-668-2400 for deliberate and explicit policymaking to cover certain potentialities. 
-
  
  
  
@@ -130,6 +131,21 @@
  Statutes/Other Implemented:  ORS 285C.105, 285C.150, 285C.155, 285C.160 & 285C.403 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ OBDD 22-2026, amend filed 11/24/2026, effective 11/24/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -170,44 +186,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 12/27/2026. 
- 
- 
  
  
  
@@ -86,21 +83,23 @@
  Chapter 813 
  
  
- 
- 
- 
  Division 205 LOW-INCOME WEATHERIZATION ASSISTANCE PROGRAM (LIWAP) 
- 813-205-0007 
- Manuals 
  
- (1) The U.S. Department of Energy State Plan of Oregon (USDOE State Plan) with the requirements and standards therein, dated July 1, 2025, is incorporated into and adopted as part of this division of administrative rules, by reference. The USDOE State Plan may be accessed online at the OHCS website. 
+ 
+ 
+ 
+ 
+ 
+ 813-205-0007 
+ 
+ Manuals 
+ (1) The U.S. Department of Energy State Plan of Oregon (USDOE State Plan) with the requirements and standards therein, dated July 1, 2026 and published November 1, 2026, is incorporated into and adopted as part of this division of administrative rules, by reference. The USDOE State Plan may be accessed online at the OHCS website. 
 
  (2) The U.S. Department of Energy's Bipartisan Infrastructure Bill State Plan of Oregon (USDOE BIL State Plan) with the requirements and standards therein, dated July 1, 2022, is incorporated into and adopted as part of this division of administrative rules, by reference. the USDOE BIL State Plan may be accessed online at the OHCS website. 
 
- (3) The Energy Conservation Helping Oregonians Weatherization Guidelines (ECHO Guidelines) with the requirements and standards therein, dated July 1, 2026, is incorporated into and adopted as part of this division of administrative rules, by reference. the ECHO Guidelines may be accessed online at the OHCS website. 
+ (3) The Energy Conservation Helping Oregonians Weatherization Guidelines (ECHO Guidelines) with the requirements and standards therein, revised December 15, 2026, is incorporated into and adopted as part of this division of administrative rules, by reference. the ECHO Guidelines may be accessed online at the OHCS website. 
 
  (4) OHCS will encourage efforts consistent with or exceeding the greenhouse gas (GHG) reduction goals set forth in ORS 468A.205(1)(c). 
-
  
  
  
@@ -111,6 +110,36 @@
  Statutes/Other Implemented:  10 CFR 440, ORS 458.505, 757.612, 468A.205(1)(c) & 2 CFR 200 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ OHCS 38-2026, amend filed 12/21/2026, effective 12/21/2026 
+ 
+ 
+ 
+ 
+
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ OHCS 32-2026, temporary amend filed 10/30/2026, effective 11/01/2026 through 12/27/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -277,44 +306,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

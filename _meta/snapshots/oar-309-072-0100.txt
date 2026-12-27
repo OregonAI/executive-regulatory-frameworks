@@ -76,23 +76,23 @@
  
  
  
-   Temporary rule language in effect until 01/09/2027. 
- 
- 
  
  
  
  
  Oregon Health Authority 
- Health Systems Division: Behavioral Health Services - Chapter 309 
- 
- 
- 
+ Behavioral Health Services - Chapter 309 
  
  Division 72 MOBILE CRISIS INTERVENTION SERVICES AND STABILIZATION SERVICES 
- 309-072-0100 
- Purpose and Scope 
  
+ 
+ 
+ 
+ 
+ 
+ 309-072-0100 
+ 
+ Purpose and Scope 
  (1) All providers must operate in compliance with these rules. These rules create minimum service delivery standards for services and support delivered by providers certified by the Health Systems Division (Division) of the Oregon Health Authority (Authority): 
 
  (a) Community Mental Health Programs (CMHP) must continuously offer Mobile Crisis Intervention Services (MCIS) and stabilization services and supports as described within these rules; 
@@ -112,8 +112,6 @@
  (B) All other providers seeking certification to provide MCIS and stabilization services. 
 
  (C) Providers and owners (with a minimum 20% interest) providing MCIS and Mobile Response and Stabilization Services must certify in writing under penalty of perjury they are not in violation of tax laws under ORS 305.380, to include Providers (with a minimum 20% interest) must submit an Oregon Tax Compliance Certificate from the Oregon Department of Revenue that they are not in violation of tax laws under ORS 305.380. 
-  
-
  
  
  
@@ -124,6 +122,21 @@
  Statutes/Other Implemented:  ORS 413.520, 426.060, 426.140, 430.010, 430.254, 430.335, 430.590, 430.620, 430.626-430.630 & 430.637 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ BHS 28-2026, amend filed 11/19/2026, effective 12/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -155,44 +168,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

@@ -79,20 +79,24 @@
  
  
  
- 
  Department of Agriculture 
  Chapter 603 
  
  
- 
- 
- 
  Division 48 INDUSTRIAL HEMP 
- 603-048-0225 
- Handler Applications and Review 
  
+ 
+ 
+ 
+ 
+ 
+ 603-048-0225 
+ 
+   Temporary rule language in effect until 05/31/2027. 
+ 
+ Handler Applications and Review 
  (1) Licenses are valid for a one-year term beginning on January 1 of each calendar year. Licenses granted after January 1 are effective on the date issued. 
-(2) Renewal Application. A person with a current valid license may apply for a renewal license by submitting a complete renewal application and renewal fee to the Department by no later than December 1 of the current license year. All application requirements for an initial license apply to an application for renewing a license. 
+(2) Renewal Application. A person with a current valid license may apply for a renewal license by submitting a complete renewal application and renewal fee to the Department by no later than December 1 of the current license year, with temporary exception to 2026 renewals for the following 2027 license year, which shall be accepted no later than December 21, 2026. All application requirements for an initial license apply to an application for renewing a license. 
 (3) The Department shall review and act on applications in the order they are received. An individual is not licensed with the Department until the Department has approved the license and notified the licensee of licensure. 
 (4) To apply for a handler license, an applicant must submit to the Department: 
 (a) A complete application to the Department on forms provided by the Department; and 
@@ -151,7 +155,6 @@
 (14) If the Department receives written notification from the jurisdiction where a proposed handling site or licensed handling site is located that the LUCS is invalid or is no longer valid, the Department may require the applicant or licensee to obtain a new LUCS. If a new LUCS is not submitted, the Department may deny or revoke the license. If the LUCS submitted states that the proposed land use is prohibited in the applicable zone or otherwise fails to demonstrate that the proposed licensed activity is permitted, the Department shall revoke or deny the license. 
 (15) The Department may not issue a license to an applicant that is a legal entity that is required to be registered with the Oregon Secretary of State but does not have an active registration. 
 (16) The applicant or licensee has outstanding civil penalties and is not making payments consistent with a repayment plan agreed upon by the Department. 
-
  
  
  
@@ -162,6 +165,21 @@
  Statutes/Other Implemented:  ORS 571.260-571.348 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DOA 131-2026, temporary amend filed 12/03/2026, effective 12/03/2026 through 05/31/2027 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -313,44 +331,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

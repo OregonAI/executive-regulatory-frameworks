@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 10/04/2026. 
- 
- 
  
  
  
@@ -86,13 +83,16 @@
  Department of Consumer and Business Services 
  Workers' Compensation Division - Chapter 436 
  
- 
- 
- 
  Division 10 MEDICAL SERVICES 
- 436-010-0265 
- Independent Medical Exams (IMEs) and Worker Requested Medical Exams (WRMEs)
  
+ 
+ 
+ 
+ 
+ 
+ 436-010-0265 
+ 
+ Independent Medical Exams (IMEs) and Worker Requested Medical Exams (WRMEs)
  
  (1) General. 
 
@@ -291,7 +291,6 @@
  (e) A closing exam that has been arranged by the insurer at the attending physician’s request; and 
 
  (f) An exam requested by the managed care organization (MCO) for the purpose of clarifying or refining a plan for continuing medical services as provided under the MCO’s contract. 
-
  
  
  
@@ -302,6 +301,21 @@
  Statutes/Other Implemented:  ORS 656.252, ORS 656.325, ORS 656.245, ORS 656.248, ORS 656.260 & ORS 656.264 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ WCD 4-2026, amend filed 09/09/2026, effective 10/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -606,44 +620,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

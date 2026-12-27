@@ -80,35 +80,53 @@
  
  
  
- 
  Department of Consumer and Business Services 
  Insurance Regulation - Chapter 836 
  
- 
- 
- 
  Division 200 DEPARTMENT REGULATORY PROGRAMS 
+ 
+ 
+ 
+ 
+ 
+ 
  836-200-0520 
+ 
  Threshold for Reporting New Prescription Drug 
- 
- (1) For new prescription drugs introduced on or after March 15, 2019, with a price for a one-month supply that exceeds the threshold established by the Centers for Medicare and Medicaid Services for specialty drugs in the Medicare Part D program, the manufacturer must report to the department the information described in OAR 836-200-0531. 
+ (1) For new prescription drugs introduced on or after March 15, 2019, with a price for a one-month supply that exceeds the threshold established by the Centers for Medicare and Medicaid Services for specialty drugs in the Medicare Part D program, the manufacturer must report to the department the information described in OAR 836-200-0531. The report is due no later than 30 days after the date of introduction for the new prescription drug. 
 
- (2) For new prescription drugs introduced on or after January 1, 2025, the threshold is $950, which is the dollar amount specified for minimum Medicare Part D specialty tier eligibility in the 2024 Final Call Letter from the Centers for Medicare and Medicaid Services. 
+ (2) For new prescription drugs introduced on or after January 1, 2027, the threshold is $1,080, which is the dollar amount specified for minimum Medicare Part D specialty tier eligibility in the Contract Year (CY) 2027 Final Part D Bidding Instructions memorandum from the Centers for Medicare and Medicaid Services. 
 
- (3) For new prescription drugs introduced prior to January 1, 2025, the threshold is $670, which is the dollar amount specified for minimum Medicare Part D specialty tier eligibility in the 2018 Final Call Letter from the Centers for Medicare and Medicaid Services. 
+ (3) For new prescription drugs introduced on or after January 1, 2025, the threshold is $950, which is the dollar amount specified for minimum Medicare Part D specialty tier eligibility in the 2024 Final Call Letter from the Centers for Medicare and Medicaid Services. 
 
- (4) The date of introduction is the FDA start marketing date or the date the product is first available for purchase in the United States, whichever is later. 
+ (4) For new prescription drugs introduced prior to January 1, 2025, the threshold is $670, which is the dollar amount specified for minimum Medicare Part D specialty tier eligibility in the 2018 Final Call Letter from the Centers for Medicare and Medicaid Services. 
 
+ (5) The date of introduction is the FDA start marketing date or the date the product is first available for purchase in the United States, whichever is later. 
  
  
  
  
- Statutory/Other Authority:  ORS 646A.689 
+ Statutory/Other Authority:  ORS 646A.689 & 646A.692 
  
  
- Statutes/Other Implemented:  ORS 646A.689 
+ Statutes/Other Implemented:  ORS 646A.689 & 646A.692 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ ID 17-2026, amend filed 09/24/2026, effective 10/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -140,44 +158,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

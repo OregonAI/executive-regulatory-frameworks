@@ -80,17 +80,19 @@
  
  
  
- 
  Department of Consumer and Business Services 
  Workers' Compensation Division - Chapter 436 
  
- 
- 
- 
  Division 50 EMPLOYER/INSURER COVERAGE RESPONSIBILITY 
- 436-050-0200 
- Self-Insured Certification Cancellation; Revocation
  
+ 
+ 
+ 
+ 
+ 
+ 436-050-0200 
+ 
+ Self-Insured Certification Cancellation; Revocation
  
  (1) Effective period of self-insurance certification. A self-insured employer’s certification remains in effect until: 
 
@@ -145,7 +147,6 @@
  (c) Upon accepting a policy of paid-up insurance, the director will release the self-insured employer’s security deposit in writing. 
 
  (6) Responsibility of self-insured employer after cancellation or revocation. Cancellation or revocation of a self-insured employer’s certification does not relieve the employer from full and primary responsibility for claims administration and payment of compensation under ORS chapter 656 for the period the employer’s certification was in effect, unless the director accepts a policy of paid-up insurance under section (5) of this rule. 
-
  
  
  
@@ -156,6 +157,21 @@
  Statutes/Other Implemented:  ORS 656.434 & ORS 656.440 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ WCD 6-2026, amend filed 10/15/2026, effective 07/01/2027 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -222,44 +238,6 @@ WCD 3-1980, f. & cert. ef. 4-2-80
  
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

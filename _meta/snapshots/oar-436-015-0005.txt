@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 10/04/2026. 
- 
- 
  
  
  
@@ -86,13 +83,16 @@
  Department of Consumer and Business Services 
  Workers' Compensation Division - Chapter 436 
  
- 
- 
- 
  Division 15 MANAGED CARE ORGANIZATIONS 
- 436-015-0005 
- Definitions
  
+ 
+ 
+ 
+ 
+ 
+ 436-015-0005 
+ 
+ Definitions
  
  Unless a term is specifically defined elsewhere in these rules or the context otherwise requires, the definitions of ORS chapter 656 and OAR 436-010-0005 are hereby incorporated by reference and made a part of these rules. 
 
@@ -131,7 +131,6 @@
  (15) “Primary care physician” means a physician qualified to be an attending physician according to ORS 656.005(12)(b)(A) and who is a general practitioner, family practitioner, or internal medicine practitioner. 
 
  (16) “Show-cause hearing” means an informal meeting with the director or the director’s designee where the MCO is provided an opportunity to explain and present evidence regarding any proposed orders by the director to suspend or revoke the MCO’s certification. 
-
  
  
  
@@ -142,6 +141,21 @@
  Statutes/Other Implemented:  ORS 656.260 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ WCD 4-2026, amend filed 09/09/2026, effective 10/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -389,44 +403,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

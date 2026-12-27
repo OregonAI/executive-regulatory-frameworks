@@ -79,23 +79,25 @@
  
  
  
- 
  Board of Optometry 
  Chapter 852 
  
  
- 
- 
- 
  Division 10 GENERAL 
- 852-010-0080 
- Schedule of Fees 
  
+ 
+ 
+ 
+ 
+ 
+ 852-010-0080 
+ 
+ Schedule of Fees 
  The following fee schedule is established by the Oregon Board of Optometry to set forth in one place all of the fees and specified civil penalties charged by the Board: 
 
- (1) Active and telehealth license: 
+ (1) Active and telemedicine license: 
 
- (a) Annual renewal - $552, of which $513 is for the active optometry license, $35 is the Prescription Drug Monitoring Fund fee collected by the licensing body on behalf of the Oregon Health Authority and $4 for the OHA Survey fee. The renewal fee is retroactively effective as of May 21, 2025. The OHA survey fee is effective as of 11/21/25. 
+ (a) Annual renewal - $552, of which $513 is for the active optometry license, $35 is the Prescription Drug Monitoring Fund fee collected by the licensing body on behalf of the Oregon Health Authority and $4 for the OHA Survey fee.  
 
  (b) Additional copy of Portable Multiple Practice Location license —$50 each. 
 
@@ -125,7 +127,7 @@
 
  (a) Application for Examination and Licensure —$355. 
 
- (b) Application for Endorsement Examination and Licensure — $355. 
+ (b) Application for Endorsement or alternative pathway to Licensure — $355. 
 
  (c) Application for TPA Certification —$150. 
 
@@ -145,6 +147,8 @@
 
  (g) Return check fees or other costs associated with a returned payment to the agency will be reimbursed by the licensee, as well as a $25 agency processing fee. 
 
+ (h) Pre-education determination petition fee $150. 
+
  (6) Public Records Fees: The Board will assess Public Records fees per DAS Policy 107-001-030 or any subsequent policy number. 
 
  (7) The Board will not refund any fee unless there has been an error by the Board in the charging of the fee. Information not known by the Board because the licensee, applicant, or other person or entity has not supplied the correct information is not considered an error. 
@@ -154,7 +158,6 @@
  (9) Emergency license application fee: $100 for initial registration Emergency licensee may also be assessed fees for failing to timely report practice locations or contact information per 852-010-0080(1)(e). 
 
    
-
  
  
  
@@ -165,6 +168,21 @@
  Statutes/Other Implemented:  ORS 683.270, ORS 182.466 & ORS 431.972 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ OPT 3-2026, amend filed 11/12/2026, effective 11/12/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -642,42 +660,6 @@
  
  
  
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

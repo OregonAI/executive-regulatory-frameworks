@@ -76,28 +76,26 @@
  
  
  
-   Temporary rule language in effect until 01/09/2027. 
- 
- 
  
  
  
  
  Oregon Health Authority 
- Health Systems Division: Behavioral Health Services - Chapter 309 
- 
- 
- 
+ Behavioral Health Services - Chapter 309 
  
  Division 72 MOBILE CRISIS INTERVENTION SERVICES AND STABILIZATION SERVICES 
+ 
+ 
+ 
+ 
+ 
+ 
  309-072-0110 
- Definitions 
  
  Definitions 
-
  As used in these rules: 
 
- (1) “Built Environment” includes facilities, vehicles and other physical locations where work is performed on an ongoing basis. 
+ (1) “Built Environment” includes facilities, vehicles and other physical locations where work is performed at time of service or on an ongoing basis. 
 
  (2) “Community-based” means the location of the person in crisis. 
 
@@ -111,7 +109,7 @@
 
  (7) “In person” means the physical presence of all individuals involved in the interaction. 
 
- (8) “Lone Worker” means an individual who directly provides or assists with the delivery of Mobil Crisis Intervention Services, Stabilization Services; and works in a situation or location without a colleague nearby or without close or direct supervision. 
+ (8) “Lone Worker” means an individual who directly and in-person provides the delivery of Mobile Crisis Intervention Services, Mobile Response and Stabilization Services; and works in a situation or location without a colleague or direct supervision physically nearby. 
 
  (9) “Memorandum of Understanding (MOU)” means an agreement between two parties that is not legally binding, but which outlines the responsibilities of each of the parties to the agreement. 
 
@@ -138,7 +136,6 @@
  (20) “Stabilization Services” includes diagnosis, stabilization, observation and follow-up referral services provided to individuals in a community-based, developmentally appropriate homelike environment to the extent practicable. 
 
  (21) “Urban” means an area in Oregon that is less than 10 miles from the center of a population center of 40,000 people or more. 
-
  
  
  
@@ -149,6 +146,21 @@
  Statutes/Other Implemented:  ORS 413.520, 426.060, 426.140, 430.010, 430.254, 430.335, 430.590, 430.620, 430.626-430.630 & 430.637 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ BHS 28-2026, amend filed 11/19/2026, effective 12/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -180,44 +192,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

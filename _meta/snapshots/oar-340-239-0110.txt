@@ -79,18 +79,20 @@
  
  
  
- 
  Department of Environmental Quality 
  Chapter 340 
  
  
- 
- 
- 
  Division 239 LANDFILL GAS EMISSIONS 
- 340-239-0110 
- Gas Collection and Control System Requirements 
  
+ 
+ 
+ 
+ 
+ 
+ 340-239-0110 
+ 
+ Gas Collection and Control System Requirements 
  When required pursuant to OAR 340-239-0100 or 340-239-0400, the owner or operator of a landfill must comply with the gas collection and control system requirements, system operational standards, and well head sampling requirements in this rule. 
 
  (1) Design Plan and Installation 
@@ -123,7 +125,7 @@
 
  (d) The owner or operator must install and operate a gas collection and control system not later than 30 months after the date that the landfill is required to comply with this rule. 
 
- (e) The owner or operator of a controlled landfill must place each well or design component as specified in the approved Design Plan. Following initial construction, the owner or operator of a controlled landfill must install each new component no later than 60 days after the date on which the area controlled by the well is required to be controlled pursuant to this division. 
+ (e) The owner or operator of a controlled landfill must place each well or design component as specified in the approved Design Plan. 
 
  (f) The owner or operator of a landfill subject to this rule must operate, maintain and expand the gas collection system in accordance with the procedures and schedules in the approved Design Plan. 
 
@@ -133,7 +135,7 @@
 
  (A) Route all collected gas to a gas control device or devices, and operate the gas collection and control system continuously except as provided in sections (4) and (5) of this rule. 
 
- (B) Operate the gas collection and control system to comply with paragraph (1)(a)(G) of this rule. 
+ (B) Operate the gas collection and control system to comply with paragraph (1)(c)(G) of this rule. 
 
  (C) Design and operate the gas collection system to draw all the gas toward the gas control device or devices. 
 
@@ -143,7 +145,7 @@
 
  (F) Efforts to repair the collection or control system must be initiated and completed in a manner such that downtime is kept to a minimum, and the collection and control system must be returned to operation. 
 
- (G) Landfills with a design capacity equal to or greater than 2.5 million megagrams (Mg) and 2.5 million cubic meters (m 3 ) must install all passive collection systems with liners on the bottom and all sides in all areas in which gas is to be collected. The liners must be installed as required under 40 C.F.R. § 258.40. 
+ (G) Landfills with a design capacity equal to or greater than 2.5 million megagrams (Mg) and 2.5 million cubic meters (m3) must install all passive collection systems with liners on the bottom and all sides in all areas in which gas is to be collected. The liners must be installed as required under 40 CFR § 258.40. 
 
  (H) Any area of the landfill may be excluded from control, provided that the total of all excluded areas can be shown to contribute less than one percent (1%) of the total amount of methane emissions from the landfill. The amount, location, and age of the material must be documented and provided to DEQ. If data on actual amounts and age is not available, the landfill owner or operator must estimate based on known information and provide all documentation used to make the estimates. A separate methane emissions estimate must be made for each section proposed for exclusion, and the sum of all such sections must be compared to the methane emissions estimate for the entire landfill, and all calculations, data and documentation used to perform the calculations must be submitted to DEQ. The methane emissions from each section proposed for exclusion must be computed using the methods provided in OAR 340-239-0800(5). 
 
@@ -155,11 +157,11 @@
 
  (L) Landfill gas must be conveyed to a control system in compliance with section (2) of this rule through the collection header pipe(s). The gas mover equipment must be sized to handle the maximum gas generation flow rate expected over the intended use period of the gas moving equipment using the following procedures: 
 
- (i) For existing collection systems, the flow data must be used to project the maximum flow rate. If no flow data exists, the procedures in subparagraph (2)(a)(L)(ii) of this rule must be used; or 
+ (i) For existing collection systems, the flow data must be used to project the maximum flow rate. If no flow data exists, the procedures in subparagraph (2)(a)(L)(ii) of this rule must be used; 
 
  (ii) For new collection systems, the maximum flow rate must be determined in accordance with OAR 340-239-0800(5). 
 
- (b) Requirements for Enclosed Flares. A landfill owner or operator subject to this rule who operates an enclosed flare must route the collected gas to an enclosed flare that meets all of the following requirements: 
+ (b) Requirements for Enclosed Flares. An owner or operator subject to this rule who operates an enclosed flare must route the collected gas to an enclosed flare that meets all of the following requirements: 
 
  (A) Achieves a methane destruction efficiency of at least 99 percent by weight. 
 
@@ -167,9 +169,9 @@
 
  (C) During restart or startup there must be a sufficient flow of propane, commercial natural gas, or other approved fuel source, to the pilot light to prevent unburned collected methane from being emitted to the atmosphere. 
 
- (D) The gas control device must be operated within the parameter ranges established in the landfill’s Air Contaminant Discharge Permit or Oregon Title V Operating Permit. 
+ (D) The gas control device must be operated within the parameter ranges established in the landfill’s Air Contaminant Discharge Permit or Oregon Title V Operating Permit. Prior to permit issuance, the gas control device must be operated within the parameter ranges established in the most recent source test. When source test parameter ranges are not yet available, the manufacturer’s specifications must be used. 
 
- (c) Requirements for open flares: A landfill owner or operator subject to this rule who operates an open flare must route the collected gas to an open flare that meets the requirements of 40 C.F.R. § 60.18. The owner or operator of an open flare must comply with all of the following requirements: 
+ (c) Requirements for open flares: An owner or operator subject to this rule who operates an open flare must route the collected gas to an open flare that meets the requirements of 40 CFR § 60.18. The owner or operator of an open flare must comply with all of the following requirements: 
 
  (A) Install, calibrate, maintain, and operate the following equipment according to the manufacturer's specifications: 
 
@@ -193,17 +195,17 @@
 
  (iv) The owner or operator otherwise has received written approval from DEQ to operate an open flare pursuant to OAR 340-239-0500. 
 
- (d) Requirements for Gas Control Devices other than Flares. A landfill owner or operator subject to this rule may operate a gas control device other than a flare only if the owner or operator complies with one of the following requirements: 
+ (d) Requirements for Gas Control Devices other than Flares. An owner or operator subject to this rule may operate a gas control device other than a flare only if the owner or operator complies with one of the following requirements: 
 
- (A) The device is a boiler or process heater with a design heat input capacity equal to or greater than 44 megawatts per hour (150 million British thermal units per hour), provided that the landfill gas stream is introduced into the flame zone. The performance test is not required for boilers and process heaters with design heat input capacities equal to or greater than 44 megawatts per hour (150 million British thermal units per hour) that burn landfill gas for compliance with this division; 
+ (A) The device is a boiler or process heater provided that the landfill gas stream is introduced into the flame zone. The performance test is not required for boilers and process heaters with either having design heat input capacities equal to or greater than 44 megawatts per hour (150 million British thermal units per hour) that burn landfill gas for compliance with this division; 
 
- (B) Route the collected gas to an energy recovery device, or series of devices that meets all of the following requirements: 
+ (B) Route the collected gas to an enclosed combustor energy recovery device, or series of devices, that meet all the following requirements: 
 
- (i) Achieves a methane destruction efficiency of at least 99 percent by weight pursuant to OAR 340-239-0800(6). Lean burn internal combustion engines must reduce the outlet methane concentration to less than 3,000 ppmv, dry basis, corrected to 15 percent oxygen. 
+ (i) Achieves a methane destruction efficiency of at least 99 percent by weight pursuant to OAR 340-239-0800(6). In lieu of this 99% destruction efficiency, enclosed combustors may instead reduce the outlet methane concentration to less than 3,000 ppmv, dry basis, corrected to 15 percent oxygen; 
 
- (ii) For new gas control devices, the destruction efficiency or parts per million by volume required according to OAR 340-239-0110(2)(d)(A)(i) must be established by an initial performance test to be completed no later than 180 days after the initial startup of the approved control system using the test methods specified in OAR 340-239-0800(6) and the DEQ Source Test Manual. 
+ (ii) For new gas control devices, the destruction efficiency or parts per million by volume required according to OAR 340-239-0110(2)(d)(B)(i) must be established by an initial performance test to be completed no later than 180 days after the initial startup of the approved control system using the test methods specified in OAR 340-239-0800(6) and the DEQ Source Test Manual; 
 
- (iii) Existing gas control devices must demonstrate compliance with this rule not later than 180 days from the effective date of this rule using the performance test methods specified in OAR 340-239-0800(6) and the DEQ Source Test Manual. 
+ (iii) Existing gas control devices must demonstrate compliance with this rule not later than 180 days from the effective date of this rule using the performance test methods specified in OAR 340-239-0800(6) and the DEQ Source Test Manual; and 
 
  (iv) Operate the gas control device within the parameter ranges established during the initial or most recent performance test that demonstrates compliance with the standard in OAR 340-239-0110(2)(d)(A)(i). Until a performance test is performed, operate the gas control device within engineering or manufacturer’s established parameter ranges. 
 
@@ -225,7 +227,7 @@
 
  (A) Install, calibrate, and maintain a gas flow rate measuring device that records the flow to the treatment system at least every 15 minutes; 
 
- (B) Install liners or equivalent non-permeable materials on the bottom and all sides in all areas in which gas is to be collected. The liners must be installed as required under 40 C.F.R. 258.40; and 
+ (B) Install liners or equivalent non-permeable materials on the bottom and all sides in all areas in which gas is to be collected. The liners must be installed as required under 40 CFR 258.40; and 
 
  (C) Secure the bypass line valve in the closed position with a car-seal or a lock-and-key type configuration. A visual inspection of the seal or closure mechanism must be performed at least once every month to ensure that the valve is maintained in the closed position and that the gas flow is not diverted through the bypass line. 
 
@@ -235,9 +237,9 @@
 
  (B) Existing gas control devices must demonstrate compliance with this rule not later than 180 days from the effective date of this rule using the test methods specified in OAR 340-239-0800(6) and the DEQ Source Test Manual. 
 
- (C) If a gas control device remains in compliance with standards in section (2) of this rule after three consecutive performance tests, the owner or operator may conduct performance tests once every three years, but no later than 45 days after each third anniversary date of the initial performance test. If a subsequent performance test shows the gas collection and control system does not demonstrate compliance with the standard(s) in section (2) of this rule, the performance testing frequency must return to annual. 
+ (C) If a gas control device remains in compliance with standards in section (2) of this rule after three consecutive performance tests, the owner or operator may conduct performance tests once every three years, but no later than 45 days after each third anniversary date of the  third consecutive compliant performance test. If a subsequent performance test shows the gas collection and control system does not demonstrate compliance with the standard(s) in section (2) of this rule, the performance testing frequency must return to annual. 
 
- (D) The performance tests must be conducted under such conditions as DEQ specifies to the owner or operator based on representative performance of the affected source for the period being tested. Representative conditions exclude periods of startup and shutdown unless specified by DEQ. The owner or operator may not conduct performance tests during periods of malfunction. The owner or operator must record the process information that is necessary to document operating conditions during the test and include in such record an explanation to support that such conditions represent normal operation. Upon request, the owner or operator shall make available to DEQ such records as may be necessary to determine the conditions of performance tests. 
+ (D) The performance tests must be conducted under such conditions as DEQ specifies to the owner or operator based on representative performance of the affected source for the period being tested. Representative conditions exclude periods of startup and shutdown unless specified by DEQ. The owner or operator must not conduct performance tests during periods of malfunction. The owner or operator must record the process information that is necessary to document operating conditions during the test and include in such record an explanation to support that such conditions represent normal operation. Upon request, the owner or operator must make available to DEQ such records as may be necessary to determine the conditions of performance tests. 
 
  (3) Wellhead sampling. A landfill owner or operator required to comply with section (2) of this rule for an active gas collection system must install a sampling port and measuring devices, or an access port for measuring devices, at each wellhead and comply with the following, using measuring devices that meet the requirements of OAR 340-239-0800(7): 
 
@@ -260,7 +262,6 @@
  (b) Methane emissions are minimized during shutdown pursuant to paragraph (2)(a)(E) of this rule; and 
 
  (c) The owner or operator must submit a notification to DEQ after any temporary shutdown due to an emergency, catastrophic event or landfill fires in accordance with OAR 340-239-0700(3)(n). 
-
  
  
  
@@ -271,6 +272,21 @@
  Statutes/Other Implemented:  ORS 468A.025, ORS 468A.040 & ORS 468A.050 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DEQ 12-2026, amend filed 10/13/2026, effective 10/14/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -302,44 +318,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

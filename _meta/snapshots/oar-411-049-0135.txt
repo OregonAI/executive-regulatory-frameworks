@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 01/27/2027. 
- 
- 
  
  
  
@@ -86,13 +83,16 @@
  Department of Human Services 
  Aging and People with Disabilities and Developmental Disabilities - Chapter 411 
  
- 
- 
- 
  Division 49 ADULT FOSTER HOMES FOR OLDER ADULTS OR ADULTS WITH PHYSICAL DISABILITIES - PURPOSE, DEFINITIONS, AND LICENSURE 
- 411-049-0135 
- License Applications 
  
+ 
+ 
+ 
+ 
+ 
+ 411-049-0135 
+ 
+ License Applications 
  (1) INITIAL LICENSE APPLICATION. The initial license application (APD 0448) must include: 
 
  (a) Verification of attendance at a Department-approved orientation program conducted by the LLA responsible for the licensing of the proposed AFH and successful completion of the Department's Ensuring Quality Care Course and examination. (See OAR 411-049-0125). 
@@ -101,7 +101,7 @@
 
  (c) The classification being requested with information and supporting documentation regarding qualifications, relevant work experience, and training of staff as required by the Department. To request a Class 3 license, the application must include: 
 
- (A) Proof of at least three years of full-time experience providing direct care to adults who are older or adults with physical disabilities and who required full assistance in four or more of activities of daily living. 
+ (A) Proof of at least three years of full-time experience providing direct care to older adults or adults with physical disabilities and who required full assistance in four or more of activities of daily living. 
 
  (B) Current contact information from at least two licensed health care professionals who have direct knowledge of the applicant's abilities and experience as a caregiver; or 
 
@@ -117,11 +117,7 @@
 
  (h) Copies of the home's Residency Agreements according to OAR 411-050-0750. 
 
- (i) Copies of the home’s Nondiscrimination Notice that includes: 
-
- 
- “(Name of care facility) does not discriminate and does not permit discrimination, including but not limited to bullying, abuse or harassment, based on an individual’s actual or perceived sexual orientation, gender identity, gender expression or human immunodeficiency virus status, or based on an individual’s association with another individual on account of the other individual’s actual or perceived sexual orientation, gender identity, gender expression or human immunodeficiency virus status. If you believe you have experienced this kind of discrimination, you may file a complaint with the Oregon Department of Human Services at (provide current contact information).” 
- 
+ (i) Copies of the home’s Nondiscrimination Notice that includes: “(Name of care facility) does not discriminate and does not permit discrimination, including but not limited to bullying, abuse or harassment, based on an individual’s actual or perceived sexual orientation, gender identity, gender expression or human immunodeficiency virus status, or based on an individual’s association with another individual on account of the other individual’s actual or perceived sexual orientation, gender identity, gender expression or human immunodeficiency virus status. If you believe you have experienced this kind of discrimination, you may file a complaint with the Oregon Department of Human Services at (provide current contact information).” 
 
  (j) If the applicant is purchasing or owns the home, verification of purchase or ownership. 
 
@@ -153,11 +149,11 @@
 
  (D) The names of any other occupants in the home. 
 
- (p) A $20 per bed non-refundable fee for each non-relative resident to be paid based on the approved license duration. 
+ (p) A $20 per bed non-refundable fee for each non-relative resident must be paid annually, regardless of whether the license is a one-year or a two-year license. 
 
  (q) If the applicant intends to use an administrator, resident manager, floating resident manager, or shift caregivers, the Department's supplemental application (form APD 0448B) completed by the applicant, as appropriate. 
 
- (r) The applicant must submit all proposed policies and procedures to the LLA. All policies and procedures must be reviewed and approved by the LLA prior to the issuance of a license. At a minimum, the application must include: 
+ (r) POLICIES. The applicant must submit all proposed policies and procedures to the LLA. All policies and procedures must be reviewed and approved by the LLA prior to the issuance of a license. At a minimum, the application must include: 
 
  (A) Staff and administrator training, as required by OAR 411-049-0125. All trainings must be documented as required by OAR 411-050-0745. 
 
@@ -173,7 +169,9 @@
 
  (G) Succession Plan or current AFH Back-up Provider Agreement form (APD 0350), as required by OAR 411-050-0730. 
 
- (H) Nondiscrimination policy, as required by OAR 411-049-0135. 
+ (H) Facility closure, as required by OAR 411-050-0760. 
+
+ (I) Nondiscrimination policy, as required by OAR 411-049-0135. 
 
  (s) The current AFH Weekly Plan of Operation form (APD 0351) describing the operational plan for the AFH. 
 
@@ -191,13 +189,13 @@
 
  (F) The planned evacuation routes, initial point of safety, and final point of safety. 
 
- (G) Any designated smoking areas in or on the AFH premises. 
+ (G) Any designated smoking or vaping areas in or on the AFH premises. 
 
  (u) A copy of the applicant's current license as a health care professional in Oregon, if applicable. 
 
- (v) Incomplete initial applications are void after 60 calendar days from the date the LLA receives the application form and non-refundable fee, and the Department may deny the application if not withdrawn. 
+ (v) Incomplete initial applications are void after 60 calendar days from the date the LLA receives the application form and non-refundable fee. 
 
- (2) MULTIPLE HOMES. An applicant may not be licensed to operate a second AFH, or any additional home, without first demonstrating a history of substantial compliance for previous and currently licensed AFHs. 
+ (2) MULTIPLE HOMES. An applicant may not be licensed to operate a second AFH, or any additional home, without first demonstrating a history of 24 months of substantial compliance for previous and currently licensed AFHs. 
 
  (a) A separate application is required for each location where an AFH is to be operated. 
 
@@ -223,13 +221,7 @@
 
  (A) The requirements listed in (1)(i) through (t) of this rule. 
 
- (B) A Health History and Physician or Nurse Practitioner's Statement (form APD 0903). The Health History and Physician or Nurse Practitioner's Statement must be submitted at the following intervals: 
-
- (i) With the licensee’s or administrator’s second year renewal of licensure. 
-
- (ii) With every alternating license renewal thereafter. 
-
- (iii) When there is reasonable concern related to the licensee or administrator’s health or fitness. 
+ (B) A Health History and Physician or Nurse Practitioner's Statement (form APD 0903). The Health History and Physician or Nurse Practitioner's Statement must be submitted every four years or sooner if there is reasonable concern related to the licensee or administrator’s health or fitness. 
 
  (C) FINANCIAL INFORMATION FOR THE HOME'S FIRST LICENSE RENEWAL. A completed Financial Information Worksheet (form APD 0448A) demonstrating the financial ability to maintain sufficient liquid resources to pay the home's operating costs for at least two months. 
 
@@ -239,7 +231,7 @@
 
  (F) Proof of required annual training as specified in OAR 411-049-0125(10). 
 
- (G) Beginning August 1, 2026, current licensees must submit all policies and procedures to be reviewed and approved by the LLA at renewal, as required by OAR 411-049-0135. 
+ (G) Current licensees must submit all policies and procedures to be reviewed and approved by the LLA at renewal, as required by OAR 411-049-0135. 
 
  (d) A renewal application remaining incomplete at the time of license expiration, or failure to provide accurate information on the renewal application may result in the denial of the application. 
 
@@ -272,7 +264,6 @@
  (c) The licensee or administrator must post the most recent inspection reports, according to OAR 411-049-0140, and must provide upon request a copy of the reports to each resident, person applying for admission to the home, or the legal representative, guardian, or conservator of a resident. 
 
  (d) The Department may attach conditions to the license that limit, restrict, or specify other criteria for operation of the home. The conditions must be visibly posted with the license. 
-
  
  
  
@@ -283,6 +274,21 @@
  Statutes/Other Implemented:  ORS 409.50, 410.070, 413.085, 441.112, 443.001 - 443.004, 443.705 - 443.825, 443.875 & 443.991 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ APD 29-2026, amend filed 11/20/2026, effective 12/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -419,44 +425,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

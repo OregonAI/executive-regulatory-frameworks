@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 12/27/2026. 
- 
- 
  
  
  
@@ -86,15 +83,18 @@
  Department of Consumer and Business Services 
  Building Codes Division - Chapter 918 
  
- 
- 
- 
  Division 674 PREFABRICATED CONSTRUCTION 
+ 
+ 
+ 
+ 
+ 
+ 
  918-674-0560 
+ 
  Reciprocity
  
- 
- (1) Manufacturers of prefabricated buildings that are located outside Oregon but in a state having reciprocity with Oregon according to ORS 455.430, and the reciprocity agreement on file with the division, may ship prefabricated buildings into Oregon for rent, lease, sale or installation, provided that: 
+ (1) Manufacturers of prefabricated buildings that are located outside Oregon but in a state having reciprocity with Oregon according to ORS 455.430, and the reciprocity agreement on file with the division, may ship prefabricated buildings into Oregon for rent, lease, sale or installation provided: 
 
  (a) The manufacturer is registered by the division as specified in OAR 918-674-0520; 
 
@@ -104,16 +104,15 @@
 
  (d) Received final inspection approval from the reciprocal state’s inspection authority and Oregon insignia of compliance have been affixed to the prefabricated building. 
 
- (2) Plan review fees for reciprocity plan reviews must be paid when plans are submitted to the division. Plan review fees for reciprocity plan reviews performed by the division are established in OAR 918-674-0730. 
+ (2) Plan review fees for reciprocity plan reviews must be paid when plans are submitted to the division. Plan review fees for reciprocity plan reviews performed by the division are established in OAR 918-674-0740. 
 
- (3) Fees for Oregon insignia of compliance are those established in OAR 918-674-0730 and must be paid when submitting the insignia application. 
+ (3) Fees for Oregon insignia of compliance are those established in OAR 918-674-0740 and must be paid when submitting the insignia application. 
 
  (4) Inspection fees for reciprocity inspections performed by the division are as follows: 
 
- (a) Inspection fees for prefabricated buildings manufactured in Oregon that will have Oregon insignia of compliance attached are the calculated permit fee amounts established in OAR 918-674-0730. 
+ (a) Inspection fees for prefabricated buildings manufactured in Oregon that will have Oregon insignia of compliance attached are the calculated permit fee amounts established in OAR 918-674-0740; or 
 
  (b) Inspection fees for prefabricated buildings inspected in Oregon that will not have Oregon insignia of compliance attached are charged at hourly rates established by the division for the code discipline being inspected. Inspection fees include travel time portal-to-portal. Inspection fees will be charged to the manufacturer after inspections are completed. 
-
  
  
  
@@ -124,6 +123,21 @@
  Statutes/Other Implemented:  ORS 455.110, ORS 455.430 & ORS 455.705 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ BCD 15-2026, amend filed 09/30/2026, effective 10/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -167,44 +181,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

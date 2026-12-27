@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 11/27/2026. 
- 
- 
  
  
  
@@ -86,13 +83,16 @@
  Department of Human Services 
  Self-Sufficiency Programs - Chapter 461 
  
- 
- 
- 
  Division 190 EMPLOYMENT PROGRAM COMPONENTS 
- 461-190-0211 
- Standards for Support Service Payments; JOBS, Pre-TANF, SFPSS, TANF
  
+ 
+ 
+ 
+ 
+ 
+ 461-190-0211 
+ 
+ Standards for Support Service Payments; JOBS, Pre-TANF, SFPSS, TANF
  
  In the Job Opportunity and Basic Skills (JOBS), Pre-Temporary Assistance for Needy Families (TANF), State Family Pre-SSI/SSDI (SFPSS), and Temporary Assistance for Needy Families (TANF) programs, notwithstanding any other administrative rule in chapter 461 and subject to the availability of state and federal funding, the following special provisions apply: 
 
@@ -134,17 +134,11 @@
 
  (C) Within the last day of the twelfth month following the month in which the individual gave birth. 
 
- (c) Housing and Utilities: Payments for housing and utilities are limited to nonrecurrent short-term payments to address a specific crisis or episode of need and are not intended to meet ongoing needs. Payments are further limited to all of the following:  
+ (c) Housing and Utilities: Payments for housing and utilities are limited to nonrecurrent short-term payments to address a specific crisis or episode of need and are not intended to meet ongoing needs. Payments are further limited to:   
 
- (A) Four payments in a 12-month rolling period. 
+ (A) Up to four months of payments within a 12-month rolling period ; and 
 
- (i) For purposes of calculating the number of payments under this paragraph, a “payment” means an amount up to $875. 
-
- (ii) A disbursement exceeding $875 counts as multiple payments, with each $875 or portion thereof counting as one payment. 
-
- (B) Up to four months of payments within a 12-month rolling period. 
-
- (C) $3,500 per family within a 12-month rolling period .  
+ (B) $3,500 per TANF filing group  within a 12-month rolling period .  
 
  (d) Professional fees: Payments for professional fees are limited to: 
 
@@ -227,7 +221,6 @@
  (d) The payment does not relate to one of the four federal purposes of TANF in 45 CFR 260.20. 
 
  (e) The payment does not comply with the reasonable cost requirements in 2 CFR 200.404 or lower cost alternatives are available. 
-
  
  
  
@@ -238,6 +231,36 @@
  Statutes/Other Implemented:  ORS 412.016, 412.049, 412.084, ORS 291.003, 409.010, 409.040, 411.060, 411.070, 411.121, 412.001, 412.002, 412.006, 412.009, 412.011, 412.014, 45 CFR 260.20, 2 CFR 200.404 & 45 CFR 260.31(b)(1) 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ SSP 36-2026, amend filed 09/28/2026, effective 10/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ SSP 33-2026, temporary amend filed 08/07/2026, effective 08/13/2026 through 11/27/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -1087,44 +1110,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

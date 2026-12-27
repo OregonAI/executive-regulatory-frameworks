@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 01/27/2027. 
- 
- 
  
  
  
@@ -86,13 +83,16 @@
  Department of Human Services 
  Aging and People with Disabilities and Developmental Disabilities - Chapter 411 
  
- 
- 
- 
  Division 49 ADULT FOSTER HOMES FOR OLDER ADULTS OR ADULTS WITH PHYSICAL DISABILITIES - PURPOSE, DEFINITIONS, AND LICENSURE 
- 411-049-0125 
- Caregiver Qualifications 
  
+ 
+ 
+ 
+ 
+ 
+ 411-049-0125 
+ 
+ Caregiver Qualifications 
  (1) LICENSEE AND ADMINISTRATOR QUALIFICATIONS. An AFH licensee or administrator must: 
 
  (a) Live in the home that is to be licensed at least five 24-hour days per week and function as the primary caregiver as defined in OAR 411-049-0102 unless: 
@@ -101,13 +101,13 @@
 
  (B) There are, or shall be upon licensure, two approved primary caregivers who live in the home and work three and four days and nights per week respectively; or 
 
- (C) The home is staffed 24 hours a day at least five days a week with a combination of approved shift caregivers. (See OAR 411-049-0125(6)). 
+ (C) The home is staffed 24-hours a day at least five days a week with a combination of approved shift caregivers. (See OAR 411-049-0125(6)). 
 
  (b) Subsections (a)(A), through (a)(C) of this section are not intended to prohibit the occasional and temporary absence of the primary caregivers from the AFH. 
 
  (c) Be at least 21 years of age. 
 
- (d) Possess physical health, mental health, good judgment, and good personal character, including truthfulness, determined necessary by the Department to provide 24-hour care for adults who are older or adults with physical disabilities. 
+ (d) Possess physical health, mental health, good judgment, and good personal character, including truthfulness, determined necessary by the Department to provide 24-hour care for older adults or adults with physical disabilities. 
 
  (e) An applicant and licensee must have a statement from a physician, nurse practitioner, or physician assistant indicating that the applicant or licensee is physically, cognitively, and emotionally capable of providing care to residents. An applicant or licensee with documented history or substantiated complaints of substance abuse or mental illness must provide evidence satisfactory to the Department of successful treatment, rehabilitation, or references regarding current condition. 
 
@@ -199,7 +199,7 @@
 
  (L) Understanding the home's policies and procedures related to Advance Directives. (See OAR 411-050-0750). 
 
- (3) FINANCIAL REQUIREMENTS. A licensee applicant and licensee must have the financial ability and maintain sufficient liquid resources to pay the operating costs of the AFH for at least two months without solely relying on potential resident income. 
+ (3) FINANCIAL REQUIREMENTS. A licensee applicant and licensee must have the financial ability and maintain sufficient liquid resources to pay the operating costs of the AFH for at least two months without solely relying on potential resident income. These resources must be maintained for the duration of the home’s operation. 
 
  (a) If an initial license applicant is unable to demonstrate the financial ability and resources required by this section, the Department may require the applicant to furnish a financial guarantee, such as a line of credit or guaranteed loan, to fulfill the requirements of this rule. 
 
@@ -225,7 +225,11 @@
 
  (c) The LLA must request the least information necessary to verify compliance with this section. 
 
- (4) RESIDENT MANAGER REQUIREMENTS. A resident manager must live in the home as specified in section (1)(a)(A) of this rule and function as the primary caregiver under the licensee or administrator’s supervision. A resident manager must meet and maintain the qualification and training requirements specified in sections (1)(c) through (2)(g) of this rule. The LLA shall verify all the requirements of these rules have been satisfied prior to approval of a resident manager. 
+ (4) RESIDENT MANAGER REQUIREMENTS. 
+
+ (a) A resident manager must live in the home as specified in section (1)(a)(A) of this rule and function as the primary caregiver under the licensee or administrator’s supervision. A resident manager must meet and maintain the qualification and training requirements specified in sections (1)(c) through (2)(g) of this rule. The LLA shall verify all the requirements of these rules have been satisfied prior to approval of a resident manager. 
+
+ (b) A resident manager must complete the Department’s in-person or online orientation prior to beginning job duties. 
 
  (5) FLOATING RESIDENT MANAGER REQUIREMENTS. 
 
@@ -239,13 +243,17 @@
 
  (e) A floating resident manager may not be used in lieu of a shift caregiver, except on temporary basis, when the regular shift caregiver is unavailable due to circumstances, such as illness, vacation, or termination of employment. 
 
+ (f) A floating resident manager must complete the Department’s in-person or online orientation prior to beginning job duties. 
+
  (6) SHIFT CAREGIVER REQUIREMENTS. 
 
  (a) Shift caregivers may be used in lieu of a resident manager. If shift caregivers are used, each shift caregiver must meet or exceed the experience and training qualifications for the license classification requested. 
 
  (b) Shift caregivers must meet and maintain the qualification and training requirements specified in sections (1)(c) through (2)(g) of this rule. The LLA shall verify all the requirements of these rules have been satisfied prior to approval of a shift caregiver. 
 
- (7) SUBSTITUTE CAREGIVER REQUIREMENTS. A substitute caregiver left in charge of the residents for any period of time, may not be a resident, and must at a minimum, meet all the following qualifications prior to working alone in the home. 
+ (c) A shift caregiver must complete the Department’s in-person or online orientation prior to beginning job duties. 
+
+ (7) SUBSTITUTE CAREGIVER REQUIREMENTS. A substitute caregiver left in charge of the residents for any period of time may not be a resident, and must at a minimum, meet all the following qualifications prior to working alone in the home. 
 
  (a) Be at least 18 years of age. 
 
@@ -257,7 +265,7 @@
 
  (e) Have a clear understanding of their responsibilities, have knowledge of the residents' care plans, and be able to provide the care specified for each resident, including appropriate delegation or consultation by a registered nurse. 
 
- (f) Possess physical health, mental health, good judgment, and good personal character, including truthfulness, determined necessary by the Department to provide care for adults who are older or adults with physical disabilities, as determined by reference checks and other sources of information. 
+ (f) Possess physical health, mental health, good judgment, and good personal character, including truthfulness, determined necessary by the Department to provide care for older adults or adults with physical disabilities, as determined by reference checks and other sources of information. 
 
  (g) Not be listed on either of the Exclusion Lists. 
 
@@ -269,7 +277,7 @@
 
  (i) Complete dementia training as stated in (2)(c). 
 
- (j) Complete LGBTQIA2S+ training as outlined by OAR 411-049-0125(2)(e). 
+ (j) Complete LGBTQIA2S+ and HIV training as outlined by OAR 411-049-0125(2)(e). 
 
  (k) Complete HCBS training as outlined in OAR 411-049-0125(2)(f). 
 
@@ -281,7 +289,7 @@
 
  (i) Holds a current Oregon license as a health care professional, such as a physician, nurse practitioner, physician assistant, registered nurse, or licensed practical nurse; and 
 
- (ii) Demonstrates the ability to provide adequate care to residents based on similar training or at least one year of experience providing direct care to adults who are older or adults with physical disabilities. 
+ (ii) Demonstrates the ability to provide adequate care to residents based on similar training or at least one year of experience providing direct care to older adults or adults with physical disabilities. 
 
  (B) A certified nursing assistant (CNA) or certified medical assistant (CMA) must complete the Caregiver Preparatory Training Study Guide and Workbook and have a certificate of completion signed by the licensee or administrator. 
 
@@ -299,15 +307,15 @@
 
  (f) Licensees or administrators must inform contractors that the cost of all LGBTQIA2S+ and HIV trainings for contracted employees shall be paid by the contractor. 
 
- (9) TRAINING WITHIN FIRST YEAR OF INITIAL LICENSURE OR APPROVAL. Within the first year of obtaining an initial license or approval, the licensee, administrator, resident manager, floating resident manager, and shift caregivers must complete: 
+ (9) TRAINING WITHIN FIRST 30 DAYS OF INITIAL LICENSURE OR APPROVAL. Within the first 30 days of obtaining an initial license or approval, the licensee, administrator, resident manager, floating resident manager, and shift caregivers must complete: 
 
- (a) The Department-approved " Six Rights of Safe Medication Administration." 
+ (a) The Department-approved " Six Rights of Safe Medication Administration" training. 
 
  (b) Fire and Life Safety training, as available. The Department or LLA and the Office of the State Fire Marshal or the local fire prevention authority may coordinate the Fire and Life Safety training program. 
 
  (10) ANNUAL TRAINING REQUIREMENTS. 
 
- (a) Each year after initial licensure, the licensee, administrator, resident manager, floating resident manager, and shift caregivers must complete at least 12 hours of Department-approved training related to the care of adults who are older or adults with physical disabilities in an AFH setting. Up to: 
+ (a) Each year after initial licensure, the licensee, administrator, resident manager, floating resident manager, and shift caregivers must complete at least 12 hours of Department-approved training related to the care of older adults or adults with physical disabilities in an AFH setting. Up to: 
 
  (A) Four hours of the required annual training may be related to the business operation of the AFH. 
 
@@ -351,7 +359,7 @@
 
  (d) The proposal for training submitted by a licensee, administrator, entity, or individual shall include: 
 
- (A) The regulatory criteria described in paragraph (c) of this section as part of the proposal.  
+ (A) The regulatory criteria described in paragraph (c) of this section as part of the proposal. 
 
  (B) The following elements must be included in the proposal: 
 
@@ -364,7 +372,6 @@
  (iv) Copies of the materials to be used in the training. 
 
  (C) The Department will review the materials and determine whether to approve or deny the training. No later than 90 days after the request is received, the Department will inform the licensee or administrator in writing of the Department’s decision. 
-
  
  
  
@@ -375,6 +382,21 @@
  Statutes/Other Implemented:  ORS 409.050, 410.070, 413.085, 441.116, 441.118, 443.001 - 443.004, 443.705 - 443.825, 443.875 & 443.991 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ APD 29-2026, amend filed 11/20/2026, effective 12/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -481,44 +503,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

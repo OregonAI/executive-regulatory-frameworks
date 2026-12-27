@@ -79,18 +79,20 @@
  
  
  
- 
  Public Utility Commission 
  Chapter 860 
  
  
- 
- 
- 
  Division 33 RESIDENTIAL SERVICE PROTECTION FUND (RSPF) 
- 860-033-0035 
- Federal and Oregon Lifeline Benefits
  
+ 
+ 
+ 
+ 
+ 
+ 860-033-0035 
+ 
+ Federal and Oregon Lifeline Benefits
  
  (1) A residential customer qualifying for the Federal and Oregon Lifeline benefit pays a reduced monthly rate, as established by the Commission, for broadband internet access service or basic service, or both, whether sold separately or in combination with other services, provided by an Eligible Telecommunications Provider. The monthly benefit includes: 
 
@@ -106,6 +108,7 @@
 
  (3) An Eligible Telecommunications Provider that offers Federal or Oregon Lifeline supported service at no charge to the low-income customer must require the customer to contact the Eligible Telecommunications Provider to activate the Federal or Oregon Lifeline supported service. The Eligible Telecommunications Provider must require the low-income customer to provide the last four digits of his or her social security number or Tribal identification number before activating the Federal or Oregon Lifeline supported service. 
 
+ (4) In addition to the benefit described in section (1) of this rule, an eligible customer may receive a one-time personal computing device benefit for the purchase of a new or refurbished internet-enabled desktop computer, laptop computer, or computer tablet plus any ancillary devices such as a keyboard, mouse or assistive computer device or software. The maximum benefit amount available to a benefit recipient is up to $100. 
  
  
  
@@ -116,6 +119,21 @@
  Statutes/Other Implemented:  ORS 756.040, ORS 759.036 & 1987 OL Ch. 290 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ PUC 11-2026, amend filed 11/24/2026, effective 11/24/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -291,44 +309,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

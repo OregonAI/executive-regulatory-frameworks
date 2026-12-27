@@ -79,19 +79,28 @@
  
  
  
- 
  Water Resources Department 
  Chapter 690 
  
  
- 
- 
- 
  Division 53 HYDROELECTRIC LICENSE, POWER CLAIM AND CERTIFICATE AMENDMENTS 
- 690-053-0045 
- Contested Case Hearings 
  
- (1) Within 30 days after the close of the period for receiving protests, the Director shall determine whether to issue a final order or schedule a contested case hearing.  (2) The determination of whether to conduct a contested case hearing will be made according to the provisions of OAR 690-310-0170.  (3) The contested case hearing will be conducted according to OAR 137, division 3. 
+ 
+ 
+ 
+ 
+ 
+ 690-053-0045 
+ 
+ Contested Case Hearings
+ 
+ (1) If a protest was timely submitted, the Water Resources Director shall: 
+
+ (a) Issue a final order if the applicant has not filed a protest and the director finds that there are no significant issues related to the use of water; or 
+
+ (b) Schedule a contested case hearing. 
+
+ (2) The contested case hearing will be conducted according to OAR chapter 690, division 2, and OAR chapter 137, division 3. 
  
  
  
@@ -99,9 +108,24 @@
  Statutory/Other Authority:  ORS 543.092 & 536.027 
  
  
- Statutes/Other Implemented:  ORS 543.092 & 543A 
+ Statutes/Other Implemented:  ORS 543.092, ORS 183 & 543A 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ WRD 81-2026, amend filed 09/10/2026, effective 10/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -115,44 +139,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

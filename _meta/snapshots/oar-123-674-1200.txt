@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 12/01/2026. 
- 
- 
  
  
  
@@ -86,17 +83,20 @@
  Chapter 123 
  
  
- 
- 
- 
  Division 674 STANDARD EXEMPTION ON TAXABLE ENTERPRISE ZONE PROPERTY 
+ 
+ 
+ 
+ 
+ 
+ 
  123-674-1200 
+ 
  Ineligible Activities
  
- 
- For purposes of ORS 285C.135: 
+ For purposes of ORS 285C.135(2), (3) and (5): 
 
- (1) Unless approved through a waiver or an authorized a pilot program pursuant to ORS 285C.135(3)(b), a business firm engaged in any of the following business activities is not an eligible business firm, and property used in any such activity may not qualify for an enterprise zone exemption under ORS 285C.175, regardless that it serves other businesses: 
+ (1) The following activities are ineligible, and property used in any such activity may not qualify for an enterprise zone exemption, regardless that it serves other businesses: 
 
  (a) Retail sales of goods or services; 
 
@@ -146,7 +146,7 @@
 
  (4) Notwithstanding OAR 123-674-1100, an activity is eligible in the following cases: 
 
- (a) Subsection (1) to (h) and (p) of this rule or similar activities with electronic commerce operations located in an area designated as such, in accordance with OAR 123-662. 
+ (a) Subsection (1)(a) to (h) and (p) of this rule or similar activities with electronic commerce operations located in an area designated as such, in accordance with OAR 123-662. 
 
  (b) Subsection (1)(a) to (f), (n) or (o) of this rule or similar activities with a hotel, motel or destination resort if: 
 
@@ -159,19 +159,31 @@
  (c) Subsection (1)(a), (d) and (f) to (h) of this rule or similar activities with operations described in OAR 123-674-1600 (Call Centers). 
 
  (d) Subsection (1)(g) to (i) of this rule or similar activities with a facility described in OAR 123-674-1700 (Headquarter Facilities). 
-
- (e) Any activity that has been approved through waiver or authorized pilot program pursuant to ORS 285C.135(3)(b). 
-
  
  
  
  
- Statutory/Other Authority:  ORS 285A.075 & ORS 285C.060(1) 
+ Statutory/Other Authority:  ORS 285A.075 & 285C.060(1) 
  
  
- Statutes/Other Implemented:  ORS 285C.135 & ORS 285C.185 
+ Statutes/Other Implemented:  ORS 285C.135 & 285C.185 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ OBDD 22-2026, amend filed 11/24/2026, effective 11/24/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -272,44 +284,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

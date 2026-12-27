@@ -80,17 +80,19 @@
  
  
  
- 
  Oregon Health Authority 
  Health Systems Division: Medical Assistance Programs - Chapter 410 
  
- 
- 
- 
  Division 120 MEDICAL ASSISTANCE PROGRAMS 
- 410-120-1397 
- Recovery of Overpayments to Providers — Recoupments and Refunds
  
+ 
+ 
+ 
+ 
+ 
+ 410-120-1397 
+ 
+ Recovery of Overpayments to Providers — Recoupments and Refunds
  
  (1) The Authority requires Providers to submit true, accurate, and complete claims or encounters. The Authority treats the submission of a claim or encounter, whether on paper or electronically, as certification by the Provider of the following: “This is to certify that the foregoing information is true, accurate, and complete. I understand that payment of this claim or encounter will be from federal and state funds, and that any falsification or concealment of a material fact maybe prosecuted under federal and state laws.” 
 
@@ -167,7 +169,6 @@
  (9) In addition to any overpayment, the Authority may impose a Sanction on the Provider in connection with the actions that resulted in the overpayment. the Authority may, at its discretion, combine a notice of Sanction with a notice of Overpayment. 
 
  (10) Voluntary submission of an Individual Adjustment Request or overpayment amount after notice from the Authority does not prevent the Authority from issuing a notice of Sanction, but the Authority may take such voluntary payment into account in determining the Sanction. 
-
  
  
  
@@ -178,6 +179,21 @@
  Statutes/Other Implemented:  ORS 414.025, 413.351, 414.805 & 416.350 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DMAP 56-2026, amend filed 12/16/2026, effective 01/01/2027 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -218,44 +234,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

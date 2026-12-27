@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 12/13/2026. 
- 
- 
  
  
  
@@ -86,13 +83,16 @@
  Chapter 855 
  
  
- 
- 
- 
  Division 43 PRACTITIONER DISPENSING 
- 855-043-0560 
- Dispensing Practitioner Drug Outlets - Inspections 
  
+ 
+ 
+ 
+ 
+ 
+ 855-043-0560 
+ 
+ Dispensing Practitioner Drug Outlets - Inspections 
  (1) The DPDO must annually complete a self-inspection using the board's DPDO Self-Inspection Form by July1 and retain for board inspection. 
 
  (2) Each DPDO will be inspected on a routine basis and must be scheduled in advance with the DPDO, to occur during normal business hours. 
@@ -100,7 +100,6 @@
  (3) The inspection must focus on the acquisition, storage, labeling and recordkeeping of drugs intended for dispensing and any violation will apply to the DPDO registration and not to the practitioner. 
 
  (4) The Board of Pharmacy must notify the practitioner’s licensing board of any disciplinary action taken against a DPDO. 
-
  
  
  
@@ -111,6 +110,21 @@
  Statutes/Other Implemented:  ORS 689.155 & ORS 689.305 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ BP 21-2026, amend filed 12/10/2026, effective 12/10/2026 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -172,44 +186,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

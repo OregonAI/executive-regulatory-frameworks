@@ -80,20 +80,22 @@
  
  
  
- 
  Department of Human Services 
  Aging and People with Disabilities and Developmental Disabilities - Chapter 411 
  
- 
- 
- 
  Division 3 HOME AND COMMUNITY-BASED SERVICES CAREGIVER QUALIFICATIONS AND REGISTRY 
- 411-003-0005 
- Definitions 
  
+ 
+ 
+ 
+ 
+ 
+ 411-003-0005 
+ 
+ Definitions 
  For the purpose of these rules, the following definitions apply: 
 
- (1) “Certification” means that the individuals have completed and passed background checks, successfully completed all training requirements that are relevant to the position and to the health and safety of workers and individuals receiving care, including but not limited to requirements adopted by the Department under ORS 410.598 and 443.011. 
+ (1) “Certification” means that the individual has completed and passed background checks, successfully completed all training requirements that are relevant to the position and to the health and safety of workers and individuals receiving care, as required by the licensing authority, including but not limited to requirements adopted by the Department under ORS 410.598 and 443.011. 
 
  (2) “Home or community-based services caregiver” or “caregiver” means: 
 
@@ -103,7 +105,7 @@
 
  (c) An individual who is a direct care staff person or a universal worker in a residential care facility, as defined in OAR 411-054-0005, including an assisted living facility, a residential care facility, an assisted living facility with a memory care endorsement, or a residential care facility with a memory care endorsement as defined in OAR 411-057-0110. 
 
- (3) “Department” means the Oregon Department of Human Services. 
+ (3) “Department” means the Oregon Department of Human Services (ODHS). 
 
  (4) “Employer” means: 
 
@@ -131,8 +133,7 @@
 
  (8) “Registry” means a centralized repository of caregivers operated by the Oregon Department of Human Services and which makes certain information available to the public, including caregiver name, county of caregiver residence, caregiver certification status, and caregiver criminal records check status through a searchable database. 
 
- (9) “Substantiated for abuse” has the meaning as defined in chapter 411, division 20. 
-
+ (9) “Substantiated for abuse” has the meaning as defined in OAR chapter 411, division 20. 
  
  
  
@@ -150,6 +151,21 @@
  
  
  
+ 
+ APD 32-2026, amend filed 12/18/2026, effective 12/24/2026 
+ 
+ 
+ 
+ 
+
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
  APD 16-2026, adopt filed 06/30/2026, effective 07/01/2026 
  
  
@@ -159,44 +175,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

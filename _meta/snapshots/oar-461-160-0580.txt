@@ -80,17 +80,19 @@
  
  
  
- 
  Department of Human Services 
  Self-Sufficiency Programs - Chapter 461 
  
- 
- 
- 
  Division 160 DETERMINING FINANCIAL ELIGIBILITY AND CALCULATING BENEFIT LEVEL 
- 461-160-0580 
- Excluded Resource; Community Spouse Provision (OSIPM except OSIPM-EPD)
  
+ 
+ 
+ 
+ 
+ 
+ 461-160-0580 
+ 
+ Excluded Resource; Community Spouse Provision (OSIPM except OSIPM-EPD)
  
  This rule explains how resource exclusions apply for individuals in a nonstandard living arrangement (see OAR 461-001-0000) when there is a community spouse (see OAR 461-001-0030) in the Oregon Supplemental Income Program Medical (OSIPM) (except OSIPM-Employed Persons with Disabilities (OSIPM-EPD)): 
 
@@ -155,7 +157,6 @@
  (3) Once eligibility has been established, or reestablished in the event the individual becomes legally married after initial approval or services, resources equal to the community spouse's resource allowance (under subsection (2)(c) of this rule) must be transferred to the community spouse if those resources are not already in that spouse's name. The institutionalized spouse must indicate their intent to transfer the resources and must complete the transfer to the community spouse within 90 days. This period may be extended for good cause. These resources are excluded during this period. After this period, resources owned by the institutionalized spouse but not transferred out of that spouse's name will be countable and used to determine ongoing eligibility. 
 
  (4) The provisions of paragraph (2)(c)(C) of this rule requiring income to be considered first may be waived if the Department determines that the resulting community resource allowance would create an undue hardship on the spouse of the individual. 
-
  
  
  
@@ -166,6 +167,21 @@
  Statutes/Other Implemented:  ORS 411.060, 411.070, 411.083, 411.404, 411.706 & ORS 409.010 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ SSP 46-2026, amend filed 12/18/2026, effective 01/01/2027 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -803,44 +819,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

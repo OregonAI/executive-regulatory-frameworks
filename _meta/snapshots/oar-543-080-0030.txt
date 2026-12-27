@@ -79,18 +79,20 @@
  
  
  
- 
  State Library 
  Chapter 543 
  
  
- 
- 
- 
  Division 80 PUBLIC LIBRARIES 
- 543-080-0030 
- Official Recognition of Public Libraries
  
+ 
+ 
+ 
+ 
+ 
+ 543-080-0030 
+ 
+ Official Recognition of Public Libraries
  
  (1) The Board will officially recognize public libraries that are legally established and meet all applicable minimum conditions established in this rule.  
 
@@ -110,7 +112,7 @@
 
  (g) Dedicate at least 0.50 full-time equivalent (FTE) paid staff time exclusively to library functions. 
 
- (h) Have basic policies in place and accessible online for collection management, circulation, and patron confidentiality. The policies must incorporate, at a minimum, the American Library Association (ALA) Code of Ethics, Library Bill of Rights, and Freedom to Read Statement.  All policies must be consistent with relevant local, state, and federal non-discrimination statutes, including ORS 659A.403. 
+ (h) Have basic policies in place and accessible online for collection management, circulation, and patron confidentiality. The policies must incorporate, at a minimum, the American Library Association (ALA) Code of Ethics, Library Bill of Rights, and Freedom to Read Statement. All policies must be consistent with relevant local, state, and federal non-discrimination statutes, including ORS 659A.403. 
 
  (i) Provide basic services for reference and youth services. 
 
@@ -118,7 +120,7 @@
 
  (3) Libraries that have a population of 2,000 or fewer, shall meet the following minimum conditions: 
 
- (a) Have at least one fourth (25%) of its operational financial support from public funds. Revenue libraries receive from the State Library is not counted for the purposes of this calculation. At least 18.75 % of total revenue must be generated directly by a local government (city, county, or district) through property taxes, sales taxes, transient lodging tax, service fees, or other means. 
+ (a) Have at least one fourth (25%) of its operational financial support from public funds. Revenue libraries receive from the State Library is not counted for the purposes of this calculation. At least 18.75% of total revenue must be generated directly by a local government (city, county, or district) through property taxes, sales taxes, transient lodging tax, service fees, or other means. 
 
  (b) Be open to the public a minimum of 10 hours per week. 
 
@@ -168,7 +170,6 @@
 
  
   
-
  
  
  
@@ -179,6 +180,36 @@
  Statutes/Other Implemented:  HB2243 A (2019), 357.400 - 357.621 & ORS 357.216-286 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ OSL 9-2026, amend filed 11/24/2026, effective 01/01/2027 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ OSL 7-2026, minor correction filed 08/12/2026, effective 08/12/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -282,44 +313,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

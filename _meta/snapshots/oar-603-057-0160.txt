@@ -79,18 +79,20 @@
  
  
  
- 
  Department of Agriculture 
  Chapter 603 
  
  
- 
- 
- 
  Division 57 PESTICIDE CONTROL 
- 603-057-0160 
- Pesticide Use for Experimental or Research Purposes
  
+ 
+ 
+ 
+ 
+ 
+ 603-057-0160 
+ 
+ Pesticide Use for Experimental or Research Purposes
  
  (1) Use of any substance or combination of substances as a pesticide with the intent of gathering data needed to satisfy pesticide registration requirements of the United States Environmental Protection Agency (EPA) or of the department shall be considered pesticide use for experimental or research purposes. 
 
@@ -225,7 +227,6 @@
  (b) To revoke, suspend or refuse to issue any license of a permit holder or of a person that conducted a pesticide use for experimental or research purposes, in accordance with ORS 634.322(4); 
 
  (c) To impose a civil penalty, in accordance with ORS 634.900. 
-
  
  
  
@@ -233,9 +234,24 @@
  Statutory/Other Authority:  ORS 634 
  
  
- Statutes/Other Implemented:  ORS 634 & HB 4062 (2022) Section 2(7) 
+ Statutes/Other Implemented:  ORS 634 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DOA 123-2026, minor correction filed 11/30/2026, effective 11/30/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -276,44 +292,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

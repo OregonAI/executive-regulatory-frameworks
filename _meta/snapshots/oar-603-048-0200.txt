@@ -79,18 +79,22 @@
  
  
  
- 
  Department of Agriculture 
  Chapter 603 
  
  
- 
- 
- 
  Division 48 INDUSTRIAL HEMP 
- 603-048-0200 
- Grower Licensure Applications and Review
  
+ 
+ 
+ 
+ 
+ 
+ 603-048-0200 
+ 
+   Temporary rule language in effect until 05/31/2027. 
+ 
+ Grower Licensure Applications and Review
  
  (1) Licenses are valid for a one-year term beginning on January 1 of each calendar year. Licenses granted after January 1 are effective on the date issued. 
 (a) An applicant must submit, and the Department must receive, a complete application and applicable fees by no later than May 31 of the calendar year for any grower license. 
@@ -139,7 +143,7 @@
 (c) A grow site or production area may not be added after July 31. 
 (7) Renewal Application. 
 (a) A person with a current valid license may apply for a renewal license by applying as described in subsection (3) and (5) of this rule, submitting an application on a form provided by the Department. 
-(b) The Department must receive the complete renewal application and all applicable fees by no later than December 1 of the current license year. 
+(b) The Department must receive the complete renewal application and all applicable fees by no later than December 1 of the current license year, with temporary exception to 2026 renewals for the following 2027 license year, which shall be accepted no later than December 21, 2026. 
 (c) All application requirements for an initial license apply to a renewal application. 
 (d) The Department shall deny an applicant for a renewal if the applicant fails to report the information required in OAR 603-048-0400(7). An application received after December 1 will be treated as an initial application. 
 (8) In addition to the requirements in sections (3) to (7), all applicants must acknowledge and agree in the application that: 
@@ -151,7 +155,7 @@
 (10) Incomplete Applications. 
 (a) If an applicant does not provide all information or documentation required by rule or pay the applicable fee, the Department shall reject the application as incomplete. 
 (b) If an application is illegible or is substantially incomplete, the Department may summarily reject the application as incomplete. If an applicant fails to provide all information or documentation required, the Department may notify the applicant of the missing information or documentation and allow the applicant 15 days to submit the missing information or documentation. If the applicant fails to timely submit all the missing information or documentation, the Department shall reject the application as incomplete. 
-(c) The Department may verify the information submitted, verify any accompanying documentation submitted with an application, or request additional information, documentation, or attestation from the applicant to ensure compliance with ORS 571.260 to ORS 571.348. If an applicant fails to timely submit information, documentation, criminal history check, or attestation requested by the Department, the Department shall reject the application as incomplete. 
+(c) The Department may verify the information submitted, verify any accompanying documentation submitted with an application, or request additional information, documentation, or attestation from the applicant to ensure compliance with ORS 571.260 to ORS 571.348. If an applicant fails to timely submit information, documentation, criminal history check, or   attestation requested by the Department, the Department shall reject the application as incomplete. 
 (d) An applicant whose application is rejected as incomplete may reapply until May 31 of the calendar year or July 31 with the late fee identified in OAR 603-048-0700. If the individual reapplies by May 31 of the calendar year or July 31 with the late fee identified in OAR 603-048-0700, the application fee may be applied to a new application. An applicant who reapplies after May 31 shall be denied unless they apply by July 31 and submit the late fee identified in OAR 603-048-0700. 
 (11) Denial. 
 (a) The Department must deny an initial or renewal grow site and grower application if: 
@@ -177,7 +181,7 @@
 (F) Issuing the license would be a violation of or inconsistent with the Agriculture Improvement Act of 2018 (P.L. 115-334) or 7 CFR Part 990. 
 (G) The applicant fails to complete pre-harvest testing in accordance with OAR 603-048-0600 upon Department request, cannabis at the proposed grow site fails pre-harvest testing, or any cannabis at the proposed grow site exceeds 0.3 percent total THC and is not otherwise permitted by ORS 475C.305 or under a license issued under ORS 475C. 
 (12) Ineligibility based on past noncompliance. 
-(a) A grower, and all key participants, is ineligible for a grower license for a period of five years if the grower commits three of any of the violations below over a five-year-period: 
+(a) A grower, and all key participants, is ineligible for a grower license for a period of five years if the grower commits three of any of the violations below over a five-year period: 
 (A) the grower produces cannabis that exceeds 1.0 percent THC on a dry weight basis; 
 (B) the grower fails to provide a legal description of land on which the grower produces hemp; 
 (C) the grower fails to obtain a license under these rules prior to producing hemp. 
@@ -191,7 +195,6 @@
 (g) Nothing in this rule prevents the Department from assessing multiple violations or from taking other action to revoke or deny a license or impose civil penalties. 
 (13) The Department may place an application on hold if the applicant, licensee, any key participant, or the proposed grow site is currently under investigation for violation of ORS 571.260 to 571.348, these rules, other cannabis laws or statutes, or pending a disciplinary action with the Department, 
 (14) The Department may not issue a license to an applicant that is a legal entity if it is required to be registered with the Oregon Secretary of State but does not have an active registration. 
-
  
  
  
@@ -202,6 +205,21 @@
  Statutes/Other Implemented:  ORS 571.260-571.348 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DOA 131-2026, temporary amend filed 12/03/2026, effective 12/03/2026 through 05/31/2027 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -545,44 +563,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

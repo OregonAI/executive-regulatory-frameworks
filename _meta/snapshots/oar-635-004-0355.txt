@@ -79,18 +79,22 @@
  
  
  
- 
  Department of Fish and Wildlife 
  Chapter 635 
  
  
- 
- 
- 
  Division 4 COMMERCIAL FISHERIES OTHER THAN SALMON OR SHELLFISH 
- 635-004-0355 
- Trip Limits
  
+ 
+ 
+ 
+ 
+ 
+ 635-004-0355 
+ 
+   Temporary rule language in effect until 12/31/2026. 
+ 
+ Trip Limits
  
  (1) The trip limits outlined in this rule are set at the beginning of each calendar year based on commercial harvest caps and projected fishing effort and are subject to in-season adjustments and closures. Fishers should refer to Nearshore Commercial Fishery Industry Notices on the Marine Resources Program Commercial Fishing Rules and Regulations webpage for the most up-to-date information regarding trip limits and other regulations affecting the Nearshore Commercial Fishery. 
 
@@ -104,11 +108,11 @@
 
  (C) 1600 pounds in period 3; 
 
- (D) 1600 pounds in period 4; 
+ (D) 2000 pounds in period 4; 
 
- (E) 1200 pounds in period 5; 
+ (E) 1600 pounds in period 5; 
 
- (F) 1200 pounds in period 6; and 
+ (F) 1600 pounds in period 6; and 
 
  (b) 1500 pounds of blue rockfish and deacon rockfish combined in each period. 
 
@@ -116,12 +120,11 @@
 
  (a) 650 pounds of other nearshore rockfish combined in each period; 
 
- (b) 2000 pounds of cabezon in each period; and 
+ (b) 2500 pounds of cabezon in each period; and 
 
  (c) 2000 pounds of greenling species in each period. 
 
  (4) It is unlawful to retain or land quillback rockfish for commercial purposes, except by vessels participating in the federal Pacific coast groundfish limited entry trawl fishery. 
-
  
  
  
@@ -132,6 +135,36 @@
  Statutes/Other Implemented:  ORS 506.109 & ORS 506.129 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DFW 117-2026, amend filed 12/14/2026, effective 01/01/2027 
+ 
+ 
+ 
+ 
+
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DFW 77-2026, temporary amend filed 08/04/2026, effective 08/04/2026 through 12/31/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -755,44 +788,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

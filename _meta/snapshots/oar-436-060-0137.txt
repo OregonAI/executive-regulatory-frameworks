@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 10/04/2026. 
- 
- 
  
  
  
@@ -86,13 +83,16 @@
  Department of Consumer and Business Services 
  Workers' Compensation Division - Chapter 436 
  
- 
- 
- 
  Division 60 CLAIMS ADMINISTRATION 
- 436-060-0137 
- Vocational Evaluations for Permanent Total Disability Benefits; and Suspension of Compensation
  
+ 
+ 
+ 
+ 
+ 
+ 436-060-0137 
+ 
+ Vocational Evaluations for Permanent Total Disability Benefits; and Suspension of Compensation
  
  (1) Requests for vocational evaluations. A worker receiving permanent total disability benefits must attend a vocational evaluation reasonably requested by the insurer or the director. 
 
@@ -140,41 +140,7 @@
 
  (F) Notice to the worker that the reasonable cost of public transportation or use of a private vehicle will be reimbursed; when necessary, reasonable cost of child care, meals, lodging and other related services will be reimbursed; a request for reimbursement must be accompanied by a sales slip, receipt or other evidence necessary to support the request; should an advance of costs be necessary for attendance, a request for advancement must be made in sufficient time to ensure a timely appearance; and 
 
- (G) The following notice in bold and formatted as follows: 
-
- 
- You must attend this evaluation. 
-
-   
-
- If there is any reason you cannot attend, you must tell us as soon as possible before the date of the evaluation. 
-
-   
-
- Your workers’ compensation benefits may be suspended under Oregon laws and rules* if you: 
-
-   
-
-           - Do not attend the evaluation, 
-
-           - Do not cooperate with the evaluation, or 
-
-           - Do not have good reason for not attending. 
-
-   
-
- If you have any questions you may call: 
-
-           - [Insurer] at [Insurer phone number] 
-
-           - Workers’ Compensation Division at 800-452-0288 (toll-free) or 503-947-7585 
-
-           - Ombuds Office for Oregon Workers at 800-927-1271 (toll-free). 
-
-   
-
- *Oregon Revised Statute 656.206 and Oregon Administrative Rules Chapter 436, division 60 
- 
+ (G) The following notice in bold and formatted as follows: [SEE ATTACHMENT.] 
 
  (b) The insurer may contract with a third party to schedule vocational evaluations. If the third party notifies the worker of a scheduled evaluation on behalf of the insurer, the third party must send the notice on the insurer’s stationery and the notice must meet the requirements of this section. 
 
@@ -202,47 +168,7 @@
 
  (H) Any other information that supports the request; and 
 
- (I) The following notice in bold and formatted as follows: 
-
- 
- Notice to worker: 
-
-   
-
- If the Workers’ Compensation Division grants this request, you may lose all or part of your benefits. 
-
-   
-
- If you think this request to suspend your compensation is wrong, write to the Workers’ Compensation Division immediately. 
-
-   
-
-           - Your letter must be mailed within 10 days of the date this request was mailed or personally served on you. 
-
-   
-
-           - Address your letter to: 
-
-   
-
-           Workers' Compensation Division 
-
-           350 Winter Street NE 
-
-           PO Box 14480 
-
-           Salem OR 97309-0405 
-
-   
-
- If you have any questions, you may call: 
-
-           - [Insurer] at [Insurer phone number] 
-
-           - Workers’ Compensation Division at 800-452-0288 (toll-free) or 503-947-7585 
-
-           - Ombuds Office for Oregon Workers at 800-927-1271 (toll-free) 
- 
+ (I) The following notice in bold and formatted as follows: [SEE ATTACHMENT.] 
 
  (c) If the director suspends compensation: 
 
@@ -261,8 +187,9 @@
  (d) If the insurer fails to comply with this rule, the director may deny the request for suspension. Any delay in requesting suspension may result in suspension being denied or the date of suspension being modified; and 
 
  (e) A suspension order becomes final unless, within 60 days after the date of mailing of the order, a party files a request for hearing on the order with the board. 
-
  
+ 
+ [ED. NOTE: To view attachments referenced in rule text, click here to view rule.] 
  
  
  
@@ -272,6 +199,21 @@
  Statutes/Other Implemented:  ORS 656.206 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ WCD 4-2026, amend filed 09/09/2026, effective 10/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -405,44 +347,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

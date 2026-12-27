@@ -79,18 +79,20 @@
  
  
  
- 
  Parks and Recreation Department 
  Chapter 736 
  
  
- 
- 
- 
  Division 8 DISTRIBUTION OF LAND AND WATER CONSERVATION FUNDING ASSISTANCE TO UNITS OF LOCAL GOVERNMENT FOR PUBLIC OUTDOOR RECREATION 
- 736-008-0045 
- Application Procedure
  
+ 
+ 
+ 
+ 
+ 
+ 736-008-0045 
+ 
+ Application Procedure
  
  The purpose of this rule is to set forth requirements that applicants must meet in submitting an application for LWCF or ORLP funding assistance. 
 
@@ -122,17 +124,17 @@
 
  (c) ORLP: In addition to the requirements in (a) and (b), an applicant must also meet the National Park Service population requirements and be located within an Urbanized Area. 
 
- (2) Matching Requirements. Minimum match requirements are 50 percent of total eligible project costs. Match requirements may be reduced upon the discretion of the National Park Service. The eligible match may include local budgeted funds, donated funds, and value of private donated property, equipment, materials, labor, or any combination thereof. Engineering and administration costs and costs incurred prior to the State/Local Agreement cannot exceed 15 percent of the total project costs. 
+ (2)​ Matching Requirements. Minimum match requirements are 50 percent of total eligible project  costs. Match requirements may be reduced upon the discretion of the National Park Service. The eligible match may include local budgeted funds, local agency labor or equipment, other grants, donated funds, and value of private donated property, equipment, materials, labor, pre-development costs within the past three-year period, or any combination thereof. Engineering and administrative costs incurred prior to and after the State/Local Agreement cannot exceed 15 percent of the total project costs. 
 
- (a) The LWCF Act prohibits the use of other federal financial assistance in a project assisted with LWCF, except in those instances where the statutory provisions of a subsequent federal grant-in-aid program explicitly allows recipients to use such assistance to match another federal grant. 
+ (a) The LWCF Act prohibits the use of other federal financial assistance in a project assisted with LWCF, except in those instances where the statutory provisions of a subsequent federal  grant-in-aid program explicitly allows recipients to use such assistance to match another federal grant. 
 
- (b) For LWCF: The minimum federal share shall be no less than $50,000 ($100,000 total project costs), unless otherwise authorized by the Director. 
+ (b) For LWCF: The minimum federal share shall be no less than $75,000 ($150,000 total project costs), unless otherwise authorized by the director. 
 
- (c) For ORLP: The minimum and maximum federal share are established by the National Park Service. 
+ (c) For ORLP: The minimum and maximum federal share are established by the National Park Service 
 
  (3) Projects Eligible for Funding: 
 
- (a) Projects eligible are acquisition, development and major rehabilitation projects that are consistent with the outdoor recreation goals and objectives contained in the Statewide Comprehensive Outdoor Recreation Plan (SCORP) and the Implementation Program, and recreation elements of local comprehensive plans, and which satisfy the requirements of the federal LWCF Program. 
+ (a) Projects eligible are acquisition, development and major rehabilitation projects that are consistent with the outdoor recreation goals and objectives contained in the Statewide  Comprehensive Outdoor Recreation Plan (SCORP) and the Implementation Program, and  recreation elements of local comprehensive plans, and which satisfy the requirements of the federal LWCF Program. 
 
  (b) Marine facility and related support facility development requests are eligible for funding. Projects which use funds from the federal Dingell-Johnson Act may not be used as match. 
 
@@ -142,11 +144,19 @@
 
  (b) There is not a current park master plan in effect, but the project is consistent with the local comprehensive land use plan or a current local planning document and SCORP. 
 
- (5) State Agency Requirements. State agencies participating in the fund assistance program must identify that the project is in their legislatively approved biennial budget, is mandated by legislation, or has support from agency leadership. The project must be consistent with the SCORP. 
+ (5) State Agency Requirements. State agencies participating in the fund assistance program must identify that the project: 
+
+ (a) Is in their legislatively approved biennial budget; 
+
+ (b) Is mandated by legislation; or 
+
+ (c) Has support from agency leadership. 
+
+ (d) The project must be consistent with the SCORP. 
 
  (6) Application 
 
- (a) All applications for funding assistance for outdoor recreation projects must be submitted in a format prescribed by the Department. All applications must be consistent with the Oregon Application Procedures Manual and at a minimum, each application must contain the following information: 
+ (a) All applications for funding assistance for outdoor recreation projects must be submitted in a format prescribed by the Department. All applications must be consistent with the Oregon  Application Procedures Manual and at a minimum, each application must contain the following information: 
 
  (A) Project narrative; 
 
@@ -180,7 +190,7 @@
 
  (J) Land Use Compatibility Statement completed by the appropriate planning department; 
 
- (K) Other documentation that may be required by the Department. 
+ (K) Other documentation that may be required by the d epartment. 
 
  (b) Additional requirements for acquisition projects: 
 
@@ -194,22 +204,21 @@
 
  (7) Application Process: 
 
- (a) The Department shall announce through a variety of media the availability of, procedures for, deadlines, and other information for applying for LWCF or ORLP funding assistance. The Department shall not consider incomplete applications or applications submitted after the deadline set by the Department. The Department Grants Program staff shall perform a technical review of all applications and forward eligible applications for LWCF funding assistance to the OORC. The OORC will meet to evaluate the applications and make recommendations to the Director for Oregon Parks and Recreation Commission approval for all eligible projects submitted. 
+ (a) The department shall announce through a variety of media the availability of, procedures for, deadlines, and other information for applying for LWCF or ORLP funding assistance. The  department shall not consider incomplete applications or applications submitted after the  deadline set by the department. The department grants p rogram staff shall perform a technical review of all applications and forward eligible applications for LWCF funding assistance to the OORC. The OORC will meet to evaluate the applications and make recommendations to the director for Oregon Parks and Recreation Commission approval for all eligible projects submitted. 
 
  (b) ORLP: Applications submitted for ORLP funding assistance will be submitted to the Oregon Parks and Recreation Commission for approval to apply to National Park Service. 
 
  (8) Project administration: 
 
- (a) A signed state/local agreement shall constitute project authorization. No project may begin without a signed state/local agreement from the Department; 
+ (a) A signed state/local agreement shall constitute project authorization. No project may begin without a signed state/local agreement from the department; 
 
  (b) The project sponsor shall have one year from the date of authorization to begin substantial work (i.e.., the award of contracts or to complete at least 25 percent of the work, if done by force account). Force account work is work on a development project with the forces and resources of the project sponsor. Projects not conforming to this schedule will be canceled, unless substantial justification warrants an extension. 
 
- (c) The Department may grant an extension for a six month period. Further extensions may be granted with substantial justification and contingent upon the Department having received sufficient funding, appropriations, limitations, allotments, or other authority. 
+ (c) The department may grant an extension for a six month period. Further extensions may be granted with substantial justification and contingent upon the department having received  sufficient funding, appropriations, limitations, allotments, or other authority. 
 
- (d) All projects shall be completed and billed within two years from the authorization date. Projects will be inspected and audited by the Department, or its designee prior to final grant payment. Partial payments up to 75 percent of the grant amount may be billed during the project for work completed. 
+ (d) All projects shall be completed and billed within two years from the authorization date. P rojects will be inspected and audited by the department, or its designee prior to final grant payment. Partial payments up to 75 percent of the grant amount may be billed during the project for work completed. 
 
- (e) Project amendments that increase the federal share will generally not be allowed. Project amendment requests based on extraordinary circumstances will, however, be reviewed on a case-by-case basis. Requests for time extensions must be approved by the Department prior to expiration of the approved project period as set forth in the state/local agreement. 
-
+ (e) Project amendments that increase the federal share will generally not be allowed. Project amendment requests based on extraordinary circumstances will, however, be reviewed on a case-by-case basis. Requests for time extensions must be approved by the department prior to  expiration of the approved project period as set forth in the state/local agreement. 
  
  
  
@@ -220,6 +229,21 @@
  Statutes/Other Implemented:  ORS 390.180 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ PRD 9-2026, amend filed 10/01/2026, effective 10/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -296,44 +320,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

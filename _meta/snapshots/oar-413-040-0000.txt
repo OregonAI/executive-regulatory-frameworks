@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 09/26/2026. 
- 
- 
  
  
  
@@ -86,19 +83,22 @@
  Department of Human Services 
  Child Welfare Programs - Chapter 413 
  
- 
- 
- 
  Division 40 CASE MANAGEMENT — SERVICE PLANS 
- 413-040-0000 
- Definitions
  
+ 
+ 
+ 
+ 
+ 
+ 413-040-0000 
+ 
+ Definitions
  
  Unless the context indicates otherwise, the following definitions apply to rules in OAR chapter 413, division 040: 
 
  (1) "AAICPC" means the Association of Administrators of the Interstate Compact on the Placement of Children, which is the national professional association of state administrators of the Interstate Compact on the Placement of Children, housed at the American Public Human Services Association (APHSA). 
 
- (2) "Action agreement" means a written document between the Department and a parent or guardian that identifies one or more of the services or activities provided by the Department or other community partners, in which the parent or guardian may participate to achieve an expected outcome. 
+ (2) "Action agreement" means a written document between the Department and a parent, guardian or Indian custodian that identifies one or more of the services or activities provided by the Department or other community partners, in which the parent, guardian or Indian custodian may participate to achieve an expected outcome. 
 
  (3) "Acquired Immune Deficiency Syndrome (AIDS)" is a disorder in which a person's immune system is severely suppressed. It is caused by the human immunodeficiency virus (HIV). In order for a person to be diagnosed as having AIDS, the virus, immune system suppression, and an opportunistic infection or other condition stipulated by the U.S. Centers for Disease Control must all be present. A laboratory diagnosis of a CD4 less than 200 also is an AIDS defined illness. 
 
@@ -108,7 +108,7 @@
 
  (b) In the case of a specific child or young adult, activities or items that are suitable for the child or young adult based on the developmental stages attained by the child or young adult with respect to the cognitive, emotional, physical, and behavioral capacities of the child or young adult. 
 
- (5) “Applicant” means any individual other than the parent of the child who is being placed who applies for approval from the Department to become an ICPC placement. 
+ (5) “Applicant” means any individual other than the  parent, guardian or Indian custodian  of the child who is being placed who applies for approval from the Department to become an ICPC placement. 
 
  (6) "CANS screening" means Child and Adolescent Needs and Strengths screening, a process of gathering information on the needs and strengths of a child or young adult for one or more of the following purposes: 
 
@@ -118,7 +118,7 @@
 
  (c) To determine the level of care payment included in an adoption assistance agreement or guardianship assistance agreement. 
 
- (7) "Case plan" means a written goal-oriented, time-limited individualized plan for the child and the child's family, developed by the Department and the parents or guardians, to achieve the child's safety, permanency, and well-being. 
+ (7) "Case plan" means a written goal-oriented, time-limited individualized plan for the child and the child's family, developed by the Department and the  parent, guardian or Indian custodian  to achieve the child's safety, permanency, and well-being. 
 
  (8) "Certificate of Approval" means a document the Department issues to a certified family to approve the operation of a home to provide care for a child or young adult in the care or custody of the Department. 
 
@@ -132,7 +132,7 @@
 
  (13) "Complete judicial review" means a hearing that results in a written order that contains the findings required under ORS 419B.476 or includes substantially the same findings as are required under ORS 419A.116. 
 
- (14) "Concurrent permanent plan" means the alternate permanency plan whenever the child has been placed in substitute care when the goal of the permanency plan is to return the child to the parents. The "concurrent permanent plan" is developed simultaneously with the plan to return the child to the parents or legal guardians. 
+ (14) "Concurrent permanent plan" means the alternate permanency plan whenever the child has been placed in substitute care when the goal of the permanency plan is to return the child to the parent, guardian or Indian custodian . The "concurrent permanent plan" is developed simultaneously with the plan to return the child to the parent, guardian or Indian custodian . 
 
  (15) "Conditions for return" mean a written statement of the specific behaviors, conditions, or circumstances that must exist within a child's home before a child can safely return and remain in the home with an in-home ongoing safety plan. 
 
@@ -150,11 +150,11 @@
 
  (20) "Deputy compact administrator" means the person appointed by a compact administrator as the coordinator to ensure compliance with the ICPC and OAR 413-040-0200 to 0300. 
 
- (21) "Expected outcome" means an observable, sustained change in a parent or guardian's behavior, condition, or circumstance that, when accomplished, may increase a parent or guardian's protective capacity and reduce or eliminate an identified impending danger safety threat, and which, when accomplished, may no longer require Child Welfare intervention to manage a child's safety. It is a desired end result and takes effort to achieve. 
+ (21) "Expected outcome" means an observable, sustained change in a  parent, guardian or Indian custodian's   behavior, condition, or circumstance that, when accomplished, may increase a parent, guardian or Indian custodian's  protective capacity and reduce or eliminate an identified impending danger safety threat, and which, when accomplished, may no longer require Child Welfare intervention to manage a child's safety. It is a desired end result and takes effort to achieve. 
 
- (22) "Expert evaluation" means a written assessment prepared by a professional with specialized knowledge of a particular subject matter such as physical health, psychological health, mental health, sexual deviancy, substance abuse, and domestic violence. The assessment provides information regarding an individual's functioning in the area of the professional's specialized knowledge, and when the expert is evaluating a parent or guardian, whether the individual's functioning impacts his or her protective capacity. 
+ (22) "Expert evaluation" means a written assessment prepared by a professional with specialized knowledge of a particular subject matter such as physical health, psychological health, mental health, sexual deviancy, substance abuse, and domestic violence. The assessment provides information regarding an individual's functioning in the area of the professional's specialized knowledge, and when the expert is evaluating a parent, guardian or Indian custodian , whether the individual's functioning impacts their protective capacity. 
 
- (23) “Face-to-face"  means an in-person interaction between individuals. When the parent, guardian, or Indian Custodian is an adult in custody at an Oregon Department of Corrections facility, a face-to-face contact includes virtual/video contact when in-person contact is prevented by the facility. 
+ (23) “Face-to-face" means an in-person interaction between individuals. When the parent, guardian, or Indian custodian is an adult in custody at an Oregon Department of Corrections facility, a face-to-face contact includes virtual/video contact when in-person contact is prevented by the facility. 
 
  (24) “FDM” means family decision-making meeting as defined by ORS 417.365. 
 
@@ -164,7 +164,7 @@
 
  (27) “Fictive kin” has the same meaning as kith and means an individual who is not related to the child or young adult by blood, adoption or marriage but has an emotionally significant relationship with the child or young adult that has the characteristics of a family relationship. 
 
- (28) "Family plan" means a written document developed at the FDM that includes family recommendations on planning for the child and may include a permanency plan, concurrent permanent plan, placement recommendations, or service recommendations. The "family plan" also includes expectations of the parents of the child and other family members, services the Department may provide, timelines for implementation of the plan, benefits of compliance with the plan, consequences of noncompliance with the plan, and a schedule of future meetings if appropriate. The "family plan" described in ORS 417.375(1) is incorporated into the case plan to the extent that it protects the child, builds on family strengths, and is focused on achieving permanency for the child within a reasonable time. 
+ (28) "Family plan" means a written document developed at the FDM that includes family recommendations on planning for the child and may include a permanency plan, concurrent permanent plan, placement recommendations, or service recommendations. The "family plan" also includes expectations of the parents, guardians or Indian custodian of the child and other family members, services the Department may provide, timelines for implementation of the plan, benefits of compliance with the plan, consequences of noncompliance with the plan, and a schedule of future meetings if appropriate. The "family plan" described in ORS 417.375(1) is incorporated into the case plan to the extent that it protects the child, builds on family strengths, and is focused on achieving permanency for the child within a reasonable time. 
 
  (29) “Form 100A” means the sending agency’s formal written notice to the revocation of its intention to make an interstate placement and a request for a finding as to whether the placement would be contrary to the interests of the child. The form may also include a formal request for a home study. The form accompanies all requests for placement to which the Compact is applicable. 
 
@@ -250,11 +250,11 @@
 
  (52) "Permanency hearing" means the hearing that determines the permanency plan for the child. The "Permanency Hearing" is conducted by a juvenile court, another court of competent jurisdiction or by an authorized tribal court. 
 
- (53) "Permanency plan" means a written course of action for achieving safe and lasting family resources for the child or young adult. Although the plan may change as more information becomes available, the goal is to develop safe and permanent family resources with the parents, relatives, or other people who may assume legal responsibility for the child or young adult during the remaining years of dependency and be accessible and supportive to the child or young adult in adulthood. 
+ (53) "Permanency plan" means a written course of action for achieving safe and lasting family resources for the child or young adult. Although the plan may change as more information becomes available, the goal is to develop safe and permanent family resources with the parents, guardians, or Indian custodian, relatives, or other people who may assume legal responsibility for the child or young adult during the remaining years of dependency and be accessible and supportive to the child or young adult in adulthood. 
 
- (54) "Personal care services" means the provision of or assistance with those functional activities described in OAR 413-090-0120 consisting of mobility, transfers, repositioning, basic personal hygiene, toileting, bowel and bladder care, nutrition, medication management, and delegated nursing tasks that a child or young adult requires for his or her continued well-being. 
+ (54) "Personal care services" means the provision of or assistance with those functional activities described in OAR 413-090-0120 consisting of mobility, transfers, repositioning, basic personal hygiene, toileting, bowel and bladder care, nutrition, medication management, and delegated nursing tasks that a child or young adult requires for their continued well-being. 
 
- (55) "Placement" means the arrangement for the care of a child in the home of a parent, a resource home, relative resource home, non-paid relative home, or a child-caring agency or institution. It does not include the arrangement for care in an institute caring for the mentally ill, an institution primarily educational in character, or a hospital or other medical facility. 
+ (55) "Placement" means the arrangement for the care of a child in the home of a parent, guardian or Indian custodian, a resource home, relative resource home, non-paid relative home, or a child-caring agency or institution. It does not include the arrangement for care in an institute caring for the mentally ill, an institution primarily educational in character, or a hospital or other medical facility. 
 
  (56) “Qualified individual” means an individual who is: 
 
@@ -298,7 +298,7 @@
 
  (62) "Registered domestic partner" means an individual joined in a domestic partnership that is registered by a county clerk in accordance with ORS 106.300 to 106.340. 
 
- (63) "Reunification" means placement with a parent or guardian. 
+ (63) "Reunification" means placement with a parent, guardian or Indian custodian . 
 
  (64) "Revocation" means an administrative act by the Department that rescinds an existing Certificate of Approval, Child-Specific Certificate of Approval, or Temporary Certificate of Approval. 
 
@@ -319,7 +319,6 @@
  (72) "Termination of parental rights" means that a court of competent jurisdiction has entered an order terminating the rights of the parent or parents, pursuant to ORS 419B.500 through 419B.530 or the statutes of another state. The date of the termination order determines the effective date of the termination even if an appeal of that order has been filed (ORS 419A.200). 
 
  (73) "Young adult" means a person aged 18 through 20 years. 
-
  
  
  
@@ -330,6 +329,21 @@
  Statutes/Other Implemented:  ORS 418.005 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ CWP 67-2026, amend filed 08/19/2026, effective 09/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -631,44 +645,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

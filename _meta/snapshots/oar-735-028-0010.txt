@@ -80,18 +80,19 @@
  
  
  
- 
  Department of Transportation 
  Driver and Motor Vehicle Services Division - Chapter 735 
  
- 
- 
- 
  Division 28 ODOMETERS 
+ 
+ 
+ 
+ 
+ 
+ 
  735-028-0010 
- Vehicles Exempt from Odometer Disclosure Requirements
  
- 
+ Vehicles Exempt from Odometer Disclosure Requirements 
  (1) The following vehicles are exempt from odometer disclosure requirements: 
 
  (a) A new vehicle that is transferred before it is sold to a retail customer, including the transfer of a new vehicle between vehicle dealers. 
@@ -112,7 +113,7 @@
 
  (B) The frame or unibody is transferred separately from the odometer. 
 
- (h) A vehicle that has been wrecked, dismantled, disassembled or substantially altered and: 
+ (h) A vehicle that has been wrecked, dismantled or disassembled and: 
 
  (A) The provisions of ORS 819.010 have been complied with and DMV has issued proof of compliance under 819.030; and 
 
@@ -124,14 +125,13 @@
 
  (k) A vehicle with a model year of 2010 or older. 
 
- (L) A vehicle with a model year of 2011 or newer that is at least 20 years old on January 1 of the calendar year corresponding to its designated model year. For example, 2011 model year vehicles are exempt as of January 1 in calendar year 2031. 
+ (l) A vehicle with a model year of 2011 or newer that is at least 20 years old on January 1 of the calendar year corresponding to its designated model year. For example, 2011 model year vehicles are exempt as of January 1 in calendar year 2031. 
 
  (m) A vehicle sold directly by the manufacturer to any agency of the United States in conformity with contractual specifications. 
 
- (2) A lessor of any of the vehicles listed in paragraph (h)-(L) of section (1) of this rule does not need to notify the lessee of any of these vehicles of the disclosure requirements. 
+ (2) A lessor of any of the vehicles listed in paragraph (h)-(l) of section (1) of this rule does not need to notify the lessee of any of these vehicles of the disclosure requirements. 
 
  (3) DMV may require an applicant to submit additional information to verify the model year of a vehicle. 
-
  
  
  
@@ -142,6 +142,21 @@
  Statutes/Other Implemented:  ORS 803.045 & 803.102 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DMV 35-2026, amend filed 12/10/2026, effective 12/10/2026 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -269,44 +284,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

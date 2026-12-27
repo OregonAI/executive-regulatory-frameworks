@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 12/27/2026. 
- 
- 
  
  
  
@@ -86,13 +83,16 @@
  Department of Consumer and Business Services 
  Building Codes Division - Chapter 918 
  
- 
- 
- 
  Division 674 PREFABRICATED CONSTRUCTION 
- 918-674-0880 
- Revocation of Prefabricated Third-Party Certification and Appeal Process
  
+ 
+ 
+ 
+ 
+ 
+ 918-674-0880 
+ 
+ Revocation of Prefabricated Third-Party Certification and Appeal Process
  
  (1) The division may deny, suspend, revoke or cancel a prefabricated third-party agency’s certification if the division finds the prefabricated third-party agency has violated Oregon law, the Oregon Specialty Codes, these rules or has: 
 
@@ -127,7 +127,6 @@
  (4) A prefabricated third-party agency whose certification has been denied, suspended, revoked or canceled may submit a formal appeal to the Building Codes Division Administrator and request contested case procedures under the Administrative Procedures Act, ORS Chapter 183. 
 
  [Publications: Publications referenced are available from the agency.] 
-
  
  
  
@@ -138,6 +137,21 @@
  Statutes/Other Implemented:  ORS 455.705 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ BCD 15-2026, amend filed 09/30/2026, effective 10/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -205,44 +219,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

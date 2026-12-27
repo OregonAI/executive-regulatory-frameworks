@@ -79,18 +79,20 @@
  
  
  
- 
  Department of Environmental Quality 
  Chapter 340 
  
  
- 
- 
- 
  Division 232 EMISSION STANDARDS FOR VOC POINT SOURCES 
- 340-232-0150 
- VOC Liquid Storage
  
+ 
+ 
+ 
+ 
+ 
+ 340-232-0150 
+ 
+ VOC Liquid Storage
  
  (1) Owners or operators which have tanks storing methanol or other VOC liquids with a true vapor pressure, as stored, greater than 10.5 kPa (kilopascals) (1.52 psia), at actual monthly average storage temperatures, and having a capacity greater than 150,000 liters (approximately 39,000 gallons) must comply with one of the following: 
 
@@ -98,7 +100,7 @@
 
  (b) Be retrofitted with a floating roof or internal floating cover using at least a nonmetallic resilient seal as the primary seal meeting the equipment specifications in the federal standards referred to in subsection (a) or its equivalent. 
 
- (2) All seals used in subsections (1)(b) and (c) are to be maintained in good operating condition and the seal fabric may not contain visible holes, tears or other openings. 
+ (2) All seals used in subsection (1)(b) are to be maintained in good operating condition and the seal fabric may not contain visible holes, tears or other openings. 
 
  (3) All openings, except stub drains and those related to safety, such as slotted gage wells, are to be sealed with suitable closures. All tank gauging and sampling devices must be gas-tight except when gauging or sampling is taking place; except for slotted gage wells which must have floating seals with one-half inch edge gaps or less. 
 
@@ -180,8 +182,7 @@
 
  (ii) Summing the area of the individual gaps. 
 
- NOTE: This rule is included in the State of Oregon Clean Air Act Implementation Plan that EQC adopted under OAR 340-200-0040. 
-
+ [NOTE: This rule is included in the State of Oregon Clean Air Act Implementation Plan that EQC adopted under OAR 340-200-0040.] 
  
  
  
@@ -192,6 +193,21 @@
  Statutes/Other Implemented:  ORS 468A.025, 468A.050 & 468A.070 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DEQ 12-2026, amend filed 10/13/2026, effective 10/14/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -304,44 +320,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

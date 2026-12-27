@@ -79,18 +79,20 @@
  
  
  
- 
  Water Resources Department 
  Chapter 690 
  
  
- 
- 
- 
  Division 382 GROUNDWATER REGISTRATION MODIFICATIONS 
- 690-382-0400 
- Application for Modification of Certificate of Registration
  
+ 
+ 
+ 
+ 
+ 
+ 690-382-0400 
+ 
+ Application for Modification of Certificate of Registration
  
  Each application for modification of a certificate of registration shall be prepared in ink or typewritten on a form provided by the Department. Applications shall contain the following minimum information concerning the certificate of registration and any appurtenant water right or permit, if applicable: 
 
@@ -165,17 +167,31 @@
  (a) For examination of an application to only change the place of use under a certificate of registration, 70 percent of the amount allowed in ORS 537.610. 
 
  (b) For examination of all other applications to modify a certificate of registration, the maximum amount allowed in ORS 537.610. 
-
  
  
  
  
- Statutory/Other Authority:  ORS 536.025, ORS 536.027, ORS 537.610 & Or Laws 2025, ch 570 
+ Statutory/Other Authority:  ORS 536.025, ORS 536.027 & ORS 537.610 
  
  
- Statutes/Other Implemented:  ORS 537.610, ORS 540.505-540.532, Or Laws 2025, ch 570, Or Laws 2025, ch 282 & Or Laws 2025, ch 575 
+ Statutes/Other Implemented:  ORS 537.610, ORS 540.505-540.532, ORS 536.045 & ORS 537.623 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ WRD 73-2026, minor correction filed 08/12/2026, effective 08/12/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -237,44 +253,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

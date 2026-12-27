@@ -80,37 +80,44 @@
  
  
  
- 
  Department of Consumer and Business Services 
  Building Codes Division - Chapter 918 
  
- 
- 
- 
  Division 305 ELECTRICAL CODES AND STANDARDS 
+ 
+ 
+ 
+ 
+ 
+ 
  918-305-0100 
+ 
  Adoption of Oregon Electrical Specialty Code
  
- 
  (1) The Oregon Electrical Specialty Code is adopted pursuant to OAR chapter 918, Division 8. 
-(2) Effective October 1, 2023, the 2023 Oregon Electrical Specialty Code consists of the following: 
-(a) 2023 Edition of the NFPA 70, National Electrical Code (NEC), and as further amended by the division in OAR 918-305-0105 Table 1-E; 
-(b) 2023 Edition of the IEEE C2-2023, National Electrical Safety Code (NESC); and 
-(c) The electrical provisions of the Oregon Elevator Specialty Code adopted in OAR 918-400-0455. 
-(3) In the event of a conflict between the NEC and NESC requirements, the NEC requirement, as amended in subsection (2) of this rule, applies. 
-(4) As used in this rule: 
-(a) “ANSI” is the American National Standards Institute; 
-(b) “ASME” is the American Society of Mechanical Engineers; 
-(c) “IEEE” is the Institute of Electrical and Electronics Engineers; and 
-(d) “NFPA” is the National Fire Protection Association. 
-[Publications: Publications referenced are available from the agency.] 
 
+ (2) Effective October 1, 2026, the 2026 Oregon Electrical Specialty Code consists of the following: 
+
+ (a) 2026 edition of the NFPA 70, National Electrical Code (NEC), and as further amended by the division in OAR 918-305-0105 Table 1-E; 
+
+ (b) 2023 edition of the IEEE C2-2023, National Electrical Safety Code (NESC); and 
+
+ (c) The electrical provisions of the Oregon Elevator Specialty Code adopted in OAR 918-400-0455. 
+
+ (3) In the event of a conflict between the NEC and NESC requirements, the NEC requirement, as amended in subsection (2) of this rule, applies. 
+
+ (4) As used in this rule: 
+
+ (a) “ANSI” is the American National Standards Institute; 
+
+ (b) “ASME” is the American Society of Mechanical Engineers; 
+
+ (c) “IEEE” is the Institute of Electrical and Electronics Engineers; and 
+
+ (d) “NFPA” is the National Fire Protection Association. 
+
+ [Publications: Publications referenced are available from the agency.] 
  
- 
- 
- 
- 
- [ED. NOTE: To view attachments referenced in rule text, click here for PDF copy.] 
  
  
  
@@ -120,6 +127,21 @@
  Statutes/Other Implemented:  ORS 479.730 & ORS 455.610 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ BCD 16-2026, amend filed 09/30/2026, effective 10/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -210,44 +232,6 @@ DC 13-1987, f. & ef. 5-1-87, Renumbered from 814-022-0600
  
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

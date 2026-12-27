@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 01/27/2027. 
- 
- 
  
  
  
@@ -86,28 +83,23 @@
  Department of Human Services 
  Aging and People with Disabilities and Developmental Disabilities - Chapter 411 
  
- 
- 
- 
  Division 49 ADULT FOSTER HOMES FOR OLDER ADULTS OR ADULTS WITH PHYSICAL DISABILITIES - PURPOSE, DEFINITIONS, AND LICENSURE 
- 411-049-0150 
- Limited Adult Foster Homes 
  
+ 
+ 
+ 
+ 
+ 
+ 411-049-0150 
+ 
+ Limited Adult Foster Homes 
  (1) The licensee must comply with all requirements for HCB Settings as described in these rules. (See OAR chapter 411, division 004). 
 
  (2) To qualify for a limited AFH license the applicant or licensee must be at least 21 years of age and submit: 
 
  (a) A completed application for initial or renewal limited licenses. 
 
- (b) The Department's Health History and Physician's or Nurse Practitioner's Statement that indicates the applicant or licensee is physically, cognitively, and emotionally capable of providing care to a specific adult who is older or who has a physical disability and with whom the applicant has an established relationship of not less than one year. The Health History and Statement must be submitted at the following intervals: 
-
- (A) Initial application for licensure. 
-
- (B) With the licensee’s second year renewal of licensure. 
-
- (C) With every alternating license renewal thereafter. 
-
- (D) When there is reasonable concern related to the licensee’s health or fitness. 
+ (b) The Department's Health History and Physician's or Nurse Practitioner's Statement that indicates the applicant or licensee is physically, cognitively, and emotionally capable of providing care to a specific adult who is older or who has a physical disability and with whom the applicant has an established relationship of not less than one year. The Health History and Statement must be submitted every four years or sooner if there is reasonable concern related to the licensee or administrator’s health or fitness. 
 
  (c) Documentation of the initiation of a background check or copy of an approved background check for each subject individual. 
 
@@ -143,7 +135,7 @@
 
  (13) The licensee must have a copy of any applicable legal documents, such as Advance Directive, Physician Order for Life-Sustaining Treatment (POLST), and Do Not Resuscitate (DNR) orders. 
 
- (14) The home must have a working landline and corded telephone. If the licensee has a caller identification service on the home number, the blocking feature must be disabled to allow incoming calls to be received unhindered. Voice over internet protocol (VoIP), voice over broadband (VoBB), or cellular telephone service may not be used in place of a landline. 
+ (14) TELEPHONE. The home must provide a working landline or other telephone and provide accommodation for privacy during phone calls. If the licensee has a caller identification service on the home number, the blocking feature must be disabled to allow incoming calls to be received unhindered. 
 
  (15) CONSTRUCTION. Interior and exterior doorways used by a resident must be wide enough to accommodate wheelchairs and walkers if used by the resident. Interior and exterior stairways must be unobstructed, equipped with handrails, and appropriate to the condition of the resident. 
 
@@ -151,7 +143,7 @@
 
  (a) The resident's bedroom must have a lockable door for the resident's privacy, as stated in OAR 411-051-0105. The locking device must release by a single-action on the inside of the room and open to a hall or common-use room. 
 
- (b) The resident shall be provided a key that only locks and unlocks his or her bedroom door. 
+ (b) The resident shall be provided with a key that only locks and unlocks his or her bedroom door. 
 
  (c) A master key to the resident's door lock must be immediately available to the licensee and all other caregivers in the home. 
 
@@ -173,7 +165,7 @@
 
  (e) The licensee and all occupants must be able to evacuate within three minutes to an initial point of safety exterior to and away from the structure, with access to a public sidewalk or street. The licensee and all occupants must be able to demonstrate the ability to further evacuate all occupants from the initial point of safety to the final point of safety within two minutes or less. 
 
- (f) Smoking is prohibited in any bedroom, including that of the resident, the licensee, occupants, or caregivers and in any room where oxygen is used or stored. 
+ (f) Smoking or vaping is prohibited in any bedroom, including that of the resident, the licensee, occupants, or caregivers and in any room where oxygen is used or stored. 
 
  (g) The home must be built of standard construction and must meet all applicable state and local building, mechanical, and housing codes for fire and life safety. 
 
@@ -204,7 +196,6 @@
  (23) The Department, the LLA, and the Centers for Medicare and Medicaid Services (CMS) have authority to conduct inspections with or without advance notice to the licensee or the residents of a home. The licensee must allow and authorize other caregivers and occupants to permit entrance and access to the home and the resident for the purpose of assessing, monitoring, inspection, investigation, and other duties within the scope of the Department, the LLA, or CMS. 
 
  (24) The applicant or licensee must obtain any training and maintain resident record documentation deemed necessary by the Department to provide adequate care for the resident. 
-
  
  
  
@@ -215,6 +206,21 @@
  Statutes/Other Implemented:  ORS 409.050, 410.070, 413.085, 443.001 - 443.004, 443.705 - 443.825, 443.875 & 443.991 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ APD 29-2026, amend filed 11/20/2026, effective 12/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -276,44 +282,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

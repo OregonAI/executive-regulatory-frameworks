@@ -80,17 +80,19 @@
  
  
  
- 
  Department of Human Services 
  Aging and People with Disabilities and Developmental Disabilities - Chapter 411 
  
- 
- 
- 
  Division 50 ADULT FOSTER HOMES FOR OLDER ADULTS OR ADULTS WITH PHYSICAL DISABILITIES - STANDARDS OF OPERATION 
- 411-050-0750 
- Records - Resident 
  
+ 
+ 
+ 
+ 
+ 
+ 411-050-0750 
+ 
+ Records - Resident 
  (1) An individual resident record must be developed, kept current, and readily accessible on the premises of the home for each individual admitted to the AFH. The record must be legible and kept in an organized manner so as to be utilized by staff. 
 
  (2) The record must contain the following information: 
@@ -107,7 +109,7 @@
 
  (A) Detailed records and receipts, if the licensee manages or handles a resident's money. The Resident Account Record (form SDS 713) or other expenditure forms may be used if the licensee manages or handles a resident's money. The record must show amounts and sources of funds received and issued to, or on behalf of, the resident and be initialed by the person making the entry. Receipts must document all deposits and purchases of $5 or more made on behalf of a resident. 
 
- (B) Residency Agreement signed and dated by the resident or the resident's representative may be kept in a separate file, but must be made available for inspection by the LLA. 
+ (B) Residency Agreement signed and dated by the resident or the resident's representative may be kept in a separate file but must be made available for inspection by the LLA. 
 
  (f) Medical and legal information, including, but not limited to: 
 
@@ -115,11 +117,11 @@
 
  (B) Current prescribing practitioner orders. 
 
- (C) Nursing instructions, delegations, and assessments, as applicable. 
+ (C) Nursing instructions, delegations, and assessments. 
 
  (D) Completed medication administration records retained for at least the last six months or from the date of admission, whichever is less. (Older records may be stored separately). 
 
- (E) Copies of Guardianship, Conservatorship, Advance Directive for Health Care, Power of Attorney, and Physician's Order for Life Sustaining Treatment (POLST) documents, as applicable. 
+ (E) Copies of Guardianship, Conservatorship, Advance Directive for Health Care, Power of Attorney, and Physician's Order for Life Sustaining Treatment (POLST) documents. 
 
  (g) A complete, accurate, and current care plan. 
 
@@ -127,14 +129,21 @@
 
  (i) A copy of the current house policies, as identified in the current Residency Agreement, the current Resident's Bill of Rights, LGBTQIA2S+ Protections, and a copy of the home’s nondiscrimination policy, signed and dated by the resident or the resident's representative. 
 
- (j) SIGNIFICANT EVENTS AND INCIDENTS. A written report (using form SDS 344 or its equivalent) of all significant incidents relating to the health or safety of the resident, including how and when the incident occurred, who was involved, what action was taken by the licensee and staff, as applicable, and the outcome to the resident. A copy of the report must be sent to the resident’s representative, and case manager, if applicable. 
+ (j) SIGNIFICANT EVENTS AND INCIDENTS. “Significant Events and Incidents” are critical occurrences that may result in or have caused harm, injury, or severe distress to a resident. These events require immediate investigation, documentation, and reporting to ensure safety, transparency, and prevention. 
+
+ (A) A written report (using form SDS 344 or its equivalent) of all significant incidents relating to the health or safety of the resident, including how and when the incident occurred, who was involved, what action was taken by the licensee and staff, and the outcome to the resident. 
+
+ (B) A copy of the report must be sent to the LLA, resident’s representative, primary care provider, and case manager. The report must be submitted to all required parties within 24 hours of the incident. 
+
+ (C) ELOPEMENT. When a resident has eloped as defined in OAR 411-049-0102, the facility must contact the local law enforcement agency immediately after a preliminary search of the building premises. At the time law enforcement is called, the facility must also notify the LLA and the resident’s designated representative. 
+
+ (D) MISSING PERSON. When a resident is missing as defined in OAR 411-049-0102, the facility must contact the local law enforcement agency. At the time law enforcement is called, the facility must also notify the LLA and the resident’s designated representative. 
 
  (k) NARRATIVE OF RESIDENT'S PROGRESS. Narrative entries describing each resident's progress must be documented at least weekly and maintained in each resident's individual record. All entries must be signed and dated by the person writing them. 
 
  (l) Non-confidential information or correspondence pertaining to the care needs of the resident. 
 
  (m) Falsifying records or causing another to do so shall result in issuance of a mandatory civil penalty as described in OAR 411-052-0025(2). 
-
  
  
  
@@ -145,6 +154,21 @@
  Statutes/Other Implemented:  ORS 197.660 - 197.670, 409.050, 410.070, 413.085, 441.112, 441.114, 441.373, 443.001 - 443.004, 443.705 - 443.825, 443.875 & 443.991 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ APD 29-2026, amend filed 11/20/2026, effective 12/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -206,44 +230,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

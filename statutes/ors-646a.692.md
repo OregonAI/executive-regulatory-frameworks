@@ -31,7 +31,17 @@ relationships:
   implements: []
   implemented_by:
     - oar-836-200-0500
+    - oar-836-200-0505
+    - oar-836-200-0515
+    - oar-836-200-0520
     - oar-836-200-0525
+    - oar-836-200-0530
+    - oar-836-200-0531
+    - oar-836-200-0532
+    - oar-836-200-0533
+    - oar-836-200-0535
+    - oar-836-200-0545
+    - oar-836-200-0555
     - oar-836-200-0560
   references_external: []
   related: []

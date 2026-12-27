@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 10/04/2026. 
- 
- 
  
  
  
@@ -86,13 +83,16 @@
  Department of Consumer and Business Services 
  Workers' Compensation Division - Chapter 436 
  
- 
- 
- 
  Division 35 DISABILITY RATING STANDARDS 
- 436-035-0009 
- Calculating Disability Benefits (Date of Injury on or after 1/1/2005)
  
+ 
+ 
+ 
+ 
+ 
+ 436-035-0009 
+ 
+ Calculating Disability Benefits (Date of Injury on or after 1/1/2005)
  
  (1) Permanent impairment is expressed as a percent of the whole person and the impairment value will not exceed 100% of the whole person. 
 
@@ -137,7 +137,6 @@
  (f) The result from (e) is the permanent partial disability award that would be due the worker. [Example not included. See ED. NOTE.] 
 
  [ED. NOTE: Examples referenced are available from the agency.] 
-
  
  
  
@@ -148,6 +147,21 @@
  Statutes/Other Implemented:  ORS 656.005, 656.214, 656.268 & 656.726 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ WCD 4-2026, amend filed 09/09/2026, effective 10/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -203,44 +217,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

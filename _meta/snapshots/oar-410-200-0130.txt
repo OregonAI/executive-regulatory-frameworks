@@ -80,17 +80,19 @@
  
  
  
- 
  Oregon Health Authority 
  Health Systems Division: Medical Assistance Programs - Chapter 410 
  
- 
- 
- 
  Division 200 ELIGIBILITY FOR HEALTH SYSTEMS DIVISION MEDICAL PROGRAMS 
- 410-200-0130 
- Retroactive Medical
  
+ 
+ 
+ 
+ 
+ 
+ 410-200-0130 
+ 
+ Retroactive Medical
  
  (1) The Authority may evaluate for retroactive medical eligibility for all HSD Medical Programs, except retroactive eligibility for OHP Bridge - Basic Health Program is not permitted. 
 
@@ -105,7 +107,6 @@
  (4) The Authority reviews each month individually for retroactive medical eligibility. 
 
  (5) If an individual is determined to be eligible for retroactive medical eligibility, the period of retroactive eligibility shall be approved for months in which an individual received coverage during a Hospital Presumptive Eligibility period (OAR 410-200-0105), unless the retroactive benefits may be a reduction in benefit-level compared to the Hospital Presumptive Eligibility benefits. 
-
  
  
  
@@ -116,6 +117,21 @@
  Statutes/Other Implemented:  ORS 411.400, 411.402, 411.404, 411.406, 413.032, 414.025, 414.231, 414.534, 414.536 & 414.706 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DMAP 70-2026, amend filed 12/24/2026, effective 01/01/2027 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -231,44 +247,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

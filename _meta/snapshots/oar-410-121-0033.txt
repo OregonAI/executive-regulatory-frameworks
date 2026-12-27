@@ -80,19 +80,20 @@
  
  
  
- 
  Oregon Health Authority 
  Health Systems Division: Medical Assistance Programs - Chapter 410 
  
- 
- 
- 
  Division 121 PHARMACEUTICAL SERVICES 
+ 
+ 
+ 
+ 
+ 
+ 
  410-121-0033 
+ 
  Polypharmacy Profiling 
- 
- (1) The Division of Medical Assistance Programs may impose prescription drug payment limitations on clients with more than 15 unique fee-for-service drug prescriptions in a six-month period.  (2) The Division will review the client’s drug therapy in coordination with the client's prescribing practitioner to evaluate for appropriate drug therapy.  (3) Appropriate drug therapy criteria will include, but is not limited to, the following:  (a) Overuse of selected drug classes;  (b) Under-use of generic drugs;  (c) Therapeutic drug duplication;  (d) Drug to disease interactions;  (e) Drug to drug interactions;  (f) Inappropriate drug dosage;  (g) Drug selection for age;  (h) Duration of treatment;  (i) Clinical abuse or misuse.  (4) The Division Medical Director in conjunction with the Drug Use Review/Pharmacy & Therapeutics Committee will make final determinations on imposed drug prescription payment limitations relating to this policy. 
- 
+ (1) The Division of Medical Assistance Programs may impose prescription drug payment limitations on clients with more than 15 unique fee-for-service drug prescriptions in a six-month period.  (2) The Division will review the client’s drug therapy in coordination with the client's prescribing practitioner to evaluate for appropriate drug therapy.  (3) Appropriate drug therapy criteria will include, but is not limited to, the following:  (a) Overuse of selected drug classes;  (b) Under-use of generic drugs;  (c) Therapeutic drug duplication;  (d) Drug to disease interactions;  (e) Drug to drug interactions;  (f) Inappropriate drug dosage;  (g) Drug selection for age;  (h) Duration of treatment;  (i) Clinical abuse or misuse.  (4) The Division Medical Director in conjunction with the Drug Use Review/Pharmacy & Therapeutics Committee will make final determinations on imposed drug prescription payment limitations relating to this policy.  
  
  
  
@@ -102,6 +103,21 @@
  Statutes/Other Implemented:  ORS 414.065 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DMAP 54-2026, amend filed 12/15/2026, effective 01/01/2027 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -163,44 +179,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

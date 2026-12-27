@@ -80,18 +80,30 @@
  
  
  
- 
  Department of Human Services 
  Aging and People with Disabilities and Developmental Disabilities - Chapter 411 
  
- 
- 
- 
  Division 52 ADULT FOSTER HOMES FOR OLDER ADULTS OR ADULTS WITH PHYSICAL DISABILITIES - COMPLAINTS, INVESTIGATIONS, AND SANCTIONS 
- 411-052-0020 
- Sanctions - Administrative 
  
- (1) An administrative sanction may be imposed for non-compliance with these rules. An administrative sanction includes one or more of the following actions: 
+ 
+ 
+ 
+ 
+ 
+ 411-052-0020 
+ 
+ Letters of Agreement and Administrative Sanctions 
+ (1) A Letter of Agreement (LOA) is a compliance intervention tool used by the Department to address existing non-compliance or potential compliance concerns through collaborative resolution. 
+
+ (a) An LOA establishes terms to mitigate risk for specific areas of non-compliance or to require that the licensee or administrator meet certain standards. 
+
+ (b) An LOA is only used if the level of existing or potential non-compliance poses no greater risk to residents than negligible harm. 
+
+ (c) An LOA may be used as a standalone tool or to facilitate a transition from an existing sanction. 
+
+ (d) Copies of LOAs must be maintained and available to the public consistent with ORS 443.740. 
+
+ (2) An administrative sanction may be imposed for non-compliance with these rules. An administrative sanction includes one or more of the following: 
 
  (a) Attachment of conditions to a license. 
 
@@ -101,9 +113,9 @@
 
  (d) Reclassification of a license. 
 
- (2) If the Department imposes an administrative sanction, the Department shall serve a notice of administrative sanction upon the licensee personally, by certified or registered mail or, if requested by the licensee, by certified electronic mail. 
+ (3) If the Department imposes an administrative sanction, the Department shall serve a notice of administrative sanction upon the licensee personally, by certified or registered mail or, if requested by the licensee, by certified electronic mail. 
 
- (3) The notice of administrative sanction shall state: 
+ (4) The notice of administrative sanction shall state: 
 
  (a) Each sanction imposed. 
 
@@ -119,18 +131,32 @@
 
  (g) A statement that the Department shall issue a final order of default if the licensee fails to request a hearing within the specified time. 
 
- (4) FINAL ORDER. The licensee must comply with any final order of the Department. 
-
+ (5) FINAL ORDER. The licensee must comply with any final order of the Department. 
  
  
  
  
- Statutory/Other Authority:  ORS 409.050, 410.070, 413.085, 443.001, 443.004, 443.725, 443.730 & 443.735, 443.738, 443.742, 443.760, 443.767, 443.775, 443.790 
+ Statutory/Other Authority:  ORS 409.050, 410.070, 413.085, 443.001, 443.004, 443.725, 443.730, 443.735, 443.738, 443.742, 443.760, 443.767, 443.775 & 443.790 
  
  
- Statutes/Other Implemented:  ORS 124.050, 124.060, 124.075, 409.050, 410.070, 413.085 & 443.001 - 443.004, 443.705 - 443.825, 443.875, 443.991 
+ Statutes/Other Implemented:  ORS 124.050, 124.060, 124.075, 409.050, 410.070, 413.085, 443.001 - 443.004, 443.705 - 443.825, 443.875 & 443.991 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ APD 29-2026, amend filed 11/20/2026, effective 12/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -147,44 +173,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

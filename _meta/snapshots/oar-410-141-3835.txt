@@ -80,17 +80,19 @@
  
  
  
- 
  Oregon Health Authority 
  Health Systems Division: Medical Assistance Programs - Chapter 410 
  
- 
- 
- 
  Division 141 OREGON HEALTH PLAN 
- 410-141-3835 
- CCO Service Authorization 
  
+ 
+ 
+ 
+ 
+ 
+ 410-141-3835 
+ 
+ CCO Service Authorization 
  (1) Coverage of services is outlined by CCO contract and Oregon Health Plan (OHP) benefits coverage in OAR 410-120-1210 and OAR 410-120-1160. 
 
  (2) A member may access urgent and emergency services 24 hours a day, seven (7) days a week without prior authorization. 
@@ -262,7 +264,6 @@
  (c) The number of requests that were initially approved; and 
 
  (d) The number of denials that were reversed by internal appeals or external reviews. 
-
  
  
  
@@ -273,6 +274,21 @@
  Statutes/Other Implemented:  ORS 414.065 & 414.570-414.686 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DMAP 52-2026, amend filed 12/14/2026, effective 01/01/2027 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -379,44 +395,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

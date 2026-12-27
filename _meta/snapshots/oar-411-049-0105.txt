@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 01/27/2027. 
- 
- 
  
  
  
@@ -86,13 +83,16 @@
  Department of Human Services 
  Aging and People with Disabilities and Developmental Disabilities - Chapter 411 
  
- 
- 
- 
  Division 49 ADULT FOSTER HOMES FOR OLDER ADULTS OR ADULTS WITH PHYSICAL DISABILITIES - PURPOSE, DEFINITIONS, AND LICENSURE 
- 411-049-0105 
- License 
  
+ 
+ 
+ 
+ 
+ 
+ 411-049-0105 
+ 
+ License 
  (1) REQUIRED. Any facility that meets the definition of an AFH or limited AFH in OAR 411-049-0102 must apply for and obtain a license from the LLA before providing care to any resident for compensation. 
 
  (2) A person or entity may not represent themselves as operating an AFH or accept placement of a resident without being licensed as an AFH. 
@@ -163,7 +163,7 @@
 
  (A) The ratio of at least one caregiver per five residents, including any adult day services individuals and others requiring care or supervision except as allowed under subsection (d) of this rule section. 
 
- (B) Children over the age of five have a bedroom available that is separate from the child's parents. 
+ (B) Children over the age of five have a bedroom available that is separate from the child's parents and residents. 
 
  (C) The well-being of the household, including any children or other family members, shall not be jeopardized. 
 
@@ -203,7 +203,7 @@
 
  (8) VENTILATOR-ASSISTED CARE. The Department may approve a licensee to care for residents requiring ventilator-assisted care. The licensee, administrator, resident manager, floating resident manager, or shift caregivers, as applicable, must meet the criteria for a Class 3 home according to section (9) of this rule, and comply with the additional requirements for AFHs serving residents requiring ventilator-assisted care outlined in OAR 411-049-0155. 
 
- (9) CLASSIFICATION. The LLA shall issue a Class 1, Class 2, or Class 3 AFH license only if the qualifications of the applicant, administrator, resident manager, floating resident manager, and shift caregivers, as applicable, fulfill the classification requirements of these rules. 
+ (9) CLASSIFICATION. The LLA shall issue a Class 1, Class 2, or Class 3 AFH license only if the qualifications of the applicant, administrator, resident manager, floating resident manager, and shift caregivers, as applicable, fulfill the classification requirements of these rules. For the purposes of these rules and the license classification, “full-time employee” means an employee who has worked at least 35 paid hours per week. 
 
  (a) After receipt of the completed application materials, including the non-refundable fee, the LLA must investigate the information submitted, including any pertinent information received from outside sources. 
 
@@ -211,11 +211,11 @@
 
  (c) The LLA may issue a Class 1 license if the applicant, and other caregivers as applicable, complete the training requirements outlined in OAR 411-049-0125. 
 
- (d) The LLA may issue a Class 2 license if the applicant, and other caregivers as applicable, complete the requirements outlined in OAR 411-049-0125. In addition, these caregivers must each have the equivalent of two years of full-time experience providing direct care to adults who are older or adults with physical disabilities. 
+ (d) The LLA may issue a Class 2 license if the applicant, and other caregivers as applicable, complete the requirements outlined in OAR 411-049-0125. In addition, these caregivers must each have the equivalent of two years of full-time experience providing direct care to older adults or adults with physical disabilities. 
 
  (e) The LLA may issue a Class 3 license if the applicant, and other caregivers as applicable, complete the training requirements outlined in OAR 411-049-0125 and have a current license as a health care professional in Oregon or possess the following: 
 
- (A) Have the equivalent of three years of full-time experience providing direct care to adults who are older or adults with physical disabilities and who require full assistance in four or more activities of daily living. 
+ (A) Have the equivalent of three years of full-time experience providing direct care to older adults or adults with physical disabilities and who require full assistance in four or more activities of daily living. 
 
  (B) Have references satisfactory to the Department. The applicant must submit current contact information from at least two licensed health care professionals who have direct knowledge of the applicant's ability and experience as a caregiver; or 
 
@@ -277,7 +277,7 @@
 
  (i) Is at least 21 years of age. 
 
- (ii) Has the necessary experience working with adults who are older or adults with physical disabilities to potentially qualify for the license classification of the home. 
+ (ii) Has the necessary experience working with older adults or adults with physical disabilities to potentially qualify for the license classification of the home. 
 
  (iii) Fully understands and has the ability to meet the residents' care needs. 
 
@@ -286,7 +286,6 @@
  (15) DUAL LICENSES. A licensee subject to these rules may not have more than one license type at the same AFH. Examples of other license types may include, but are not limited to, child care, foster care for children, and a care facility for individuals with intellectual or developmental disabilities or mental health needs. 
 
  (16) LICENSE CONTENTS. The license is completed in full and specifies the type of license granted. 
-
  
  
  
@@ -297,6 +296,21 @@
  Statutes/Other Implemented:  ORS 197.660 - 197.670, 409.050, 410.070, 413.085, 441.373, 443.001 - 443.004, 443.705 - 443.825, 443.875 & 443.991 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ APD 29-2026, amend filed 11/20/2026, effective 12/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -343,44 +357,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

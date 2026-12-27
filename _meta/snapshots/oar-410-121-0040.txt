@@ -80,17 +80,19 @@
  
  
  
- 
  Oregon Health Authority 
  Health Systems Division: Medical Assistance Programs - Chapter 410 
  
- 
- 
- 
  Division 121 PHARMACEUTICAL SERVICES 
- 410-121-0040 
- Prior Authorization Required for Drugs and Products
  
+ 
+ 
+ 
+ 
+ 
+ 410-121-0040 
+ 
+ Prior Authorization Required for Drugs and Products
  
  (1) Prescribing practitioners shall obtain prior authorization (PA) for the drugs and categories of drugs requiring PA in this rule, using the procedures set forth in OAR 410-121-0060. 
 
@@ -102,7 +104,7 @@
 
  (3) The Division shall grant exceptions to section (2) of this rule when coverage is required through Early and Periodic Screening, Diagnostic and Treatment (EPSDT) as set forth in chapter 410 division 151. 
 
- (4) The Authority may require PA for individual drugs and categories of drugs to ensure that the drugs prescribed are indicated for conditions funded by OHP and consistent with the Prioritized List of Health Services and its corresponding treatment guidelines (see OAR 410-141-3820). The drugs and categories of drugs that the Authority requires PA for this purpose are found in the Oregon Medicaid Fee-for-Service Prior Authorization Approval Criteria (PA Criteria guide) July 1, 2026 adopted and incorporated by reference and found at https://www.oregon.gov/oha/HSD/OHP/Pages/Policy-Pharmacy.aspx 
+ (4) The Authority may require PA for individual drugs and categories of drugs to ensure that the drugs prescribed are indicated for conditions funded by OHP and consistent with the Prioritized List of Health Services and its corresponding treatment guidelines (see OAR 410-141-3820). The drugs and categories of drugs that the Authority requires PA for this purpose are found in the Oregon Medicaid Fee-for-Service Prior Authorization Approval Criteria (PA Criteria guide) November 1, 2026 adopted and incorporated by reference and found at https://www.oregon.gov/oha/HSD/OHP/Pages/Policy-Pharmacy.aspx 
 
  (5) The Authority may require PA for individual drugs and categories of drugs to ensure medically appropriate use or to address potential client safety risk associated with the particular drug or category of drug, as recommended by the Pharmacy & Therapeutics Committee (P&T) and adopted by the Authority in this rule. The drugs and categories of drugs for which the Authority requires PA for this purpose are found in the Pharmacy PA Criteria Guide. 
 
@@ -143,7 +145,6 @@
  (b) For over-the-counter (OTC) covered drugs when prescribed for conditions covered under OHP; or 
 
  (c) If a drug is in a class not evaluated from the Practitioner-Managed Prescription Drug Plan under ORS 414.334. 
-
  
  
  
@@ -154,6 +155,51 @@
  Statutes/Other Implemented:  414.065, 414.334, 414.361, 414.371, 414.353, 414.354, 414.325 & 414.369 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DMAP 52-2026, amend filed 12/14/2026, effective 01/01/2027 
+ 
+ 
+ 
+ 
+
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DMAP 47-2026, amend filed 10/27/2026, effective 11/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DMAP 44-2026, temporary amend filed 10/14/2026, effective 10/15/2026 through 12/31/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -1141,44 +1187,6 @@ AFS 56-1989, f. 9-28-89, cert. ef. 10-1-89
  
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

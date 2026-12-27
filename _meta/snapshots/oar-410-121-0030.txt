@@ -80,17 +80,21 @@
  
  
  
- 
  Oregon Health Authority 
  Health Systems Division: Medical Assistance Programs - Chapter 410 
  
- 
- 
- 
  Division 121 PHARMACEUTICAL SERVICES 
- 410-121-0030 
- Practitioner-Managed Prescription Drug Plan
  
+ 
+ 
+ 
+ 
+ 
+ 410-121-0030 
+ 
+   Temporary rule language in effect until 12/31/2026. 
+ 
+ Practitioner-Managed Prescription Drug Plan
  
  (1) The Practitioner-Managed Prescription Drug Plan (PMPDP) is a plan that ensures that OHP fee-for-service clients have access to the most effective prescription drugs appropriate for their clinical conditions at the best possible price: 
 
@@ -146,10 +150,9 @@
 
  (B) Where the prescriber requests an exception subject to the requirement of section (6)(b) of this rule and fails to receive a report of PA status within 24 hours, subject to OAR 410-121-0060. 
 
- (7) Table 121-0030-1, PMPDP PDL dated July 1, 2026, is adopted and incorporated by reference and is found at: www.orpdl.org. 
+ (7) Table 121-0030-1, PMPDP PDL dated October 1, 2026, is adopted and incorporated by reference and is found at: www.orpdl.org. 
 
  (8) Table 121-0030-2, PMPDP OTC dated January 1, 2025, is adopted and incorporated by reference and is found at: www.orpdl.org. 
-
  
  
  
@@ -160,6 +163,36 @@
  Statutes/Other Implemented:  ORS 414.065, 414.325, 414.334, 414.353, 414.354, 414.361, 414.369 & 414.371 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DMAP 57-2026, amend filed 12/17/2026, effective 01/01/2027 
+ 
+ 
+ 
+ 
+
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DMAP 44-2026, temporary amend filed 10/14/2026, effective 10/15/2026 through 12/31/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -1733,44 +1766,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

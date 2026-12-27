@@ -80,62 +80,80 @@
  
  
  
- 
  Department of Human Services 
  Aging and People with Disabilities and Developmental Disabilities - Chapter 411 
  
- 
- 
- 
  Division 20 ADULT PROTECTIVE SERVICES — GENERAL 
+ 
+ 
+ 
+ 
+ 
+ 
  411-020-0130 
+ 
  APS Risk Management
  
- 
- (1) APS risk management is the process by which APS provides short-term active assessment and intervention to an alleged victim. 
+ (1) APS Risk Management is the Adult Protective Services (APS) activity by which an APS worker provides short-term active assessment and protective interventions to an APS-eligible adult. 
 
- (2) Referral to APS risk management is appropriate: 
+ (2) APS Risk Management cases are assigned in the following situations: 
 
- (a) After the abuse and self-neglect investigation is completed. 
+ (a) After completing and closing an APS investigation, when it is beneficial for the alleged victim to continue to receive intervention and protective services. 
 
- (b) When the alleged victim would benefit from protective services, but the situation does not meet criteria for an investigation and all of the following apply: 
+ (b) When a screened report does not meet APS criteria for an abuse or self-neglect investigation, but the alleged victim is eligible for APS and would benefit from protective services. In this situation, the APS Risk Management case may be assigned directly without first opening an APS abuse or self-neglect investigation. 
 
- (A) Assessment indicates the alleged victim is at risk of serious harm. 
+ (c) When directed by APD or AAA executive management to respond to reported serious harm of a vulnerable adult. 
 
- (B) The alleged victim is eligible for Adult Protective Services under OAR 411-020-0015. 
+ (3) Referral to or assigning APS Risk Management is appropriate when all the following apply: 
 
- (C) Continued protective services may reduce the risk of harm. 
+ (a) The alleged victim is experiencing harm or risk of serious harm. 
 
- (D) There is no other source of case management or protective services available to the alleged victim. 
+ (b) The alleged victim is eligible for APS under OAR 411-020-0015. 
 
- (c) When otherwise directed by APD or AAA executive management to respond to reported serious harm of a vulnerable adult. 
+ (c) Protective services may reduce the harm or risk of serious harm. 
 
- (3) APS risk management includes: 
+ (d) There are no other sources of case management or protective services available to the alleged victim, or when the alleged victim is eligible for case management, but the services have not begun yet, and APS support is needed in the interim. 
 
- (a) The development and implementation of an individualized plan to reduce the risk of harm to the alleged victim; 
+ (4) Once assigned, an APS Risk Management Plan must be developed, documented in CAM and contain the following information: 
+
+ (a) The development and implementation of an individualized plan to reduce the risk of harm to the alleged victim, including support to apply for Medicaid services; 
 
  (b) Regular active contact with the alleged victim to reassess the risk of harm and the effectiveness of interventions; and 
 
  (c) Documentation of assessments and interventions. 
 
- (4) APS risk management continues until assessment demonstrates that: 
+ (5) APS Risk Management continues until assessment demonstrates that: 
 
- (a) The level of harm has been reduced to an acceptable level; or 
+ (a) The level of risk has been reduced to an acceptable level; 
 
- (b) APS involvement no longer benefits the alleged victim. 
+ (b) For situations of self-neglect, in which the individual is applying for Medicaid as a mitigation strategy, the individual’s Medicaid application has been approved. 
 
- (5) Approval by a supervisor or designee must be required to continue an APS risk management case beyond one year. 
-
+ (c) APS involvement no longer benefits the alleged victim. 
  
  
  
  
- Statutory/Other Authority:  ORS 124.065, 124.070, 409.010, 410.020, 410.040, 410.070, 411.060 & 411.116, 443.450, 443.765, 443.767 
+ Statutory/Other Authority:  ORS 124.065, 124.070, 409.010, 410.020, 410.040, 410.070, 411.060, 411.116, 443.450, 443.765 & 443.767 
  
  
- Statutes/Other Implemented:  ORS 124.050 - 124.095, 409.010, 410.020, 410.040, 410.070, 411.060 & ORS 411.116, 443.767 
+ Statutes/Other Implemented:  ORS 124.050 - 124.095, 409.010, 410.020, 410.040, 410.070, 411.060, 411.116 & 443.767 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ APD 25-2026, amend filed 09/30/2026, effective 10/15/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -211,42 +229,6 @@
  
  
  
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 01/27/2027. 
- 
- 
  
  
  
@@ -86,13 +83,16 @@
  Department of Human Services 
  Aging and People with Disabilities and Developmental Disabilities - Chapter 411 
  
- 
- 
- 
  Division 50 ADULT FOSTER HOMES FOR OLDER ADULTS OR ADULTS WITH PHYSICAL DISABILITIES - STANDARDS OF OPERATION 
- 411-050-0745 
- Records - Facility 
  
+ 
+ 
+ 
+ 
+ 
+ 411-050-0745 
+ 
+ Records - Facility 
  (1) FACILITY RECORDS. Completed facility records must be kept current, maintained in the AFH, and made available for review upon request. Facility records include, but are not limited to: 
 
  (a) Proof the licensee and all subject individuals have a background check approved by the Department as required by OAR 411-049- 0120. 
@@ -139,9 +139,11 @@
 
  (l) Maintain a copy of all policies and procedures approved by the LLA as required by OAR 411-049-0135. 
 
- (m) Falsifying records or causing another to do so shall result in issuance of a mandatory civil penalty as described in OAR 411-052-0025(2). 
+ (m) Maintain a copy of all PACE related records required by OAR 411-051-0105(5). 
 
- (n) Excluding menus as required in OAR 411-050-0730(8), facility records must be maintained a minimum of three years. 
+ (n) Falsifying records or causing another to do so shall result in issuance of a mandatory civil penalty as described in OAR 411-052-0025(2). 
+
+ (o) Excluding menus as required in OAR 411-050-0730(8), facility records must be maintained a minimum of three years. 
 
  (2) REQUIRED POSTED ITEMS. The following items must be posted in one location in the entryway or other equally prominent place in the home where residents, visitors, and others may easily read them: 
 
@@ -174,7 +176,6 @@
  (b) The emergency contact number for the licensee or administrator. 
 
  (c) The contact numbers for the home's registered nurse consultant(s), which may include a healthcare staffing agency. 
-
  
  
  
@@ -185,6 +186,21 @@
  Statutes/Other Implemented:  ORS 197.660 - 197.670, 409.050, 410.070, 413.085, 441.112, 441.114, 441.373, 443.001 - 443.004, 443.705 - 443.825, 443.875 & 443.991 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ APD 29-2026, amend filed 11/20/2026, effective 12/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -351,44 +367,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

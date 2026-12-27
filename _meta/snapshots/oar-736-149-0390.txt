@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 10/19/2026. 
- 
- 
  
  
  
@@ -86,13 +83,16 @@
  Chapter 736 
  
  
- 
- 
- 
  Division 149 GENERAL PROVISIONS RELATED TO PUBLIC CONTRACTS FOR CONSTRUCTION SERVICES 
- 736-149-0390 
- Responsible Offerors; Rejection for Offeror Non-Responsibility 
  
+ 
+ 
+ 
+ 
+ 
+ 736-149-0390 
+ 
+ Responsible Offerors; Rejection for Offeror Non-Responsibility 
  (1) General: Only responsible offerors are eligible for award. The department will reject offers from offerors determined not responsible by the department and provide a written summary for the basis of the determination to the offeror. 
 
  (2) Considerations: In determining whether an offeror is responsible, the department may seek and use information in addition to that submitted with offeror’s offer. In making its determination of responsibility, in addition to any other criteria the department deems relevant, the department may consider whether the offeror: 
@@ -108,7 +108,6 @@
  (e) Necessary Information: Promptly provided all information the department requested to facilitate the department's determination whether offeror is responsible. If the offeror fails to promptly provide requested information, the department will base its determination upon available information; and 
 
  (f) Disqualification: If an offeror has been disqualified by the department. The department may consider a disqualified offeror for award during the disqualification period if the director determines the offeror’s participation is in the department’s best interest. The department will specify in writing the factors and limits upon which the offeror’s participation is based. 
-
  
  
  
@@ -126,6 +125,21 @@
  
  
  
+ PRD 8-2026, adopt filed 10/01/2026, effective 10/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
  PRD 2-2026, temporary adopt filed 04/23/2026, effective 04/24/2026 through 10/19/2026 
  
  
@@ -135,44 +149,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

@@ -80,28 +80,30 @@
  
  
  
- 
  Oregon Health Authority 
  Public Health Division - Chapter 333 
  
- 
- 
- 
  Division 4 OREGON REPRODUCTIVE HEALTH PROGRAM 
- 333-004-3020 
- Agency Certification and Recertification Process 
  
- (1) Agency eligibility. To be eligible to be certified with the RH Program, an applicant agency must: 
+ 
+ 
+ 
+ 
+ 
+ 333-004-3020 
+ 
+ Agency Certification and Recertification Process 
+ (1) Agency eligibility. To be eligible to be certified with the Reproductive Health Program (RH Program), an applicant agency must: 
 
  (a) Meet applicable licensing or regulatory requirements set forth by federal and state statutes, regulations, and rules. 
 
  (b) Have a valid business license if such a license is a requirement of federal, state, or local government to operate a business or to provide services. 
 
- (c) Have a current CLIA certification, if applicable. 
+ (c) Have a current Clinical Laboratory Improvement Amendments of 1988 (CLIA) certification, if applicable. 
 
  (d) Have a current Board of Pharmacy license, if applicable. 
 
- (e) Be enrolled as an OHP Provider. 
+ (e) Be enrolled as an Oregon Health Plan (OHP) Provider. 
 
  (f) If an applicant agency is located out of the State of Oregon, it may enroll under the following conditions: 
 
@@ -109,7 +111,7 @@
 
  (B) The applicant agency is located in a state contiguous to Oregon and is within 75 miles of the Oregon border. 
 
- (g) An applicant agency or any of its providers that are currently subject to sanctions by the Authority or the federal government are not eligible for enrollment as an agency. 
+ (g) An applicant agency or any of its providers that are currently subject to sanctions by the Oregon Health Authority (Authority) or the federal government are not eligible for enrollment as an agency. 
 
  (2) Pre-Certification meeting. Prior to becoming certified, applicant agencies must meet with RH Program staff to discuss program requirements and clinic staff capacity. Applicant agency/clinic staff that must attend the meeting may include: 
 
@@ -125,19 +127,19 @@
 
  (a) To apply to operate RHCare clinic(s), applicant agencies and their clinic(s) shall: 
 
- (A) Complete and submit to the RH Program a Certification Application for RHCare Clinics and all supporting documents for clinics that individually meet the Certification Requirements; and 
+ (A) Complete and submit to the RH Program a RHCare Certification Application and all supporting documents for clinics that individually meet the Certification Requirements; and 
 
  (B) Respond to all requests or questions from the RH Program during application review. 
 
  (b) To apply to operate CCare clinic(s), applicant agencies and their clinic(s) shall: 
 
- (A) Complete and submit to the RH Program a Certification Application for CCare Clinics and all supporting documents for clinics that individually meet the Certification Requirements; and 
+ (A) Complete and submit to the RH Program a CCare Certification Application and all supporting documents for clinics that individually meet the Certification Requirements; and 
 
  (B) Respond to all requests or questions from the RH Program during application review. 
 
  (c) To apply to operate AbortionCare clinic(s), applicant agencies and their clinic(s) shall: 
 
- (A) Complete and submit to the RH Program a Certification Application for AbortionCare Clinics and all supporting documents for clinics that individually meet the Certification Requirements; and 
+ (A) Complete and submit to the RH Program an AbortionCare Certification Application and all supporting documents for clinics that individually meet the Certification Requirements; and 
 
  (B) Respond to all requests or questions from the RH Program during application review. 
 
@@ -145,7 +147,7 @@
 
  (5) Application approval. 
 
- (a) Upon approval, the applicant agency will sign a MSA. Signing a MSA constitutes an agreement by the agency to comply with all applicable rules of the RH Program, the Health Systems Division, and federal and state laws and regulations. 
+ (a) Upon approval, the applicant agency will sign a medical services agreement (MSA). Signing a MSA constitutes an agreement by the agency to comply with all applicable rules of the RH Program, the Medicaid Division, and federal and state laws and regulations. 
 
  (b) The RH Program may require an on-site verification review within one year of approval. 
 
@@ -170,7 +172,6 @@
  (C) Sanctions detailed in OAR 333-004-3200 (Grounds for Agency Sanctions; Sanctions). 
 
  (8) If an agency does not apply for recertification or if recertification is denied, the agency’s MSA is terminated. 
-
  
  
  
@@ -188,8 +189,8 @@
  
  
  
- 
  PH 31-2026, amend filed 09/01/2026, effective 09/14/2026 
+ 
  
  
  
@@ -242,44 +243,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

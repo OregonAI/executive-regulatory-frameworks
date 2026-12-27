@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 01/27/2027. 
- 
- 
  
  
  
@@ -86,13 +83,16 @@
  Department of Human Services 
  Aging and People with Disabilities and Developmental Disabilities - Chapter 411 
  
- 
- 
- 
  Division 52 ADULT FOSTER HOMES FOR OLDER ADULTS OR ADULTS WITH PHYSICAL DISABILITIES - COMPLAINTS, INVESTIGATIONS, AND SANCTIONS 
- 411-052-0035 
- Sanctions - Denial, Revocation, or Non-Renewal of License 
  
+ 
+ 
+ 
+ 
+ 
+ 411-052-0035 
+ 
+ Sanctions - Denial, Revocation, or Non-Renewal of License 
  (1) The Department shall deny, revoke, or refuse to renew a license where the Department finds: 
 
  (a) There has been substantial non-compliance with these rules or where there is substantial non-compliance with local codes and ordinances or any other state or federal law or rule applicable to the health and safety of caring for residents in an AFH. 
@@ -166,7 +166,6 @@
  (7) If a license is denied or not renewed for any reason other than the results of a test or inspection, the applicant is entitled to a hearing if the applicant requests a hearing in writing within 60 calendar days from the date the notice was mailed. If no written request for a hearing is timely received, the Department shall issue a final order by default. The Department may designate its file as the record for purposes of default. 
 
  (8) If a license is revoked or not renewed, the Department may arrange for residents to move for their protection. 
-
  
  
  
@@ -177,6 +176,21 @@
  Statutes/Other Implemented:  ORS 124.050, 124.060, 124.075, 409.050, 410.070, 413.085, 443.001 - 443.004, 443.705 - 443.825, 443.875 & 443.991 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ APD 29-2026, amend filed 11/20/2026, effective 12/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -253,44 +267,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

@@ -79,19 +79,36 @@
  
  
  
- 
  Department of Corrections 
  Chapter 291 
  
  
- 
- 
- 
  Division 167 JAIL INSPECTIONS 
- 291-167-0010 
- Definitions 
  
- (1) Detainee: A person held with no criminal charges.  (2) Juvenile Detention Facility: A facility as described in ORS 419A.050 and 419A.052 and which includes local correctional facilities and lockups where juveniles are detained.  (3) Local Confinement Facility: Any facility operated by local government entity for the purpose of holding or lodging prisoners, detainees, or juveniles.  (4) Local Correctional Facility: A jail or prison for the reception and confinement of prisoners that is provided, maintained, and operated by a county or city and holds persons for more than 36 hours.  (5) Lockup: A facility for the temporary detention of arrested persons held up to 36 hours, excluding holidays, Saturdays and Sundays, but the period in lockup shall not exceed 96 hours after booking.  (6) Major Renovation: A plan to alter a local confinement facility to the extent that security, supervision of prisoners, or general operation is changed. Major renovation is the restructure, or adding to any portion of a building which is designed and used for confinement, that equals 50 percent of the total value of that area, or 50 percent of the total square feet of space.  (7) Prisoner: A person held with criminal charges or sentenced to the facility.  (8) Temporary Hold: A facility, the principal purpose of which is the temporary detention of a prisoner or detainee for four or less hours while awaiting court appearance or transportation to a local correctional facility. 
+ 
+ 
+ 
+ 
+ 
+ 291-167-0010 
+ 
+ Definitions
+ 
+ (1) Adult in Custody: For the purposes of these rules, a person held with criminal charges or sentenced to the facility. 
+
+ (2) Detainee: A person held with no criminal charges. 
+
+ (3) Juvenile Detention Facility: A facility as described in ORS 419A.050 and 419A.052 and which includes local correctional facilities and lockups where juveniles are detained. 
+
+ (4) Local Confinement Facility: Any facility operated by local government entity for the purpose of holding or lodging adults in custody, detainees, or juveniles. 
+
+ (5) Local Correctional Facility: A jail or prison for the reception and confinement of adults in custody that is provided, maintained, and operated by a county or city and holds people for more than 36 hours. 
+
+ (6) Lockup: A facility for the temporary detention of arrested persons held up to 36 hours, excluding holidays, Saturdays and Sundays, but the period in lockup shall not exceed 96 hours after booking. 
+
+ (7) Major Renovation: A plan to alter a local confinement facility to the extent that security, supervision of adults in custody, or general operation is changed. Major renovation is the restructuring or adding to any portion of a building which is designed and used for confinement, that equals 50 percent of the total value of that area, or 50 percent of the total square feet of space. 
+
+ (8) Temporary Hold: A facility, the principal purpose of which is the temporary detention of an adult in custody or detainee for four or less hours while awaiting court appearance or transportation to a local correctional facility. 
  
  
  
@@ -102,6 +119,21 @@
  Statutes/Other Implemented:  ORS 169.070 - 169.750, 179.040, 419A.052, 419A.061, 419B.180, 423.020, 423.030 & 423.075 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DOC 26-2026, amend filed 08/24/2026, effective 08/24/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -151,44 +183,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

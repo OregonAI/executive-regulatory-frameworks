@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 01/05/2027. 
- 
- 
  
  
  
@@ -86,13 +83,16 @@
  Chapter 813 
  
  
- 
- 
- 
  Division 410 MODERATE-INCOME REVOLVING LOAN PROGRAM 
- 813-410-0005 
- Purpose and Objectives 
  
+ 
+ 
+ 
+ 
+ 
+ 813-410-0005 
+ 
+ Purpose and Objectives 
  (1) The Moderate-Income Housing Revolving Loan (MIRL) program was established by Senate Bill 1537 in the 2024 Legislative Session. The program has allocated $55 million in General Fund resources to capitalize the Housing Project Revolving Loan Fund. The MIRL program is intended to support and expand local very low, low- and moderate-income housing production across the state through a revolving loan structure. 
 
  (2) The MIRL program is limited to the development of new housing, or conversions of non-residential structures to housing, for households earning 120 percent or less of the Area Median Income. Loans are repaid by either of the following:  
@@ -100,7 +100,6 @@
  (a) The improvements constituting the Eligible Housing Project will be exempt from property taxes through the duration of the loan term. In lieu of regular property tax payments on the improvements, the Developer / Fee Payer will pay a predetermined annual program fee until the loan is repaid or; 
 
  (b) Through an alternative funding source. 
-
  
  
  
@@ -111,6 +110,21 @@
  Statutes/Other Implemented:  SB 1537, (2024), Sections 24-36, SB 48 (2025), Section 9-23 & HB 4037 (2026), Section 1-11 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ OHCS 36-2026, amend filed 12/08/2026, effective 12/10/2026 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -187,44 +201,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

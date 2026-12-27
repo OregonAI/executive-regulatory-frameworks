@@ -80,17 +80,19 @@
  
  
  
- 
  Oregon Health Authority 
  Health Systems Division: Medical Assistance Programs - Chapter 410 
  
- 
- 
- 
  Division 120 MEDICAL ASSISTANCE PROGRAMS 
- 410-120-1560 
- Provider Appeals
  
+ 
+ 
+ 
+ 
+ 
+ 410-120-1560 
+ 
+ Provider Appeals
  
  (1) For purposes of Division provider appeal rules in chapter 410, division 120, the following terms and definitions are used: 
 
@@ -171,7 +173,6 @@
  (b) Eligibility for enrollment and for continued enrollment is based on compliance with applicable rules, the information submitted or required to be submitted with the application for enrollment and the enrollment agreement, and the documentation required to be produced or maintained in accordance with OAR 410-120-1360. 
 
  (9) Provider appeal proceedings, if any, shall be held in Salem, unless otherwise stipulated to by all parties and agreed to by the Division. 
-
  
  
  
@@ -182,6 +183,21 @@
  Statutes/Other Implemented:  ORS 413.042 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DMAP 56-2026, amend filed 12/16/2026, effective 01/01/2027 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -234,44 +250,6 @@ AFS 47-1982, f. 4-30-82, cert. ef. 5-1-82
  
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

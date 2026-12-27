@@ -80,31 +80,32 @@
  
  
  
- 
  Department of Transportation 
  Driver and Motor Vehicle Services Division - Chapter 735 
  
- 
- 
- 
  Division 150 VEHICLE DEALERS 
+ 
+ 
+ 
+ 
+ 
+ 
  735-150-0040 
- Designation of Dealers as Agents
  
- 
- (1) Persons issued a dealer certificate under ORS 822.020 and who meet the qualifications set forth in OAR 735-150-0039, are designated as DMV’s agent pursuant to ORS 802.031 and may perform the duties of an agent as identified in section (4) of this rule. 
+ Designation of Dealers as Agents 
+ (1) Persons issued a dealer certificate under ORS 822.020 and who meet the qualifications set forth in OAR 735-150-0039, are designated as DMV's agent pursuant to ORS 802.031 and may perform the duties of an agent as identified in section (4) of this rule. 
 
  (2) Snowmobile dealers and Class I, Class III and Class IV all-terrain vehicle dealers are designated as agents of DMV pursuant to ORS 802.031. 
 
- (3) DMV may impose sanctions against a dealer’s agent status as provided in OAR 735-150-0120. 
+ (3) DMV may impose sanctions against a dealer's agent status as provided in OAR 735-150-0120. 
 
  (4) An agent of DMV may: 
 
  (a) Prepare, submit, or prepare and submit documents and collect fees necessary to title and register vehicles they sell, as provided in OAR 735-150-0050; 
 
- (b) Participate in DMV’s Electronic Vehicle Registration (EVR) program if approved under OAR 735-150-0041; 
+ (b) Participate in DMV's Electronic Vehicle Registration (EVR) program if approved under OAR 735-150-0041; 
 
- (c) Perform vehicle identification number inspections on vehicles they sell, as provided in OAR 735-022-0070, when the vehicle has been registered or titled in another jurisdiction subject to the limitations of OAR 735-022-0070; 
+ (c) Perform Level 1 VIN inspections on vehicles they sell, as provided in OAR 735-022-0070, when the vehicle has been registered or titled in another jurisdiction subject to the limitations of OAR 735-022-0070; 
 
  (d) Issue temporary registration permits for unregistered vehicles they sell, as provided in ORS 803.625 and OAR 735-150-0060; 
 
@@ -116,9 +117,11 @@
 
  (B) May not issue more than two permits for the same motor vehicle; and 
 
- (C) Must require the person applying for the permit to submit proof that the vehicle is covered by an insurance policy that meets the requirements of ORS 806.080 and OAR 735-034-0010; and 
+ (C) Must require the person applying for the permit to submit proof that the vehicle is covered by an insurance policy that meets the requirements of ORS 806.080 and OAR 735-034-0010; 
 
- (g) Except as provided under section (9) of this rule, prepare, submit, or prepare and submit documents and collect fees for transfers of registration plates, for vehicles they sell, in accordance with OAR 735-150-0050. 
+ (g) Issue 30-day recreational vehicle trip permits for vehicles they sell, as provided in ORS 803.600 and OAR 735-150-0070, 735-150-0080, and 735-034-0010; and 
+
+ (h) Except as provided under section (9) of this rule, prepare, submit, or prepare and submit documents and collect fees for transfers of registration plates, for vehicles they sell, in accordance with OAR 735-150-0050. 
 
  (5) A dealer who, on behalf of a purchaser, prepared, submitted, or prepared and submitted documents and collected fees necessary to title and register a vehicle and who then receives from DMV the registration plates, stickers or temporary registration for the vehicle, must ensure delivery of the items obtained to the purchaser. Within five working days of receipt from DMV, the dealer must: 
 
@@ -128,14 +131,13 @@
 
  (c) Advise the purchaser the items are at the dealership and, if the purchaser agrees, arrange to have the items picked up at the dealership. 
 
- (6) The dealer must document in the dealer’s records the actions taken by the dealer to notify the purchaser or to deliver the registration plates, stickers and temporary registration. 
+ (6) The dealer must document in the dealer's records the actions taken by the dealer to notify the purchaser or to deliver the registration plates, stickers and temporary registration. 
 
  (7) No dealer may, as a result of a dispute between the purchaser and dealer or for any other reason, withhold registration plates or stickers or temporary registration from the purchaser. 
 
  (8) Designated agents must only charge title, registration or plate transfer fees in the amount authorized by Oregon Revised Statutes and Oregon Administrative Rule when collecting such fees on behalf of DMV. 
 
- (9) A dealer may not prepare, submit, or prepare and submit an application and collect fees for the transfer of plates under subsection (4)(g) of this rule if the dealer determines the plates the purchaser wants to transfer are not from a current issue of plates, are not customized plates described under ORS 805.240 or are not eligible for transfer under ORS 803.530. 
-
+ (9) A dealer may not prepare, submit, or prepare and submit an application and collect fees for the transfer of plates under subsection (4)(h) of this rule if the dealer determines the plates the purchaser wants to transfer are not from a current issue of plates, are not customized plates described under ORS 805.240 or are not eligible for transfer under ORS 803.530. 
  
  
  
@@ -146,6 +148,36 @@
  Statutes/Other Implemented:  ORS 802.031, 803.565, 803.600, 803.602, 803.645, 821.060, 821.080, 822.005 & 822.080 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DMV 36-2026, amend filed 12/10/2026, effective 12/10/2026 
+ 
+ 
+ 
+ 
+
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DMV 27-2026, amend filed 08/13/2026, effective 08/13/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -393,44 +425,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

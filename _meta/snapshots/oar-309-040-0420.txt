@@ -76,23 +76,23 @@
  
  
  
-   Temporary rule language in effect until 12/01/2026. 
- 
- 
  
  
  
  
  Oregon Health Authority 
- Health Systems Division: Behavioral Health Services - Chapter 309 
- 
- 
- 
+ Behavioral Health Services - Chapter 309 
  
  Division 40 ADULT FOSTER HOMES 
- 309-040-0420 
- Denial, Suspension, Revocation, or Refusal to Renew
  
+ 
+ 
+ 
+ 
+ 
+ 309-040-0420 
+ 
+ Denial, Suspension, Revocation, or Refusal to Renew
  
  (1) The Division must deny, revoke, or refuse to renew a license where it finds any of the following: 
 
@@ -112,9 +112,9 @@
 
  (A) Abuse, creating a threat to the health, safety, or well-being of residents; or 
 
- (B) Failure of the applicant or provider to possess the physical health, mental health, or good judgement or character deemed necessary by the division; 
+ (B) Failure of the applicant or provider to possess the physical or mental health and good judgement deemed necessary by the Division; 
 
- (h) The applicant or provider, including a board member or officer, has had a certificate or license to operate a foster home, assisted living facility or residential care facility  denied, suspended, revoked, or refusal to be renewed in this or any other state  more than three years from the present action, the applicant or provider is required to demonstrate to the Division by clear and convincing evidence, the applicant or provider: 
+ (h) The applicant or provider, including a board member or officer, has had a certificate or license to operate a foster home, assisted living facility or residential care facility denied, suspended, revoked, or refusal to be renewed in this or any other state more than three years from the present action, the applicant or provider is required to demonstrate to the Division by clear and convincing evidence, the applicant or provider: 
 
  (A) Does not pose a threat to resident; and 
 
@@ -178,10 +178,9 @@
 
  (5) A license subject to revocation or non-renewal remains valid during the administrative hearing process even if the hearing and final order are not issued after the expiration date of the license when a complete renewal application and fee has been submitted to the Division prior to the expiration of the current license. 
 
- (6) The applicant may appeal the denial of an application by submitting a request for reconsideration in writing to the Division within 14 calendar days from receipt of the denial notice. The Division must decide on the appeal within 30 days of receipt of the appeal.    
+ (6) The applicant may appeal the denial of an application by submitting a request for contested case hearing in writing to the Division within 21 calendar days from receipt of the denial notice. 
 
- (7) An applicant whose license has been revoked or voluntarily surrendered, following a receipt of Notice of Intent to Revoke or Notice of Intent to Not Renew from the Division, or whose application has been denied by the Division for reasons relating to, but not limited to, criminal convictions, civil proceedings against the applicant, or substantiated allegations of abuse by the applicant, may not be permitted to submit an application for one year from the date that the revocation, non-renewal, surrender, or denial is made final. A longer period may be specified in the order revoking or denying the license. 
-
+ (7) An applicant whose license has been revoked or voluntarily surrendered, following a receipt of Notice of Intent to Revoke, Notice of Intent to Not Renew or Notice of  Suspension from the Division, or whose application has been denied by the Division for reasons relating to, but not limited to, criminal convictions, civil proceedings against the applicant, or substantiated allegations of abuse by the applicant, may not be permitted to submit an application for one year from the date that the revocation, non-renewal, surrender, or denial is made final. A longer period may be specified in the order revoking or denying the license. 
  
  
  
@@ -192,6 +191,21 @@
  Statutes/Other Implemented:  ORS 443.705 - 443.825 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ BHS 26-2026, amend filed 11/04/2026, effective 11/04/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -349,44 +363,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

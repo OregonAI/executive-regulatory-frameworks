@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 12/27/2026. 
- 
- 
  
  
  
@@ -86,22 +83,24 @@
  Department of Consumer and Business Services 
  Building Codes Division - Chapter 918 
  
- 
- 
- 
  Division 674 PREFABRICATED CONSTRUCTION 
- 918-674-0650 
- Compliance and Right of Entry
  
+ 
+ 
+ 
+ 
+ 
+ 918-674-0650 
+ 
+ Compliance and Right of Entry
  
  (1) The division may conduct inspections at a manufacturer’s facility, at the building site or at the location where a business is registered with the division to receive services to verify compliance with division-approved plans or approvals, and these rules. 
 
  (2) Registration with the division in OAR 918-674-0520 constitutes an authorization for the division to inspect a manufacturing facility, business location, or a building site including, but not limited to, the product being produced or completed, the materials being used, the manufacturing processes and plans, reports and records directly related to manufacturing and inspecting. 
 
- (3) The division inspectors must be provided physical access by the manufacturer or business to all parts of the manufacturing facility or business location, products, materials and records. The manufacturer or business must provide steps, ladders, tie-offs and scaffolds in accordance with the regulations of the Oregon Occupational Safety and Health division to provide for the inspector’s safety. 
+ (3) The division inspectors must be provided physical access by the manufacturer or business to all parts of the manufacturing facility or business location, products, materials and records. The manufacturer or business must provide steps, ladders, tie-offs and scaffolds in accordance with the regulations of the Oregon Occupational Safety and Health Division to provide for the inspector’s safety. 
 
  (4) The division may revoke or suspend plan approval and deny use of division insignia for failure to comply with this rule. 
-
  
  
  
@@ -112,6 +111,21 @@
  Statutes/Other Implemented:  ORS 455.110 & ORS 455.705 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ BCD 15-2026, amend filed 09/30/2026, effective 10/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -165,44 +179,6 @@ DC 9-1982, f. & cert. ef. 3-1-82, Renumbered from 814-050-0115
  
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

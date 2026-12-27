@@ -30,7 +30,6 @@ maintainer: "@morficflux"
 relationships:
   implements: []
   implemented_by:
-    - oar-123-650-4100
     - oar-123-650-4400
     - oar-123-674-0200
     - oar-123-674-0300

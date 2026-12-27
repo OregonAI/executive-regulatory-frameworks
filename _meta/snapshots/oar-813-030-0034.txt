@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 01/08/2027. 
- 
- 
  
  
  
@@ -86,18 +83,22 @@
  Chapter 813 
  
  
- 
- 
- 
  Division 30 ELDERLY & DISABLED HOUSING PROGRAM 
+ 
+ 
+ 
+ 
+ 
+ 
  813-030-0034 
+ 
  Funding Availability
  
- 
  (1) The Department may from time to time make program funds available, as program loans or program contributions, for the construction, acquisition and/or rehabilitation, or other financing of elderly and disabled housing projects. 
-(2) Notwithstanding any other requirements in this OAR chapter 813, division 030, the Department may, as program funds are available, add funds to current fund delivery systems, solicit applications for the use of such funds, make funds available to applicants on a first come first reviewed basis, provide funding directly to applicants or deliver funds to applicants in any other method that is determined legal, reasonable and efficient by the Department.  
-(3) The Department shall evaluate applications received in accordance with program policies and priorities approved by the Department, and with applicable requirements in this OAR chapter 813, division 030. 
 
+ (2) The Department may, as program funds are available, add funds to current fund delivery systems, solicit applications for the use of such funds, make funds available to applicants on a first come first reviewed basis, provide funding directly to Borrowers or Program Beneficiaries deliver funds to Borrowers or Program Beneficiaries in any other method that is determined legal, reasonable and efficient by the Department.  
+
+ (3) The Department shall evaluate applications received in accordance with program policies and priorities approved by the Department, and with applicable requirements in this OAR chapter 813, division 030. 
  
  
  
@@ -108,6 +109,21 @@
  Statutes/Other Implemented:  ORS 90.800 - 90.840, 91.886, 456.515 -4 56.723, ORS 458.210 -458.650 & ORS 456.515 -456.547 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ OHCS 37-2026, amend filed 12/17/2026, effective 12/17/2026 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -160,44 +176,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

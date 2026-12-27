@@ -80,17 +80,21 @@
  
  
  
- 
  Department of Human Services 
  Self-Sufficiency Programs - Chapter 461 
  
- 
- 
- 
  Division 135 SPECIFIC PROGRAM REQUIREMENTS 
- 461-135-0930 
- Medical Coverage for Refugees; REFM
  
+ 
+ 
+ 
+ 
+ 
+ 461-135-0930 
+ 
+   Temporary rule language in effect until 12/31/2026. 
+ 
+ Medical Coverage for Refugees; REFM
  
  (1) Benefits in the Refugee Assistance Medical (REFM) program are the same medical coverage as any Medicaid or CHIP program, except the Qualified Medicare Beneficiaries (QMB) program. 
 
@@ -102,7 +106,7 @@
 
  (c) The individual had medical assistance established in another state based on refugee status granted by the United States Citizenship and Immigration Services, and: 
 
- (A) Moved to Oregon and is still within the individual’s first twelve months in the United States; and 
+ (A) Moved to Oregon and is still within the individual’s eligibility period as per OAR 461-135-0900(4); and 
 
  (B) Was found not eligible for any Medicaid or CHIP program other than the QMB program. 
 
@@ -114,12 +118,11 @@
 
  (6) When a newborn is born to a member of a REFM program benefit group (see OAR 461-110-0750): 
 
- (a) Members of the benefit group, may continue to receive REFM program benefits for the remainder of the twelve months, as stated in OAR 461-135-0900(4), if the member is determined ineligible for all Medicaid and CHIP programs. 
+ (a) Members of the benefit group  may continue to receive REFM program benefits for the remainder of the eligibility period, as stated in OAR 461-135-0900(4), if the member is determined ineligible for all Medicaid and CHIP programs. 
 
- (b) The newborn may receive REFM program benefits for the remainder of the twelve months of the benefit group , if the newborn is determined ineligible for all Medicaid and CHIP programs. 
+ (b) The newborn may receive REFM program benefits for the remainder of the eligibility period of the benefit group , as stated in OAR 461-135-0900(4), if the newborn is determined ineligible for all Medicaid and CHIP programs. 
 
  (7) To be eligible for the REFM program, an individual may not be enrolled in Medicare. 
-
  
  
  
@@ -130,6 +133,36 @@
  Statutes/Other Implemented:  411.060, 411.404, ORS 409.010 & 45 CFR 400 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ SSP 46-2026, amend filed 12/18/2026, effective 01/01/2027 
+ 
+ 
+ 
+ 
+
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ SSP 34-2026, temporary amend filed 08/11/2026, effective 08/12/2026 through 02/07/2027 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -401,44 +434,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

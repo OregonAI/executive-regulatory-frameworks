@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 02/21/2027. 
- 
- 
  
  
  
@@ -86,13 +83,18 @@
  Chapter 123 
  
  
- 
- 
- 
  Division 710 MICRO-ENTERPRISE TARIFF ADJUSTMENT GRANTS 
- 123-710-0040 
- Application Process 
  
+ 
+ 
+ 
+ 
+ 
+ 123-710-0040 
+ 
+   Temporary rule language in effect until 02/21/2027. 
+ 
+ Application Process 
  (1) The Department will only accept applications during the Application Period. The Department will announce the Application Period in advance of the opening date. Applications submitted after the close of the Application Period will not be accepted. 
 
  (2) An Authorized Representative for each Business applying for a grant must submit a complete application on the form provided by the Department during the Application Period. The application must identify the approximate number of customs entries or shipments to which the Attested Tariff Amount applies. As part of the application, Businesses will be required to certify the following: 
@@ -112,7 +114,6 @@
  (3) After the close of the Application Period, the Department will review all submitted applications for eligibility. Applications that are incomplete or not eligible will be rejected. The Department will notify rejected applicants. 
 
  (4) All complete and eligible applications will be entered into a lottery pool, which will be administered according to OAR 123-710-0050. 
-
  
  
  
@@ -130,53 +131,15 @@
  
  
  
- 
  OBDD 18-2026, temporary adopt filed 08/26/2026, effective 08/26/2026 through 02/21/2027 
  
  
  
  
-
-
- 
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
  
 
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
 
+ 
  
  
  

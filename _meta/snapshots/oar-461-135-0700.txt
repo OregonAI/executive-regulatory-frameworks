@@ -80,17 +80,19 @@
  
  
  
- 
  Department of Human Services 
  Self-Sufficiency Programs - Chapter 461 
  
- 
- 
- 
  Division 135 SPECIFIC PROGRAM REQUIREMENTS 
- 461-135-0700 
- Specific Requirements; General Assistance (GA) 
  
+ 
+ 
+ 
+ 
+ 
+ 461-135-0700 
+ 
+ Specific Requirements; General Assistance (GA) 
  
  (1) For purposes of this rule, referring to an individual’s housing circumstances as "homeless" means any of the following: 
 
@@ -169,7 +171,6 @@
  (4) If the Department determines that the individual no longer has an impairment that meets the criteria in OAR 461-125-0370, the individual is ineligible for GA. 
 
  (5) An individual found by the SSA not to meet disability criteria at the initial or reconsideration level may continue receiving GA benefits until a decision or a recommended decision is issued by an SSA administrative law judge at the hearing level, pursuant to 20 CFR §416.1453. 
-
  
  
  
@@ -180,6 +181,21 @@
  Statutes/Other Implemented:  ORS 411.710, OL 2016 ch 93, 20 CFR 416.310 & 20 CFR 416.1453 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ SSP 46-2026, amend filed 12/18/2026, effective 01/01/2027 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -508,44 +524,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

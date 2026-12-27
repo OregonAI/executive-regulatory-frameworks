@@ -80,25 +80,29 @@
  
  
  
- 
  Department of Energy 
  Energy Facility Siting Council - Chapter 345 
  
- 
- 
- 
  Division 60 TRANSPORTATION OF RADIOACTIVE MATERIAL 
+ 
+ 
+ 
+ 
+ 
+ 
  345-060-0004 
+ 
  Permits
  
+ Carriage by rail is not subject to 345-060-0004. 
  
- (1) Persons must obtain an “Oregon Radioactive Material Transport” (RAM) permit from the Oregon Department of Transportation (ODOT) Motor Carrier Transportation Division (MCTD) prior to transport in the State of Oregon of radioactive material that requires a placard on the vehicle according to 49 CFR 172, Subpart F in effect as of the date of this rule. 
+(1) Persons must obtain an “Oregon Radioactive Material Transport” (RAM) permit from the Oregon Department of Transportation (ODOT) Motor Carrier Transportation Division (MCTD) prior to transport in the State of Oregon of radioactive material that requires a placard according to 49 CFR 172, Subpart F in effect as of the date of this rule. 
 
  (2) A carrier shall submit a permit application annually to ODOT MCTD, 3930 Fairview Industrial Dr SE, Salem, OR 97302. A carrier applying for the first time shall submit the application at least 30 days prior to transporting any materials specified in section (1). 
 
  (3) ODOT may issue a permit on an emergency basis by telephone when the carrier cannot comply with the 30 day requirement of section (2) as a result of conditions beyond the carrier's control. A carrier acquiring a permit under this section shall provide the information contained in subsections (4)(a) through (d) and (f) of this rule and the name of its insurance company, policy number, minimum levels of coverage and date of policy expiration or verification of self insurance. 
 
- (4) In the permit application, the carrier shall include: 
+ (4) In the permit application, the motor carrier shall include: 
 
  (a) The name and address of the carrier; 
 
@@ -135,17 +139,31 @@
  (14) Failure to fill out an “Oregon Radioactive Materials Shipment Report” or omitting required information may subject the carrier to civil penalties as described in division 29 of this chapter. 
 
  (15) With prior approval of the Department, carriers that do not pass through an Oregon Port of Entry must self-report each individual shipment on a monthly basis, directly to the Department. 
-
  
  
  
  
- Statutory/Other Authority:  ORS 469.470 & 469.607 
+ Statutory/Other Authority:  ORS 469.470 & ORS 469.607 
  
  
- Statutes/Other Implemented:  ORS 469.603, 469.605, 469.607 & 469.615 
+ Statutes/Other Implemented:  ORS 469.603, ORS 469.605, ORS 469.607 & ORS 469.615 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ EFSC 9-2026, amend filed 08/25/2026, effective 08/25/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -190,44 +208,6 @@ EFSC 3-1982, f. & cert. ef. 3-8-82
  
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

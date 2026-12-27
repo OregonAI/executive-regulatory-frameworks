@@ -80,17 +80,21 @@
  
  
  
- 
  Department of Human Services 
  Self-Sufficiency Programs - Chapter 461 
  
- 
- 
- 
  Division 25 HEARINGS 
- 461-025-0311 
- Continuation of Benefits
  
+ 
+ 
+ 
+ 
+ 
+ 461-025-0311 
+ 
+   Temporary rule language in effect until 04/30/2027. 
+ 
+ Continuation of Benefits
  
  (1) This rule explains who may receive continuing benefits until a final order is issued in a contested case. 
 
@@ -104,8 +108,9 @@
 
  (4) In determining timeliness under section (2) of this rule, delay caused by circumstances beyond the control of the claimant  (see OAR 461-025-0305) is not counted. 
 
- (5) In the REF and REFM programs, individuals are not entitled to continuing benefits when the issue in question is regarding the termination of benefits because the eligibility time period imposed by OAR 461-135-0900 has been reached. 
+ (5) In the Refugee Assistance (REF) and Refugee Assistance Medical (REFM) programs, individuals are not entitled to continuing benefits when the issue in question is regarding the termination of benefits because the eligibility time period imposed by OAR 461-135-0900 has been reached. 
 
+ (6) For medical assistance, individuals are not entitled to continuing benefits when the issue in question is regarding the reduction or termination of benefits because of a change in federal or state law (see OAR 461-025-0310(13)). 
  
  
  
@@ -113,9 +118,24 @@
  Statutory/Other Authority:  ORS 409.010, 409.050, 411.060, 411.404, 411.408, 411.816, 412.014 & 412.049 
  
  
- Statutes/Other Implemented:  ORS 409.010, 411.060, 411.404, 411.408, 411.816, 412.014 & 412.049 
+ Statutes/Other Implemented:  ORS 409.010, 411.060, 411.404, 411.408, 411.816, 412.014, 412.049, 42 CFR 431.220 & 42 CFR 431.230 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ SSP 40-2026, temporary amend filed 11/02/2026, effective 11/02/2026 through 04/30/2027 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -255,44 +275,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

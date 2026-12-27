@@ -79,25 +79,26 @@
  
  
  
- 
  Department of Agriculture 
  Chapter 603 
  
  
- 
- 
- 
  Division 57 PESTICIDE CONTROL 
- 603-057-0315 
- Prohibited Acts
  
+ 
+ 
+ 
+ 
+ 
+ 603-057-0315 
+ 
+ Prohibited Acts
  
  (1) No landowner shall use, apply, or cause to be applied, either by ground or aerial equipment, 2,4-D in the formulations described in OAR 603-057-0301 within the area prescribed in 603-057-0305 or within the time period prescribed by 603-057-0310, without first having applied for and received a permit from the Department as provided in 603-057-0320. 
 
  (2) No commercial applicator, public applicator, noncommercial applicator, trainee as described in ORS 634.006, or pesticide operator shall use, apply, or cause to be applied, either by ground or aerial equipment, 2,4-D as prescribed in section (1) of this rule without first having received a copy of a valid permit from the landowner as provided in OAR 603-057-0320. 
 
  (3) No person shall violate the restrictions or conditions of a permit issued under OAR 603-057-0320. 
-
  
  
  
@@ -105,9 +106,24 @@
  Statutory/Other Authority:  ORS 561.190, 634.306 & 634.322 
  
  
- Statutes/Other Implemented:  634.306, 634.322 & HB 4062 (2022) 
+ Statutes/Other Implemented:  634.306, 634.322 & ORS 634 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DOA 126-2026, minor correction filed 11/30/2026, effective 11/30/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -136,44 +152,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

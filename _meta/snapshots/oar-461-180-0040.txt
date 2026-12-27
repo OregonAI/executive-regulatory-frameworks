@@ -80,27 +80,29 @@
  
  
  
- 
  Department of Human Services 
  Self-Sufficiency Programs - Chapter 461 
  
- 
- 
- 
  Division 180 EFFECTIVE DATES 
+ 
+ 
+ 
+ 
+ 
+ 
  461-180-0040 
+ 
  Effective Dates; Special and Service Needs
  
- 
- (1) The effective date for a special need is the later of the following: 
+ (1) The effective date for a special need payment is the later of the following: 
 
  (a) The date of request (see OAR 461-115-0030) for the special need item; or 
 
- (b) The effective date for OSIPM. 
+ (b) The effective date for Oregon Supplemental Income Program Medical (OSIPM). 
 
  (2) The effective date for in-home services (see OAR 411-030-0020) and independent choices program (ICP) benefits (see OAR 411-030-0020) is determined as follows: 
 
- (a) For individuals currently receiving Medicaid OHP Plus benefits, the effective date is the later of the following: 
+ (a) For individuals currently receiving Medicaid Oregon Health Plan (OHP) Plus benefits, the effective date is the later of the following: 
 
  (A) The date of request for in-home services or ICP. 
 
@@ -128,14 +130,41 @@
 
  (d) The expiration date of a disqualification period resulting from a transfer of assets (see OAR 461-140-0296). 
 
- (4) The effective date for a reduction or termination in services is the later of the following: 
+ (4) The effective date for a termination of services when the individual no longer meets level of care requirements as set forth in OAR division 411-015  is as follows: 
 
- (a) The end of the timely continuing benefit decision notice (see OAR 461-001-0000) notice period under OAR 461-175-0050; and 
+ (a) The end of the earliest homecare worker pay period that allows for timely notice under OAR 461-175-0050 for the following service types: 
 
- (b) The termination date of a service plan. 
+ (A) Except for Independent Choices Program services, in-home services provided under OAR division 411-030. 
 
- (5) The effective date for a reduction or termination of an on-going special need is the end of the timely continuing benefit decision notice, notice period under OAR 461-175-0050. 
+ (B) State Plan Personal Care Services provided under OAR division 411-034. 
 
+ (C) Oregon Project Independence Medicaid services provided under OAR division 411-016. 
+
+ (b) The end of the month subject to timely notice requirements under OAR 461-175-0050 for the following: 
+
+ (A) Title XIX services provided in a licensed community-based setting or Medicaid-certified nursing facility. 
+
+ (B) Services provided under the Program of All-Inclusive Care for the Elderly (PACE) under OAR division 411-045. 
+
+ (C) In-home services provided under the Independent Choices Program under OAR 411-030-0100. 
+
+ (5) The effective date for closing all service types when the sole reason for closure is that the individual is no longer eligible for OHP is the effective date of the medical closure subject to timely notice requirements under OAR 461-175-0050. 
+
+ (6) The effective date for closing services when a service recipient is disqualified for a transfer of assets (see OAR 461-140-0296) is the first day of the disqualification period subject to timely notice requirements under OAR 461-175-0050. 
+
+ (7) The effective date for a reduction in the level of services is the following: 
+
+ (a) The end of the earliest homecare worker pay period that allows for timely notice under OAR 461-175-0050 for the following service types: 
+
+ (A) Except for Independent Choices Program services, in-home services provided under OAR division 411-030. 
+
+ (B) State Plan Personal Care Services provided under OAR division 411-034. 
+
+ (C) Oregon Project Independence Medicaid services provided under OAR division 411-016. 
+
+ (b) The end of the month subject to timely notice requirements under OAR 461-175-0050 for home services provided under the Independent Choices Program under OAR 411-030-0100. 
+
+ (8) The effective date for a reduction or termination of an on-going special need is the end of the timely continuing benefit decision notice, notice period under OAR 461-175-0050. 
  
  
  
@@ -146,6 +175,21 @@
  Statutes/Other Implemented:  ORS 411.060, 409.010 & 411.404 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ SSP 35-2026, amend filed 09/28/2026, effective 10/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -264,44 +308,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

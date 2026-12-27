@@ -79,18 +79,20 @@
  
  
  
- 
  Board of Optometry 
  Chapter 852 
  
  
- 
- 
- 
  Division 10 GENERAL 
- 852-010-0022 
- Application for Endorsement Examination and Licensure
  
+ 
+ 
+ 
+ 
+ 
+ 852-010-0022 
+ 
+ Application for Endorsement or Alternative Pathway to Licensure
  
  (1) Each applicant must meet educational qualifications and must comply with the requirements of ORS 683.040 before the applicant is accepted for examination and licensure. 
 
@@ -104,20 +106,19 @@
 
  (c) Provide written confirmation from the licensing entity of each other state in which the applicant has ever been licensed that the applicant for licensure has not been sanctioned for violating the laws, rules or standards of ethics of that jurisdiction. The Board will accept electronic license verifications if the issuing entity provides complete license and discipline history in the electronic format. In addition, the Board will query the National Practitioner Data Bank for adverse actions on each person making an application for licensure; 
 
- (d) Verification of the passage of the examination of the National Board of Examiners in Optometry (NBEO) or its equivalent; 
+ (d) Verification of the passage of the examination of the National Board of Examiners in Optometry (NBEO) or its equivalent. This pathway is for licensees who didn't take the NBEO TMOD exam or passed it before 2002; 
 
  (e) Documentation of continuing optometric education as required in OAR 852 division 70; 
 
  (f) Receipt by the Board’s office of the application fee and background check fee as listed in OAR 852-010-0080 ; 
 
- (g) Proof of meeting the requirements of OAR 852 Division 80 — Pharmaceutical Agents, for licensure with the non-topical certification (AT) or non-topical certification with injections (ATI); and 
+ (g) Proof of completion of an Advanced Ocular Therapeutics course on or after 1/1/2003 with at least 20 hours of curriculum that is acceptable to the Board; and 
 
  (h) Satisfactory results of a criminal records background check as defined in OAR 852-050-0025. 
 
  (4) Any application received from an optometrist who has been sanctioned by revocation of license by another optometric licensing jurisdiction is individually reviewed and considered by the Board. 
 
- NOTE: Because of the unique scope of practice for Oregon optometric physicians, Oregon does not have reciprocity licensing agreements with any other state(s). 
-
+ [NOTE: Because of the unique scope of practice for Oregon optometric physicians, Oregon does not have reciprocity licensing agreements with any other state(s).] 
  
  
  
@@ -128,6 +129,21 @@
  Statutes/Other Implemented:  ORS 683.040, 683.060, 683.220, 683.270 & 182.466 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ OPT 3-2026, amend filed 11/12/2026, effective 11/12/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -183,44 +199,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

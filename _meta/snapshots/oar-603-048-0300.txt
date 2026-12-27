@@ -79,18 +79,22 @@
  
  
  
- 
  Department of Agriculture 
  Chapter 603 
  
  
- 
- 
- 
  Division 48 INDUSTRIAL HEMP 
- 603-048-0300 
- Agricultural Hemp Seed Producer License Application and Review 
  
+ 
+ 
+ 
+ 
+ 
+ 603-048-0300 
+ 
+   Temporary rule language in effect until 05/31/2027. 
+ 
+ Agricultural Hemp Seed Producer License Application and Review 
  (1) Only a grower licensed with the Department may produce agricultural hemp seed. Only a handler licensed with the Department may process agricultural hemp seed. An applicant may apply for a grower or handler license at the same time the applicant applies for a license as an agricultural hemp seed producer. 
 (2) A licensed grower or handler seeking to produce or process agricultural hemp seed must obtain an agricultural hemp seed producer license unless: 
 (a) A licensed grower retains agricultural hemp seed only for the purpose of personally propagating industrial hemp for the grower’s own use in future years; 
@@ -127,7 +131,7 @@
 (a) A person with a current valid license may apply for a renewal license by submitting a complete renewal application on a form provided by the Department. The renewal application must include: 
 (A) Updated contact information for the applicant and all key participants, as applicable if applicant is applying for a grower license; 
 (B) Any other information required by the Department. 
-(b) The Department must receive the complete renewal application described in OAR 603-048-0700 by no later than December 1 of the current license year. 
+(b) The Department must receive the complete renewal application described in OAR 603-048-0700 by no later than December 1 of the current license year, with temporary exception to 2026 renewals for the following 2027 license year, which shall be accepted no later than December 21, 2026. 
 (c) All application requirements for an initial license apply to a renewal application except as specifically identified in this rule. 
 (8) The Department, in its discretion, may require an inspection of the grow site prior to licensure. The inspection may include sampling for THC testing as described in ORS 571.281 or OAR 603-048-8010. 
 (9) Incomplete Applications. 
@@ -154,7 +158,6 @@
 (d) The Department must deny any industrial hemp seed producer application submitted by a person ineligible under this rule and shall revoke the license of a person who is ineligible under this rule. 
 (13) The Department may not issue a license to an applicant that is a legal entity required to be registered with the Oregon Secretary of State but does not have an active registration. 
 (14) The applicant or licensee has outstanding civil penalties and is not making payments consistent with a repayment plan agreed upon by the Department. 
-
  
  
  
@@ -165,6 +168,21 @@
  Statutes/Other Implemented:  ORS 571.260-571.348 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DOA 131-2026, temporary amend filed 12/03/2026, effective 12/03/2026 through 05/31/2027 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -391,44 +409,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

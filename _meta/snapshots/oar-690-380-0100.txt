@@ -79,18 +79,20 @@
  
  
  
- 
  Water Resources Department 
  Chapter 690 
  
  
- 
- 
- 
  Division 380 WATER RIGHT TRANSFERS 
- 690-380-0100 
- Definitions
  
+ 
+ 
+ 
+ 
+ 
+ 690-380-0100 
+ 
+ Definitions
  
  The definitions in this rule, along with the definitions in OAR 690-008-0001 and 690-300-0010, apply to the rules in OAR chapter 690, division 380. Where a term is defined in more than one rule, the definition in this rule applies. 
 
@@ -123,7 +125,6 @@
  (10) “Supplemental water right or permit” means an additional appropriation of water to make up a deficiency in supply from an existing water right. A supplemental water right or permit is used in conjunction with a primary water right. 
 
  (11) “Water right conveyance agreement” means a purchase and sale agreement, deed, or other document that has been recorded in the deed records by the relevant county describing land to which a water right is appurtenant and demonstrating that the interest in that land and the interest in the appurtenant water right have been separately conveyed. 
-
  
  
  
@@ -131,9 +132,24 @@
  Statutory/Other Authority:  ORS 536.025 & ORS 536.027 
  
  
- Statutes/Other Implemented:  ORS 540.510 - 540.532 & Or Laws 2025, ch 575 
+ Statutes/Other Implemented:  ORS 540.510 - 540.532, ORS 536.076, ORS 536.077 & ORS 540.520 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ WRD 77-2026, minor correction filed 08/12/2026, effective 08/12/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -240,44 +256,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

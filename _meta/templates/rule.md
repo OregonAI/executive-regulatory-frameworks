@@ -12,7 +12,7 @@ source_url: "https://secure.sos.state.or.us/oard/view.action?ruleNumber=XXX-XXX-
 source_format: html
 retrieved: YYYY-MM-DD
 source_sha256: "TODO"
-effective_date: YYYY-MM-DD              # from the rule's history (latest AON cert. ef. date)
+effective_date: YYYY-MM-DD              # date of the AON filing in force when the text was taken
 last_reviewed: null
 source_version: "AON e.g. DAS 8-2006, f. & cert. ef. 12-28-06"
 status: current

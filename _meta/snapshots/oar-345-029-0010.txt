@@ -80,21 +80,23 @@
  
  
  
- 
  Department of Energy 
  Energy Facility Siting Council - Chapter 345 
  
- 
- 
- 
  Division 29 NOTICE OF VIOLATION, CIVIL PENALTIES, REVOCATION OR SUSPENSION 
- 345-029-0010 
- Report by a Responsible Party
  
+ 
+ 
+ 
+ 
+ 
+ 345-029-0010 
+ 
+ Report by a Responsible Party
  
  The responsible party must make reports as specified in these rules and in the site certificate. Whenever a responsible party becomes aware of conditions or circumstances that may violate the terms or conditions of a site certificate, the terms or conditions of any order of the Council, or the terms or conditions of an order issued under OAR 345-027-0230, the responsible party must: 
 
- (1) As soon as reasonably possible, notify the Department of the conditions or circumstances that may constitute a violation, giving all pertinent facts including an estimate of how long the conditions or circumstances have existed, how long they are expected to continue before they can be corrected, and whether the conditions or circumstances were discovered as a result of a regularly scheduled compliance audit. 
+ (1) Within 72 hours after discovering the conditions or circumstances, notify the Department of the conditions or circumstances that may constitute a violation, giving all pertinent facts including an estimate of how long the conditions or circumstances have existed, how long they are expected to continue before they can be corrected, actions taken or to be taken to correct the potential violation and whether the conditions or circumstances were discovered as a result of a regularly scheduled compliance audit. 
 
  (2) As soon as reasonably possible, initiate and complete appropriate action to correct the conditions or circumstances and to minimize the possibility of recurrence. 
 
@@ -109,7 +111,6 @@
  (d) A description of actions taken or planned to minimize the possibility of recurrence; and 
 
  (e) For conditions or circumstances that may violate the terms or conditions of a site certificate, an assessment of the impact on the resources considered under the standards of divisions 22 and 24 of this chapter as a result of the reported conditions or circumstances. 
-
  
  
  
@@ -120,6 +121,21 @@
  Statutes/Other Implemented:  ORS 469.440 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ EFSC 12-2026, amend filed 11/30/2026, effective 11/30/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -196,44 +212,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

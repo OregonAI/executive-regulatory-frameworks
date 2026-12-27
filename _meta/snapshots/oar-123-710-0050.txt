@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 02/21/2027. 
- 
- 
  
  
  
@@ -86,13 +83,18 @@
  Chapter 123 
  
  
- 
- 
- 
  Division 710 MICRO-ENTERPRISE TARIFF ADJUSTMENT GRANTS 
- 123-710-0050 
- Grant Award Lottery Protocol 
  
+ 
+ 
+ 
+ 
+ 
+ 123-710-0050 
+ 
+   Temporary rule language in effect until 02/21/2027. 
+ 
+ Grant Award Lottery Protocol 
  (1) All eligible applicants will be assigned a unique identifier and entered into a randomized lottery. The order in which applications were received does not affect an applicant’s position in the lottery. 
 
  (2) The Department will conduct a single randomized drawing of all eligible applicants that produces a sequentially ranked list. The ranked list determines the order in which applicants are selected and processed for grant awards. 
@@ -128,7 +130,6 @@
  (8) If an applicant is disqualified, the unawarded amount remains in the available Program funds pool and the Department will advance to the next ranked applicant on the list. 
 
  (9) Applicants not reached before pool exhaustion under subsection (3) will be notified that Program funds have been exhausted. Non-selected applicants are not entitled to a grant and have no claim against remaining or returned funds. 
-
  
  
  
@@ -146,53 +147,17 @@
  
  
  
- 
  OBDD 18-2026, temporary adopt filed 08/26/2026, effective 08/26/2026 through 02/21/2027 
  
  
  
  
+ 
 
-
- 
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
 
  
  
  
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

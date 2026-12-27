@@ -80,28 +80,108 @@
  
  
  
- 
  Department of Human Services 
  Aging and People with Disabilities and Developmental Disabilities - Chapter 411 
  
- 
- 
- 
  Division 328 SUPPORTED LIVING PROGRAMS FOR ADULTS WITH INTELLECTUAL OR DEVELOPMENTAL DISABILITIES 
+ 
+ 
+ 
+ 
+ 
+ 
  411-328-0630 
- Medical Services 
  
- (1) The medical records for individuals must be kept confidential as described in OAR 411-323-0060.  (2) The provider must provide sufficient oversight and guidance to ensure that the health and medical needs of the individuals are adequately addressed.  (3) Written health and medical supports must be developed as required for an individual and integrated into a Transition Plan or ISP. The plan must be based on a functional needs assessment of the health and medically related support needs and preferences of the individual and updated annually or as significant changes occur.  (4) The provider must have and implement written policies and procedures that maintain and protect the physical health of individuals. The policies and procedures must address the following:  (a) Early detection and prevention of infectious disease;  (b) Emergency medical intervention;  (c) Treatment and documentation of illness and health care concerns; and  (d) Obtaining, administering, storing, and disposing of prescription and non-prescription drugs, including self-administration of medication.  (5) The provider must ensure an individual has a primary physician or health care provider whom the individual has chosen from among qualified providers.  (6) Provisions must be made for a secondary physician, health care provider, or clinic in the event of an emergency.  (7) The provider must ensure that an individual receives a medical evaluation by a qualified health care provider no fewer than every two years or as recommended by a health care provider. Evidence of the medical evaluation must be placed in the record for the individual and must address:  (a) Current health status;  (b) Changes in health status;  (c) Recommendations, if any, for further medical intervention;  (d) Any remedial and corrective action required and the date of action;  (e) Restrictions on activities due to medical limitations; and  (f) Prescribed medications, treatments, special diets, and therapies.  (8) The provider must monitor the health status and physical conditions of the individual and take action in a timely manner in response to identified changes or conditions that may lead to deterioration or harm.  (9) Before the entry of an individual, the provider must obtain the most complete medical profile available for the individual, including:  (a) The results of most recent physical exam;  (b) Results of any dental evaluation;  (c) A record of immunizations;  (d) A record of known communicable diseases and allergies; and  (e) A summary of the medical history of the individual, including chronic health concerns.  (10) The provider must ensure that all medications, treatments, and therapies:  (a) Have a written order or a copy of a written order signed by a physician or qualified health care provider before any medication, prescription, or non-prescription is administered to, or self-administered by, an individual unless otherwise indicated by an ISP team in the written health and medical support section of the ISP or Transition Plan for the individual; and  (b) Be followed per written orders.  (11) PRN (as needed) orders are not allowed for psychotropic medication.  (12) The drug regimen of an individual on prescription medication must be reviewed and evaluated by a physician or physician designee no less often than every 180 days unless otherwise indicated by an ISP team in the written health and medical support section of the ISP or Transition Plan for the individual.  (13) All prescribed medications and treatments must be self-administered unless contraindicated by an ISP team or physician. For an individual who requires assistance in the administration of his or her own medication, the following must be met:  (a) The ISP team must recommend that the individual receive assistance with taking his or her own medication;  (b) There must be a written training program for the self-administration of medication unless contraindicated by the ISP team; and  (c) There must be a written record of medications and treatments that documents that the orders of a physician are being followed.  (14) The ISP for an individual who independently self-administers medication must include a plan for the periodic monitoring or review of the self-administration of medication.  (15) The provider must assist an individual with the use of a prosthetic device as ordered. 
+ Medical Supports for Supported Living 
+ (1) A provider must have and implement policies and procedures that maintain and protect an individual’s physical health. The policies and procedures must address all of the following:  
+(a) Early detection and prevention of infectious disease.  
+(b) Emergency medical intervention.  
+(c) Treatment and documentation of illness and health care concerns.  
+(d) Obtaining, administering, storing, and disposing of prescription and non-prescription drugs, including self-administration of medication. 
+(e) Emergency medical procedures, including the handling of bodily fluids. 
+(f) Confidentiality of medical records. 
+(2) INDIVIDUAL HEALTH CARE. 
+(a) A provider must maintain a current health care record for each individual. The record must be available to staff and include all of the following: 
+(A) Health status as known.  
+(B) Observed changes in health status. 
+(C) Any remedial and corrective action required and when such actions were taken. 
+(D) A description of any known restrictions on activities due to medical limitations.  
+(E) Any health and medical support documents required to support an individual’s medical needs and risks. These documents must be provided to an individual’s case manager and updated at least annually or as changes occur. The supports must be developed consistent with the individual’s: 
+(i) Functional needs assessment;  
+(ii) ISP;  
+(iii) Known medical orders; and 
+(iv) Preferences. 
+(F) Current medical information, including all of the following: 
+(i) Primary and secondary health care providers. 
+(ii) Other known health care or behavioral health providers.  
+(iii) Prescribed medications, treatments, special diets, and therapies. 
+(iv) Evidence of the most recent medical evaluation, if required by subsection (b)(C) of this section. 
+(b) Unless otherwise directed by an ISP, a provider must ensure an individual has all of the following: 
+(A) Current primary health care provider whom the individual has chosen from among qualified providers. 
+(B) A secondary health care provider or clinic in the event of an emergency. 
+(C) Evidence of a medical evaluation by a qualified health care provider no fewer than every two years or as recommended by the health care provider. 
+(c) A provider must provide sufficient oversight and guidance to monitor an individual’s health status and physical conditions and take action in a timely manner in response to identified changes or conditions that may lead to deterioration or harm. 
+(3) MEDICATION MANAGEMENT.  
+(a) The support document for an individual who independently self-administers medication must include a plan for the provider’s periodic monitoring or review of the self-administration of medication. 
+(b) If providing support with medication management when an individual is unable to self-administer medications, a provider must:   
+(A) Have an individualized support document describing the supports with medication management to be delivered by the provider, including a record of staff trained on the support document.  
+(B) Have a medical order or copy of the medical order, prepared by a physician or qualified health care provider, before providing any support with prescription medication.  
+(C) Provide medication support consistent with the medical order.  
+(D) Distribute medications from containers labeled as specified per the medical orders.  
+(E) Store medications as prescribed.  
+(F) Secure medications consistent with an individual’s needs and support documents.  
+(G) Record medication administration on an individualized Medication Administration Record (MAR), including treatments and PRN, or "as needed", orders.  
+(H) Not distribute unused, discontinued, outdated, or recalled medication.  
+(I) Not provide support for PRN psychotropic medication, except: 
+(i) While an individual is receiving hospice care; or 
+(ii) When an individual self-administers the PRN medication without support or direction from the provider.  
+(J) Follow labeling instructions and record the purpose of use for any non-prescription medications. 
+(K) Not recommend or direct the use of any non-prescription medication. 
+(L) Record support provided for medications consistent with an individual’s ISP and support documents. 
+(c) When medication is administered by a provider, the provider must maintain a MAR. The MAR must include all of the following:   
+(A) The name of the individual.  
+(B) The brand name or generic name of the medication, including the prescribed dosage and frequency of administration as contained on the medical order and medication.  
+(C) The time and date of the administration of medication.  
+(D) The signature of the staff administering the medication.  
+(E) Method of administration of medication.  
+(F) Documentation of any known allergies or adverse reactions to a medication.  
+(G) Documentation and an explanation of why a PRN, or "as needed", medication was administered and the results of such administration.  
+(H) An explanation of any medication administration irregularity with documentation of a review by the provider’s executive director, or their designee.  
+(d) Provide safeguards to prevent adverse medication reactions including, but not limited to, all of the following:   
+(A) Maintaining information about the effects and side-effects of medications the provider has agreed to support.  
+(B) Communicating any concerns regarding any medication usage, effectiveness, or effects, to an individual or the individual's legal or designated representative (as applicable).  
+(C) Prohibiting the use of one individual's prescription medications by another individual or person.  
+(4) MEDICAL SUPPORTS 
+(a) Unless otherwise directed by an ISP, a provider must support medical treatments, health-related tasks, prosthetic devices, assistive devices, and special diets. When providing these supports, the provider must: 
+(A) Have an individualized support document describing the supports to be delivered by the provider, including a record of staff trained on the support document.  
+(B) Have a medical order or copy of the medical order prepared by a licensed health care provider. 
+(C) Maintain documentation of support as required by the support document. 
+(b) HEALTH-RELATED TASKS. Unless otherwise directed by an ISP, a provider must support all health-related tasks. If providing support for a health-related task, the provider must maintain evidence of training or delegation from a health care provider at least annually. 
  
  
  
  
- Statutory/Other Authority:  ORS 409.050 & 430.662 
+ Statutory/Other Authority:  ORS 409.050, 427.104 & 430.662 
  
  
- Statutes/Other Implemented:  ORS 430.610, 430.630 & 430.670 
+ Statutes/Other Implemented:  ORS 409.010, 427.007, 427.101, 427.104, 430.610 & 430.662 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ APD 23-2026, amend filed 08/21/2026, effective 09/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
 
@@ -233,44 +313,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

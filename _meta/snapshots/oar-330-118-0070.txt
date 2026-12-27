@@ -79,19 +79,32 @@
  
  
  
- 
  Department of Energy 
  Chapter 330 
  
  
- 
- 
- 
  Division 118 STATE AGENCY ENERGY SAVINGS PROGRAM 
- 330-118-0070 
- Retaining Fifty Percent of Net Savings 
  
- A state agency that implements a project in accordance with this rule may retain 50 percent of the net savings and maintain its baseline energy budget by:  (1) Prior to implementation of the project, the agency shall submit to the Budget and Management Division:  (a) Notification in writing of their intent to exercise their 50 percent savings option, pursuant to ORS 469.754; and  (b) Performance measures pertaining to the project.  (2) The agency shall send annual reports of monitored savings and net savings for the project to the Budget and Management Division by September 1 of each year.  (3) Upon Budget and Management Division approval, the agency shall transfer from its operations account half the amount of the accrued net savings to the revolving fund. The balance shall be transferred to the State’s General Fund. 
+ 
+ 
+ 
+ 
+ 
+ 330-118-0070 
+ 
+ Retaining Net Savings
+ 
+ A state agency that implements a project in accordance with this rule may retain 100 percent of the net savings and maintain its baseline energy budget by: 
+
+ (1) Prior to implementation of the project, the agency shall submit to the Department: 
+
+ (a) Notification in writing or on website portal of their intent to exercise their 100 percent savings option, pursuant to ORS 469.754; and 
+
+ (b) Performance measures pertaining to the project. 
+
+ (2) The agency shall send annual reports of monitored savings and net savings for the project to the Department by September 1 of each year. 
+
+ (3) Upon approval by the Chief Financial Office, the agency shall transfer the amount of the accrued net savings from its operations account to the revolving fund. 
  
  
  
@@ -99,9 +112,24 @@
  Statutory/Other Authority:  ORS 469.752 - 469.756 
  
  
- Statutes/Other Implemented:  ORS 469.752 - 469.756 
+ Statutes/Other Implemented:  ORS 469.752 - 469.756 & Oregon Laws 2023 Chapter 442 (HB 3409) 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DOE 2-2026, amend filed 10/22/2026, effective 10/23/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -115,44 +143,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

@@ -79,20 +79,22 @@
  
  
  
- 
  Board of Nursing 
  Chapter 851 
  
  
- 
- 
- 
  Division 31 LICENSE REQUIREMENTS FOR NURSES 
+ 
+ 
+ 
+ 
+ 
+ 
  851-031-0006 
- Initial Licensure by Examination – Practical Nurse (PN) and Registered Nurse (RN)
  
+ Initial Licensure by Examination – Practical Nurse and Registered Nurse
  
- (1) An individual may apply for an initial PN license or RN license by submitting a completed application, which includes: 
+ (1) An individual may apply for an initial Practical Nurse (PN) license or Registered Nurse (RN) license by submitting a completed application, which includes: 
 
  (a) The Board’s initial application by examination form; 
 
@@ -100,21 +102,21 @@
 
  (c) Confirmation of graduation from a nursing education program as defined in section (2) of this rule; 
 
- (d) Proof of passing the NCLEX®-PN or NCLEX®-RN depending on the level of licensure sought; and 
+ (d) Proof of passing the NCLEX®-PN or NCLEX®-RN depending on the license type sought; and 
 
  (e) Completion of a national fingerprint-based criminal background check as defined in OAR 851-001-0115. 
 
  (2) Confirmation of graduation from a nursing education program includes: 
 
- (a) For graduates of Oregon nursing education programs, verification of graduation by the nursing program administrator. 
+ (a) Affidavit of graduation by the nursing program administrator of an Oregon nursing education program; or 
 
- (b) For graduates of non-Oregon nursing education programs that have an NCLEX® code: 
+ (b)  An official transcript that includes the degree, diploma or certificate awarded, the graduation date, and documentation of a clinical component as defined in OAR Chapter 851 Division 6;  
 
- (A) An official transcript that includes the degree, diploma or certificate awarded, the graduation date, and documentation of a clinical component as defined in OAR Chapter 851 Division 6; and 
+ (A) The nursing program must be approved by the appropriate regulatory body. 
 
- (B) Verification that the nursing education program is approved by the appropriate regulatory body. 
+ (B) If education records no longer exist, verification from the jurisdiction in which the program was located confirming the program was approved at the time of graduation and the applicant graduated; or 
 
- (c) For graduates of international nursing education programs that do not have an NCLEX® code, a credential evaluation that includes: 
+ (c) A credential evaluation for graduates of international nursing education programs that do not have an NCLEX code, which includes: 
 
  (A) Confirmation of completion of a nursing education program approved by the appropriate regulatory body; 
 
@@ -122,7 +124,9 @@
 
  (C) Verification that the education is comparable to an Oregon nursing education program; and 
 
- (D) If available, licensure details from the issuing authority. 
+ (D) If available, licensure details from the issuing authority; or 
+
+ (d) A Joint Services transcript with evidence of completion of a U.S. military practical nursing educaiton program, Air Force 4N051 5 skill level or Army 68WM6. 
 
  (3) An applicant may attempt to pass the NCLEX® four times. After four attempts each subsequent attempt requires a completed retake application, which includes: 
 
@@ -135,7 +139,6 @@
  (d) An individualized study plan that addresses specific content for areas not passed based on the most recent candidate performance report and study methods, such as self-study, tutors, or study groups. 
 
  (4) Incomplete applications expire 12 months from the initial submission date. 
-
  
  
  
@@ -146,6 +149,21 @@
  Statutes/Other Implemented:  ORS 676.850, ORS 678.040, ORS 678.050, ORS 678.101, ORS 678.111, ORS 678.150 & ORS 678.415 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ BN 4-2026, amend filed 08/21/2026, effective 09/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -315,44 +333,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

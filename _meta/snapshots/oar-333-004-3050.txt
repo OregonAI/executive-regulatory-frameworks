@@ -80,20 +80,22 @@
  
  
  
- 
  Oregon Health Authority 
  Public Health Division - Chapter 333 
  
- 
- 
- 
  Division 4 OREGON REPRODUCTIVE HEALTH PROGRAM 
- 333-004-3050 
- Agency Termination 
  
+ 
+ 
+ 
+ 
+ 
+ 333-004-3050 
+ 
+ Agency Termination 
  (1) Agency initiated termination. An agency may terminate certification. To terminate certification, the agency must 
 
- (a) Submit written notice to the RH Program by secure electronic mail to rh.program@oha.oregon.gov 30 calendar days prior to the termination effective date. 
+ (a) Submit written notice to the Reproductive Health Program (RH Program) by secure electronic mail to rh.program@oha.oregon.gov 30 calendar days prior to the termination effective date. 
 
  (A) The notice shall specify the termination effective date and plans for notifying and referring clients to other certified RHCare, CCare or AbortionCare clinics. This plan shall outline mechanisms used to notify clients and efforts to ensure coordination of care for clients. 
 
@@ -111,14 +113,13 @@
 
  (C) Sanctions as described in OAR 333-004-3200 (Grounds for Agency Sanctions; Sanctions). 
 
- (b) The RH Program will notify an agency that it or its clinic(s)’ certification will be terminated via a written notice by certified mail, return-receipt requested. 
+ (b) The RH Program will notify an agency that it or its clinic(s’) certification will be terminated via a written notice sent via electronic mail to the agency’s Authorized Official as identified on the agency’s certification or recertification documentation, whichever is most recent. 
 
- (c) The termination effective date shall be 30 calendar days from the date the notice was mailed. 
+ (c) The termination effective date shall be 30 calendar days from the date the notice was sent via electronic mail. 
 
  (d) Agencies that have been terminated due to OAR 333-004-3050(2)(a)(A) or (C) may not apply for certification for two years after termination. 
 
  (e) Termination notices will follow ORS chapter 183. 
-
  
  
  
@@ -136,8 +137,8 @@
  
  
  
- 
  PH 31-2026, amend filed 09/01/2026, effective 09/14/2026 
+ 
  
  
  
@@ -190,44 +191,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

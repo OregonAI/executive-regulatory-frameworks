@@ -79,30 +79,32 @@
  
  
  
- 
  Department of Environmental Quality 
  Chapter 340 
  
  
- 
- 
- 
  Division 208 VISIBLE EMISSIONS AND NUISANCE REQUIREMENTS 
- 340-208-0110 
- Visible Air Contaminant Limitations
  
+ 
+ 
+ 
+ 
+ 
+ 340-208-0110 
+ 
+ Visible Air Contaminant Limitations
  
  (1) The emissions standards in this rule do not apply to: 
 
  (a) Fugitive emissions from a source or part of a source; or 
 
- (b) Recovery furnaces regulated under OAR chapter 340, division 234. 
+ (b) Recovery furnaces and veneer dryers regulated under OAR chapter 340, division 234. 
 
  (2) The visible emissions standards in this rule are based on the average of 24 consecutive observations recorded at 15-second intervals, or more frequently as allowed under subsection (b), which comprise a six-minute block. Six-minute blocks need not be consecutive in time and in no case may two blocks overlap. For each set of 24 observations, the six-minute block average is calculated by summing the opacity of the 24 observations and dividing the sum by 24. Six-minute block averages are measured by: 
 
  (a) EPA Method 9; 
 
- (b) A continuous opacity monitoring system (COMS) installed and operated in accordance with the DEQ Continuous Monitoring Manual or 40 C.F.R. part 60 [NOTE: DEQ manual is published with OAR 340-200-0035]; or 
+ (b) A continuous opacity monitoring system (COMS) installed and operated in accordance with the DEQ Continuous Monitoring Manual or 40 CFR part 60 [NOTE: DEQ manual is published with OAR 340-200-0035]; or 
 
  (c) An alternative monitoring method approved by DEQ that is equivalent to EPA Method 9. 
 
@@ -112,7 +114,7 @@
 
  (c) For wood-fired boilers installed, constructed or last modified prior to June 1, 1970: 
 
- (A) Visible emissions may equal or exceed an average of 20 percent opacity but may not equal or exceed 40 percent opacity, as the average of all six-minute blocks during grate cleaning operations provided the grate cleaning is performed in accordance with a grate cleaning plan approved by DEQ; or 
+ (A) Visible emissions may equal or exceed an average of 20 percent opacity but may not equal or exceed 40 percent opacity, as the average of all six-minute blocks during grate cle aning operations provided the grate cleaning is performed in accordance with a grate cleaning plan approved by DEQ; or 
 
  (B) DEQ may approve, at the owner’s or operator’s request, a boiler specific limit greater than an average of 20 percent opacity, but not to equal or exceed an average of 40 percent opacity, based on the opacity measured during a source test that demonstrates compliance with OAR 340-228-0210(2)(d) and: 
 
@@ -126,16 +128,10 @@
 
  (v) If an alternative limit is established in accordance with this paragraph, the exception provided in paragraph (A) does not apply. 
 
- [NOTE: This rule is included in the State of Oregon Clean Air Act Implementation Plan that EQC adopted under OAR 340-200-0040.] 
-
- [NOTE: View a PDF of referenced EPA Method by clicking on "Tables" link below.] 
-
+ [NOTE: This rule is included in the State of Oregon Clean Air Act Implementation Plan that EQC adopted under OAR 340-200-0040.  View a PDF of referenced EPA Method by clicking on "Tables" link below.] 
  
  
- 
- 
- 
- [ED. NOTE: To view attachments referenced in rule text, click here for PDF copy.] 
+ [ED. NOTE: To view attachments referenced in rule text, click here to view rule.] 
  
  
  
@@ -145,6 +141,21 @@
  Statutes/Other Implemented:  ORS 468A.025 & 468A.035 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DEQ 12-2026, amend filed 10/13/2026, effective 10/14/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -275,44 +286,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

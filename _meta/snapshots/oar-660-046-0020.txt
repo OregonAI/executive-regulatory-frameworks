@@ -79,31 +79,43 @@
  
  
  
- 
  Land Conservation and Development Department 
  Chapter 660 
  
  
- 
- 
- 
  Division 46 Middle Housing in Medium and Large Cities 
- 660-046-0020 
- Definitions 
  
- As used in this division, the definitions in ORS 197.015 and ORS 197.758 apply, unless the context requires otherwise.  In addition, the following definitions apply: 
+ 
+ 
+ 
+ 
+ 
+ 660-046-0020 
+ 
+ Definitions 
+ As used in this division, the definitions in ORS 197.015 and ORS 197A.420 apply, unless the context requires otherwise.  In addition, the following definitions apply: 
 
- (1) “A Local Government That Has Not Acted” means a Medium or Large City that has not adopted acknowledged land use regulations that are in compliance with ORS 197.758 and this division. 
+ (1) “A Local Government That Has Not Acted” means a Medium or Large City that has not adopted acknowledged land use regulations that are in compliance with ORS 197A.420 and this division. 
 
- (2) “Cottage Cluster” means a grouping of no fewer than four detached dwelling units per acre with a footprint of less than 900 square feet each that includes a common courtyard. A Medium or Large City may allow Cottage Cluster units to be located on a single Lot or Parcel, or on individual Lots or Parcels. 
+ (2) “Cottage Cluster” means a grouping of dwelling units that: 
+
+ (a) Are attached in subgroupings of up to four units or detached in any configuration;  
+
+ (b) Have a common courtyard; and  
+
+ (c) Have an average floor area of up to 1,400 square feet; 
+
+ (A) To be calculated excluding porches, carports, and garages; and  
+
+ (B) Nothing in this subsection prohibits a local government from regulating renovations, remodels, additions, or nonconforming uses after development occurs. 
 
  (3) “Department” means the Department of Land Conservation and Development. 
 
  (4) “Design Standard” means a standard related to the arrangement, orientation, materials, appearance, articulation, or aesthetic of features on a dwelling unit or accessory elements on a site. Design standards include, but are not limited to, standards that regulate entry and dwelling orientation, façade materials and appearance, window coverage, driveways, parking configuration, pedestrian access, screening, landscaping, and private, open, shared, community, or courtyard spaces. 
 
- (5) “Detached single-family dwelling” means a detached structure on a Lot or Parcel that is comprised of a single dwelling unit. 
+ (5) “Detached single-unit dwelling” means a detached structure on a Lot or Parcel that is comprised of a single dwelling unit. 
 
- (6) “Duplex” means two attached dwelling units on a Lot or Parcel. A Medium or Large City may define a Duplex to include two detached dwelling units on a Lot or Parcel. 
+ (6) “Duplex” has the same meaning as provided in ORS 197A.420(1)(d)  
 
  (7) “Goal Protected Lands” means lands protected or designated pursuant to any one of the following statewide planning goals: 
 
@@ -123,7 +135,11 @@
 
  (h) Goal 18 Beaches and Dunes. 
 
- (8) “Large City” means a city with a certified Portland State University Population Research Center estimated population of 25,000 or more or a city with a population over 1,000 within a metropolitan service district. A Large City includes unincorporated areas of counties within a metropolitan service district that are provided with sufficient urban services as defined in ORS 195.065. Sufficient urban services means areas that are within an urban service district boundary. 
+ (8) “Large City” means a city with a certified Portland State University Population Research Center estimated population of 25,000 or more, or a city with a population over 1,000 within Metro. A Large City includes: 
+
+ (a) Regardless of size, any city within Tillamook County and the communities of Barview/Twin Rocks/Watseco, Cloverdale, Hebo, Neahkahnie, Neskowin, Netarts, Oceanside and Pacific City/Woods; and 
+
+ (b) Urban unincorporated lands as defined in ORS 197A.015(12) of a county. 
 
  (9) “Lot or Parcel” means any legally created unit of land. 
 
@@ -135,13 +151,13 @@
 
  (c) Added to the Large City’s urban growth boundary after January 1, 2021 for which the Large City proposes to adopt, by resolution or ordinance, a master plan or a plan that functions in the same manner as a master plan. 
 
- (11) “Medium City” means a city with a certified Portland State University Population Research Center estimated population more than 10,000 and less than 25,000 and not within a metropolitan service district. 
+ (11) “Medium City” means a city with a certified Portland State University Population Research Center estimated population more than 2,500 and less than 25,000 and not within Metro. 
 
- (12) “Middle Housing” means Duplexes, Triplexes, Quadplexes, Cottage Clusters, and Townhouses. 
+ (12) “Middle Housing” has the same meaning as provided in ORS 197A.420(1)(e). 
 
  (13) “Model Code” means the applicable Model Code developed by the Department and contained in the exhibits in OAR 660-046-0010(4). 
 
- (14) “Quadplex” means four attached dwelling units on a Lot or Parcel. A Large City may define a Quadplex to include any configuration of four detached or attached dwelling units on one Lot or Parcel. 
+ (14) “Quadplex” has the same meaning as provided in ORS 197A.420(1)(g). 
 
  (15) “Siting Standard” means a standard related to the position, bulk, scale, or form of a structure or a standard that makes land suitable for development. Siting standards include, but are not limited to, standards that regulate perimeter setbacks, dimensions, bulk, scale, coverage, minimum and maximum parking requirements, utilities, and public facilities. 
 
@@ -155,14 +171,13 @@
 
  (d) Storm drainage facilities capable of meeting established service levels for storm drainage. 
 
- (17) “Townhouse” means a dwelling unit that is part of a row of two or more attached dwelling units, where each unit is located on an individual Lot or Parcel and shares at least one common wall with an adjacent dwelling unit. 
+ (17) “Townhouse” has the same meaning as provided in ORS 197A.420(1)(h). 
 
  (18) “Townhouse Project” means one or more townhouse structures constructed, or proposed to be constructed, together with the development site where the land has been divided, or is proposed to be divided, to reflect the Townhouse property lines and the any commonly owned property. 
 
- (19) “Triplex” means three attached dwelling units on a Lot or Parcel. A Large City may define a Triplex to include any configuration of three detached or attached dwelling units on one Lot or Parcel. 
+ (19) “Triplex” has the same meaning as provided in ORS 197A.420(1)(i). 
 
- (20) “Zoned for Residential Use” means a zoning district in which residential dwellings are the primary use and which implements a residential comprehensive plan map designation. 
-
+ (20) “Zoned for Residential Use” has the same meaning as provided in ORS 197A.420(1)(j). 
  
  
  
@@ -170,9 +185,54 @@
  Statutory/Other Authority:  ORS 197.040 
  
  
- Statutes/Other Implemented:  ORS 197.758 
+ Statutes/Other Implemented:  ORS 197A.420 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ LCDD 17-2026, amend filed 12/23/2026, effective 12/31/2026 
+ 
+ 
+ 
+ 
+
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ LCDD 14-2026, amend filed 11/12/2026, effective 11/17/2026 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ LCDD 11-2026, amend filed 09/08/2026, effective 09/14/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -204,44 +264,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

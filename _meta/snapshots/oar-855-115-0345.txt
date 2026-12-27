@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 02/09/2027. 
- 
- 
  
  
  
@@ -86,13 +83,16 @@
  Chapter 855 
  
  
- 
- 
- 
  Division 115 PHARMACISTS 
- 855-115-0345 
- Services: Prescribing Pursuant to - Protocol 
  
+ 
+ 
+ 
+ 
+ 
+ 855-115-0345 
+ 
+ Services: Prescribing Pursuant to - Protocol 
  A Pharmacist may prescribe, according to OAR 855-115-0330 and OAR 855-115-0335, FDA-approved drugs and devices pursuant to a Protocol. Protocols in their entirety are adopted by the board by this rule pursuant to the respective effective date referenced and can be found on the board website at https://www.oregon.gov/pharmacy/Pages/PFAC.aspx. Pharmacists can prescribe pursuant to the protocols listed below. 
 
  (1) Continuation of Therapy Protocol including emergency refills of insulin (v. 02/2026). 
@@ -137,22 +137,21 @@
 
  (4) Vaccine Protocols: 
 
- (a) Vaccination Protocol for Adults 18 Years of Age and Older (v. 01/2026); 
+ (a) Vaccination Protocol for Adults 18 Years of Age and Older (v. 09/2026); 
 
- (b) Vaccination Protocol for Ages 7 through 17 Years (v. 01/2026); and 
+ (b) Vaccination Protocol for Ages 7 through 17 Years (v. 09/2026); and 
 
- (c) Vaccination Protocol for Managing Adverse Reactions (v. 08/2025). 
+ (c) Vaccination Protocol for Managing Adverse Reactions (v. 09/2026). 
 
  (5) Board Excluded Vaccine Protocols: 
 
- (a) Coronavirus 19 (v. 01/2026); 
+ (a) Coronavirus 19 (v. 09/2026); 
 
- (b) Influenza (v. 08/2026); and 
+ (b) Influenza (v. 09/2026); and 
 
- (c) Respiratory Syncytial Virus (v. 08/2026).  
+ (c) Respiratory Syncytial Virus (v. 09/2026).  
 
  [Publications: Publications referenced are available from the agency.] 
-
  
  
  
@@ -171,7 +170,37 @@
  
  
  
+ BP 25-2026, amend filed 12/16/2026, effective 12/16/2026 
+ 
+ 
+ 
+ 
+
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ BP 18-2026, temporary amend filed 09/22/2026, effective 09/22/2026 through 02/09/2027 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
  BP 17-2026, temporary amend filed 08/14/2026, effective 08/14/2026 through 02/09/2027 
+ 
  
  
  
@@ -449,44 +478,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

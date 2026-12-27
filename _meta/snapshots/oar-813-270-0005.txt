@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 12/14/2026. 
- 
- 
  
  
  
@@ -86,15 +83,17 @@
  Chapter 813 
  
  
- 
- 
- 
  Division 270 OREGON REHOUSING INITIATIVE (ORI) 
- 813-270-0005 
- Purpose and Objectives 
  
+ 
+ 
+ 
+ 
+ 
+ 813-270-0005 
+ 
+ Purpose and Objectives 
  The purpose of OAR chapter 813, division 270 of the administrative rules is to implement the Oregon Rehousing Initiative (ORI). Funding for ORI comes from Legislatively allocated state general funds. Oregon Housing and Community Services (OHCS) is designated as the state agency responsible for administering state and federal antipoverty programs in Oregon. The purpose of ORI is to provide rehousing and related supportive services for homeless households. 
-
  
  
  
@@ -105,6 +104,21 @@
  Statutes/Other Implemented:  ORS 458.390, 458.392 & 456.561 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ OHCS 30-2026, amend filed 09/24/2026, effective 09/24/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -136,44 +150,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

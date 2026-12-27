@@ -80,17 +80,19 @@
  
  
  
- 
  Oregon Health Authority 
  Health Systems Division: Medical Assistance Programs - Chapter 410 
  
- 
- 
- 
  Division 120 MEDICAL ASSISTANCE PROGRAMS 
- 410-120-0045 
- Applications for Medical Assistance at Provider Locations
  
+ 
+ 
+ 
+ 
+ 
+ 410-120-0045 
+ 
+ Applications for Medical Assistance at Provider Locations
  
  (1) The Oregon Health Authority (Authority) allows Division enrolled providers the opportunity to assist applicants applying for public and private health coverage offered through the Authority and the Oregon Health Insurance Exchange (OHIX, as defined in ORS 741.300(6)). To apply for this opportunity, providers fill out and submit form OHA 3128, Application Assistance by Provider Staff or “addendum”; this is an addendum to the provider’s agreement to provide Medicaid reimbursed services. Once the provider is determined certified by the Oregon Health Authority to provide application assistance, providers shall receive an approval letter, requirements for assister certification, training requirements, and other information. 
 
@@ -151,7 +153,6 @@
  (9) The Oregon Health Authority shall provide all necessary forms and applications as referenced above at no cost to the site. There are no monetary provisions in this rule for any payment for the performance of work by the site, except for those costs provided under OAR 410-147-0400 and 410-146-0460, because there is compensation for Out stationed Outreach Worker (OSOW) activities outlined in OAR 410-147-0400 for FQHCs and RHCs and OAR 410-146-0460 for Indian Health Care Providers (IHCPs). The Authority does not guarantee a particular volume of business under these rules. 
 
  (10) The provider may terminate enrollment at any time as outlined in OAR 410-120-1260(15). 
-
  
  
  
@@ -162,6 +163,21 @@
  Statutes/Other Implemented:  ORS 414.041 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DMAP 56-2026, amend filed 12/16/2026, effective 01/01/2027 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -271,44 +287,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

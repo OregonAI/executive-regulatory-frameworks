@@ -79,24 +79,26 @@
  
  
  
- 
  Oregon State Marine Board 
  Chapter 250 
  
  
- 
- 
- 
  Division 15 OCEAN CHARTER VESSELS 
- 250-015-0010 
- Equipment Requirements for Charter Boats and Charter Guides
  
+ 
+ 
+ 
+ 
+ 
+ 250-015-0010 
+ 
+ Equipment Requirements for Charter Boats and Charter Guides
  
  (1) The following requirements apply to Charter Boats operating on US navigable waters: 
 
  (a) Navigation Lights as prescribed in Title 33 CFR 83.20 – 83.31 of the Code of Federal Regulations (CFR), effective 01/01/2016. 
 
- (b) Personal Flotation Devices as prescribed in Title 46 CFR 180.71 – 180.72, effective 01/01/2016. 
+ (b) Personal Flotation Devices as prescribed in Title 46 CFR 180.71 – 180.72, effective 01/06/2025. 
 
  (c) Life Jacket Lights as prescribed in Title 46 CFR 180.75, effective 01/01/2016. 
 
@@ -108,7 +110,7 @@
 
  (g) Survival Craft as prescribed in Title 46 CFR 180.200, effective 01/01/2016. 
 
- (h) Life Saving Equipment Markings as prescribed in Title 46 CFR 185.604, effective 01/01/2016. 
+ (h) Life Saving Equipment Markings as prescribed in Title 46 CFR 185.604, effective 10/31/2008. 
 
  (i) Merchant Marine Credential (MMC) as prescribed in Title 46 CFR 15.401, effective 01/01/2016. 
 
@@ -152,15 +154,15 @@
 
  (d) MMC Employment and Service as prescribed in Title 46 CFR 15.401, effective 01/01/2016. 
 
- (e) Personal Flotation Devices as prescribed in Title 46 CFR 25.25-5, effective 01/01/2016. 
+ (e) Personal Flotation Devices as prescribed in Title 46 CFR 25.25-5, effective 01/06/2025. 
 
- (f) Personal Flotation Device Lights as prescribed in Title 46 CFR 25.25-13, effective 01/01/2016. 
+ (f) Personal Flotation Device Lights as prescribed in Title 46 CFR 25.25-13, effective 09/30/1997. 
 
- (g) Retroreflective Material for Personal Flotation Devices as prescribed in Title 46 CFR 25.25-15, effective 01/01/2016. 
+ (g) Retroreflective Material for Personal Flotation Devices as prescribed in Title 46 CFR 25.25-15, effective 09/30/1997. 
 
- (h) Life Ring as prescribed in Title 46 CFR 25.25-5(b)(3), effective 01/01/2016. 
+ (h) Life Ring as prescribed in Title 46 CFR 25.25-5(b)(3), effective 12/06/2024. 
 
- (i) Lifesaving equipment accessibility as prescribed in Title 46 CFR 25.25-9(b), effective 01/01/2016. 
+ (i) Lifesaving equipment accessibility as prescribed in Title 46 CFR 25.25-9(b), effective 09/10/2014. 
 
  (j) Fire Extinguishers as prescribed in Title 46 CFR 25.30-1 to 25.30-80 , effective 01/18/2017 . 
 
@@ -177,7 +179,6 @@
  (p) Exhibition of MMC as prescribed in Title 46 CFR 26.20-1, effective 01/01/2016. 
 
  (4) Any discrepancies with the equipment requirements as outlined in (3)(a)-(p) are satisfied in favor of the Titles and Parts of the Code of Federal Regulations (CFR) as stated on 01/01/2016. 
-
  
  
  
@@ -188,6 +189,21 @@
  Statutes/Other Implemented:  ORS 830.450 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ OSMB 6-2026, amend filed 11/02/2026, effective 11/02/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -240,44 +256,6 @@ MB 6-1989, f. 12-20-89, cert. ef. 1-1-90
  
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

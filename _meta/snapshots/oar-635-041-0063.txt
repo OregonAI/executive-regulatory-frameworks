@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 08/28/2026. 
- 
- 
  
  
  
@@ -86,19 +83,24 @@
  Chapter 635 
  
  
- 
- 
- 
  Division 41 COLUMBIA RIVER SYSTEM TREATY INDIAN FISHERIES 
+ 
+ 
+ 
+ 
+ 
+ 
  635-041-0063 
+ 
  Sturgeon Setline Fishery
  
- 
- (1) White sturgeon may be taken by setline for commercial purposes as follows: 
+ (1) White sturgeon may be taken by setline for commercial purposes from 12 Noon January 1 through 12 Noon January 31 in all of Zone 6. 
 
- (a) In The Dalles Pool only from 6:00 AM Wednesday March 11, 2026 through 6:00 PM Monday March 16, 2026. White sturgeon taken must be 43-54 inches in fork length. 
+ (a) In The Dalles and John Day pools white sturgeon taken must be 43-54 inches in fork length. 
 
- (b) White sturgeon taken as described in subsections (1)(a) of this rule may be sold or kept for subsistence use. 
+ (b) In the Bonneville Pool white sturgeon taken must be 38-54 inches in fork length. 
+
+ (c) White sturgeon taken as described in subsections (1)(a) and (1)(b) of this rule may be sold or kept for subsistence use. 
 
  (2) Closed areas are set forth under OAR 635-041-0045. 
 
@@ -113,15 +115,14 @@
  (4) The owner’s tribal affiliation and enrollment number must be placed on the anchored ends of setlines and to the anchor floats to which the setlines are attached. 
 
  (5) Notwithstanding OAR 635-041-0045(6)-(11), it is lawful during the open season to fish for white sturgeon by means of set lines in the Columbia River within areas at and adjacent to the mouths of rivers. 
-
  
  
  
  
- Statutory/Other Authority:  ORS 183.325 & ORS 506.119 
+ Statutory/Other Authority:  ORS 183.325 & 506.119 
  
  
- Statutes/Other Implemented:  ORS 506.129 & ORS 507.030 
+ Statutes/Other Implemented:  ORS 506.129 & 507.030 
  
  History: 
  
@@ -1587,44 +1588,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

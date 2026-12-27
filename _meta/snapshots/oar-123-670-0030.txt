@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 12/01/2026. 
- 
- 
  
  
  
@@ -86,13 +83,16 @@
  Chapter 123 
  
  
- 
- 
- 
  Division 670 JOBS CREATION TAX CREDIT 
- 123-670-0030 
- Application Requirements 
  
+ 
+ 
+ 
+ 
+ 
+ 123-670-0030 
+ 
+ Application Requirements 
  (1) Application Period. OBDD shall announce the tax credit certification application period for each tax year on its website no later than June 30 of the calendar year in which the tax year begins. The application period shall open no earlier than July 1 and close no later than October 31 and shall remain open for a minimum of six consecutive weeks. Applications submitted after the close of the application period will not be accepted. 
 
  (2) Submission. Applications must be submitted through OBDD's online application portal in the form and manner prescribed by OBDD. An application is not considered submitted until it has passed automated completeness screening as described in section (4) of this rule. OBDD is not required to notify an applicant of deficiencies in a submitted application. 
@@ -138,7 +138,6 @@
  (7) Downward Corrections After Certification. If a taxpayer determines after receiving certification that the certified credit amount was based on an overstatement of the taxpayer's actual net new jobs, the taxpayer must notify OBDD in writing of the correct number of net new jobs. OBDD shall issue a revised certification reflecting the corrected amount of the tax credit and notify the Oregon Department of Revenue of the revision. 
 
  (8) Retention of Records. The taxpayer must retain all records supporting the application, including payroll records, quarterly unemployment insurance reports, wage documentation, and records supporting the industry eligibility determination, for a minimum of five years from the date of certification. Records must be made available to OBDD upon request. 
-
  
  
  
@@ -156,6 +155,21 @@
  
  
  
+ OBDD 23-2026, adopt filed 11/24/2026, effective 11/24/2026 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
  OBDD 9-2026, temporary adopt filed 06/02/2026, effective 06/05/2026 through 12/01/2026 
  
  
@@ -165,44 +179,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

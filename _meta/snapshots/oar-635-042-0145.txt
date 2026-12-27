@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 07/31/2026. 
- 
- 
  
  
  
@@ -86,69 +83,66 @@
  Chapter 635 
  
  
- 
- 
- 
  Division 42 COLUMBIA RIVER SYSTEM COMMERCIAL FISHERIES 
+ 
+ 
+ 
+ 
+ 
+ 
  635-042-0145 
+ 
+   Temporary rule language in effect until 12/31/2026. 
+ 
  Youngs Bay Select Area Commercial Fishery
  
- 
- (1) Salmon (except Chum) may be taken with gillnets for commercial purposes during open fishing periods in Youngs Bay   as described below: 
+ (1) Salmon (except Chum) may be taken with gillnets for commercial purposes during open fishing periods in Youngs Bay as described below: 
 
- (a) The Youngs Bay Select Area is defined as waters of Youngs Bay and Youngs River southeasterly of the Highway 101 Bridge upstream to the regulatory marker(s) at the confluence of the Klaskanine and Youngs rivers, including the Walluski River downstream of the Highway 202 Bridge, and the Lewis and Clark River north (downstream) of the overhead power lines approximately 500 feet south (upstream) of Barrett Slough. 
+ (a) The Youngs Bay Select Area is defined as waters of Youngs Bay and Youngs River southeasterly of the Highway 101 Bridge upstream to the regulatory marker(s) at the confluence of the Klaskanine and Youngs rivers, including the Walluski River downstream of the Highway 202 Bridge, and the Lewis and Clark River north (downstream) of the overhead power lines approximately 500 feet south (upstream) of Barrett Slough: 
 
  (b) The Upper Youngs Bay Area includes all waters within the Youngs Bay Select Area upstream of the old Youngs Bay Bridge. 
 
  (c) The Walluski Area includes all waters within the Youngs Bay Select Area upstream of the overhead powerlines crossing Youngs River approximately 500 yards northerly (downstream) of the Walluski River. 
 
- (2) The open fishing periods are established in three segments categorized as the spring season in subsection (2)(a); the summer season in subsection (2)(b); and the fall season in subsection (2)(c) as follows: 
+ (2) The open fishing periods are established in four segments categorized as the winter season in subsection (2)(a); the spring season in subsection (2)(b); the summer season in subsection (2)(c), and the fall season in subsection (2)(d) as follows: 
 
- (a) Spring Season: 
+ (a) Winter Season: 
 
- (A) Open area is the Youngs Bay Select Area defined in (1)(a) above. Open fishing periods are as follows: 
+ (A) Open area is the Youngs Bay Select Area defined in (1)(a) above, except the Lewis and Clark River south (upstream) of the Alternate Highway 101 Bridge is closed. 
 
- (i) April 20 from 9:00 a.m. to 1:00 p.m.; 
+ (B) The minimum mesh size is 7-inches. 
 
- (ii) April 23 from 12:00 p.m. to 4:00 p.m.; 
-
- (iii) April 27 from 4:00 p.m. to 8:00 p.m.; 
-
- (iv) April 29 from 5:00 p.m. to 9:00 p.m.; 
-
- (v) April 30 from 6:00 p.m. to 10:00 p.m.; 
-
- (vi) May 4 from 8:30 a.m. to 12:30 p.m.; 
-
- (vii) May 5 from 9:00 a.m. to 1:00 p.m.; 
-
- (viii) May 6 from 9:30 a.m. to 1:30 p.m.; 
-
- (ix) May 7 from 10:00 a.m. to 2:00 p.m.; and 
-
- (x) May 11 through June 12, from each Monday at 6:00 a.m. to 9:00 a.m. on each Friday. 
-
- (B) The maximum mesh size is 9.75-inches. 
-
- (b) Summer Season: 
+ (b) Spring Season: 
 
  (A) Open area is the Youngs Bay Select Area defined in (1)(a) above. 
 
  (B) The maximum mesh size is 9.75-inches. 
 
- (C) Open fishing periods are as follows: 
+ (c) Summer Season: 
 
- (i) 6:00 a.m. June 16 through 9:00 a.m. June 19; 
+ (A) Open area is the Youngs Bay Select Area defined in (1)(a) above. 
 
- (ii) June 22 through July 17, from each Monday at 6:00 a.m. to 9:00 a.m. on each Friday.; and 
+ (B) The maximum mesh size is 9.75-inches. 
 
- (iii) July 21 through July 30, from each Tuesday at 6:00 a.m. to 12:00 p.m. on each Thursday. 
+ (d) Fall Season: 
 
- (c) Fall Season: 
-
- (A) Open area is the Youngs Bay Select Area defined in (1)(a) above, except Youngs River upstream of the regulatory marker at Battle Creek Slough is closed. If the marker at Battle Creek Slough is not in place, the boundary is defined by a line projecting northeasterly from a point (46°6'35.6"N latitude 123°47'42.0"W longitude) on the southern bank of Youngs River immediately downstream of the mouth of Battle Creek Slough to a point (46°6'41.6"N latitude 123°47'36.9"W longitude) located on the northern bank of Youngs River. 
+ (A) Open area is the Youngs Bay Select Area defined in (1)(a) above. 
 
  (B) The maximum mesh size is 9.75-inches prior to the fourth Sunday in August, and 6-inches thereafter. 
+
+ (C) The fishery is open as follows: 
+
+ (i) 7:00 p.m. August 4 through 7:00 a.m. August 6; 
+
+ (ii) 7:00 p.m. August 11 through 7:00 a.m. August 13; 
+
+ (iii) 7:00 p.m. August 18 through 7:00 a.m. August 20; 
+
+ (iv) 7:00 p.m. August 24 through 7:00 a.m. August 28; 
+
+ (v) 7:00 p.m. August 31 through 7:00 a.m. September 4; and 
+
+ (vi) 7:00 p.m. September 7 through 12:00 p.m. October 30. 
 
  (3) Additional gear restrictions include: 
 
@@ -164,10 +158,9 @@
 
  (c) A red cork must be placed on the corkline every 25 fathoms as measured from the first mesh of the net. Red corks at 25-fathom intervals must be in color contrast to the corks used in the remainder of the net. 
 
- (d) Nets not specifically authorized for use may be onboard a vessel if properly stored. A properly stored net is defined as a net on a drum that is fully covered by a tarp (canvas or plastic) and bound with a minimum of ten revolutions of rope with a diameter of 3/8 (0.375) inches or greater. 
+ (d) Nets not specifically authorized for use may be onboard a vessel if properly stored. A properly stored net is defined as a net on a drum that is fully covered by a tarp (canvas or plastic) and bound with a minimum of ten revolutions of rope with a diameter of 3/8 (0.375) inches or greater. 
 
- (4) Non-resident commercial fishing and boat licenses are not required for Washington fishers participating in Youngs Bay commercial  fisheries. A valid fishing and boat license issued by the state of Washington is considered adequate for participation in this fishery. The open area for non-resident commercial fishers includes all areas open for commercial fishing. 
-
+ (4) Non-resident commercial fishing and boat licenses are not required for Washington fishers participating in Youngs Bay commercial fisheries. A valid fishing and boat license issued by the state of Washington is considered adequate for participation in this fishery. The open area for non-resident commercial fishers includes all areas open for commercial fishing. 
  
  
  
@@ -178,6 +171,36 @@
  Statutes/Other Implemented:  ORS 506.129, ORS 507.030 & ORS 506.109 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DFW 93-2026, temporary amend filed 09/03/2026, effective 09/04/2026 through 12/31/2026 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DFW 74-2026, temporary amend filed 08/01/2026, effective 08/01/2026 through 12/31/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -3784,44 +3807,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

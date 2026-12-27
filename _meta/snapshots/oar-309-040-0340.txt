@@ -76,23 +76,23 @@
  
  
  
-   Temporary rule language in effect until 12/01/2026. 
- 
- 
  
  
  
  
  Oregon Health Authority 
- Health Systems Division: Behavioral Health Services - Chapter 309 
- 
- 
- 
+ Behavioral Health Services - Chapter 309 
  
  Division 40 ADULT FOSTER HOMES 
- 309-040-0340 
- Issuance of a License
  
+ 
+ 
+ 
+ 
+ 
+ 309-040-0340 
+ 
+ Issuance of a License
  
  (1) The license must include but is not limited to the name of the applicant, name of the AFH, address of the home to which the license applies, the maximum number of residents, the name of the resident manager if applicable, conditions if applicable, license number, effective date, expiration date, and the signature of the Division’s designee. The license must be prominently posted in the AFH and available for inspection at all times. 
 
@@ -100,7 +100,7 @@
 
  (3) The Provider must: 
 
- (a) Post the most recent inspection report in the entry of the home or an equally prominent place; and 
+ (a) Post the most recent inspection report prominently in the AFH; and [GR1] 
 
  (b) Upon request, provide a copy of the report to each resident, person applying for admission to the home, or the authorized or legal representative, guardian, or conservator of a resident. 
 
@@ -128,14 +128,13 @@
 
  (A) The U.S. Office of Inspector General’s Exclusion List at www.exclusions.oig.hhs.gov and 
 
- (B) The U.S. General Services Administration’s System for Award Management Exclusion List at www.sam.gov. 
+ (B) The U.S. General Services Administration’s System for Award Management Exclusion List at www.sam.gov . 
 
  (f) An applicant may not be licensed to operate any additional programs without first demonstrating a history of substantial compliance for previous and current licenses and certificates. 
 
  (10) Notwithstanding any other provision of ORS 443.735, 443.725, or 443.738, the Division may issue a 60-day provisional license to a qualified applicant if the Division determines that an emergency situation exists after being notified that the licensed provider of an AFH is no longer overseeing operation of the AFH. 
 
- (11) At or about 90 days after initial licensure, but no more than 120 days after an initial license is issued, the Division will inspect the AFH to ensure compliant operation. 
-
+ (11) At or about 90 days after initial licensure, but no more than 120 days after an initial license is issued, the Division will inspect the AFH to ensure substantial compliance of operations. 
  
  
  
@@ -146,6 +145,21 @@
  Statutes/Other Implemented:  ORS 443.705 - 443.825 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ BHS 26-2026, amend filed 11/04/2026, effective 11/04/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -201,44 +215,6 @@ MHD 1-1992, f. & cert. ef. 1-7-92
  
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

@@ -393,7 +393,8 @@ def cmd_report() -> int:
         print(f"  {number}  listed {rule.listed}, ours {ours}, seen {rule.since}")
     for heading, numbers, todo in (
             ("served here as in force and on no list of the state", watch.unlisted(docs, texts),
-             "a person decides: only the Bulletin changes a rule's status (ADR 0006)"),
+             "`src/enrich_oar.py` applies a repeal that the rule's own History holds; for the others a person "
+             "decides (ADR 0006)"),
             ("listed by the state and without a document here", watch.without_document(docs),
              "run `src/catalog_oar.py --discover`, then `src/ingest_oar.py --ingest <chapter>`")):
         print(f"{heading}: {len(numbers)} rule(s); {todo}")

@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 08/17/2026. 
- 
- 
  
  
  
@@ -86,13 +83,16 @@
  Chapter 581 
  
  
- 
- 
- 
  Division 20 SCHOOL IMPROVEMENT AND PROFESSIONAL DEVELOPMENT 
- 581-020-0621 
- ELL District and School Improvement: District Expenditure of Moneys
  
+ 
+ 
+ 
+ 
+ 
+ 581-020-0621 
+ 
+ ELL District and School Improvement: District Expenditure of Moneys
  
  (1) The Department shall direct transformation and target school districts on how to expend all moneys received under ORS 327.013(1)(c)(A)(ii) (ELL weight) for up to three years, for identified districts that have not met the expected growth and expected benchmarks for student progress indicators, and demonstrated implementation of the instructional practices and program improvements recognized as effective in improving outcomes for ELL students that were identified for the school district. The overall progress of transformation and target school districts will be evaluated applying an equity lens to examine: 
 
@@ -112,7 +112,7 @@
 
  (d) Communicated to the district in writing and communicate to the district the specific direction of expenditures and the rationale for that direction; 
 
- (e) Sent to the district before the fiscal year to which it applies; and 
+ (e) Sent to the district prior to March 1 before the fiscal year to which it applies; and 
 
  (f) Be reviewed at least annually. 
 
@@ -127,15 +127,14 @@
  (c) By posting information about the expenditure direction on the district’s website. 
 
  (6) The direction on expenditure of moneys for school districts identified as ELL transformation or target districts in 2016 will first apply to moneys received by those school districts from the ELL weight on or after July 1, 2020. 
-
  
  
  
  
- Statutory/Other Authority:  Sec. 3, Chapter 604, Oregon Laws 2015 (Enrolled HB 3499) 
+ Statutory/Other Authority:  Sec. 3, ch. 604 & OL 2015 (Enrolled HB 3499) 
  
  
- Statutes/Other Implemented:  Sec. 3, Chapter 604, Oregon Laws 2015 (Enrolled HB 3499) & ORS 339.079 
+ Statutes/Other Implemented:  ORS 339.079 & Sec. 3, ch. 604 & OL 2015 (Enrolled HB 3499) 
  
  History: 
  
@@ -196,44 +195,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

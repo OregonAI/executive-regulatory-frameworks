@@ -80,17 +80,19 @@
  
  
  
- 
  Department of Consumer and Business Services 
  Insurance Regulation - Chapter 836 
  
- 
- 
- 
  Division 150 OREGON REINSURANCE PROGRAM 
- 836-150-0040 
- Reinsurance Parameters 
  
+ 
+ 
+ 
+ 
+ 
+ 836-150-0040 
+ 
+ Reinsurance Parameters 
  (1) For the benefit year beginning on January 1, 2022 the parameters for the Oregon Reinsurance Program are: 
 
  (a) An attachment point of $92,000; 
@@ -132,7 +134,6 @@
  (c) A coinsurance rate of fifty percent. 
 
    
-
  
  
  
@@ -143,6 +144,21 @@
  Statutes/Other Implemented:  Or Laws 2017, ch 538, sec 18-21 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ ID 18-2026, amend filed 10/22/2026, effective 01/01/2027 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -279,44 +295,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

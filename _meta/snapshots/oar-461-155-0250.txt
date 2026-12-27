@@ -80,17 +80,19 @@
  
  
  
- 
  Department of Human Services 
  Self-Sufficiency Programs - Chapter 461 
  
- 
- 
- 
  Division 155 INCOME AND PAYMENT STANDARDS, AND SPECIAL NEEDS 
- 461-155-0250 
- Income and Payment Standard; OSIPM
  
+ 
+ 
+ 
+ 
+ 
+ 461-155-0250 
+ 
+ Income and Payment Standard; OSIPM
  
  In the Oregon Supplemental Income Program Medical (OSIPM): 
 
@@ -119,7 +121,6 @@
  (5) In the OSIPM-EPD, an individual must have adjusted earned income equal to or below 250 percent of the federal poverty level for a family of one. 
 
  (6) An individual who meets the requirements of OAR 461-135-0755, is not assumed eligible, and does not meet the income standard set out in section (3) of this rule, must have adjusted income equal to or below 150 percent of the federal poverty level for a family of one. 
-
  
  
  
@@ -130,6 +131,21 @@
  Statutes/Other Implemented:  ORS 411.060, ORS 409.010, 411.070, 411.404, 411.704, 411.706 & P.L. 92-336 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ SSP 46-2026, amend filed 12/18/2026, effective 01/01/2027 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -1066,44 +1082,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

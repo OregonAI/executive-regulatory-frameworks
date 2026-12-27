@@ -80,52 +80,259 @@
  
  
  
- 
  Department of Human Services 
  Aging and People with Disabilities and Developmental Disabilities - Chapter 411 
  
- 
- 
- 
  Division 57 ENDORSED MEMORY CARE COMMUNITIES 
+ 
+ 
+ 
+ 
+ 
+ 
  411-057-0140 
+ 
  Responsibilities of Administration
  
- 
- (1) The licensee is responsible for the operation of the memory care community and the provision of person centered care that promotes each resident’s dignity, independence, and comfort. This includes the supervision, training, and overall conduct of the staff. 
+ (1) The licensee is responsible for the operation of the memory care community and the provision of person-centered care that promotes each resident’s dignity, independence, safety, and comfort. This includes supervision, training, and overall conduct of the staff. 
 
- (2) The licensee of a memory care community must comply with both the licensing rules for the facility and Chapter 411, Division 57. 
+ (2) The licensee of a memory care community must comply with both the licensing rules for the facility and OAR chapter 411, division 57. 
 
- (3) The administrator of the memory care community must complete and document that at least 10 hours of their required annual continuing educational requirements, as required by the licensing rules of the facility, relate to the care of individuals with dementia. Continuing education credits must be obtained through Department approved sources which may include college courses, preceptor credits, self-directed activities, course instructor credits, corporate training, in-service training, professional association trainings, web-based trainings, correspondence courses, telecourses, seminars, and workshops. 
+ (3) The administrator of a memory care community must complete and document at least 10 hours of the administrator’s required annual continuing education that relates to the care of individuals with dementia, as required under the facility’s licensing rules. 
 
- (4) The endorsed memory care community must provide a Department designated Memory Care Community Uniform Disclosure Statement (form APD 9098 MC) to each person who requests information about the memory care community. 
+ (a) Dementia-related continuing education must address: 
+
+ (A) Resident care practices; and 
+
+ (B) Administrative oversight responsibilities. 
+
+ (b) Continuing education must address dementia-specific risks, including: 
+
+ (A) Egress control systems; 
+
+ (B) Elopement risk evaluation, response, and notification; at least one hour of annual continuing education must address this topic; 
+
+ (C) Admission and transfer decision-making; and 
+
+ (D) Emergency evacuation or facility closure. 
+
+ (c) Continuing education credits must be obtained through sources permitted under the administrator’s applicable licensing rules. 
+
+ (4) The memory care community must provide a Department designated Memory Care Community Uniform Disclosure Statement (form APD 9098 MC) to each person who requests information about the memory care community. 
 
  (5) In addition to the policies and procedures required in the licensing rules for the facility, the memory care community licensee must develop and implement policies and procedures that address: 
 
- (a) Philosophy of how services are provided based upon the memory care community’s values, mission, and the promotion of person centered care and how it shall be implemented; 
+ (a) The philosophy governing how services are provided and how the memory care community implements person-centered care in daily operations; 
 
- (b) Evaluation of behavioral symptoms and design of person centered supports for intervention plans; 
+ (b) The evaluation of behavioral symptoms and the design of person-centered supports for service plans; 
 
- (c) Wandering and egress prevention that provides detailed instructions to staff in the event a resident elopes; 
+ (c) Practices that support safe wandering while preventing elopement, including the use of environmental design, supervision, and individualized interventions appropriate to residents with dementia; and 
 
- (d) Assessment of residents for the use and effects of medications including psychotropic medications; 
+ (d) Monitoring and testing secured doors and egress control systems. The licensee must develop and implement a process to verify that doors used to prevent or limit resident access outside the memory care community remain secure and function as intended. The process must include: 
 
- (e) Use of supportive devices with restraining qualities; 
+ (A) Procedures requiring staff to verify resident-accessible doors that are locked or secured to prevent elopement are closed and secured after use and immediately report concerns that a door or egress control system is not functioning as intended; 
 
- (f) Staffing plan for the memory care community; 
+ (B) Scheduled and documented checks completed at least weekly, of resident-accessible doors that are locked or secured to prevent elopement. The checks must verify that each applicable door closes, latches, and remains secured and must be completed in a manner that minimizes unnecessary disruption to residents. The checks do not require activation of door alarms or release mechanisms when the door can be verified as secured through other means. The checks also do not require activation of the fire alarm system solely to satisfy the monitoring requirements of this subsection; 
 
- (g) Staff training specific to dementia care; 
+ (C) Testing of egress control system components according to manufacturer recommendations, applicable fire and life safety requirements, and facility policy, but not less than quarterly. Testing may be completed as part of existing safety inspections or maintenance activities if the testing verifies, as applicable: 
 
- (h) Description of the community’s life enrichment program and how activities are implemented; 
+ (i) Locking and release mechanisms function as intended; 
 
- (i) Description of family support programs and efforts on how the community will assist the family to remain engaged; 
+ (ii) Alarm or notification systems function as intended; 
 
- (j) Limiting use of public address and intercom systems for emergencies and evacuation drills only; 
+ (iii) Staff can release or override the system according to emergency procedures; and 
 
- (k) Transportation coordination and assistance to and from outside medical appointments; and 
+ (iv) Available system alerts or indicators used to identify malfunctions operate as intended. 
 
- (l) Safekeeping of residents’ possessions. This policy must be provided to each resident and the resident's representative at the time of move-in and quarterly as needed. 
+ (D) Documentation of monitoring and testing activities, including: 
 
+ (i) Date completed; 
+
+ (ii) Person completing the check or test; 
+
+ (iii) Any identified malfunction or deficiency; and 
+
+ (iv) Corrective action taken, if needed. 
+
+ (E) Prompt action when a malfunction or deficiency affecting resident safety is identified, including steps necessary to protect residents until the system is restored; and 
+
+ (F) Maintenance of monitoring, testing, repair, and corrective action records until completion of the next full licensing inspection or survey. Records must be made available to the Department upon request. 
+
+ (e) Response to egress control system malfunctions. The licensee must develop and implement procedures for responding when an egress control system malfunction or failure affects the ability of the memory care community to maintain a secured environment. Procedures must include: 
+
+ (A) Resident safety measures based on the identified risk, including increased supervision or limiting access to affected areas when necessary; 
+
+ (B) Notification of the administrator or designee; 
+
+ (C) Timely repair or initiation of repair to restore system function; 
+
+ (D) Reporting to the Department according to incident reporting requirements for the facility’s license type when a malfunction results in an elopement, creates an immediate threat to resident safety, or requires ongoing alternative measures to maintain resident safety; and 
+
+ (E) Documentation of the malfunction or failure, including: 
+
+ (i) Date identified; 
+
+ (ii) Description of the issue; 
+
+ (iii) Interim safety measures implemented; 
+
+ (iv) Corrective actions taken; and 
+
+ (v) Date system function was restored. 
+
+ (f) The assessment of residents regarding the use and effects of medications, including psychotropic medications; 
+
+ (g) The use of supportive devices with restraining qualities; 
+
+ (h) The staffing plan for the memory care community; 
+
+ (i) Staff training specific to dementia care; 
+
+ (j) The development and implementation of the memory care community’s life enrichment program, including how activities reflect the evaluated needs, abilities, and preferences of residents living in the memory care community; 
+
+ (k) The development and implementation of family support programs, including how the memory care community assists families to remain engaged; 
+
+ (l) The limitation of public address and intercom systems to emergencies and evacuation drills only; 
+
+ (m) The coordination of transportation and assistance to and from outside medical appointments; 
+
+ (n) The safekeeping of residents’ possessions. The policy required under this subsection must be provided to each resident and the resident’s designated representative at the time of move-in and quarterly as needed. 
+
+ (o) Elopement response and notification. 
+
+ (A) The licensee must develop and implement written policies and procedures that clearly define the actions staff must take when a resident has eloped from the memory care community. 
+
+ (B) Elopement policies and procedures must include, at a minimum: 
+
+ (i) Immediate actions staff must take upon discovering or suspecting that a resident has eloped, including supervision of other residents, an immediate preliminary search within and around the memory care community, and continued search procedures as appropriate; 
+
+ (ii) Internal notification and escalation procedures, including clear designation of staff roles and responsibilities and timely notification to the administrator or designee; 
+
+ (iii) Timeframes for elopement notifications: 
+
+ (I) Require immediate notification of local law enforcement or 911 after a preliminary search of endorsed memory care community; 
+
+ (II) Require notification to the Department, the local department office or local AAA, and the Office of the Long-Term Care Ombudsman as soon as practicable, but no later than 24 hours after the resident is discovered or suspected to have eloped. 
+
+ (III) Require notification of the resident’s designated representative and legal representative, as applicable, immediately after staff complete the preliminary search required under subparagraph (i). 
+
+ (iv) Procedures to ensure continuity of care and support for the resident upon return, including evaluation of physical and emotional status and review of the resident’s care plan. 
+
+ (v) Documentation requirements, including a record of the date and time of actions taken, notifications made, and follow-up measures implemented. 
+
+ (vi) Procedures to reduce elopement risk during visitor access, deliveries, contracted services, maintenance activities or other periods of increased resident-accessible exit use. 
+
+ (C) Elopement response policies must be specific to residents with dementia and address risks related to cognition, communication, mobility, and behavioral symptoms, including but not limited to wandering and exit-seeking behaviors. 
+
+ (D) Following an elopement or missing resident incident, the licensee must ensure a review is conducted to evaluate the timeliness, effectiveness of the response and identify any needed changes to policies, staffing practices, training, or environmental controls. 
+
+ (E) When egress control systems release due to power failure, fire alarm activation, or other system interruption, staff must implement the facility's elopement prevention procedures appropriate to the circumstances. The procedures must prioritize resident safety during emergencies while addressing the increased risk of elopement resulting from the loss of egress controls. 
+
+ (p) Elopement and egress control training, as required by OAR 411-057-0155(2)(D)(iii). 
+
+ (A) The licensee must ensure that all staff assigned to the memory care community receive training and demonstrate ongoing competency in: 
+
+ (i) Elopement response and notification procedures. 
+
+ (ii) The egress control systems in use at the memory care community. 
+
+ (B) Training must include: 
+
+ (i) Staff responsibilities and procedures when a resident is suspected or confirmed to have eloped, including search procedures, internal escalation, resident supervision, emergency response, and required notifications. 
+
+ (ii) How the egress control systems operate during normal conditions. 
+
+ (iii) Staff responsibilities for monitoring, responding to alarms, and preventing elopement. 
+
+ (iv) Procedures for manual override or release during emergencies, evacuations, or power failure. 
+
+ (v) Coordination between staff roles during an elopement response or emergency event. 
+
+ (C) Training must be documented and provided upon hire, when systems or procedures are modified, and as part of ongoing staff training. 
+
+ (D) Following an elopement or system failure event, the licensee must ensure that egress control training is reviewed and updated, and that additional staff training is provided when the post-event review identifies gaps in knowledge, implementation or system operation. 
+
+ (6) The licensee must ensure that each administrator assigned responsibility for an endorsed memory care community: 
+
+ (a) Has completed and maintains compliance with the administrator qualification, licensure, and continuing education requirements applicable to the facility’s license type, including but not limited to: 
+
+ (A) OAR 411-054-0065 for assisted living facilities and residential care facilities; or 
+
+ (B) OAR chapter 853, division 30 for nursing facilities. 
+
+ (b) Completes and documents training specific to memory care operations, dementia-related risk factors, and the physical design, environment, and safety requirements of the division 57 rules. 
+
+ (c) Nothing in this subsection alters, replaces or expands administrator licensure, authorization, or examination requirements established under other applicable statutes or administrative rules. 
+
+ (7) The administrator is responsible for implementing the policies and procedures required under this rule and for ensuring day-to-day operational compliance with the memory care community endorsement requirements within the scope of the administrator’s authority. Nothing in this subsection relieves the licensee of responsibility for compliance with this division or for ensuring that the administrator has the authority, resources and training necessary to carry out these responsibilities. 
+
+ (8) The licensee must have written policies and procedures for how the memory care community handles admission, transfer, emergency evacuation, emergency relocation, closure of the memory care program, and facility closure. Policies must address the needs of residents with dementia and must be followed by the administrator and staff. 
+
+ (a) Admission and transfer policies must include, at a minimum: 
+
+ (A) Criteria for admission and continued residency, including the types and levels of cognitive impairment, behavioral symptoms, and medical or nursing needs the memory care community is able to safely support. 
+
+ (B) Required evaluations, including: 
+
+ (i) A pre-admission evaluation of cognitive status, functional ability, behavioral symptoms, wandering or elopement risk, and medical needs; and 
+
+ (ii) Reevaluations at least quarterly and when the resident has a significant change in condition that may affect resident safety or the appropriateness of continued residency. 
+
+ (C) Procedures for day-of-admission implementation, including timely communication to staff of key resident information, initial supervision and support needs, a tour of the memory care community, introduction to caregivers on shift, and actions necessary to implement the resident’s service plan. 
+
+ (D) Clear criteria for transfer, identifying conditions or changes that require: 
+
+ (i) Additional supports or interventions within the memory care community; or 
+
+ (ii) Transfer to another setting when resident needs exceed the memory care community’s licensed scope or ability to provide safe care. 
+
+ (E) Notice and communication requirements, including: 
+
+ (i) Written notice to the resident, the resident’s designated representative and legal representative, as applicable, in accordance with the notice requirements of the facility's applicable licensing rules when a transfer is being considered or required. 
+
+ (ii) An explanation of the reason for the transfer, the effective date, and the resident’s appeal rights, when applicable. 
+
+ (F) Coordination with receiving settings, including: 
+
+ (i) Transfer of relevant clinical, behavioral, and care planning information. 
+
+ (ii) Reasonable efforts to ensure continuity of care during the transition. 
+
+ (G) These requirements address dementia-specific risks and do not modify admission or transfer authorities established under applicable licensure rules. 
+
+ (b) Emergency evacuation and facility closure policies must address the unique needs and risks of residents with dementia and must include, at a minimum: 
+
+ (A) Dementia-specific evacuation planning, including: 
+
+ (i) Identification of evacuation risks related to cognition, mobility, communication, and behavioral symptoms. 
+
+ (ii) Staff roles and responsibilities for resident supervision, tracking, and support during evacuation. 
+
+ (iii) Procedures to prevent wandering, elopement, and separation of residents from essential supports. 
+
+ (B) Continuity of care during evacuation or closure, including: 
+
+ (i) Access to medications, treatments, and necessary supports. 
+
+ (ii) Maintenance of care plans and supervision appropriate to the resident’s cognitive and behavioral needs. 
+
+ (iii) Coordination with receiving locations, and when applicable the Department, to support continuity of care, including transfer of medications and relevant clinical, behavioral, and care planning information necessary for the resident’s care. 
+
+ (C) Communication requirements, including: 
+
+ (i) Timely notification to residents, residents’ designated representatives and legal representative, as applicable, regarding the nature of the emergency or closure, expected duration, and location of services. As used here, “timely” means as soon as practicable after the facility determines an emergency or closure has occurred or is likely to occur. 
+
+ (ii) Ongoing updates during prolonged evacuations or closures. The frequency of updates may be determined by mutual agreement between the licensee and the Department. 
+
+ (iii) Documentation of communications and actions taken. 
+
+ (D) Post-event review, including: 
+
+ (i) Evaluation of the effectiveness of the evacuation or closure procedures. 
+
+ (ii) Input, as appropriate to the event, from staff and external responders or entities involved in the evacuation, closure, relocation, or resident care response. 
+
+ (iii) Revision of policies and training, as needed, to address identified gaps or failures. 
  
  
  
@@ -143,8 +350,38 @@
  
  
  
+ APD 26-2026, amend filed 11/18/2026, effective 12/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ APD 22-2026, temporary amend filed 08/04/2026, effective 08/11/2026 through 12/27/2026 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+ 
+ 
+ 
+ 
+ 
  
  APD 18-2026, temporary suspends temporary APD 13-2026, filed 07/01/2026, effective 07/01/2026 through 12/27/2026 
+ 
  
  
  
@@ -212,44 +449,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

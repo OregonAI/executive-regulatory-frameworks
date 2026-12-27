@@ -27,6 +27,11 @@ target for anyone to follow. `renumbered_to` carries the destination or the lite
 with an unknown target and repealed are three states and only the last means the text
 is gone.
 
+A REPEAL OR SUSPENSION SAYS FROM WHEN. `effective` is the day on its filing's `EFFECTIVE DATE:`
+line: until then the rule is in force (`legal_status.filed_force_actions()`). `through` is the second
+day of that line where a suspension has one: it ends by itself after it, and `legal_status.py --mark`
+then takes the mark back.
+
 AND THE FILE SAYS HOW MUCH OF THE MONTH IT IS. `filings` and `unread_filings` are what
 keep a month whose filings could not be fetched from reading as a month in which
 little was filed — the substitution ADR 0006 exists to prevent, which the worklist
@@ -51,6 +56,8 @@ the SoS pages themselves, not guessed):
      a page with only a frame around the file (seen 2026-12-23). The file itself is at
      `.../Search/DocumentStream.ashx?uri=<id>`. The `uri` equals the `ptId`, so this script
      asks for the file directly. The worklist names the viewer, the page a person opens.
+     A row can instead link `viewReceiptPDF.action?filingRsn=<n>` at the rules site, which is
+     the PDF itself and is what a person opens too. That number is from a counter of its own.
   4. Inside each filing PDF (pdftotext -layout), the operative lines are anchored at
      column 0: `AMEND: 407-007-0210`, `ADOPT: …`, `REPEAL: …`, also compounds like
      `AMEND & RENUMBER:` and `Temporary` prefixes. Rule numbers ALSO appear in prose
@@ -71,8 +78,8 @@ Usage:
 A MONTH IS READ IN ONE SITTING, ONE REQUEST AT A TIME (`rules_site.py` keeps the manners), so
 200 filings take a quarter of an hour. The text of every filing read is kept in
 `_meta/.cache/filings/`. When a sitting ends early nothing is written, and the next run asks
-only for the filings it does not have. A filing the records server cannot make is listed in
-`unread_filings`, and the next run over the month asks for it again.
+only for the filings it does not have. A filing that its server does not hand out is listed
+in `unread_filings`, and the next run over the month asks for it again.
 
 Needs `pdftotext` (poppler-utils) on PATH for the fetching modes. Failures on
 individual filings are reported and tolerated (same philosophy as
@@ -129,7 +136,7 @@ sys.path.insert(0, str(Path(__file__).parent))
 import yaml
 
 from repo_lib import REPO_ROOT
-from rules_site import RECORD_VIEWER as VIEWER, RecordsSite, RulesSite, SittingOver, WrongPage
+from rules_site import FILING_PDF, RECORD_VIEWER as VIEWER, RecordsSite, RulesSite, SittingOver, WrongPage
 
 OARD = "https://secure.sos.state.or.us/oard"
 WORKLIST = REPO_ROOT / "_meta" / "bulletin-worklist.yml"
@@ -147,7 +154,10 @@ MONTH_LINK_RE = re.compile(
 FILING_TABLE_MARK = "Permanent, Temporary, and Statutory Minor"
 ROW_RE = re.compile(r"<tr[^>]*>(.*?)</tr>", re.S)
 CELL_RE = re.compile(r"<td[^>]*>(.*?)</td>", re.S)
-PTID_RE = re.compile(r"viewReceiptTRIM\.action[^?']*\?ptId=(\d+)")
+# The two links a filing's file has; the group is its id: a bare `ptId`, or `filingRsn=<number>`. The two numbers
+# come from two counters, so a `filingRsn` keeps its name: the same number can be two filings.
+PDF_LINK_RE = re.compile(r"viewReceipt(?:TRIM\.action[^?']*\?ptId=|PDF\.action[^?']*\?(?=filingRsn=))"
+                         r"((?:filingRsn=)?\d+)")
 # THE ACTIONS A FILING CAN TAKE, WRITTEN ONCE. This is both the vocabulary a worklist
 # row may carry and the alternation the reader recognises at the head of a filing line,
 # and it used to be written twice — the verbs inside ACTION_LINE_RE and the list a
@@ -156,6 +166,8 @@ PTID_RE = re.compile(r"viewReceiptTRIM\.action[^?']*\?ptId=(\d+)")
 # silent in the direction that matters: a verb added to the regex and not to the
 # vocabulary produces worklist rows nothing has a case for.
 ACTIONS = ("adopt", "amend", "renumber", "repeal", "suspend")
+# The ones that end a rule's force, and so wait for the day they take effect.
+ENDS_FORCE = ("repeal", "suspend")
 # WHAT THIS CORPUS KNOWS ABOUT A RULE THE BULLETIN NAMES, and it is three things, not
 # two (ADR 0006). `in_corpus: true|false` collapsed the last two: a rule absent from a
 # chapter this corpus MIRRORS is a coverage gap, and a rule in a chapter that was never
@@ -198,6 +210,9 @@ RENUMBER_PAIR_RE = re.compile(
 # it (`AMEND: 839-025-0200`). Measured on 293 of the 387 filings of the September to
 # December 2026 bulletins: 351 such lines, none without another line for the rule.
 TEMPORARY_LINE_RE = re.compile(r"^Temporary\b", re.I)
+# The day a filing takes effect, printed once near its top (`… THROUGH …` for a temporary one).
+EFFECTIVE_RE = re.compile(r"^EFFECTIVE DATE:\s*(\d\d)/(\d\d)/(\d{4})(?:\s+THROUGH\s+(\d\d)/(\d\d)/(\d{4}))?",
+                          re.M)
 # What a renumber records when the filing line does not say where the text went. NOT a
 # member of ACTIONS and deliberately not spellable as one: it is the value of the target
 # field, so no consumer branching on `action` can arrive at it, and no row can read as a
@@ -208,8 +223,8 @@ UNKNOWN_TARGET = "unknown"
 # and the criterion is that a filing which cannot be fetched OR PARSED leaves them
 # explicitly unknown — so all of them reach the FILE, not only stderr. A notice on stderr is
 # the one corpus-toolkit#67 exists because nobody read. Each entry of `unread_filings`
-# names which of them it was, because the repairs differ: a filing the records app would
-# not serve is re-fetched, a table row with no link is looked up by hand, an action line
+# names which of them it was, because the repairs differ: a filing its server would not
+# hand out is re-fetched, a table row with no link is looked up by hand, an action line
 # that ran off its own end is read by eye, and so are a filing whose lines leave open what is
 # in force and one with no action line at all (a PDF with no text layer yields none).
 INCOMPLETE_RULES = ("filing-unreadable", "filing-row-unreadable",
@@ -226,9 +241,9 @@ SYSTEMIC_SHARE = 0.20
 BULLETIN_RE = re.compile(r"^([A-Z][a-z]+)\s+(\d{4})\s+\(bulltnRsn=(\d+)\)$")
 URL_RSN_RE = re.compile(r"[?&]bulltnRsn=(\d+)")
 RETRIEVED_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
-# The RecordViewer link out of a filing problem's detail, so `unread_filings` carries the
-# page a human would open rather than only the filing's name.
-_UNREAD_PTID_RE = re.compile(r"RecordViewer\.aspx\?uri=(\d+)")
+# The page a person opens for a filing, out of a filing problem's detail, so `unread_filings`
+# carries it rather than only the filing's name.
+_UNREAD_PAGE_RE = re.compile("|".join(re.escape(u.format("")) + r"\d+" for u in (VIEWER, FILING_PDF)))
 
 # One thing wrong, and which RULE says so: the rule name, the thing it is about, and
 # what is wrong with it. A type rather than a formatted string, for the reason the
@@ -245,8 +260,8 @@ Action = collections.namedtuple("Action", "number verb target")
 # What one filing's text yielded: the actions it names and every rule that fired reading
 # it. A bare action list could not say whether it is short because the filing named
 # little or because a continuation line could not be recovered — the same substitution
-# `Reading` exists to prevent, one level down.
-Parse = collections.namedtuple("Parse", "actions problems")
+# `Reading` exists to prevent, one level down. `effective` is the day it takes effect, or None.
+Parse = collections.namedtuple("Parse", "actions problems effective through")
 
 # One month's reading: the worklist rows it produced, and every rule that fired while
 # producing them. The two travel together because a row list on its own cannot say
@@ -254,13 +269,13 @@ Parse = collections.namedtuple("Parse", "actions problems")
 # could not be read — which is the substitution this module exists to prevent.
 Reading = collections.namedtuple("Reading", "rows problems")
 
-# One row of a bulletin's operative-filings table: the six cells it prints and the id
+# One row of a bulletin's operative-filings table: the six cells it prints and the id (PDF_LINK_RE)
 # of the PDF behind its "View PDF" link. A type rather than a seven-tuple because three
 # of the seven are carried only so a problem can name the filing a human has to open,
 # and a positional unpacking that lists them to ignore them is a reader that has to be
 # counted rather than read.
 Filing = collections.namedtuple(
-    "Filing", "chapter agency aon filed kind caption pt_id")
+    "Filing", "chapter agency aon filed kind caption file_id")
 
 # A month's operative-filings table: the filings it yielded and every row that could not
 # be made into one. The second half used to be nothing at all — a `<tr>` carrying cells
@@ -313,11 +328,12 @@ def have_pdftotext() -> bool:
     return shutil.which("pdftotext") is not None
 
 
-def filing_text(pt_id: str, records) -> str:
-    """The text of one filing: what was kept of it, or else what the records server sends."""
-    kept = KEPT_FILINGS / f"{pt_id}.txt"
+def filing_text(file_id: str, site, records) -> str:
+    """The text of one filing: what was kept of it, or else what the server its link names sends."""
+    kept = KEPT_FILINGS / f"{file_id}.txt"
     if not kept.exists():
-        text = pdf_text(records.filing(pt_id))
+        rsn = file_id.removeprefix("filingRsn=")
+        text = pdf_text(site.filing(rsn) if rsn != file_id else records.filing(file_id))
         kept.parent.mkdir(parents=True, exist_ok=True)
         part = kept.with_suffix(".part")
         part.write_text(text, encoding="utf-8")
@@ -395,7 +411,7 @@ def filing_rows(bulletin_html: str) -> Table:
             continue          # the header row, which prints `<th>` and no filing
         cells = [html.unescape(re.sub(r"<[^>]+>", " ", c)).strip()
                  for c in CELL_RE.findall(row)]
-        m = PTID_RE.search(row)
+        m = PDF_LINK_RE.search(row)
         if m and len(cells) >= 6:
             rows.append(Filing(*[re.sub(r"\s+", " ", c) for c in cells[:6]],
                                m.group(1)))
@@ -520,7 +536,7 @@ def actions_in(text: str, subject: str = "filing") -> Parse:
             temporary.update(RULE_NO_RE.findall(rest))
             continue
         verb_list = [v.lower() for v in re.split(r"\s*&\s*", verbs)]
-        if ({"repeal", "suspend"} & set(verb_list)
+        if (set(ENDS_FORCE) & set(verb_list)
                 and re.search(r"\w", RULE_NO_RE.sub("", rest))):
             unknown.update(RULE_NO_RE.findall(rest))
             continue
@@ -544,7 +560,7 @@ def actions_in(text: str, subject: str = "filing") -> Parse:
     unclear = sorted(
         number for number, verbs in verbs_on.items()
         if not verbs or number in unknown or ("suspend" in verbs and number in temporary)
-        or (verbs & {"adopt", "amend"} and verbs & {"repeal", "suspend"}))
+        or (verbs & {"adopt", "amend"} and verbs & set(ENDS_FORCE)))
     if unclear:
         actions = [a for a in actions if a.number not in unclear]
         problems.append(Problem(
@@ -554,7 +570,15 @@ def actions_in(text: str, subject: str = "filing") -> Parse:
             "change the rule and take it out of force, or say more about ending it than this "
             "reader knows. It is absent from this worklist for a reason that is not 'nothing "
             "happened to it' — read the filing by hand"))
-    return Parse(actions, problems)
+    day = EFFECTIVE_RE.search(text)
+    return Parse(actions, problems, f"{day[3]}-{day[1]}-{day[2]}" if day else None,
+                 f"{day[6]}-{day[4]}-{day[5]}" if day and day[6] else None)
+
+
+def person_page(file_id: str) -> str:
+    """The page to open for the filing with this id."""
+    rsn = file_id.removeprefix("filingRsn=")
+    return FILING_PDF.format(rsn) if rsn != file_id else VIEWER.format(file_id)
 
 
 def filings_lost(entries) -> int:
@@ -591,24 +615,34 @@ def read_bulletin(table, read_filing, coverage, progress=None) -> Reading:
     seen, out = {}, []
     total = len(rows) + len(table.problems)
     for i, filing in enumerate(rows, 1):
-        subject = filing.aon or f"ptId={filing.pt_id}"
+        subject = filing.aon or (filing.file_id if "=" in filing.file_id else f"ptId={filing.file_id}")
         try:
-            text = read_filing(filing.pt_id)
+            text = read_filing(filing.file_id)
         except Exception as e:  # noqa: BLE001 — recorded as a rule that fired
             problems.append(Problem(
                 "filing-unreadable", subject,
                 f"could not be fetched or parsed ({e}) — the rules it acts on are "
                 f"absent from this worklist for a reason that is not 'nothing "
-                f"happened': {VIEWER.format(filing.pt_id)}"))
+                f"happened': {person_page(filing.file_id)}"))
             continue
         parse = actions_in(text, subject)
         # The page to open, which `actions_in` does not know.
-        problems.extend(p._replace(detail=f"{p.detail}: {VIEWER.format(filing.pt_id)}")
+        problems.extend(p._replace(detail=f"{p.detail}: {person_page(filing.file_id)}")
                         for p in parse.problems)
         parsed = parse.actions
         for act in parsed:
             row = seen.get((act.number, act.verb))
+            # Only an end of force waits for its day; two filings that end it end it on the earlier one.
+            ends = parse.effective if act.verb in ENDS_FORCE else None
             if row is not None:
+                # Two suspensions of one rule: the later end, and none where one of them states none.
+                if act.verb == "suspend" and "through" in row:
+                    if parse.through:
+                        row["through"] = max(row["through"], parse.through)
+                    else:
+                        del row["through"]
+                if ends:
+                    row["effective"] = min(ends, row.get("effective", ends))
                 # THE SAME ACTION FILED TWICE IS ONE ROW — except that a renumber
                 # carries a second fact, and two filings can name different destinations
                 # for one rule. Keyed on (number, action) alone the later reading is
@@ -625,12 +659,16 @@ def read_bulletin(table, read_filing, coverage, progress=None) -> Reading:
                             f"month's filings and to {act.target} by another. Both "
                             "cannot be where the text went; the worklist keeps the "
                             f"first and this is the record that it did — check "
-                            f"{subject} by hand: {VIEWER.format(filing.pt_id)}"))
+                            f"{subject} by hand: {person_page(filing.file_id)}"))
                 continue
             row = {"number": act.number, "action": act.verb,
                    "corpus_state": corpus_state(act.number, coverage)}
             if act.verb == "renumber":
                 row["renumbered_to"] = act.target
+            if ends:
+                row["effective"] = ends
+            if act.verb == "suspend" and parse.through:
+                row["through"] = parse.through
             seen[(act.number, act.verb)] = row
             out.append(row)
         # `parsed`, not seen-set growth: a filing whose every action duplicates an
@@ -640,7 +678,7 @@ def read_bulletin(table, read_filing, coverage, progress=None) -> Reading:
                 "filing-no-actions", subject,
                 f"({filing.kind}, ch. {filing.chapter}) no action-anchored rule "
                 f"lines parsed — check the filing by hand: "
-                f"{VIEWER.format(filing.pt_id)}"))
+                f"{person_page(filing.file_id)}"))
         if progress:
             progress(i, len(rows))
     lost = filings_lost((p.subject, p.rule) for p in problems if p.rule in INCOMPLETE_RULES)
@@ -700,6 +738,8 @@ def render_worklist(month, year, rsn, url, retrieved, rows, filings, unread, aft
         "#   does not hold the rule. A COVERAGE GAP, not a boundary.",
         "# corpus_state: chapter_not_mirrored          — the chapter is outside this corpus's",
         "#   selection. Not a fault.",
+        "# effective: the day a repeal or suspension takes effect; the rule is in force until then.",
+        "# through: the last day of a suspension that ends by itself.",
         f"bulletin: {month} {year} (bulltnRsn={rsn})",
         f"bulletin_url: {url}",
         f"after: {after}",
@@ -709,7 +749,7 @@ def render_worklist(month, year, rsn, url, retrieved, rows, filings, unread, aft
     if unread:
         lines.append("unread_filings:")
         for problem in unread:
-            link = _UNREAD_PTID_RE.search(problem.detail)
+            link = _UNREAD_PAGE_RE.search(problem.detail)
             lines.append(f"- filing: {_quoted(problem.subject)}")
             lines.append(f"  reason: {problem.rule}")
             if problem.rule == "effect-unclear":
@@ -719,7 +759,7 @@ def render_worklist(month, year, rsn, url, retrieved, rows, filings, unread, aft
             # place would be a citation that leads nowhere wearing the shape of one that
             # leads somewhere.
             if link:
-                lines.append(f"  url: {_quoted(VIEWER.format(link.group(1)))}")
+                lines.append(f"  url: {_quoted(link.group())}")
     else:
         lines.append("unread_filings: []")
     lines.append("rules:")
@@ -729,6 +769,9 @@ def render_worklist(month, year, rsn, url, retrieved, rows, filings, unread, aft
         lines.append(f"  corpus_state: {r['corpus_state']}")
         if "renumbered_to" in r:
             lines.append(f"  renumbered_to: {r['renumbered_to']}")
+        for key in ("effective", "through"):
+            if key in r:
+                lines.append(f"  {key}: '{r[key]}'")
     return "\n".join(lines) + "\n"
 
 
@@ -997,6 +1040,19 @@ def audit(doc, coverage, catalogued) -> list:
                 f"carries renumbered_to {target!r} on a {action!r}. Only a renumber "
                 "moves text, so a destination on any other action is a second claim "
                 "about the rule that no filing line produced"))
+        for key, actions, only in (("effective", ENDS_FORCE, "a repeal or a suspension waits for a day"),
+                                   ("through", ("suspend",), "a suspension ends by itself")):
+            if key not in row:
+                continue
+            try:
+                day = date.fromisoformat(str(row[key])).isoformat()
+            except ValueError:
+                day = None
+            if action not in actions or str(row[key]) != day:
+                problems.append(Problem(
+                    "effective-day", number,
+                    f"carries {key} {row[key]!r} on a {action!r}. Only {only}, written as an ISO date: it is "
+                    "compared as text with `retrieved`"))
         if state in CORPUS_STATES:
             actual = corpus_state(number, coverage)
             if state != actual:
@@ -1167,10 +1223,13 @@ def _bulletin_page(pt_ids=("100", "101", "102")) -> str:
                  "<td>2026-06-01</td><td>Proposed</td><td>A proposal</td>"
                  "<td><a href='viewReceiptTRIM.action?ptId=900'>View PDF</a></td>"
                  "</tr></table>")
+    def link(i):
+        return (f"/oard/viewReceiptPDF.action?{i}" if i.startswith("filingRsn=")
+                else f"viewReceiptTRIM.action?ptId={i}")
     rows = "".join(
         f"<tr><td>999</td><td>Board of Imaginary Affairs</td><td>AON {i}-2026</td>"
         f"<td>2026-06-15</td><td>Permanent</td><td>Filing {i}</td>"
-        f"<td><a href='viewReceiptTRIM.action?ptId={i}'>View PDF</a></td></tr>"
+        f"<td><a href='{link(i)}'>View PDF</a></td></tr>"
         for i in pt_ids)
     return (proposals + f"<h2>{FILING_TABLE_MARK} Correction Filings</h2><table>"
             + rows + "</table>")
@@ -1533,6 +1592,30 @@ def _case_a_destination_on_an_action_that_has_none(f):
     return _audit(f)
 
 
+def _case_an_effective_day_on_an_action_that_ends_nothing(f):
+    """Only a repeal or a suspension waits for its day: on an amendment the key would be read by nothing."""
+    next(r for r in f["doc"]["rules"] if r["action"] == "amend")["effective"] = "2027-01-01"
+    return _audit(f)
+
+
+def _case_an_end_on_an_action_that_is_no_suspension(f):
+    """A repeal does not end by itself: an end on its row would give the rule its force back."""
+    next(r for r in f["doc"]["rules"] if r["action"] == "repeal")["through"] = "2027-03-19"
+    return _audit(f)
+
+
+def _case_an_end_that_is_not_a_date(f):
+    """The end is compared as text with the day the Bulletin was read, which only an ISO date allows."""
+    next(r for r in f["doc"]["rules"] if r["action"] == "repeal").update(action="suspend", through="03/19/2027")
+    return _audit(f)
+
+
+def _case_an_effective_day_that_is_not_a_date(f):
+    """The day is compared as text with the day the Bulletin was read, which only an ISO date allows."""
+    next(r for r in f["doc"]["rules"] if r["action"] == "repeal")["effective"] = "20270101"
+    return _audit(f)
+
+
 def _case_held_rule_the_catalog_does_not_name(f):
     """A document `rules/` holds that the OAR catalog knows nothing about. The catalog
     writes and the document reads, so a document unreachable from it is drift — and a
@@ -1730,6 +1813,12 @@ _CASES = [
      _case_a_destination_on_an_action_that_has_none, "renumber-destination"),
     ("held-rule-the-catalog-does-not-name",
      _case_held_rule_the_catalog_does_not_name, "catalog-knows-the-rule"),
+    ("an-effective-day-on-an-action-that-ends-nothing",
+     _case_an_effective_day_on_an_action_that_ends_nothing, "effective-day"),
+    ("an-effective-day-that-is-not-a-date", _case_an_effective_day_that_is_not_a_date, "effective-day"),
+    ("an-end-on-an-action-that-is-no-suspension",
+     _case_an_end_on_an_action_that_is_no_suspension, "effective-day"),
+    ("an-end-that-is-not-a-date", _case_an_end_that_is_not_a_date, "effective-day"),
     ("a-chapter-listing-that-matched-nothing",
      _case_a_chapter_listing_that_matched_nothing, "mirrored-chapters-unreadable"),
     ("nothing-to-check-the-worklist-against",
@@ -2113,6 +2202,53 @@ def _proof_a_rule_whose_force_the_filing_leaves_open_gets_no_row() -> int:
     return bad
 
 
+def _proof_a_repeal_and_a_suspension_carry_the_day_they_take_effect() -> int:
+    """A rule repealed with effect from a later day is in force until then, so the row says from when
+    (`legal_status.filed_force_actions()` decides on it). The line stands once near the top of a filing."""
+    texts = {"100": "EFFECTIVE DATE: 01/01/2027 THROUGH 06/29/2027\n\nREPEAL: 999-001-0010\nAMEND: 999-001-0020\n",
+             "101": "EFFECTIVE DATE: 09/21/2026 THROUGH 03/19/2027\n\nSUSPEND: 999-001-0030\n",
+             "102": "REPEAL: 999-001-0040\n",     # no such line: a day is not made up
+             "103": "AN ORDER, EFFECTIVE DATE: 05/05/2025\nEFFECTIVE DATE: 12/01/2026\n\nREPEAL: 999-001-0010\n"}
+    want = [("999-001-0010", "2026-12-01"), ("999-001-0020", None), ("999-001-0030", "2026-09-21"),
+            ("999-001-0040", None)]
+    bad = 0
+    for order in (("100", "101", "102", "103"), ("103", "102", "101", "100")):     # the earlier day, either way
+        rows = _reading(order, texts.__getitem__).rows
+        text = render_worklist("July", 2026, _RSN, _URL, "2026-07-02", rows, 4, [], _BEFORE)
+        got = [(row["number"], row.get("effective")) for row in yaml.safe_load(text)["rules"]]
+        if got != want:
+            print(f"FAIL a-repeal-and-a-suspension-carry-the-day-they-take-effect: {order} -> {got!r}",
+                  file=sys.stderr)
+            bad += 1
+        ends = {row["number"]: row["through"] for row in yaml.safe_load(text)["rules"] if "through" in row}
+        if ends != {"999-001-0030": "2027-03-19"}:     # the day a suspension ends by itself
+            print(f"FAIL a-suspension-carries-the-day-it-ends: {order} -> {ends!r}", file=sys.stderr)
+            bad += 1
+        refused = [p for p in audit(yaml.safe_load(text), Coverage(set(_HELD), set(_CHAPTERS)), set(_CATALOGUED))
+                   if p.rule == "effective-day"]     # a suspension's day among them
+        if refused:
+            print(f"FAIL a-repeal-and-a-suspension-carry-the-day-they-take-effect: the check refuses {refused!r}",
+                  file=sys.stderr)
+            bad += 1
+    return bad
+
+
+def _proof_two_suspensions_of_one_rule_keep_the_later_end() -> int:
+    """One row says until when the rule is out, so it must not say too early: the later of two ends, and
+    none where either filing states none."""
+    until = "EFFECTIVE DATE: 09/21/2026{}\n\nSUSPEND: 999-001-0030\n"
+    texts = {"100": until.format(" THROUGH 03/19/2027"), "101": until.format(" THROUGH 01/31/2027"),
+             "102": until.format("")}
+    bad = 0
+    for filings, want in ((("100", "101"), "2027-03-19"), (("101", "100"), "2027-03-19"),
+                          (("100", "102"), None), (("102", "100"), None)):
+        got = [row.get("through") for row in _reading(filings, texts.__getitem__).rows]
+        if got != [want]:
+            print(f"FAIL two-suspensions-of-one-rule-keep-the-later-end: {filings} -> {got!r}", file=sys.stderr)
+            bad += 1
+    return bad
+
+
 def _proof_every_way_of_losing_rules_reaches_the_file() -> int:
     """A filing can lose its rules in several ways, and ALL OF THEM have to reach the worklist
     — the criterion is that a filing which cannot be fetched OR PARSED leaves its rules
@@ -2251,7 +2387,7 @@ def _proof_a_month_is_read_politely_and_no_filing_twice() -> int:
     ever asks of the state in one go, so a reading that ends early keeps what it has: the next one
     asks only for the rest, and no part of a month is written as though it were the whole."""
     from rules_site import PAUSE, RecordsSite
-    from rules_site_selftest import REFUSAL, Pretend, no_pdf, page, served
+    from rules_site_selftest import REFUSAL, SITE_ERROR, Pretend, no_pdf, page, served
     index = page("".join(f"<a href='displayBulletin.action;x?bulltnRsn={n}'>{m}&nbsp;&nbsp;2026</a>"
                          for n, m in ((1721, "June"), (_RSN, "July"))))
 
@@ -2264,18 +2400,23 @@ def _proof_a_month_is_read_politely_and_no_filing_twice() -> int:
         worklist.write_text(f"bulletin: {_BEFORE}\nafter: May 2026 (bulltnRsn=1701)\n")
         before = worklist.read_text()
 
-        def reading(*filings, month=("100", "101", "102"), kept="kept", installed=True):
-            """(exit code, requests to the rules site, the filings asked for, how far apart they were)."""
-            rules, records = Pretend(index, page(_bulletin_page(month))), Pretend(*filings, site=RecordsSite)
+        def reading(*filings, month=("100", "101", "102"), kept="kept", installed=True, at_rules=()):
+            """(exit code, requests to the rules site, the filings asked for, how far apart they were,
+            the addresses of the filings asked for at the rules site). `at_rules`: what that site answers
+            after the index and the Bulletin."""
+            rules = Pretend(index, page(_bulletin_page(month)), *at_rules)
+            records = Pretend(*filings, site=RecordsSite)
             stand_ins = {"RulesSite": lambda: rules.site, "RecordsSite": lambda: records.site, "WORKLIST": worklist,
                          "REPO_ROOT": root, "KEPT_FILINGS": root / kept, "corpus_coverage": lambda: _COVERAGE,
                          "have_pdftotext": lambda: installed,
-                         "pdf_text": lambda pdf: _FILINGS.get(pdf[9:12].decode(), "AMEND: 999-001-0010\n")}
+                         "pdf_text": lambda pdf: ("REPEAL: 999-001-0020\n" if pdf.endswith(b"rsn") else
+                                                  _FILINGS.get(pdf[9:12].decode(), "AMEND: 999-001-0010\n"))}
             with (mock.patch.dict(globals(), stand_ins), contextlib.redirect_stdout(out),
                   contextlib.redirect_stderr(out)):
                 code = read_a_bulletin(args)
             gaps = [b - a for a, b in zip(records.sent_at, records.sent_at[1:])]
-            return code, len(rules.seen), [str(r.url)[-3:] for r in records.seen], gaps
+            return (code, len(rules.seen), [str(r.url)[-3:] for r in records.seen], gaps,
+                    [str(r.url) for r in rules.seen[2:]])
 
         got = reading(filed("100"), REFUSAL)
         if got[:3] != (1, 2, ["100", "101"]) or min(got[3]) < PAUSE or worklist.read_text() != before:
@@ -2321,10 +2462,45 @@ def _proof_a_month_is_read_politely_and_no_filing_twice() -> int:
             raise OSError("no space left on device")
         with mock.patch.dict(globals(), {"KEPT_FILINGS": root / "full", "pdf_text": lambda pdf: _FILINGS["100"]}):
             with mock.patch.object(Path, "write_text", full_disk), contextlib.suppress(OSError):
-                filing_text("100", records.site)
+                filing_text("100", None, records.site)
             records = Pretend(filed("100"), site=RecordsSite)
-            if filing_text("100", records.site) != _FILINGS["100"] or len(records.seen) != 1:
+            if filing_text("100", None, records.site) != _FILINGS["100"] or len(records.seen) != 1:
                 failures.append("a filing that could not be written whole is asked for again")
+
+        # A filing that the Bulletin links at the rules site. Its number is from a counter of its own.
+        month, at_rules = ("100", "filingRsn=100", "102"), (filed("rsn"),)
+        address = "https://secure.sos.state.or.us/oard/viewReceiptPDF.action?filingRsn=100"
+        got = reading(filed("100"), filed("102"), month=month, at_rules=at_rules, kept="two-links")
+        doc = yaml.safe_load(worklist.read_text())
+        if got[0] != 0 or got[2] != ["100", "102"] or got[4] != [address] or doc["unread_filings"]:
+            failures.append(f"a filing linked at the rules site is asked for there: {got}, {doc}")
+        if [(r["number"], r["action"]) for r in doc["rules"][:2]] != [("998-001-0010", "adopt"),
+                                                                      ("999-001-0010", "amend")] \
+                or ("999-001-0020", "repeal") not in [(r["number"], r["action"]) for r in doc["rules"]]:
+            failures.append(f"...and ptId=100 and filingRsn=100 are two filings with two texts: {doc['rules']}")
+        got = reading(REFUSAL, month=month, at_rules=at_rules, kept="two-links")
+        if got[0] != 0 or got[2] or got[4]:
+            failures.append(f"...and neither is asked for a second time: {got}")
+
+        six = ("100", "102", "103", "104", "105", "filingRsn=100")     # one unread in six: the month is written
+        got = reading(*(filed(i) for i in six[:5]), month=six, at_rules=(SITE_ERROR, SITE_ERROR), kept="no-file")
+        doc = yaml.safe_load(worklist.read_text())
+        unread = [(u["filing"], u["reason"], u.get("url")) for u in doc["unread_filings"]]
+        want = [("AON filingRsn=100-2026", "filing-unreadable", address)]
+        if got[0] != 0 or got[4] != [address] * 2 or unread != want:
+            failures.append(f"an unread filing of the rules site is named with its address there: {got}, {unread}")
+
+        whole, said = worklist.read_text(), len(out.getvalue())
+        got = reading(filed("100"), month=month, at_rules=(REFUSAL,), kept="refused-there")
+        if (got[0], got[2], got[4]) != (1, ["100"], [address]) or worklist.read_text() != whole \
+                or not (root / "refused-there" / "100.txt").exists():
+            failures.append(f"a refusal of the rules site at a filing ends the reading and keeps what was read: {got}")
+        said = out.getvalue()[said:]
+        if "NOT WRITTEN: the rules site was left alone" not in said or "asks only for the rest" not in said:
+            failures.append("...and it says which site, and what to do")
+        got = reading(REFUSAL, month=month, at_rules=at_rules, kept="refused-before")
+        if (got[0], got[2], got[4]) != (1, ["100"], []) or worklist.read_text() != whole:
+            failures.append(f"...and after the records server's refusal the rules site is not asked either: {got}")
 
         got = reading(filed("100"), kept="none", installed=False)
         if got[:3] != (1, 0, []):
@@ -2352,6 +2528,8 @@ _PROOFS = [
     _proof_a_rule_whose_force_the_filing_leaves_open_gets_no_row,
     _proof_a_parse_failure_and_a_quiet_month_are_not_the_same_worklist,
     _proof_every_way_of_losing_rules_reaches_the_file,
+    _proof_a_repeal_and_a_suspension_carry_the_day_they_take_effect,
+    _proof_two_suspensions_of_one_rule_keep_the_later_end,
     _proof_a_tolerated_filing_failure_is_not_a_systemic_one,
 ]
 
@@ -2423,9 +2601,16 @@ def read_a_bulletin(args) -> int:
         if i % 25 == 0:
             print(f"  …{i}/{total} filings")
 
-    reading = read_bulletin(table, lambda pt_id: filing_text(pt_id, records), corpus_coverage(), progress)
-    if records.over:
-        print(f"\nNOT WRITTEN: {records.over}. The filings read so far are kept: run this again "
+    def read(file_id):
+        # Either site's end ends the reading: after a refusal the state is not asked on at its other server.
+        if site.over or records.over:
+            raise SittingOver(site.over or records.over)
+        return filing_text(file_id, site, records)
+
+    reading = read_bulletin(table, read, corpus_coverage(), progress)
+    over = site.over or records.over
+    if over:
+        print(f"\nNOT WRITTEN: {over}. The filings read so far are kept: run this again "
               "later, and it asks only for the rest.", file=sys.stderr)
         return 1
     _report(reading.problems)

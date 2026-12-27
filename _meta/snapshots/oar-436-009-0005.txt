@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 10/04/2026. 
- 
- 
  
  
  
@@ -86,13 +83,16 @@
  Department of Consumer and Business Services 
  Workers' Compensation Division - Chapter 436 
  
- 
- 
- 
  Division 9 OREGON MEDICAL FEE AND PAYMENT 
- 436-009-0005 
- Definitions
  
+ 
+ 
+ 
+ 
+ 
+ 436-009-0005 
+ 
+ Definitions
  
  (1) Unless a term is specifically defined elsewhere in these rules or the context otherwise requires, the definitions of ORS chapter 656 are hereby incorporated by reference and made part of these rules. 
 
@@ -215,13 +215,9 @@
  (42) “Work capacity evaluation” means a physical capacity evaluation with special emphasis on the ability to perform a variety of vocationally oriented tasks based on specific job demands. Work Tolerance Screening has the same meaning as Work Capacity Evaluation. 
 
  (43) “Work hardening” means an individualized, medically prescribed and monitored, work-oriented treatment process. The process involves the patient participating in simulated or actual work tasks that are structured and graded to progressively increase physical tolerances, stamina, endurance, and productivity to return the patient to a specific job. 
-
  
  
- 
- 
- 
- [ED. NOTE: To view attachments referenced in rule text, click here for PDF copy.] 
+ [ED. NOTE: To view attachments referenced in rule text, click here to view rule.] 
  
  
  
@@ -231,6 +227,21 @@
  Statutes/Other Implemented:  ORS 656.726(4), ORS 656.000 et seq. & ORS 656.005 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ WCD 4-2026, amend filed 09/09/2026, effective 10/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -616,44 +627,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

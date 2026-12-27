@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 10/19/2026. 
- 
- 
  
  
  
@@ -86,18 +83,21 @@
  Chapter 736 
  
  
- 
- 
- 
  Division 148 CONSULTANT SELECTION: ARCHITECTURAL, ENGINEERING, LAND SURVEYING AND RELATED SERVICES CONTRACTS 
- 736-148-0220 
- Formal Selection Procedure 
  
+ 
+ 
+ 
+ 
+ 
+ 736-148-0220 
+ 
+ Formal Selection Procedure 
  (1) The department shall use the formal selection procedure to select a consultant if the total fee is expected to exceed $500,000. The formal selection procedure may otherwise be used at the department’s discretion. 
 
  (2) The department shall obtain contracts through public advertisement of RFPs, or requests for qualifications (RFQ’s) followed by RFPs. 
 
- (a) The department shall publish each RFP and RFQ by one or more of the electronic methods identified in OAR 736-146-0110(3). The department may advertise the RFP or RFQ in other publications including, but not limited to, local newspapers, trade journals, and publications targeted to reach disadvantaged business enterprise (“DBE”), Veteran-owned business (“VB”), minority business enterprise (“MBE”), women business enterprise (“WBE”) and emerging small business enterprise (“ESB”) audiences. Published advertisements shall include the following:. 
+ (a) The department shall publish each RFP and RFQ by one or more of the electronic methods identified in conformance with OAR 736-147-0330. The department may advertise the RFP or RFQ in other publications including, but not limited to, local newspapers, trade journals, and publications targeted to reach disadvantaged business enterprise (“DBE”), Veteran-owned business (“VB”), minority business enterprise (“MBE”), women business enterprise (“WBE”) and emerging small business enterprise (“ESB”) audiences. Published advertisements shall include the following: 
 
  (A) The department shall publish the advertisement within a reasonable time before the deadline for the proposal submission or response to the RFQ or RFP, but in any event no fewer than fourteen (14) calendar days before the closing date set forth in the RFQ or RFP. 
 
@@ -264,7 +264,6 @@
  (c) The department shall, in writing, formally terminate negotiations with the highest ranked proposer if the department and proposer are unable for any reason to reach agreement on a contract within a reasonable amount of time. The department may thereafter negotiate with the second ranked Proposer, and if necessary, with the third ranked proposer, and so on if applicable, until negotiations result in a contract. If negotiations with any proposer do not result in a contract within a reasonable amount of time, the department may cancel the formal solicitation. Nothing in this rule precludes the department from proceeding with a new formal solicitation for the same Services described in the RFP that failed to result in a contract. 
 
    
-
  
  
  
@@ -282,6 +281,21 @@
  
  
  
+ PRD 8-2026, adopt filed 10/01/2026, effective 10/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
  PRD 2-2026, temporary adopt filed 04/23/2026, effective 04/24/2026 through 10/19/2026 
  
  
@@ -291,44 +305,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

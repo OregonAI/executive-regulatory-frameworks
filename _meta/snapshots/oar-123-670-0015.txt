@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 12/01/2026. 
- 
- 
  
  
  
@@ -86,13 +83,16 @@
  Chapter 123 
  
  
- 
- 
- 
  Division 670 JOBS CREATION TAX CREDIT 
- 123-670-0015 
- Taxpayer Identification and Filing Structure 
  
+ 
+ 
+ 
+ 
+ 
+ 123-670-0015 
+ 
+ Taxpayer Identification and Filing Structure 
  (1) This rule establishes how the term "taxpayer" is applied for purposes of QJCTC certification and eligibility under these rules, including rules governing individual filers, corporations included in Oregon consolidated returns, and pass-through entities. This rule governs who may apply for certification and at what level eligibility is assessed. 
 
  (2) Individual Taxpayers. An individual subject to Oregon personal income tax under ORS chapter 316 who operates a business whose primary business activity falls within a qualified industry as defined in OAR 123-670-0011 may apply for and receive certification under these rules in the same manner as a business organization. Eligibility is assessed based on the individual's business operations, covered employment, and compliance with the wage threshold requirements of OAR 123-670-0020. An individual taxpayer is subject to the same credit cap of $10,000 (up to $1,000/per net new job, up to 10 jobs) per tax year as any other taxpayer. 
@@ -126,7 +126,6 @@
  (c) A taxpayer that both directly creates net new jobs and receives a passed-through credit must attest in its application for certification that the net new jobs for which it seeks certification are distinct from the jobs for which the pass-through entity of which it is a partner or shareholder was certified. 
 
  (6) No Double Counting of Jobs. The same jobs may not be the basis for more than one certification under these rules, regardless of the taxpayer structure involved. OBDD may deny or revoke a certification if it determines that the same jobs have been used as the basis for a credit by more than one taxpayer. 
-
  
  
  
@@ -144,6 +143,21 @@
  
  
  
+ OBDD 23-2026, adopt filed 11/24/2026, effective 11/24/2026 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
  OBDD 9-2026, temporary adopt filed 06/02/2026, effective 06/05/2026 through 12/01/2026 
  
  
@@ -153,44 +167,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 12/01/2026. 
- 
- 
  
  
  
@@ -86,34 +83,36 @@
  Chapter 123 
  
  
- 
- 
- 
  Division 650 ENTERPRISE ZONE CREATION AND AMENDMENT 
- 123-650-4000 
- DESIGNATIONS & BOUNDARY CHANGES — Initiating Designation
  
+ 
+ 
+ 
+ 
+ 
+ 123-650-4000 
+ 
+ DESIGNATIONS & BOUNDARY CHANGES — Initiating Designation
  
  To designate or re-designate an enterprise zone under ORS 285C.065 or 285C.250: 
 
- (1) The process begins with the Sponsoring Government(s) sending a formal advisory to the Department of its intent to re-/designate. This may happen at any time for a new designation, but for concurrent re-designation, the local zone sponsor shall timely provide the advisory under ORS 285C.074 after January 1 (but by May 16 at the very latest), preceding July 1 when the existing zone will have Terminated-by-Statute. 
+ (1) The process begins with the Sponsoring Government(s) sending a formal advisory to the Department of its intent to designate or re-designate an enterprise zone. This may happen at any time for a new designation, but for concurrent re-designation, the Sponsoring Government shall timely provide the advisory under ORS 285C.074 after January 1 (but by May 16 at the very latest), preceding July 1 when the existing zone will have Terminated-by-Statute. 
 
  (2) The Department will respond promptly to such an advisory, which if by telephone will be memorialized at least through email, consulting with the Sponsoring Government(s) about: 
 
- (a) The utility, impacts and responsibilities of re-/designating and having an enterprise zone; 
+ (a) The utility, impacts and responsibilities of designating or re-designating and having an enterprise zone; 
 
- (b) Steps to re-/designate a zone, including but not limited to formally sending notice to and consulting with local taxing districts, after this consultation by the Department has taken place; 
+ (b) Steps to designate or re-designate a zone, including but not limited to formally sending notice to and consulting with local taxing districts, after this consultation by the Department has taken place; 
 
  (c) Documentation, as well as sample resolution language, needing to be submitted to the Department; 
 
- (d) Economic development needs of the Sponsoring Government(s)’ area and possible assistance in identifying evidence of a need for economic development for defining the local area; 
+ (d) Economic development needs of the Sponsoring Government(s)’ Local Area and possible assistance in identifying evidence of a need for economic development for defining the Local Area; 
 
  (e) Prohibitions in OAR 123-650-4900(2); and 
 
  (f) Other matters as appropriate or necessary. 
 
- (3) Not less than 45 days after advising the Department, the Sponsor Governments may submit the enterprise zone re-/designation electronically, as described in OAR 123-650-4100. 
-
+ (3) Not less than 45 days after sending the formal advisory, the Department, the Sponsoring Governments may submit the enterprise zone designation or re-designation electronically, as described in OAR 123-650-4100. 
  
  
  
@@ -124,6 +123,21 @@
  Statutes/Other Implemented:  ORS 285C.065, 285C.067, 285C.074, 285C.078 & 285C.250 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ OBDD 22-2026, amend filed 11/24/2026, effective 11/24/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -182,44 +196,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

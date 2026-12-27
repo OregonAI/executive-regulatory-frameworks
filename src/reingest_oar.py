@@ -32,8 +32,8 @@ independent means, each watched failing in `--selftest`:
      unchanged whatever else the caller supplies. There is no legal-status literal in this
      file, which `legal_status.py --check` enforces against the syntax tree rather than
      taking on trust.
-  3. IT REFRESHES TEXT AND NOTHING ELSE. A re-ingest REPLACES THE `## Full text` SECTION
-     AND ITS PROVENANCE, leaving every other field the document holds -- relationships,
+  3. IT REFRESHES TEXT, PROVENANCE AND TITLE AND NOTHING ELSE. A re-ingest REPLACES THE `## Full text`
+     SECTION, ITS PROVENANCE AND THE TITLE, leaving every other field the document holds -- relationships,
      upstream tracking, the enricher's derived frontmatter. Regenerating the whole document
      from `ingest_oar.doc_body()` would satisfy "the rule was re-ingested" by DELETING
      what other tools put there -- measured over just the 306 documents this month
@@ -60,7 +60,7 @@ entries for them.
 
 RE-RUNNING PRODUCES BYTE-IDENTICAL OUTPUT, AND IT IS A GATE RATHER THAN AN OBSERVATION.
 `refresh()` is a pure function of (the document, the committed snapshot, the retrieval date,
-the legal status): given the same four it returns the same bytes. So
+the page's title): given the same four it returns the same bytes. So
 `the-re-ingest-reproduces-its-document` re-runs it over every rule this month re-ingested,
 against the SNAPSHOT ALREADY COMMITTED, and fails if the result differs from the committed
 document by one byte. A re-run that drifted is caught by CI on the next push rather than by
@@ -92,12 +92,11 @@ from rules_site import Page, RulesSite, SittingOver, WrongPage
 # commands print the same shape and a second copy is where the two spellings drift
 # apart" -- and the same argument covers `load_worklist` (one reader of one file that
 # `check_bulletin.py` alone writes) and `_label` (one spelling of a path in a message).
-from legal_status import (CATALOG_KEY, FORCE_ACTIONS, _label, catalog_rules,
-                          load_worklist, report)
-from enrich_oar import ACTION_ID_RE, parse_history
+from legal_status import (CATALOG_KEY, FORCE_ACTIONS, _label, catalog_rules, held_as,
+                          load_worklist, report, rows_by_rule_number)
 from enrich_oar import apply as enrich_apply
 from enrich_oar import derive as enrich_derive
-from enrich_oar import load_registry_by_chapter
+from enrich_oar import load_registry_by_chapter, parse_history
 from html_to_text import html_to_text
 from ingest_lib import flow_to_lines
 from ingest_oar import from_todays_place, prints_no_text
@@ -219,6 +218,7 @@ CHECK_RULES = (
     "a-re-ingest-cites-its-notice", "a-re-ingested-action-changes-text",
     # what it may never have touched
     "a-force-marked-rule-is-not-re-ingested",
+    "a-filing-still-ahead-is-in-the-history",
     # provenance, and the byte-identical re-run
     "a-re-ingested-rule-matches-its-snapshot", "the-re-ingest-reproduces-its-document",
 )
@@ -283,7 +283,7 @@ def check_partition(actions, text_actions, force_actions, corpus_states) -> list
 
 class Refusal(namedtuple("Refusal", "status action")):
     """Why one rule the bulletin filed a text action against is NOT re-ingested: the legal
-    status that bulletin put it in, and the verb that did it.
+    status a bulletin put it in, and the verb that did it.
 
     A RECORD RATHER THAN A SENTENCE. This was one formatted string, and `_census()` got the
     status back out of it with `why.split(":")[0]` -- a structured fact flattened into prose
@@ -293,7 +293,7 @@ class Refusal(namedtuple("Refusal", "status action")):
     __slots__ = ()
 
     def __str__(self):
-        return (f"{self.status}: the same bulletin filed a {self.action} against it, and a "
+        return (f"{self.status}: a bulletin filed a {self.action} against it, and a "
                 "claim about a rule's FORCE reaches a person (ADR 0006). Its text is left "
                 "as served rather than refreshed automatically -- it is already listed in "
                 "REVIEW.md")
@@ -306,20 +306,6 @@ class Candidate(namedtuple("Candidate", "number action row path")):
     __slots__ = ()
 
 
-def rows_by_rule_number(catalog) -> dict:
-    """{rule number: the OAR catalog row that serves it}.
-
-    KEYED ON BOTH `number` AND `served_as`, because 484 rows are the number this corpus
-    ASKED FOR and the document on disk is filed under the number OARD SERVED -- 42 of the
-    318 rules this month's bulletin amends are reachable only through `served_as`, and a
-    lookup on `number` alone would report them as rules the catalog does not name. A row's
-    own `number` WINS a collision (5 served-as values are also some other row's number):
-    it is the row's identity, and the fallback is a redirect."""
-    by_served = {r["served_as"]: r for r in catalog_rules(catalog) if r.get("served_as")}
-    by_number = {r["number"]: r for r in catalog_rules(catalog) if r.get("number")}
-    return {**by_served, **by_number}
-
-
 def select(worklist, catalog) -> tuple:
     """(candidates, {number: why it was refused}, Failures) for one bulletin.
 
@@ -328,8 +314,8 @@ def select(worklist, catalog) -> tuple:
     gate that audits it disagree about the same month, which is the one-fact-written-twice
     failure this area exists to refuse.
 
-    A RULE THE BULLETIN TOOK OUT OF FORCE IS REFUSED, EVEN WHERE THE SAME BULLETIN AMENDED
-    IT. (August 2026 seemed to do that to 15 rules. Those lines ended only a temporary version
+    A RULE THAT THIS BULLETIN OR AN EARLIER ONE TOOK OUT OF FORCE IS REFUSED, EVEN WHERE THIS
+    ONE AMENDED IT. (August 2026 seemed to do that to 15 rules. Those lines ended only a temporary version
     of the rule: CHANGELOG 2026-12-24.) Selecting them would leave the whole safety
     property resting on `resolve()` being handed the right argument one line later; refusing
     them by RULE means an automatic write to a repealed rule's document cannot be reached
@@ -356,8 +342,10 @@ def select(worklist, catalog) -> tuple:
     # WHAT THE BULLETIN DID TO EACH RULE'S FORCE, read from `legal_status`. Not re-derived
     # here: the action-to-force table is a decision about Oregon law and ADR 0006 allows it
     # one place, so this path asks the one writer rather than keeping a second copy of the
-    # two verbs that matter.
-    force = legal_status.filed_force_actions(worklist)
+    # two verbs that matter. A mark that an earlier bulletin made counts as well.
+    force = {held_as(r): (r[CATALOG_KEY], r.get("legal_status_action"))
+             for r in catalog_rules(catalog) if r.get(CATALOG_KEY)}
+    force |= legal_status.filed_force_actions(worklist, catalog)
     filed = {}
     for row in rules:
         if not isinstance(row, dict) or row.get("corpus_state") != HELD:
@@ -367,11 +355,11 @@ def select(worklist, catalog) -> tuple:
 
     picked, refused, problems = [], {}, []
     for number, action in sorted(filed.items()):
+        row = rows.get(number)
         if number in force:
-            status, action_taken = force[number]
+            status, action_taken = force[number][:2]
             refused[number] = Refusal(status, action_taken)
             continue
-        row = rows.get(number)
         if row is None or not row.get("path"):
             problems.append(Failure(
                 "the-catalog-names-the-rule", f"{number}",
@@ -387,24 +375,21 @@ def select(worklist, catalog) -> tuple:
 
 def waiting(worklist, catalog, picked) -> list:
     """The rules whose text is to be read although no row of this worklist asks for it, as
-    Candidates with no action: the ones recorded `not_fetched` for an earlier bulletin, and the
-    ones a filing of this bulletin leaves open, whose text may have changed all the same.
+    Candidates with no action: the ones recorded `not_fetched` for an earlier bulletin, the
+    ones a filing of this bulletin leaves open, whose text may have changed all the same, and the
+    ones with a repeal or suspension still ahead, which the state prints in the rule's History.
 
     NEVER ONE THAT IS OUT OF FORCE, marked on its row or filed as such in this worklist and not
     marked yet: `select()` refuses those by rule, and this may not be the way around it."""
     rows = rows_by_rule_number(catalog)
-    left_open = {id(rows[n]) for n in legal_status.rules_left_open(worklist) if n in rows}
+    unasked = {id(rows[n]) for n in [*legal_status.rules_left_open(worklist),
+                                     *legal_status.still_ahead(worklist, catalog)] if n in rows}
     skip = ({id(c.row) for c in picked}
-            | {id(rows[n]) for n in legal_status.filed_force_actions(worklist) if n in rows})
-    return [Candidate(_held_as(row), None, row, REPO_ROOT / row["path"])
+            | {id(rows[n]) for n in legal_status.filed_force_actions(worklist, catalog) if n in rows})
+    return [Candidate(held_as(row), None, row, REPO_ROOT / row["path"])
             for row in catalog_rules(catalog)
-            if (row.get(REFUSED_KEY) == NOT_FETCHED or id(row) in left_open)
+            if (row.get(REFUSED_KEY) == NOT_FETCHED or id(row) in unasked)
             and row.get("path") and row.get(CATALOG_KEY) is None and id(row) not in skip]
-
-
-def _held_as(row) -> str:
-    """The number a row's document is filed under."""
-    return row.get("served_as") or row["number"]
 
 
 def in_force(worklist, catalog) -> dict:
@@ -412,26 +397,44 @@ def in_force(worklist, catalog) -> dict:
     text this path may touch: NEVER ONE THAT IS OUT OF FORCE, marked on its row or filed as such
     in this worklist and not marked yet."""
     rows = rows_by_rule_number(catalog)
-    out_of_force = {id(rows[n]) for n in legal_status.filed_force_actions(worklist) if n in rows}
+    out_of_force = {id(rows[n]) for n in legal_status.filed_force_actions(worklist, catalog) if n in rows}
     return {n: Candidate(n, None, row, REPO_ROOT / row["path"]) for n, row in rows.items()
-            if row.get("path") and n == _held_as(row) and row.get(CATALOG_KEY) is None and id(row) not in out_of_force}
+            if row.get("path") and n == held_as(row) and row.get(CATALOG_KEY) is None and id(row) not in out_of_force}
 
 
-def outstanding(worklist, catalog, picked, changed) -> list:
-    """The rules whose text is to be read, as Candidates: the ones this bulletin filed against and
-    nobody has read since, the ones that wait or were left open (`waiting()`), and `changed`, the
-    ones of which the weekly watch says that the state lists another version than ours."""
+def outstanding(worklist, catalog, picked, changed, texts) -> tuple:
+    """(the rules whose text is to be read, the ones it need not be read for), as Candidates.
+
+    To read are the ones this bulletin filed against, the ones that wait or were left open
+    (`waiting()`), and `changed`, the ones of which the weekly watch says that the state lists another
+    version than ours. The others have been compared with the state's page (`texts`,
+    `oar_watch.load_texts()`) since the Bulletin came out: it holds only filings made before the first
+    of its month. The noted day is one of UTC, which begins the afternoon before in Oregon, so only a
+    day after the first counts. A rule in `changed` is read in any case.
+
+    SUCH A TEXT DOES NOT HAVE A FILING THAT TOOK EFFECT AFTER IT WAS COMPARED: the page prints the old
+    text until that day. The watch finds the rule when it next reads the chapter's list, and the run after
+    that reads it."""
     todo = [c for c in picked
             if tuple(c.row.get(k) for k in REINGEST_KEYS) != (c.action, worklist.get("bulletin"))]
     todo += waiting(worklist, catalog, picked)
+    published = check_bulletin.bulletin_date(worklist.get("bulletin"))
+    compared = [c for c in todo if published and held_as(c.row) not in changed
+                and texts.get(held_as(c.row), ("", ""))[1] > published.isoformat()]
+    todo = [c for c in todo if c not in compared]
     named = {c.number for c in todo}
-    return todo + [c for n, c in sorted(in_force(worklist, catalog).items()) if n in changed and n not in named]
+    todo += [c for n, c in sorted(in_force(worklist, catalog).items()) if n in changed and n not in named]
+    return todo, compared
+
+
+def _compared_line(compared) -> str:
+    return f"{len(compared)} rule(s) were compared since the Bulletin came out and are not asked for"
 
 
 def the_watch() -> tuple:
-    """The weekly watch's record, and the numbers of the rules it found changed."""
-    watch = Watch.load()
-    return watch, {n for n, state in watch.states(documents(), load_texts()).items() if state == CHANGED}
+    """The weekly watch's record, the numbers of the rules it found changed, and the noted texts."""
+    watch, texts = Watch.load(), load_texts()
+    return watch, {n for n, state in watch.states(documents(), texts).items() if state == CHANGED}, texts
 
 
 def record(candidate, notice) -> None:
@@ -458,16 +461,34 @@ SECTIONS_RE = re.compile(
 FM_RETRIEVED_RE = re.compile(r'^retrieved: "[^"]*"$', re.M)
 FM_SHA_RE = re.compile(r'^source_sha256: "[0-9a-f]{64}"$', re.M)
 DISCLAIMER_RE = re.compile(r"^(> <[^>]*>) \(retrieved \d{4}-\d{2}-\d{2}\)\.$", re.M)
+# The heading says which title the document was made under.
+HEADING_RE = re.compile(r"^# (?P<title>.*) \(OAR (?P<number>\d{3}-\d{3}-\d{4})\)$", re.M)
 # ...and what says it in the TAIL.
 PROVENANCE_RE = re.compile(
     r"^(- Source: <[^>]*> ·) retrieved \d{4}-\d{2}-\d{2} · sha256 `[0-9a-f]{64}`$", re.M)
 
 
-def refresh(text: str, full_text: str, sha: str, retrieved: str, source_url: str = None):
-    """One rule document with its TEXT AND PROVENANCE REPLACED and everything else kept.
+def retitled(head: str, title: str):
+    """The head with the rule named `title` wherever `ingest_oar.doc_body()` printed its name, or None
+    where the title or the heading is not found. The sentence of `## At a glance` changes only while it
+    still names the old title: a person may have written that section."""
+    heading = HEADING_RE.search(head)
+    if not heading:
+        return None
+    old, number = heading.group("title", "number")
+    quoted = title.replace('"', "'")
+    head, found = re.subn(r'^title: ".*"$', lambda _: f'title: "{quoted}"', head, count=1, flags=re.M)
+    head = HEADING_RE.sub(lambda _: f"# {title} (OAR {number})", head, count=1)
+    head = re.sub(rf"^{re.escape(f'OAR {number} — {old}.')}", lambda _: f"OAR {number} — {title}.",
+                  head, count=1, flags=re.M)
+    return head if found else None
+
+
+def refresh(text: str, full_text: str, sha: str, retrieved: str, source_url: str = None, title: str = None):
+    """One rule document with its TEXT, PROVENANCE AND TITLE REPLACED and everything else kept.
     None where the document is not in a shape this can parse.
 
-    A PURE FUNCTION OF ITS FOUR ARGUMENTS, which is what makes "re-running produces
+    A PURE FUNCTION OF ITS ARGUMENTS, which is what makes "re-running produces
     byte-identical output" a gate rather than an observation: `--check` re-runs it over
     every rule this month re-ingested, against the snapshot already committed, and fails
     on a one-byte difference.
@@ -483,7 +504,8 @@ def refresh(text: str, full_text: str, sha: str, retrieved: str, source_url: str
       relationships      `link_enabling_authority.py` and `link_graph.py` put thousands of
                          edges into these documents. Regenerating from the ingest template
                          would satisfy "the rule was re-ingested" by deleting them.
-      `## At a glance`   curator-authored under this repository's content policy.
+      `## At a glance`   curator-authored under this repository's content policy; only the generated
+                         sentence's title follows the page's.
       the derived        the enricher owns these fields; a second writer of any of them is
       frontmatter        the failure this whole area is built around.
 
@@ -510,6 +532,10 @@ def refresh(text: str, full_text: str, sha: str, retrieved: str, source_url: str
         tail, n_tail = re.subn(r"^- Source: <[^>]*> ·", f"- Source: <{source_url}> ·", tail,
                                count=1, flags=re.M)
         if not (n_src and n_ban and n_tail):
+            return None
+    if title:       # None where the page's title could not be read: then none is changed
+        head = retitled(head, title)
+        if head is None:
             return None
     if not (n_ret and n_sha and n_dis and n_prov):
         return None
@@ -620,11 +646,11 @@ def check_recorded(catalog, worklist) -> list:
         if row.get(NOTICE_KEY) != notice or number in wanted:
             continue
         why = refused.get(number) or refused.get(row.get("served_as"))
-        unread = legal_status.filings_that_may_file(_held_as(row), worklist)
+        unread = legal_status.filings_that_may_file(held_as(row), worklist)
         failures.append(Failure(
             "the-notice-names-the-re-ingest", f"{number}",
             f"cites {notice!r} for a {row.get(ACTION_KEY)!r} this path did not re-ingest. "
-            + (f"That bulletin took the rule out of force -- {why}"
+            + (f"The rule is out of force -- {why}"
                if why else
                legal_status.the_unread_may_hold_it(unread) if unread else
                "That bulletin filed no text action against a rule this corpus holds under "
@@ -656,9 +682,9 @@ def _as_reingest_one_would_compute(raw: bytes, doc_id: str) -> tuple:
     return full_text, sha
 
 
-def check_document(number, text, snapshot, committed_sha) -> list:
+def check_document(number, text, snapshot, committed_sha, page_html) -> list:
     """PROVENANCE, AND THE BYTE-IDENTICAL RE-RUN, for ONE document -- decided from the
-    three strings and nothing else.
+    four strings and nothing else. `page_html` is the committed page, which names the rule's title.
 
     Two facts about one file, and the second is the one a re-run could break. The hash the
     document publishes must be the hash of the snapshot committed beside it -- that is the
@@ -682,17 +708,33 @@ def check_document(number, text, snapshot, committed_sha) -> list:
             f"publishes source_sha256 {stated!r} and the snapshot committed beside it "
             f"hashes to {committed_sha!r}. The document's provenance no longer covers the "
             f"text it serves -- run: {REGENERATE}")]
-    again = refresh(text, _slice_and_flow(doc_id, snapshot),
-                    committed_sha, _retrieved(text))
+    body = _slice_and_flow(doc_id, snapshot)
+    again = refresh(text, body, committed_sha, _retrieved(text), title=rule_title_from_html(page_html, number))
     if again != text:
+        # `--run` leaves a title alone where the text has not moved.
+        repair = ("python3 src/backfill_oar_titles.py"
+                  if refresh(text, body, committed_sha, _retrieved(text)) == text else REGENERATE)
         failures.append(Failure(
             "the-re-ingest-reproduces-its-document", f"{number}",
             "re-running the refresh over the snapshot this document cites does not "
             "reproduce it" + (" -- the document is not in a shape the refresh can parse"
                               if again is None else " byte for byte") +
             f". A re-ingest whose output depends on anything but its source is one nobody "
-            f"can re-run to check -- run: {REGENERATE}"))
+            f"can re-run to check -- run: {repair}"))
     return failures
+
+
+def check_ahead(catalog, worklist) -> list:
+    """A repeal or suspension still ahead marks no row, and the next worklist no longer names it: the
+    rule's own History has to hold it."""
+    rows = rows_by_rule_number(catalog)
+    return [Failure("a-filing-still-ahead-is-in-the-history", number,
+                    f"{worklist.get('bulletin')} files a {action} on {day}, and the History held here does not have "
+                    f"it -- run: {REGENERATE}. If the state no longer prints the rule, read this Bulletin again "
+                    "(`src/check_bulletin.py --rsn <n>`) and run `src/legal_status.py --mark`")
+            for number, (action, day) in sorted(legal_status.still_ahead(worklist, catalog).items())
+            if rows.get(number, {}).get("path") and parse_history(legal_status.history_line(
+                (REPO_ROOT / rows[number]["path"]).read_text()) or "", date.fromisoformat(day))[1] != day]
 
 
 def recorded(catalog) -> list:
@@ -710,7 +752,7 @@ def recorded(catalog) -> list:
     for r in catalog_rules(catalog):
         if r.get(NOTICE_KEY) is None or not r.get("path"):
             continue
-        out.append(Candidate(_held_as(r), r.get(ACTION_KEY), r, REPO_ROOT / r["path"]))
+        out.append(Candidate(held_as(r), r.get(ACTION_KEY), r, REPO_ROOT / r["path"]))
     return out
 
 
@@ -726,6 +768,7 @@ def check_documents(candidates) -> list:
             text = c.path.read_text()
             snapshot = (SNAPSHOT_DIR / f"{doc_id}.txt").read_text()
             committed = hash_snapshot(doc_id, "html")
+            page_html = (SNAPSHOT_DIR / f"{doc_id}.html").read_text(encoding="utf-8", errors="replace")
         except OSError as e:
             failures.append(Failure(
                 "a-re-ingested-rule-matches-its-snapshot", f"{c.number}",
@@ -734,7 +777,7 @@ def check_documents(candidates) -> list:
                 "no readable copy of what it fetched publishes a hash nothing can be "
                 "checked against"))
             continue
-        failures.extend(check_document(c.number, text, snapshot, committed))
+        failures.extend(check_document(c.number, text, snapshot, committed, page_html))
     return failures
 
 
@@ -772,18 +815,35 @@ def _census(catalog, worklist, picked, refused) -> None:
           f"{len(refused)} refused, {len(unfetched)} not fetched"
           + "".join(f", {n} {why}" for why, n in sorted(unserved.items())))
     for row in unfetched:
-        print(f"  NOT FETCHED OAR {_held_as(row)} — "
+        print(f"  NOT FETCHED OAR {held_as(row)} — "
               + (f"filed against in {NOT_FETCHED_NOTICE} and not read since for that filing: the "
-                 "text held may be older" if id(row) in to_read else
+                 "text held may be older unless it was compared since the Bulletin came out" if id(row) in to_read else
                  "out of force by now: its text is left as served and a person reviews it "
                  "(REVIEW.md)"))
+    filed_now = legal_status.filed_force_actions(worklist, catalog)      # under the documents' numbers
+    out_of_force = legal_status.bulletin_status_by_rule(catalog)
+
+    def way_back(number):
+        """For a rule an earlier bulletin marked: this one's filing may have put it in force again."""
+        keys = ", ".join((*legal_status.MARKED_KEYS, legal_status.END_KEY))
+        print(f"    If this Bulletin's filing put the rule back in force, take {keys} off its catalog row "
+              f"and run: python3 src/enrich_oar.py oar-{number}")
+
     for number, filing in sorted(legal_status.rules_left_open(worklist).items()):
         if rows.get(number, {}).get("path"):
+            document = held_as(rows[number])
+            marked_before = document in out_of_force and document not in filed_now
             print(f"  LEFT OPEN OAR {number} — the action lines of {filing} do not say what is "
-                  "in force now: a person reads the filing, and every --run reads the page again")
+                  "in force now: a person reads the filing" + (
+                      "; its text is not read, because the rule is out of force here" if marked_before else
+                      ", and --run reads the page unless its text was compared since the Bulletin came out"))
+            if marked_before:
+                way_back(document)
     for number, why in sorted(refused.items()):
         print(f"  REFUSED OAR {number} — a filed {why.action} put it {why.status}; its "
               "text is left as served and a person reviews it (REVIEW.md)")
+        if number not in filed_now:
+            way_back(number)
     print(f"{len(reingested)} catalog row(s) record a re-ingest, every one for an action "
           f"that changes TEXT ({', '.join(TEXT_ACTIONS)}) and cited to the bulletin that "
           "filed it")
@@ -807,7 +867,7 @@ def cmd_check() -> int:
     worklist = load_worklist()
     failures = (check_partition(check_bulletin.ACTIONS, TEXT_ACTIONS, FORCE_ACTIONS,
                                 check_bulletin.CORPUS_STATES)
-                + check_rows(catalog) + check_recorded(catalog, worklist))
+                + check_rows(catalog) + check_recorded(catalog, worklist) + check_ahead(catalog, worklist))
     kept = recorded(catalog)
     failures += check_documents(kept)
     picked, refused = [], {}
@@ -834,9 +894,9 @@ def cmd_report() -> int:
     if report(problems):
         return 1
     _census(catalog, worklist, picked, refused)
-    _, changed = the_watch()
-    todo = [c for c in outstanding(worklist, catalog, picked, changed)
-            if c.action is not None or c.row.get(REFUSED_KEY) == NOT_FETCHED or c.number in changed]
+    _, changed, texts = the_watch()
+    todo, compared = outstanding(worklist, catalog, picked, changed, texts)
+    print(_compared_line(compared))
     print(f"{len(changed)} rule(s) are listed by the state with another version than the text held here")
     print(f"{len(todo)} rule(s) outstanding in {len({c.number[:7] for c in todo})} division(s), "
           f"one request for each division — run: {REGENERATE}")
@@ -866,15 +926,6 @@ CUT_FROM = ('^(conversion_notes: "[^"\n]*) from the OARD page \\(', r"\1 from th
 
 def _words(full_text: str) -> str:
     return ws_only(ATTACHMENT_LINK_RE.sub("", full_text))
-
-
-def _in_force(full_text: str, day: str) -> str:
-    """The text without the filings at the head of its History that are not in force on `day`. The state
-    prints a filing there from the day it is made; the text above it is still the one from before."""
-    head, line, history = full_text.partition("\nHistory: ")
-    while (parse_history(history)[1] or "") > day and len(ids := list(ACTION_ID_RE.finditer(history))) > 1:
-        history = history[ids[1].start():]
-    return head + line + history
 
 
 def _page_of(pages: list, pinned):
@@ -935,14 +986,22 @@ def reingest_one(candidate, pages, registry_by_chapter, today, notice=None, take
     # say (`_meta/oar-watch.tsv`). Stamping today over an unchanged copy would claim a new
     # observation of the same text and make RE-RUNNING THIS COMMAND REWRITE EVERY DOCUMENT IT
     # MEETS. Compared by the rule's own words and not by the page's hash: a division's page
-    # hashes differently from the rule's own page although the rule is the same.
+    # hashes differently from the rule's own page although the rule is the same. The words include every
+    # filing the page prints: the History is the only place where one that is still ahead is recorded.
     held = SECTIONS_RE.match(old)
     same_source = not pinned or page.url == oar_current_version.version_url(pinned)
-    if held and same_source and _words(_in_force(held.group("body"), today)) == _words(_in_force(full_text, today)):
+    status, day = _doc_status(old), date.fromisoformat(today)     # the day of the reading, not of the clock
+
+    def derived_on(text_day):
+        return enrich_derive(full_text, doc_id, registry_by_chapter, candidate.row.get(CATALOG_KEY), status,
+                             today=day, taken=text_day)
+    derived = derived_on(day)
+    # The same words can be another filing's by now: one that was still ahead when they were taken.
+    before = derived_on(legal_status.retrieved_as_of(_retrieved(old)))
+    same_filing = before["source_version"] == derived["source_version"]
+    if held and same_source and same_filing and _words(held.group("body")) == _words(full_text):
         taken[number] = page.url
         return False, []
-    status = _doc_status(old)
-    derived = enrich_derive(full_text, doc_id, registry_by_chapter, candidate.row.get(CATALOG_KEY), status)
     if derived["status"] != status:     # not recorded on the row: no word of the ingest vocabulary says this
         return False, [Failure("a-filed-text-action-is-re-ingested", number, (
             f"its History as the state prints it would turn `{status}` into `{derived['status']}`, a claim "
@@ -950,7 +1009,8 @@ def reingest_one(candidate, pages, registry_by_chapter, today, notice=None, take
             "(`src/check_bulletin.py`), then run `src/legal_status.py --mark`"))]
     # only a document pinned to a version follows the version listed; the others keep the
     # rule's own address, which always opens the rule in force
-    new = refresh(old, full_text, sha, today, page.url if pinned else None)
+    new = refresh(old, full_text, sha, today, page.url if pinned else None,
+                  rule_title_from_html(page.html, number))
     if new is None:
         return False, [Failure(
             "the-re-ingest-reproduces-its-document", f"{number}",
@@ -968,9 +1028,7 @@ def reingest_one(candidate, pages, registry_by_chapter, today, notice=None, take
     # even though `select()` has already refused every rule that has one: `resolve()`
     # returns it unchanged whatever else it is given, so the resurrection is unreachable
     # by a second independent means and not merely by this path picking the right rules.
-    enrich_apply(candidate.path, enrich_derive(
-        full_text, doc_id, registry_by_chapter,
-        candidate.row.get(CATALOG_KEY), _doc_status(new)))
+    enrich_apply(candidate.path, derived)
     committed = hash_snapshot(doc_id, "html")
     if committed != sha:
         return True, [Failure(
@@ -1016,11 +1074,15 @@ def cmd_run() -> int:
               file=sys.stderr)
         return 1
     registry, notice = load_registry_by_chapter(), worklist.get("bulletin")
-    watch, changed = the_watch()
+    watch, changed, texts = the_watch()
     todo, held = {}, {}
     for c in in_force(worklist, catalog).values():
         held.setdefault(c.number[:7], {})[c.number] = c
-    for c in outstanding(worklist, catalog, picked, changed):
+    asked, compared = outstanding(worklist, catalog, picked, changed, texts)
+    for c in compared:
+        record(c, notice)
+    print(_compared_line(compared))
+    for c in asked:
         todo.setdefault(c.number[:7], {})[c.number] = c
     site, taken, failures, rewritten = RulesSite(), {}, [], 0
     divisions, unread, why = from_todays_place(sorted(todo), TODAY), [], ""
@@ -1166,6 +1228,43 @@ def _proof_selection(check) -> None:
           not picked and "999-001-0010" in refused)
     check("...and the refusal names the force action and the status it produced",
           refused["999-001-0010"] == Refusal("repealed", "repeal"))
+    held = _row("999-001-0010", legal_status="superseded",  # LEGAL STATUS - NOT-A-RULE: made-up row
+                legal_status_action="suspend", legal_status_notice="July 2026 (bulltnRsn=1741)")
+    amended = _fixture_worklist(("999-001-0010", "amend", HELD))
+    picked, refused, _ = select(amended, _fixture_catalog(held))
+    check("...nor is one that an earlier bulletin marked",
+          not picked and refused == {"999-001-0010": Refusal("superseded", "suspend")})
+    told = io.StringIO()
+    with contextlib.redirect_stdout(told):
+        _census(_fixture_catalog(held), amended, picked, refused)
+    way = ("take legal_status, legal_status_action, legal_status_notice, legal_status_through off its catalog row "
+           "and run: python3 src/enrich_oar.py oar-999-001-0010")
+    check("...and a person is told what to do where the amendment ended the suspension early",
+          way in told.getvalue())
+
+    for case, row, month in (
+            ("an earlier bulletin repealed", dict(held, legal_status="repealed",  # LEGAL STATUS - NOT-A-RULE: made-up
+                                                  legal_status_action="repeal"), amended),
+            ("a filing of this bulletin leaves open", held, dict(_fixture_worklist(("999-001-0020", "amend", HELD)),
+             unread_filings=[{"filing": "TST 9-2027", "reason": "r", "rules": ["999-001-0010"]}]))):
+        cat, told = _fixture_catalog(row), io.StringIO()
+        picked, refused, _ = select(month, cat)
+        with contextlib.redirect_stdout(told):
+            _census(cat, month, picked, refused)
+        check(f"...also for a marked rule that {case}",
+              way in told.getvalue() and "--run reads the page" not in told.getvalue())
+    this_month = _fixture_worklist(("999-001-0010", "amend", HELD), ("999-001-0010", "suspend", HELD))
+    told = io.StringIO()
+    with contextlib.redirect_stdout(told):
+        _census(_fixture_catalog(held), this_month, *select(this_month, _fixture_catalog(held))[:2])
+    check("...but not where this bulletin files the suspension itself, which `--mark` would write again",
+          "REFUSED OAR 999-001-0010" in told.getvalue() and "off its catalog row" not in told.getvalue())
+    halved = _row("999-001-0010", legal_status="superseded")  # LEGAL STATUS - NOT-A-RULE: made-up row
+    check("a mark taken off only in part still refuses the rule, and the command goes on to the gates",
+          list(select(amended, _fixture_catalog(halved))[1]) == ["999-001-0010"])
+    served = _fixture_catalog(dict(held, number="999-001-0777", served_as="999-001-0010"))
+    check("a mark on a row held under another number refuses the rule",
+          list(select(amended, served)[1]) == ["999-001-0010"])
 
     picked, _, _ = select(
         _fixture_worklist(("999-001-0010", "amend", "missing_from_mirrored_chapter"),
@@ -1189,21 +1288,20 @@ def _proof_the_committed_selection(check) -> None:
 
     Every number here is MEASURED from the committed worklist rather than written down, so
     a month that files different filings does not make this proof a lie -- but the SHAPE is
-    asserted: the selection is non-empty, the refusals are non-empty, and the two together
-    account for every held text action the bulletin filed."""
+    asserted: the selection is non-empty, and it and the refusals together account for every held
+    text action the bulletin filed."""
     catalog = yaml.safe_load(CATALOG.read_text())
     worklist = load_worklist()
     picked, refused, problems = select(worklist, catalog)
     filed = {r["number"] for r in (worklist.get("rules") or [])
              if r.get("corpus_state") == HELD and r.get("action") in TEXT_ACTIONS}
-    force = set(legal_status.filed_force_actions(worklist))
+    force = set(legal_status.filed_force_actions(worklist, catalog))
     check("the committed bulletin selects rules to re-ingest at all", len(picked) > 0)
     check("...and every one of them is a text action the bulletin filed",
           {c.number for c in picked} <= filed)
     check("...and every held text action is either selected or refused by name",
           filed == {c.number for c in picked} | set(refused))
-    check("the rules this bulletin took out of force are non-empty", len(force) > 0)
-    check("...and NONE of them is selected", not (force & {c.number for c in picked}))
+    check("no rule this bulletin took out of force is selected", not (force & {c.number for c in picked}))
     check("...including any the same bulletin also amended (`_proof_selection` proves that "
           "case, because a month need not have one)", (force & filed) <= set(refused))
     check("nothing about the committed selection is reported as a fault", not problems)
@@ -1298,6 +1396,26 @@ def _proof_refresh(check) -> None:
     check("...and the same inputs always give the same bytes",
           refresh(doc, "x", "b" * 64, "2026-08-23")
           == refresh(doc, "x", "b" * 64, "2026-08-23"))
+
+    # THE TITLE IS THE PAGE'S (B1): a text from another page may not keep the old name.
+    generated = doc.replace("A sentence a curator wrote by hand and nothing here may throw away.",
+                            "OAR 999-001-0010 — A Rule. Chapter 999, Division 001. Statutory authority and AON")
+    titled = refresh(generated, "x", "a" * 64, "2026-08-23", title='The "New" Title')
+    check("the page's title stands in the frontmatter, with double quotes written as single ones",
+          "\ntitle: \"The 'New' Title\"\n" in titled)
+    check("...in the heading", '\n# The "New" Title (OAR 999-001-0010)\n' in titled)
+    check("...and in the sentence of `At a glance` that named the old one",
+          '\nOAR 999-001-0010 — The "New" Title. Chapter 999, Division 001.' in titled)
+    check("a sentence a curator wrote in its place keeps its words",
+          "A sentence a curator wrote by hand" in refresh(doc, "x", "a" * 64, "2026-08-23", title="New"))
+    elsewhere = generated.replace("OAR 999-001-0010 — A Rule.", "OAR 999-001-0010 — Another Name.")
+    check("...also one that names the rule otherwise", "OAR 999-001-0010 — Another Name. Chapter"
+          in refresh(elsewhere, "x", "a" * 64, "2026-08-23", title="New"))
+    check("a document with no heading, or no `title:` line, to write the title into is refused",
+          all(refresh(generated.replace(line, ""), "x", "a" * 64, "2026-08-23", title="New") is None
+              for line in ("# A Rule (OAR 999-001-0010)", 'title: "A Rule"')))
+    check("a page whose title cannot be read changes no title",
+          'title: "A Rule"' in new and "# A Rule (OAR 999-001-0010)" in new)
 
     # A DOCUMENT THIS CANNOT PARSE IS REFUSED, NOT QUIETLY RETURNED UNCHANGED. Returning
     # the input is what makes a refresh that did nothing indistinguishable from one that
@@ -1477,33 +1595,40 @@ def _proof_documents(check) -> None:
     text = one.path.read_text()
     snapshot = (SNAPSHOT_DIR / f"{doc_id}.txt").read_text()
     sha = hash_snapshot(doc_id, "html")
+    html = (SNAPSHOT_DIR / f"{doc_id}.html").read_text()
     check("...including the one the rest of this proof mutates",
-          not check_document(one.number, text, snapshot, sha))
+          not check_document(one.number, text, snapshot, sha, html))
+    # a title left behind by a refresh: the page the snapshot was made from names the rule otherwise
+    stale = re.sub(r"^# .* (\(OAR [\d-]+\))$", r"# An Old Name \1", text, count=1, flags=re.M)
+    check("a document that kept a title its page does not carry is caught, and the repair named sends no request",
+          [(f.rule, f.detail.endswith("run: python3 src/backfill_oar_titles.py"))
+           for f in check_document(one.number, stale, snapshot, sha, html)]
+          == [("the-re-ingest-reproduces-its-document", True)])
 
     # A document whose full text drifted from the snapshot it cites: provenance no longer
     # covers the text, and the re-ingest is no longer reproducible from its source.
     drifted = text.replace("\n\n## Provenance & change history\n",
                            "\nA line nobody fetched.\n\n## Provenance & change history\n")
     check("a document whose text drifted from its snapshot is caught",
-          any(f.rule == "the-re-ingest-reproduces-its-document"
-              for f in check_document(one.number, drifted, snapshot, sha)))
+          any(f.rule == "the-re-ingest-reproduces-its-document" and f.detail.endswith(REGENERATE)
+              for f in check_document(one.number, drifted, snapshot, sha, html)))
     # A document whose markers moved is one the refresh cannot parse, and it must be
     # reported rather than passed for want of anything to compare.
     unparseable = text.replace("## Full text", "## Text")
     check("...and so is one the refresh can no longer parse at all",
           any(f.rule == "the-re-ingest-reproduces-its-document"
-              for f in check_document(one.number, unparseable, snapshot, sha)))
+              for f in check_document(one.number, unparseable, snapshot, sha, html)))
     # A document whose recorded hash is not the hash of the snapshot beside it.
     rehashed = re.sub(r'^source_sha256: "[0-9a-f]{64}"$',
                       'source_sha256: "' + "f" * 64 + '"', text, count=1, flags=re.M)
     check("a document whose recorded hash is not its snapshot's is caught",
           any(f.rule == "a-re-ingested-rule-matches-its-snapshot"
-              for f in check_document(one.number, rehashed, snapshot, sha)))
+              for f in check_document(one.number, rehashed, snapshot, sha, html)))
     # ...and the snapshot moving under a document that did not is the same finding from
     # the other side, which is what an upstream edit nobody re-ingested looks like.
     check("...as is a snapshot that moved under a document that did not",
           any(f.rule == "a-re-ingested-rule-matches-its-snapshot"
-              for f in check_document(one.number, text, snapshot, "e" * 64)))
+              for f in check_document(one.number, text, snapshot, "e" * 64, html)))
     check("nothing in this proof wrote to the working tree",
           one.path.read_text() == text)
 
@@ -1673,7 +1798,8 @@ def _proof_the_commands_over_a_month(check) -> None:
         printed += [(n, 8) for n, _ in printed if n == twice]
         return division(name, *((n, version, "A Rule", body * 2) for n, version in printed))
 
-    def month(*commands, answers=(the_site,), noted=None, day="2026-12-28", addresses=("1", "2", "3")):
+    def month(*commands, answers=(the_site,), noted=None, day="2026-12-28", addresses=("1", "2", "3"),
+              compared=None, month_of=None):
         """(exit codes, what each command printed, the divisions asked for, rows, the numbers whose text
         was replaced, the versions the watch was told of)."""
         with tempfile.TemporaryDirectory() as d:
@@ -1698,7 +1824,8 @@ def _proof_the_commands_over_a_month(check) -> None:
                       {f"999-00{i}": i for i in addresses})
 
             def load_texts():
-                return {n: (address.rpartition("=")[2], "2026-10-02") for n, address in noted.items()}
+                return {**(compared or {}),
+                        **{n: (address.rpartition("=")[2], "2026-10-02") for n, address in noted.items()}}
 
             def a_sitting():
                 p = Pretend(*answers)
@@ -1709,7 +1836,7 @@ def _proof_the_commands_over_a_month(check) -> None:
             with _standing_in(
                     REPO_ROOT=root, CATALOG=catalog, SNAPSHOT_DIR=snapshots, TODAY=day,
                     hash_snapshot=lambda doc, fmt: real_hash(doc, fmt, snapshots),
-                    load_worklist=lambda: worklist, texts_taken=noted.update, RulesSite=a_sitting,
+                    load_worklist=lambda: month_of or worklist, texts_taken=noted.update, RulesSite=a_sitting,
                     Watch=SimpleNamespace(load=lambda: watch), load_texts=load_texts,
                     documents=lambda: dict.fromkeys(numbers, Document()),
                     load_registry_by_chapter=lambda: FIXTURE_REGISTRY):
@@ -1738,8 +1865,9 @@ def _proof_the_commands_over_a_month(check) -> None:
     check("...and the watch is told the version of every text it read, also of the neighbour that had not moved",
           noted == {n: oar_current_version.version_url("7") for n in read | {beside}})
     check("the report counts what is still to be read and where, before the run and after it",
-          "0 of 2 rule(s) re-ingested" in said[0] and "4 rule(s) outstanding in 2 division(s)" in said[0]
+          "0 of 2 rule(s) re-ingested" in said[0] and "5 rule(s) outstanding in 2 division(s)" in said[0]
           and "2 of 2 rule(s) re-ingested" in said[2] and "0 rule(s) outstanding" in said[2])
+    check("...and counts the compared ones, the zero included", "0 rule(s) were compared since" in said[0])
     check("...and every command names the rules it will not read, and the filing to open",
           all(f"NOT FETCHED OAR {n} — out of force" in text for text in said
               for n in (repealed, marked))
@@ -1748,6 +1876,45 @@ def _proof_the_commands_over_a_month(check) -> None:
     check("...and the ones whose text may be old, until it has been read",
           [f"NOT FETCHED OAR {n} — filed against in" in text for text in said
            for n in (again, waiting_for)] == [True, True, False, False, False, False])
+
+    # B2: a text compared after the first of the Bulletin's month has what that Bulletin filed
+    since = {n: ("6", "2026-09-02") for n in (amended, again, waiting_for, left_open)}
+    codes, said, asked, after, replaced, noted = month(compared={**since, moved: ("7", "2026-09-20")})
+    check("a run that finds every text compared since the Bulletin came out sends no request and ends green",
+          (asked, replaced, noted, codes) == ([], set(), {}, [0, 0, 0]))
+    check("...records the rows as after a refresh, without reading anything",
+          all(after[n] == _marked(n, notice=september) for n in (amended, again))
+          and all(after[n] == _row(n) for n in (waiting_for, left_open)))
+    check("...and says how many, as the report before it does",
+          "4 rule(s) were compared since" in said[0] and "4 rule(s) were compared since" in said[1]
+          and "0 rule(s) outstanding" in said[0])
+    check("...and does not say of a compared rule that it has not been read since",
+          f"NOT FETCHED OAR {again} — filed against in" in said[0] and "may be older unless" in said[0]
+          and "without a request" not in said[0])
+    _, _, asked, _, _, _ = month(cmd_run, compared={**since, moved: ("6", "2026-09-20")})
+    check("a rule the watch calls changed is asked for although it was compared since", asked == ["2"])
+    _, _, asked, _, _, _ = month(cmd_run, compared={**since, amended: ("6", "2026-09-01"), moved: ("7", "2026-09-20")})
+    check("a text noted on the first of the Bulletin's month, a day of UTC, is asked for once more", asked == ["1"])
+    # The rule is one this Bulletin amends; the site turns the reader away, so nothing may be recorded for it.
+    _, _, asked, after, _, _ = month(cmd_run, answers=(REFUSAL,), compared={
+        **since, amended: ("5", "2026-09-20"), moved: ("7", "2026-09-20")})
+    check("...also where the Bulletin names it, and its row says nothing until it has been read",
+          asked == ["1"] and after[amended] == rows[amended])
+
+    # B3: a repeal that is still ahead marks nothing; the rule's History is where it is recorded
+    ahead = dict(worklist, retrieved="2026-09-03", unread_filings=[], rules=[
+        {"number": quiet, "action": "repeal", "corpus_state": HELD, "effective": "2027-01-01"},
+        {"number": marked, "action": "suspend", "corpus_state": HELD, "effective": "2027-01-01"}])
+    _, _, asked, after, _, noted = month(cmd_run, month_of=ahead)
+    check("the text of a held rule with a repeal still ahead is asked for, and its row says nothing of it",
+          "3" in asked and quiet in noted and after[quiet] == _row(quiet))
+    codes, said, _, _, _, _ = month(cmd_check, month_of=ahead)
+    check("...and --check fails until the rule's own History holds it",
+          codes == [1] and f"[a-filing-still-ahead-is-in-the-history] {quiet}" in said[0])
+    _, said, _, _, _, _ = month(cmd_report, month_of=ahead)
+    check("...and the report counts it among the rules to read", "5 rule(s) outstanding in 3 division(s)" in said[0])
+    _, _, asked, _, _, _ = month(cmd_run, month_of=ahead, compared={quiet: ("6", "2026-09-02")})
+    check("...unless it was compared since the Bulletin came out", "3" not in asked)
 
     codes, said, asked, after, replaced, noted = month(cmd_run, answers=(
         lambda url: the_site(url, leave_out=(amended, again, waiting_for, left_open, beside)),))
@@ -1804,6 +1971,17 @@ def _proof_a_rule_is_read_under_the_number_it_is_filed_under(check) -> None:
     old, new = "999-001-0010", "999-001-0020"
     found = in_force({}, _fixture_catalog(_row(old, served_as=new), _row(new)))
     check("a row whose document is filed under another number is not read under its own", set(found) == {new})
+    month = _fixture_worklist((new, "amend", HELD))
+
+    def said(row, changed, texts):
+        rows = _fixture_catalog(row)
+        return [[c.number for c in some] for some in outstanding(month, rows, select(month, rows)[0], changed, texts)]
+
+    row, since = _row(old, served_as=new), {new: ("6", "2026-08-02")}
+    check("...its text is looked up under the number it is filed under",
+          [said(row, {}, {}), said(row, {}, since), said(row, {new}, since)] == [[[new], []], [[], [new]], [[new], []]])
+    check("...and what its row records for this bulletin is not asked for again",
+          said(_marked(new), {}, {}) == [[], []])
 
 
 def _proof_only_a_text_that_moved_is_replaced(check) -> None:
@@ -1847,46 +2025,85 @@ def _proof_only_a_text_that_moved_is_replaced(check) -> None:
               "from the OARD page of its division (" in now)
         again, _ = reingest_one(candidate, [page], FIXTURE_REGISTRY, "2027-02-01")
         check("...and reading it once more changes nothing", not again and candidate.path.read_text() == now)
+    with _a_document(text=held) as (candidate, _):
+        page = division_page(note.replace("(1) Text", "(1) A new text") % "to view rule.", version=2)
+        named = f"<body><strong>{number}</strong><br><strong>New Name</strong>"
+        page = page._replace(html=page.html.replace("<body>", named))
+        wrote, problems = reingest_one(candidate, [page], FIXTURE_REGISTRY, today)
+        now = candidate.path.read_text()
+        check("a refreshed document takes the title of the page its text came from",
+              wrote and not problems and 'title: "New Name"' in now and f"# New Name (OAR {number})" in now)
 
 
-def _proof_a_filing_not_yet_in_force_moves_nothing(check) -> None:
+def _proof_a_filing_still_ahead_is_recorded(check) -> None:
     """The state prints a filing at the head of a rule's History from the day it is made, above a text
-    that is still the old one: its dates and its verb may not reach the document before it is in force."""
+    that is still the old one. The History is where it is recorded, so it reaches the document; its
+    dates and its verb count only from the day it takes effect."""
     number, today = "999-001-0010", "2026-12-24"
     old_line = "TST 1-2024, adopt filed 07/26/2024, effective 08/01/2024"
 
-    def printed(body, *lines, version=1):
+    def printed(body, *lines):
         history = "<br>".join((*lines, old_line))
-        return _page(number, f"{body}</div><div><b>History:</b><br>{history}", version)
+        return _page(number, f"{body}</div><div><b>History:</b><br>{history}")
+
+    def taken_on(day, page):
+        text = refresh(_fixture_in_force(), *_as_reingest_one_would_compute(page.html.encode(), f"oar-{number}"), day)
+        return text.replace("status: current\n", 'status: current\neffective_date: "2024-08-01"\n'
+                            'source_version: "TST 1-2024, effective 2024-08-01"\n')
 
     body = "(1) Text long enough for the slicer to believe that the page carries a rule at all, a hundred characters. "
     ahead = "TST 2-2026, {} filed 12/01/2026, effective 01/19/2027"
-    before = printed(body)
-    held = refresh(_fixture_in_force(), *_as_reingest_one_would_compute(before.html.encode(), f"oar-{number}"),
-                   "2026-01-02")
-    amended = printed(body, ahead.format("amend"))
-    since = refresh(_fixture_in_force(), *_as_reingest_one_would_compute(amended.html.encode(), f"oar-{number}"),
-                    "2026-12-02")
-    for name, was, page in (("a filed amend that is not in force yet", held, amended),
-                            ("a filed repeal that is not in force yet", held, printed(body, ahead.format("repeal"))),
-                            ("one that was printed already when the text was taken", since, amended)):
-        with _a_document(text=was) as (candidate, snapshots):
-            taken = {}
-            wrote, problems = reingest_one(candidate, [page], FIXTURE_REGISTRY, today, taken=taken)
-            check(f"{name} changes nothing, and the version read is noted",
-                  not wrote and not problems and candidate.path.read_text() == was
-                  and taken == {number: oar_current_version.version_url("1")})
-    for name, page in (("a repeal ahead of a text that moved", printed(f"{body}(2) More.", ahead.format("repeal"))),
-                       ("a repeal in force",
-                        printed(body, "TST 2-2026, repeal filed 12/01/2026, effective 12/02/2026"))):
-        with _a_document(text=held) as (candidate, snapshots):
-            taken = {}
-            wrote, problems = reingest_one(candidate, [page], FIXTURE_REGISTRY, today, notice=FIXTURE_NOTICE,
-                                           taken=taken)
-            check(f"{name} would change the rule's status: it is refused by name and nothing is written",
-                  not wrote and [f.rule for f in problems] == ["a-filed-text-action-is-re-ingested"]
-                  and number in str(problems[0])
-                  and candidate.path.read_text() == held and not list(snapshots.iterdir()) and not taken)
+    before, amended = printed(body), printed(body, ahead.format("amend"))
+    held, since = taken_on("2026-01-02", before), taken_on("2026-12-02", amended)
+    for name, filing, text in (("a filed amend that is not in force yet", ahead.format("amend"), body),
+                               ("a filed repeal that is not in force yet", ahead.format("repeal"), body),
+                               ("a repeal ahead of a text that moved", ahead.format("repeal"), f"{body}(2) More.")):
+        with _a_document(text=held) as (candidate, _):
+            wrote, problems = reingest_one(candidate, [printed(text, filing)], FIXTURE_REGISTRY, today)
+            now = candidate.path.read_text()
+            check(f"{name} is written into the History, with the day the page was read",
+                  wrote and not problems and f"History: {filing}" in now and _retrieved(now) == today)
+            check("...and the status, the date and the version stay those of the filing in force",
+                  _doc_status(now) == "current" and 'effective_date: "2024-08-01"' in now
+                  and 'source_version: "TST 1-2024, effective 2024-08-01"' in now)
+    said = [enrich_derive(now, f"oar-{number}", FIXTURE_REGISTRY, None, "current", today=date(2027, 1, day))["status"]
+            for day in (18, 19)]
+    check("the stored repeal repeals the document on the day it takes effect and not the day before",
+          said == ["current", "repealed"])
+    for day, version, wrote in (("2027-01-18", "TST 1-2024, effective 2024-08-01", False),
+                                ("2027-01-19", "TST 2-2026, effective 2027-01-19", True)):
+        with _a_document(text=since) as (candidate, _):
+            said = reingest_one(candidate, [amended], FIXTURE_REGISTRY, day)
+            now = candidate.path.read_text()
+            check(f"the same words read again on {day} are dated by the filing in force on that day",
+                  said == (wrote, []) and f'source_version: "{version}"' in now
+                  and _retrieved(now) == (day if wrote else "2026-12-02"))
+    filed = dict(_fixture_worklist((number, "repeal", HELD)), retrieved=today)
+    filed["rules"][0]["effective"] = "2027-01-19"
+    with _a_document(text=held) as (candidate, _):
+        rows = _fixture_catalog(_row(number, path=str(candidate.path)))
+        found = [f.site for f in check_ahead(rows, filed)]
+        reingest_one(candidate, [printed(body, ahead.format("repeal"))], FIXTURE_REGISTRY, today)
+        check("--check asks for a rule with a repeal ahead until the rule's own History holds it",
+              (found, check_ahead(rows, filed)) == ([number], []))
+    with _a_document(text=held) as (candidate, _):
+        page = printed(body, "TST 2-2025, repeal filed 05/01/2025, effective 07/01/2025")
+        wrote, problems = reingest_one(candidate, [page], FIXTURE_REGISTRY, "2025-06-01")
+        check("what is in force is judged on the day the page was read, not on the day of the clock",
+              wrote and not problems)
+    with _a_document(text=since) as (candidate, snapshots):
+        taken = {}
+        wrote, problems = reingest_one(candidate, [amended], FIXTURE_REGISTRY, today, taken=taken)
+        check("a filing that was printed already when the text was taken changes nothing, and the version is noted",
+              not wrote and not problems and candidate.path.read_text() == since
+              and taken == {number: oar_current_version.version_url("1")})
+    with _a_document(text=held) as (candidate, snapshots):
+        taken, page = {}, printed(body, "TST 2-2026, repeal filed 12/01/2026, effective 12/02/2026")
+        wrote, problems = reingest_one(candidate, [page], FIXTURE_REGISTRY, today, notice=FIXTURE_NOTICE, taken=taken)
+        check("a repeal in force would change the rule's status: it is refused by name and nothing is written",
+              not wrote and [f.rule for f in problems] == ["a-filed-text-action-is-re-ingested"]
+              and number in str(problems[0])
+              and candidate.path.read_text() == held and not list(snapshots.iterdir()) and not taken)
 
 
 def _proof_a_pinned_document_follows_the_version_listed(check) -> None:
@@ -2011,7 +2228,7 @@ def selftest() -> int:
     _proof_the_commands_over_a_month(check)
     _proof_a_rule_is_read_under_the_number_it_is_filed_under(check)
     _proof_only_a_text_that_moved_is_replaced(check)
-    _proof_a_filing_not_yet_in_force_moves_nothing(check)
+    _proof_a_filing_still_ahead_is_recorded(check)
     _proof_a_pinned_document_follows_the_version_listed(check)
     _proof_the_extracted_helper_reproduces_the_pipeline(check)
     _proof_the_status_survives_the_call_this_path_makes(check)

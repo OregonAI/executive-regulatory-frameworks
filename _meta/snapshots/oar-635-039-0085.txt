@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 10/31/2026. 
- 
- 
  
  
  
@@ -86,26 +83,24 @@
  Chapter 635 
  
  
- 
- 
- 
  Division 39 MARINE ZONE FISH, SHELLFISH AND MARINE INVERTEBRATES SPORT REGULATIONS 
- 635-039-0085 
- Halibut Seasons
  
+ 
+ 
+ 
+ 
+ 
+ 635-039-0085 
+ 
+ Halibut Seasons
  
  (1) The Pacific halibut sport fishery in Oregon is regulated by the federal government and the International Pacific Halibut Commission (IPHC). OAR Chapter 635, Division 039 incorporates into Oregon Administrative Rules, by reference: 
 
- (a) Code of Federal Regulations, Part 300, Subpart E (October 1, 2025 ed.), as amended; 
+ (a) Title 50 of the Code of Federal Regulations, Part 300, Subpart E (January 22, 2026 ed.), as amended; and 
 
- (b) Federal Register Vol. 91, No. 57, dated Wednesday, March 25, 2026 (91 FR 14464); 
+ (b) Federal Register Vol. 91, No. 57, dated Wednesday, March 25, 2026. 
 
- (c) Federal Register Vol. 91, No. 84, dated Friday, May 1, 2026 (91 FR 23369); and 
-
- (d) Federal Register Vol. 91, No. 107, dated Thursday, June 4, 2026 (91 FR 33659). 
-
- (2) Therefore, persons must consult all publications referenced in this rule in addition to Division 039 to determine applicable halibut fishing seasons. 
-
+ (2) Therefore, persons must consult all publications referenced in this rule in addition to Division 039 to determine applicable halibut fishing seasons 
  
  
  
@@ -116,6 +111,21 @@
  Statutes/Other Implemented:  ORS 506.109 & ORS 496.012 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DFW 82-2026, temporary amend filed 08/07/2026, effective 08/08/2026 through 10/31/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -1585,44 +1595,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

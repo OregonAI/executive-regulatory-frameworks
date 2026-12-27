@@ -207,8 +207,9 @@ mcp:
   extra_document_fields:
     # HISTORY-DERIVED FORCE (#441), written only by enrich_oar.py through legal_status.py:
     # `repeal_basis` says why a rule is `repealed` when the reason is a sunset in its own
-    # History; `suspended_by` (+ `suspended_effective`, `suspended_through`) records an
-    # unlifted suspension that is the newest History action on a rule that stays `current`.
+    # History; `suspended_by` (+ `suspended_effective`, `suspended_through`) records a
+    # suspension that is the newest History action to have begun, and has not ended, on a rule
+    # that stays `current`.
     # The shared frontmatter schema allows extra keys and `schema:` in this file declares only
     # doc_types (corpus-toolkit rejects anything else), so surfacing them to agents here is
     # the declaration this corpus can make.

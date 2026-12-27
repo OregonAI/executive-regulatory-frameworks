@@ -79,47 +79,71 @@
  
  
  
- 
  Oregon Department of Education 
  Chapter 581 
  
  
- 
- 
- 
  Division 22 STANDARDS FOR PUBLIC ELEMENTARY AND SECONDARY SCHOOLS 
+ 
+ 
+ 
+ 
+ 
+ 
  581-022-2350 
+ 
  Independent Adoptions of Instructional Materials
  
+ (1) Without prior notice to the State Board of Education, the district school board of any school district, with the assistance of teachers and administrators of the district, may adopt independently instructional materials for use in place of or in addition to those adopted by the Board, provided they meet the guidelines and criteria established by the Board. Such district adoptions shall be known as independent adoptions.  
+
+ (a) For instructional materials in content areas that are included in the standard curriculum as described in OAR 581-022-2035, independent adoption shall be made in accordance with the subject-matter cycle established by the Board in accordance with OAR 581-011-0165.   
+
+ (b) For instructional materials in content areas that are not included in the standard curriculum, unless exempted, the district school board shall independently adopt instructional materials at a time determined by the district, subject to the requirements of this rule.  
+
+ (2) The district school board shall involve parents and citizens in the process.   
+
+ (3) In order to give proper notification that an independent adoption is being made, the administrative head of the district must provide the district school board, prior to placing the instructional materials into use in the local schools, the following information:  
+
+ (a) The subject, category, and grade level(s) in which the instructional materials will be used;  
+
+ (b) The title of the instructional materials;  
+
+ (c) The publisher of the instructional materials;  
+
+ (d) The copyright date of the instructional materials, or the version number or retrieval date of materials that are continuously updated;   
+
+ (e) The date on which the district intends to install the instructional materials for use in the school system; and  
+
+ (f) A statement that a completed criteria checklist showing the degree to which the instructional materials meet the criteria established by the State Board of Education is on file in the district office. (Criteria checklists for the specific subject/category are available from the Department of Education.)  
+
+ (g) A statement of assurance that the independently adopted instructional materials will comply with the most current National Instructional Materials Accessibility Standard (NIMAS) specifications regarding accessible instructional materials.  
+
+ (h) Digital, electronic, or web-based materials must include an accessibility conformance report for each electronic component that documents adherence to the Web Content Accessibility Guidelines (WCAG) identified in the circular of information and technical standards required by the Federal Rehabilitation Act, Section 508.  
  
- Without prior notice to the State Board of Education, the district school board of any school district, with the assistance of teachers and administrators of the district, may adopt independently instructional materials for use in place of or in addition to those adopted by the Board, provided they meet the guidelines and criteria established by the Board. The district school board shall involve parents and citizens in the process. Such district adoptions shall be known as independent adoptions. In order to give proper notification that an independent adoption is being made, the administrative head of the district must provide the district school board, prior to placing the instructional materials into use in the local schools, the following information: 
-
- (1) The subject, category, and grade level(s) in which the instructional materials will be used; 
-
- (2) The title of the instructional materials; 
-
- (3) The publisher of the instructional materials; 
-
- (4) The copyright date of the instructional materials; 
-
- (5) The date on which the district intends to install the instructional materials for use in the school system; and 
-
- (6) A statement that a completed criteria checklist showing the degree to which the instructional materials meet the criteria established by the State Board of Education is on file in the district office. (Criteria checklists for the specific subject/category are available from the Department of Education.) 
-
- (7) A statement of assurance that the independently adopted instructional materials will comply with the most current National Instructional Materials Accessibility Standard (NIMAS) specifications regarding accessible instructional materials. 
-
- (8) Digital, electronic, or web-based materials must include an accessibility conformance report for each electronic component that documents adherence to the Web Content Accessibility Guidelines (WCAG) identified in the circular of information and technical standards required by the Federal Rehabilitation Act, Section 508. 
-
  
  
  
+ Statutory/Other Authority:  ORS 337.050(2) & ORS 337.141 
  
- Statutory/Other Authority:  ORS 337.050(2) & 337.141 
  
- 
- Statutes/Other Implemented:  ORS 337.120 & 337.141 
+ Statutes/Other Implemented:  ORS 337.141 & ORS 337.120 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ ODE 50-2026, amend filed 10/20/2026, effective 10/20/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -268,44 +292,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

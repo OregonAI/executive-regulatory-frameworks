@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 10/19/2026. 
- 
- 
  
  
  
@@ -86,13 +83,16 @@
  Chapter 736 
  
  
- 
- 
- 
  Division 148 CONSULTANT SELECTION: ARCHITECTURAL, ENGINEERING, LAND SURVEYING AND RELATED SERVICES CONTRACTS 
- 736-148-0300 
- Prohibited Payment Methodology; Purchase Restrictions 
  
+ 
+ 
+ 
+ 
+ 
+ 736-148-0300 
+ 
+ Prohibited Payment Methodology; Purchase Restrictions 
  (1) Except as otherwise allowed by law, the department shall not enter into any contract which includes compensation provisions that expressly provide for payment of: 
 
  (a) Consultant's costs under the contract plus a percentage of those costs; or 
@@ -106,7 +106,6 @@
  (b) The contract does not include a maximum amount payable to the consultant for the services required under the contract. 
 
  (3) Except in cases of emergency, the department shall not purchase any building materials, supplies or equipment for any building, structure or facility constructed by or for the department from any consultant under a contract with the department to perform services, for the building, structure or facility. 
-
  
  
  
@@ -117,6 +116,21 @@
  Statutes/Other Implemented:  ORS 279.025(3)(k) 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ PRD 8-2026, adopt filed 10/01/2026, effective 10/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -135,42 +149,6 @@
  
  
  
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

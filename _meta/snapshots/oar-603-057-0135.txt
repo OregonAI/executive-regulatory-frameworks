@@ -79,18 +79,20 @@
  
  
  
- 
  Department of Agriculture 
  Chapter 603 
  
  
- 
- 
- 
  Division 57 PESTICIDE CONTROL 
- 603-057-0135 
- Private Applicator Standards of Competence
  
+ 
+ 
+ 
+ 
+ 
+ 603-057-0135 
+ 
+ Private Applicator Standards of Competence
  
  (1) As provided in ORS 634.142, competence of a private applicator in the use or handling of pesticides shall be determined on the basis of a written examination and evidenced by the issuance of a certificate. 
 
@@ -129,7 +131,6 @@
  (8) The requirement for re-examination as specified in section (3) of this rule and the alternate procedure of attending Department approved pesticide training as specified in section (4) of this rule shall be waived if the applicant for a private applicators certificate renewal is a commercial applicator, noncommercial applicator, public applicator or consultant. Said waiver shall be in effect only for the period the applicant is a commercial applicator, noncommercial applicator, public applicator or consultant. Such waiver shall not affect the requirement for re-examination or the alternate procedure of OAR 603-057-0150 for commercial applicators, noncommercial applicators, public applicators or consultants specified elsewhere in these administrative rules. 
 
  (9) The fee for a private applicator certificate shall be $25. 
-
  
  
  
@@ -137,9 +138,24 @@
  Statutory/Other Authority:  ORS 561.190 & 634 
  
  
- Statutes/Other Implemented:  ORS 634.124 & HB 4062 (2022) 
+ Statutes/Other Implemented:  634 & ORS 634.124 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DOA 121-2026, minor correction filed 11/30/2026, effective 11/30/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -216,44 +232,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

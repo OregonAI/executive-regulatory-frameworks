@@ -79,18 +79,20 @@
  
  
  
- 
  Land Conservation and Development Department 
  Chapter 660 
  
  
- 
- 
- 
  Division 25 PERIODIC REVIEW 
- 660-025-0185 
- Review of Urban Growth Boundary Amendment Components 
  
+ 
+ 
+ 
+ 
+ 
+ 660-025-0185 
+ 
+ Review of Urban Growth Boundary Amendment Components 
  (1) A city with a population over 2,500 within its urban growth boundary, in coordination with the county or counties containing the urban growth boundary, may elect to submit a land need analysis pursuant to OAR 660-024-0040, a land inventory pursuant to OAR 660-024-0050, or a response to deficiency pursuant to OAR 660-024-0050, or a combination thereof, to the department, separately as provided in this rule. 
 
  (2) A city and a county or counties may elect to submit a component of an urban growth boundary amendment under section (1) when the city and county determine that the final urban growth boundary amendment is likely to exceed 50 acres. The local governments must submit written notice of election to use the sequential review process contained in this rule to the department prior to submittal of a component for review. The notice of election shall propose the planning period for the amendment and include a draft work program. 
@@ -99,7 +101,7 @@
 
  (a) The work program is not subject to the requirements of OAR 660-025-0090 through 660-025-0110. 
 
- (b) The work program will specify the planning period for the affected urban growth boundary amendment. The beginning of this planning period is the date initially scheduled for completion of the legislative review for the purposes of compliance with ORS 197.296. 
+ (b) The work program will specify the planning period for the affected urban growth boundary amendment. The beginning of this planning period is the date initially scheduled for completion of the legislative review for the purposes of compliance with ORS 197A.270. 
 
  (c) In developing the work program, the department will: 
 
@@ -128,7 +130,6 @@
  (c) Completion of judicial review of the final approval order. 
 
  (8) A task approval will not demonstrate compliance with OAR 660-024-0040 or 660-024-0050 for an urban growth boundary amendment that adds 50 or fewer acres to the area within the urban growth boundary. 
-
  
  
  
@@ -146,6 +147,21 @@
  
  
  
+ LCDD 12-2026, minor correction filed 09/14/2026, effective 09/14/2026 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
  LCDD 2-2019, adopt filed 01/28/2019, effective 02/01/2019 
  
  
@@ -155,44 +171,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

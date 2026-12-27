@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 01/27/2027. 
- 
- 
  
  
  
@@ -86,13 +83,16 @@
  Department of Human Services 
  Aging and People with Disabilities and Developmental Disabilities - Chapter 411 
  
- 
- 
- 
  Division 52 ADULT FOSTER HOMES FOR OLDER ADULTS OR ADULTS WITH PHYSICAL DISABILITIES - COMPLAINTS, INVESTIGATIONS, AND SANCTIONS 
- 411-052-0005 
- Investigations and Inspections 
  
+ 
+ 
+ 
+ 
+ 
+ 411-052-0005 
+ 
+ Investigations and Inspections 
  (1) The LLA must conduct an in-person inspection of an AFH and all structures on the AFH property. The in-person inspection must be conducted: 
 
  (a) Before issuance of a license. 
@@ -180,7 +180,6 @@
  (16) A copy of the entire investigation report shall be sent to the Department upon completion of the investigation report. 
 
  (17) PUBLIC FILE. Comply with the Department's June 30, 2019, Public File policy for maintaining current information on all licensed adult foster homes. The Department's Public File policy can be found at the Local Licensing Authority. 
-
  
  
  
@@ -191,6 +190,21 @@
  Statutes/Other Implemented:  ORS 124.050, 124.060, 124.075, 409.050, 410.070, 413.085, 443.001 - 443.004, 443.705 - 443.825, 443.875 & 443.991 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ APD 29-2026, amend filed 11/20/2026, effective 12/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -267,44 +281,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

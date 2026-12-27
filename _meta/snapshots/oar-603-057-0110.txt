@@ -79,18 +79,20 @@
  
  
  
- 
  Department of Agriculture 
  Chapter 603 
  
  
- 
- 
- 
  Division 57 PESTICIDE CONTROL 
- 603-057-0110 
- Pesticide Operator, Applicator, and Trainee Categories
  
+ 
+ 
+ 
+ 
+ 
+ 603-057-0110 
+ 
+ Pesticide Operator, Applicator, and Trainee Categories
  
  In accordance with subsection (2) of ORS 634.306, the following categories of pesticide operators, and commercial, noncommercial, and public applicators are established. The license categories permitted for each license type are indicated in this rule. The license subcategories for each license type are indicated in OAR 603-057-0115. 
 
@@ -140,7 +142,6 @@
  (f) The use of any pesticide that is not registered with the State Department of Agriculture, as described in ORS 634.016; or 
 
  (g) The use of any pesticide formulated or packaged as a total release fogger, which is a pressurized container designed to automatically release the total contents in one operation for the purpose of creating a permeating fog within a confined space to deliver the pesticide throughout a space. Pesticide types listed in ORS 634.705(4) are excluded from this provision. 
-
  
  
  
@@ -148,9 +149,24 @@
  Statutory/Other Authority:  ORS 634.306, 561 & 634 
  
  
- Statutes/Other Implemented:  634, ORS 634 & HB 4062 (2022) 
+ Statutes/Other Implemented:  634 & ORS 634.124 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DOA 120-2026, minor correction filed 11/30/2026, effective 11/30/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -262,44 +278,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

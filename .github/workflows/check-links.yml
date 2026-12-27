@@ -91,7 +91,7 @@ jobs:
 
   # OUR OWN LINKS, which the lychee scope above no longer reads inside verbatim documents: the
   # `source_url` in every document's frontmatter, unless only the drift job reads it. The rule links
-  # (42,904) are looked up in the watch's record of the state's chapter listings
+  # are looked up in the watch's record of the state's chapter listings
   # (_meta/oar-watch.tsv, written by rules-watch.yml). Only five links a week that no listing
   # vouches for are opened at the state's site. The 578 other links are opened every week, with a
   # 40-minute deadline that reports what it did not reach as a warning (exit 0).

@@ -10,7 +10,8 @@ same function (corpus-toolkit#207):
   hash_snapshot(id, fmt, dir)   sha256 of the whitespace-normalised text ALREADY COMMITTED
                                 in <id>.txt. Never re-derived. Volatile patterns are not
                                 applied, because it never sees the raw source.
-  content_hash(raw, fmt, pats)  sha256 of the normalised text extracted from raw, with the
+  content_hash(raw, fmt, patterns=pats)
+                                sha256 of the normalised text extracted from raw, with the
                                 corpus's volatile patterns STRIPPED FIRST.
 
 `source_sha256` is written with the second and verified with the first. They agree only
@@ -38,10 +39,10 @@ import re
 import sys
 from pathlib import Path
 
-from corpus_toolkit.repo import content_hash, hash_snapshot
+from corpus_toolkit.repo import hash_snapshot
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from repo_lib import REPO_ROOT, SNAPSHOT_DIR, VOLATILE_PATTERNS  # noqa: E402
+from repo_lib import REPO_ROOT, SNAPSHOT_DIR, VOLATILE_PATTERNS, content_hash  # noqa: E402
 
 # THE ONE DECLARATION #207 ASKED FOR. Both spellings are taken from here, so a future
 # change to how a snapshot's bytes are derived moves both or neither.
@@ -59,7 +60,7 @@ def spellings(snap_id: str, fmt: str, snapshot_dir: Path, patterns=None) -> tupl
     pats = COMPILED_PATTERNS if patterns is None else patterns
     stored = hash_snapshot(snap_id, fmt, snapshot_dir)
     raw = (snapshot_dir / f"{snap_id}.{fmt}").read_bytes()
-    derived = content_hash(raw, fmt, pats)
+    derived = content_hash(raw, fmt, patterns=pats)
     return stored, derived
 
 
@@ -91,9 +92,10 @@ def cmd_check() -> int:
             print(f"  FAIL [snapshot-identity] {snap_id}: the committed .txt hashes to "
                   f"{stored[:16]}… and the raw source with volatile patterns stripped "
                   f"hashes to {derived[:16]}… — `source_sha256` is written with the second "
-                  f"and verified with the first, so one of them is now wrong. A volatile "
-                  f"pattern matches text that survives into the .txt: regenerate the "
-                  f"snapshots, or the pattern is stripping content.")
+                  f"and verified with the first, so one of them is now wrong. Either the .txt "
+                  f"lacks words the source has, or a volatile pattern matches text that "
+                  f"survives into it: regenerate the snapshot, or the pattern is stripping "
+                  f"content.")
         if len(bad) > 20:
             print(f"  … and {len(bad) - 20} more")
         print(f"{len(bad)} snapshot(s) whose two spellings disagree, of {checked} checked "
@@ -157,7 +159,8 @@ def cmd_selftest() -> int:
                 f'<div class="colophon">\n    {version}\n</div></body></html>').encode()
 
     a, b = _page("v2.1.7"), _page("v2.1.8")
-    if content_hash(a, "html", COMPILED_PATTERNS) != content_hash(b, "html", COMPILED_PATTERNS):
+    if (content_hash(a, "html", patterns=COMPILED_PATTERNS)
+            != content_hash(b, "html", patterns=COMPILED_PATTERNS)):
         fails.append("FAIL an-oard-release-does-not-move-a-rules-hash: the same rule text "
                      "hashed differently across v2.1.7 and v2.1.8, which is #244 unfixed")
     without = tuple(c for c in COMPILED_PATTERNS if "colophon" not in c.pattern.decode())
@@ -165,7 +168,7 @@ def cmd_selftest() -> int:
         fails.append(f"FAIL the-colophon-pattern-is-declared: removed "
                      f"{len(COMPILED_PATTERNS) - len(without)} patterns, wanted exactly 1 -- "
                      f"the mutation below proves nothing if it removed nothing")
-    elif content_hash(a, "html", without) == content_hash(b, "html", without):
+    elif content_hash(a, "html", patterns=without) == content_hash(b, "html", patterns=without):
         fails.append("FAIL the-colophon-pattern-is-what-does-it: dropping it still gave "
                      "equal hashes, so this proof passes whether or not #244 is fixed")
 
@@ -180,6 +183,22 @@ def cmd_selftest() -> int:
                          f"got {bad[0][0]}")
         if checked != 1:
             fails.append(f"FAIL the-clean-case-is-actually-checked: checked {checked}, not 1")
+
+    # A BARE LESS-THAN SIGN. A .txt that lost the words after one is wrong, one that has
+    # them is right.
+    html = f"<html><body><p>{_BODY} Fry <60 mm 0.02; 0+ Fry >60 mm 0.05</p></body></html>".encode()
+
+    def words_lost(dirp: Path):
+        _write(dirp, "case-words-lost", html, _BODY + " Fry 60 mm 0.05")
+    problem = _case("a-stored-text-that-lost-the-words-after-a-bare-sign", "snapshot-identity", words_lost)
+    if problem:
+        fails.append(problem)
+
+    with tempfile.TemporaryDirectory() as d:
+        dirp = Path(d)
+        _write(dirp, "case-words-kept", html, _BODY + " Fry <60 mm 0.02; 0+ Fry >60 mm 0.05")
+        if disagreements(dirp)[0]:
+            fails.append("FAIL a-stored-text-that-has-the-words-after-a-bare-sign-produces-no-finding")
 
     # A SNAPSHOT WITH NO COMMITTED .txt IS NOT A DISAGREEMENT, and is not silently counted
     # as checked either -- that would let the population this gate covers drift downwards
@@ -204,7 +223,7 @@ def cmd_selftest() -> int:
     if fails:
         print(f"{len(fails)} rule(s) did not fire")
         return 1
-    print(f"{len(_FIRED)} violation(s) demonstrated failing, 2 guard(s) that must not fire held")
+    print(f"{len(_FIRED)} violation(s) demonstrated failing, 3 guard(s) that must not fire held")
     return 0
 
 

@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 10/04/2026. 
- 
- 
  
  
  
@@ -86,13 +83,16 @@
  Department of Consumer and Business Services 
  Workers' Compensation Division - Chapter 436 
  
- 
- 
- 
  Division 60 CLAIMS ADMINISTRATION 
- 436-060-0020 
- Payment of Temporary Total Disability Compensation
  
+ 
+ 
+ 
+ 
+ 
+ 436-060-0020 
+ 
+ Payment of Temporary Total Disability Compensation
  
  (1) Employer payment of temporary disability. An employer may pay temporary disability compensation with the approval of the insurer. If the insurer approves an employer to make such payment: 
 
@@ -132,49 +132,11 @@
 
  (a) The worker missed a regularly scheduled appointment with the attending physician; 
 
- (b) The insurer sent a letter by certified mail to the worker and a letter to the worker’s attorney, at least 10 days in advance of a rescheduled appointment, stating that the appointment has been rescheduled with the worker’s attending physician ,  stating the time and date of the appointment, and giving the following notice in bold and formatted as follows: 
-
- 
- You must attend this appointment. If there is any reason you cannot attend, you must tell us before the date of the appointment. If you do not attend, your temporary disability benefits will be suspended without further notice under Oregon law.* 
-
-   
-
- If you have any questions you may call: 
-
-           - [Insurer] at [Insurer phone number] 
-
-           - Workers’ Compensation Division at 800-452-0288 (toll-free) 
-
-           - Ombuds Office for Oregon Workers at 800-927-1271 (toll-free) 
-
-   
-
- *Oregon Revised Statute 656.262(4)(e) 
- 
+ (b) The insurer sent a letter by certified mail to the worker and a letter to the worker’s attorney, at least 10 days in advance of a rescheduled appointment, stating that the appointment has been rescheduled with the worker’s attending physician ,  stating the time and date of the appointment, and giving the following notice in bold and formatted as follows: [SEE ATTACHMENT.] 
 
  (c) The insurer verifies that the worker has missed the rescheduled appointment; and 
 
- (d) The insurer sends a letter to the worker, the worker’s attorney and the division giving the date of the regularly scheduled appointment that was missed, the date of the rescheduled appointment that was missed, the date of the letter being the day benefits are suspended, and the following notice in bold and formatted as follows: 
-
- 
- We have suspended your temporary disability benefits, because you missed a regular appointment with your doctor. 
-
-   
-
- When we arranged a new appointment for [date], we notified you in a letter that was sent by certified mail. 
-
-   
-
- The letter warned you that we would suspend your benefits if you did not attend, and you did not attend the new appointment. 
-
-   
-
- To resume your benefits: 
-
-           - You must schedule and attend an appointment with your doctor, and 
-
-           - Your doctor must verify that you are still unable to work. 
- 
+ (d) The insurer sends a letter to the worker, the worker’s attorney and the division giving the date of the regularly scheduled appointment that was missed, the date of the rescheduled appointment that was missed, the date of the letter being the day benefits are suspended, and the following notice in bold and formatted as follows:  [SEE ATTACHMENT.] 
 
  (6) Verbal release to work. If temporary disability benefits end because the insurer or employer negotiates a verbal release of the worker to return to any type of work with the worker’s attending physician, and the worker has not been informed of the release by the attending physician or returned to work, the insurer must: 
 
@@ -205,8 +167,9 @@
  (8) Premature closure. If a closure under ORS 656.268 has been found to be premature and there was an open-ended authorization of temporary disability at the time of closure, the insurer must begin payments under ORS 656.262, including retroactive periods, and pay temporary disability for as long as authorization exists or until there are other lawful bases to terminate temporary disability. 
 
  (9) Incorrectly denied claims. If a denied claim has been determined to be compensable by final order, the insurer must begin temporary disability payments under ORS 656.262, including retroactive periods, if the authorization for temporary disability was open-ended at the time of denial, and there are no other lawful bases to terminate temporary disability. 
-
  
+ 
+ [ED. NOTE: To view attachments referenced in rule text, click here to view rule.] 
  
  
  
@@ -216,6 +179,21 @@
  Statutes/Other Implemented:  ORS 656.245, ORS 656.262, ORS 656.210, ORS 656.212 & ORS 656.307 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ WCD 4-2026, amend filed 09/09/2026, effective 10/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -351,44 +329,6 @@ WCB 12-1970, f. 9-21-70, cert. ef. 10-25-70
  
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

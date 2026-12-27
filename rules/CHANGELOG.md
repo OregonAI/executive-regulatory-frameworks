@@ -10,6 +10,8 @@ file's frontmatter).
 
 ### Added
 
+- 211 rules in 60 divisions that the state lists and this directory did not hold (2026-12-27).
+  The root `CHANGELOG.md` says which chapters.
 - OAR chapter 800 (State Board of Tax Practitioners, 7 divisions), 48 rules, full text
   each, all `status: current`. OARD's chapter listing names 48 current rules, and all
   48 were ingested: 0 renumbered, 0 failed. Chapter 800 had been missing because the
@@ -17,6 +19,13 @@ file's frontmatter).
   no rules (`src/link_budget_codes.py` MANUAL_ENTRIES), and oregon.public.law's index
   does not list the chapter. Discovered with `src/catalog_oar.py --discover 800` and
   ingested with `src/ingest_oar.py --ingest 800`.
+
+### Source-Updated
+
+- 370 division pages of the state read again (2026-12-27). The text of 1,360 rules was replaced; 1,074 of
+  them read differently now. The Bulletins of September to December 2026 were read: 138 rules held
+  here are repealed by them, and 12 more are suspended. Dates, versions and statuses now come from
+  the filing in force. Details, and what was left open, in the root `CHANGELOG.md`.
 
 ## [2026-07-18] (4)
 

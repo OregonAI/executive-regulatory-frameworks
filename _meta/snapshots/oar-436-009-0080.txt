@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 10/04/2026. 
- 
- 
  
  
  
@@ -86,13 +83,16 @@
  Department of Consumer and Business Services 
  Workers' Compensation Division - Chapter 436 
  
- 
- 
- 
  Division 9 OREGON MEDICAL FEE AND PAYMENT 
- 436-009-0080 
- Durable Medical Equipment, Prosthetics, Orthotics, and Supplies (DMEPOS) 
  
+ 
+ 
+ 
+ 
+ 
+ 436-009-0080 
+ 
+ Durable Medical Equipment, Prosthetics, Orthotics, and Supplies (DMEPOS) 
  
  (1) Durable medical equipment (DME), such as Transcutaneous Electrical Nerve Stimulation (TENS), Microcurrent Electrical Nerve Stimulation (MENS), home traction devices, heating pads, reusable hot/cold packs, etc., is equipment that: 
 
@@ -147,13 +147,9 @@
  (13) Except as provided in section (10) of this rule, the payment amounts established by this rule do not apply to a worker’s direct purchase of DMEPOS. Workers are entitled to reimbursement for actual out-of-pocket expenses under OAR 436-009-0025. 
 
  (14) DMEPOS dispensed by a hospital (inpatient or outpatient) must be billed and paid according to OAR 436-009-0020. 
-
  
  
- 
- 
- 
- [ED. NOTE: To view attachments referenced in rule text, click here for PDF copy.] 
+ [ED. NOTE: To view attachments referenced in rule text, click here to view rule.] 
  
  
  
@@ -163,6 +159,21 @@
  Statutes/Other Implemented:  ORS 656.248 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ WCD 4-2026, amend filed 09/09/2026, effective 10/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -488,44 +499,6 @@ WCD 9-1999, f. 5-27-99, cert. ef. 7-1-99
  
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

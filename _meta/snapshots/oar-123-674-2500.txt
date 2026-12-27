@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 12/01/2026. 
- 
- 
  
  
  
@@ -86,13 +83,16 @@
  Chapter 123 
  
  
- 
- 
- 
  Division 674 STANDARD EXEMPTION ON TAXABLE ENTERPRISE ZONE PROPERTY 
- 123-674-2500 
- Final Processing
  
+ 
+ 
+ 
+ 
+ 
+ 123-674-2500 
+ 
+ Final Processing
  
  Pursuant to OAR 123-674-2300: 
 
@@ -118,17 +118,13 @@
 
  (a) Written agreement in OAR 123-674-0700 for an extended abatement, except as incorporated in documentation of an urban enterprise zone’s standard conditions with OAR 123-674-2300(7); 
 
- (b) Written agreement in OAR 123-674-0350 for alternative performance criteria or flexible hiring timeline in OAR 123-674-0400; 
+ (b) Resolution or resolutions of the governing body or bodies of the zone sponsor for a local waiver of the employment increase requirement in OAR 123-674-4300; or 
 
- (c) Resolution of the governing body or bodies of the zone sponsor for a local waiver to establish allowable business activities consistent with OAR 123-662-2100; 
-
- (d) Resolution or resolutions of the governing body or bodies of the zone sponsor for a local waiver of the employment increase requirement in OAR 123-674-4300; or 
-
- (e) Executed lease or purchase agreement, but only as necessary for OAR 123-674-2100(4). 
+ (c) Executed lease or purchase agreement, but only as necessary for OAR 123-674-2100(4). 
 
  (5) Subject to both the local zone manager and county assessor approving the Application, as well as wrapping up special circumstances in section (4) of this rule, the local zone manager or county assessor shall: 
 
- (a) Immediately furnish the completed and signed Approval Form to the Firm/applicant, along with the summary or record of Preauthorization Conference, and executed or final copies of any document for purposes of OAR 123-674-2300(7) or subsection (4) or (b) of this rule; 
+ (a) Immediately furnish the completed and signed Approval Form to the Firm/applicant, along with the summary or record of Preauthorization Conference, and executed or final copies of any document for purposes of OAR 123-674-2300(7) or subsection (4)(a) or (b) of this rule ; 
 
  (b) Promptly distribute a copy of the form and Application to the local contact agency for the First Source Hiring Agreement without Application attachments or other documents; and 
 
@@ -141,7 +137,6 @@
  (C) Resolution with exhibits or related documents for granting a waiver from required employment increase; and 
 
  (D) Other materials pertaining to authorization of the Firm/applicant or as directed by the Department of Revenue or the Department, which would not typically include copies of lease agreements or First Source Hiring Agreements. 
-
  
  
  
@@ -152,6 +147,21 @@
  Statutes/Other Implemented:  ORS 285C.140, 285C.145, 285C.150, 285C.155 & 285C.160 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ OBDD 22-2026, amend filed 11/24/2026, effective 11/24/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -237,44 +247,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

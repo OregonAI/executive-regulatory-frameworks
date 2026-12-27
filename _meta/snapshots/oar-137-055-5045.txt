@@ -79,37 +79,48 @@
  
  
  
- 
  Department of Justice 
  Chapter 137 
  
  
- 
- 
- 
  Division 55 OREGON CHILD SUPPORT PROGRAM 
+ 
+ 
+ 
+ 
+ 
+ 
  137-055-5045 
+ 
  Inconsistent Provisions: Body of Order and Support or Money Award
  
- 
- (1) If the administrator discovers the monetary support provisions in the body of an administrative order or judgment document are inconsistent with the support or money award (hereinafter “award”), the administrator will: 
+ (1) If the administrator discovers the monetary support provisions in the body of an administrative order or judgment document are inconsistent with the support or money award (hereinafter “award”), the Oregon Child Support Program will: 
 
- (a) On a case in which the Division of Child Support (DCS) is providing limited services, send a courtesy notice regarding the inconsistency to all parties; 
+ (a) On a case in which the program is not providing services under ORS 25.080  send a courtesy notice regarding the inconsistency to all parties; 
 
- (b) On a case in which services are being provided under ORS 25.080 but the award was not entered by the administrator, send a written notice to all parties to request correction of the error. The notice will advise the parties that until DCS is provided with a copy of the court corrected judgment and award, their support order will be enforced: 
+ (b) On a case in which services are being provided under ORS 25.080 and the award was not entered by the program, send a written notice to all parties to request correction of the error. 
 
- (A) As recorded on the judgment register, Oregon eCourt Case Information (OECI); or 
+ (A) If there is an inconsistency with the effective date, the notice will advise the parties that until the program is provided with a copy of the court corrected judgment and award, their support order will be enforced as recorded in the award. 
 
- (B) If OECI does not reflect information necessary to proceed, as recorded in an award; 
+ (B) If there is an inconsistency with the support amount, the notice will advise the parties that until the program is provided with a copy of the court corrected judgment and award, their support order will be enforced in the following order: 
 
- (c) On a case in which services are being provided under ORS 25.080 and the award was entered by the administrator more than 60 days prior so OAR 137-055-3260 does not apply, file a motion to correct the error. Until the error is corrected, the support order will be enforced: 
+ (i) By either the provisions in the body of the order, or the award, whichever is consistent with the Child Support Worksheet; or 
 
- (A) As recorded in OECI; or 
+ (ii) If there is no Child Support Worksheet, or the worksheet is inconsistent with both the provisions in the body and award, as recorded in the award. 
 
- (B) If OECI does not reflect information necessary to proceed, as recorded in an award. 
+ (c) On a case in which services are being provided under ORS 25.080 and the award was entered by the administrator more than 60 days prior so OAR 137-055-3260 does not apply, the program will file a motion to correct the error. 
 
- (2) Notwithstanding subsection (1)(b) of this rule, the administrator may instead file a motion to correct the error if the child support rights, as defined in ORS 25.010, have been assigned to the state. 
+ (A) If there is an inconsistency with the effective date, the support order will be enforced as recorded in the award until the error is corrected. 
 
+ (B) If there is an inconsistency with the support amount, the support order will be enforced in the following order until the error is corrected: 
+
+ (i) By either the provisions in the body of the order, or the award, whichever is consistent with the Child Support Worksheet; or 
+
+ (ii) If there is no Child Support Worksheet, or the worksheet is inconsistent with both the provisions in the body and award, as recorded in the award. 
+
+ (2) Notwithstanding subsection (1)(b) of this rule, the administrator may elect to file a motion to correct the error any time services are being provided under ORS 25.080. 
+
+ (3) For purposes of this rule, inconsistent means that provisions within the support order or judgment, including money award, cannot be reconciled with one another. This includes, but is not limited to, conflicting effective dates or support amounts. 
  
  
  
@@ -120,6 +131,21 @@
  Statutes/Other Implemented:  ORS 25.020 & 25.080 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DOJ 18-2026, amend filed 09/30/2026, effective 10/09/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -175,44 +201,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

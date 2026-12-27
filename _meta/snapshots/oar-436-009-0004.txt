@@ -80,17 +80,19 @@
  
  
  
- 
  Department of Consumer and Business Services 
  Workers' Compensation Division - Chapter 436 
  
- 
- 
- 
  Division 9 OREGON MEDICAL FEE AND PAYMENT 
- 436-009-0004 
- Adoption of Standards 
  
+ 
+ 
+ 
+ 
+ 
+ 436-009-0004 
+ 
+ Adoption of Standards 
  
  (1) The director adopts, by reference, the American Society of Anesthesiologists ASA, Relative Value Guide 2026 as a supplementary fee schedule for those anesthesia codes not found in Appendix B. To get a copy of the ASA Relative Value Guide 2026, contact the American Society of Anesthesiologists, 1061 American Lane, Schaumberg, IL 60173, 847-825-5586, or www.asahq.org. 
 
@@ -98,7 +100,7 @@
 
  (3) The director adopts, by reference, the AMA’s CPT® Assistant, Issue 04, 1990 through Issue 12, 2025. If there is a conflict between CPT® 2026 and the CPT® Assistant, CPT® 2026 is the controlling resource. 
 
- (4) To get a copy of the CPT® 2026, or the CPT® Assistant, contact the American Medical Association, AMA Plaza, 330 N. Wabash Ave., Suite 39300, Chicago, IL 60611-5885, 312-464-4782, or www.ama-assn.org. 
+ (4) To get a copy of the CPT® 2026, or the CPT® Assistant, contact the American Medical Association, AMA Plaza, 330 N. Wabash Ave., Suite 39300, Chicago, IL 60611-5885, 800-621-8335, or www.ama-assn.org. 
 
  (5) The director adopts, by reference, only the alphanumeric codes from the CMS Healthcare Common Procedure Coding System (HCPCS). These codes are to be used when billing for services, but only to identify products, supplies, and services that are not described by CPT® codes or that provide more detail than a CPT® code. 
 
@@ -117,7 +119,6 @@
  (10) Specific provisions contained in OAR chapter 436, divisions 009, 010, and 015 control over any conflicting provision in ASA Relative Value Guide 2026, CPT® 2026, CPT® Assistant, HCPCS 2026, CDT 2026. 1500 Health Insurance Claim Form Reference Instruction Manual, Official UB-04 Data Specifications Manual, or NCPDP Manual Claim Forms Reference Implementation Guide. 
 
  (11) Copies of the standards referenced in this rule are also available for review during regular business hours at the Workers’ Compensation Division, Medical Resolution Team, 350 Winter Street NE, Salem, OR 97301. 
-
  
  
  
@@ -128,6 +129,21 @@
  Statutes/Other Implemented:  ORS 656.248 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ WCD 8-2026, minor correction filed 12/16/2026, effective 12/16/2026 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -753,44 +769,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

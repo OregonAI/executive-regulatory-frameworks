@@ -79,18 +79,20 @@
  
  
  
- 
  Department of Environmental Quality 
  Chapter 340 
  
  
- 
- 
- 
  Division 216 AIR CONTAMINANT DISCHARGE PERMITS 
- 340-216-0040 
- Application Requirements
  
+ 
+ 
+ 
+ 
+ 
+ 340-216-0040 
+ 
+ Application Requirements
  
  (1) New Permits. 
 
@@ -178,7 +180,11 @@
 
  (6) When a permit application is subject to Major NSR under OAR chapter 340, division 224, a copy of the permit application, including all supplemental and supporting information, must also be submitted directly to the EPA. 
 
- (7) The name of the applicant on a permit application must be the legal name of the facility’s owner, the owner's agent or the lessee responsible for the operation and maintenance of the facility. The legal name must be registered with the Oregon Secretary of State Corporation Division, unless the applicant is an individual person that is operating the facility or applying for the permit, and is not doing so under an assumed business name. 
+ (7) The name of the applicant on a permit application must be the person (individual, corporation, association, firm, partnership, joint stock company, public corporation, municipal corporation, political subdivision, state, state agency, federal government, or federal government agency), as defined in ORS 468.005 that is the legal name of the facility’s owner, the owner's agent or the lessee responsible for the operation and maintenance of the facility. The legal name must be registered with the Oregon Secretary of State Corporations Division, unless the applicant meets the criteria in subsection (a) or (b) below: 
+
+ (a) The applicant is an individual person that is operating the facility or applying for the permit, and is not doing so under an assumed business name. The applicant’s legal name (First, Middle Initial, Last) will be used; or 
+
+ (b) The applicant is an entity that is not required to be registered with the Oregon Secretary of State Corporations Division, such as a government entity like a municipality or state or federal agency. 
 
  (8) All permit applications must include the appropriate fees as specified in OAR 340-216-8020 and OAR 340-216-8030. 
 
@@ -204,12 +210,7 @@
 
  (12) If, upon review of an application, DEQ determines that a permit is not required, DEQ will so notify the applicant in writing. Such notification is a final action by DEQ on the application. 
 
- 
- NOTE: This rule is included in the State of Oregon Clean Air Act Implementation Plan as adopted by the EQC under OAR 340-200-0040 with the exception of all references to toxic air contaminants or OAR chapter 340, division 245. 
-
- NOTE: Tables referenced are in OAR 340-216-8010 and 340-216-8020. 
- 
-
+ [NOTE: This rule is included in the State of Oregon Clean Air Act Implementation Plan as adopted by the EQC under OAR 340-200-0040 with the exception of all references to toxic air contaminants or OAR chapter 340, division 245. Tables referenced are in OAR 340-216-8010 and 340-216- 8020.] 
  
  
  
@@ -220,6 +221,21 @@
  Statutes/Other Implemented:  ORS 468 & 468A 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DEQ 12-2026, amend filed 10/13/2026, effective 10/14/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -313,44 +329,6 @@ DEQ 42, f. 4-5-72, cert. ef. 4-15-72
  
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

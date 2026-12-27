@@ -80,17 +80,19 @@
  
  
  
- 
  Department of Human Services 
  Self-Sufficiency Programs - Chapter 461 
  
- 
- 
- 
  Division 1 GENERAL DEFINITIONS AND RULEMAKING 
- 461-001-0000 
- Definitions for Chapter 461
  
+ 
+ 
+ 
+ 
+ 
+ 461-001-0000 
+ 
+ Definitions for Chapter 461
  
  Defined terms are often italicized throughout this chapter of rules. If a defined term is accompanied by a cross-reference to a rule defining the term, subsequent usages of that term in the same rule refer to the same definition cross-referenced earlier in the rule. I n this chapter of rules, unless the context indicates otherwise: 
 
@@ -431,7 +433,6 @@
  (68) "USDA meal reimbursements" mean cash reimbursements made by the Oregon Department of Education for family day-care providers who serve snacks and meals to children in their care. 
 
  (69) "Variable income" means earned or unearned income that is not always received in the same amount each month. 
-
  
  
  
@@ -442,6 +443,21 @@
  Statutes/Other Implemented:  ORS 409.010, 409.050, 411.060, 411.070, 411.404, 411.816, 411.837, 412.001, 412.006, 412.014, 412.049, 413.085 & 414.619 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ SSP 46-2026, amend filed 12/18/2026, effective 01/01/2027 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -1135,44 +1151,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

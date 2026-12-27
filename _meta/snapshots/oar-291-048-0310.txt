@@ -79,18 +79,20 @@
  
  
  
- 
  Department of Corrections 
  Chapter 291 
  
  
- 
- 
- 
  Division 48 MENTAL HEALTH SPECIAL HOUSING 
- 291-048-0310 
- Provision of Basic Services and Programs in Mental Health Special Housing
  
+ 
+ 
+ 
+ 
+ 
+ 291-048-0310 
+ 
+ Provision of Basic Services and Programs in Mental Health Special Housing
  
  (1) Mental health special housing shall be under the clinical supervision of the Behavioral Health Services program manager and the operational supervision of the mental health special housing custody manager. 
 
@@ -116,7 +118,7 @@
 
  (7) All psychotropic medication administered to adults in custody housed in mental health special housing shall be prescribed by a prescribing practitioner. All prescribed medication shall be administered by a nurse licensed to administer medication. 
 
- (8) Personal Property: Items permitted will, in general, be in accordance with the adult in custody’s individualized treatment plan, the adult in custody’s individual progress within a treatment program, and the department’s rules on Personal Property (Inmate) (OAR 291-117). Property in addition to items permitted shall be approved by the mental health treatment team. Personal property items may be withheld for security and treatment purposes, as determined by the mental health treatment team. 
+ (8) Personal Property: Items permitted will, in general, be in accordance with the adult in custody’s individualized treatment plan, the adult in custody’s individual progress within a treatment program, and the department’s rules on Personal Property (OAR 291-117). Property in addition to items permitted shall be approved by the mental health treatment team. Personal property items may be withheld for security and treatment purposes, as determined by the mental health treatment team. 
 
  (9) Visits: An adult in custody in mental health special housing will be permitted visits in accordance with the adult in custody’s individualized treatment plan, the adult in custody’s individual progress within a treatment program, and the department’s rules on visiting adults in custody assigned to the Mental Health Infirmary, OAR 291-127 -0260(9). 
 
@@ -129,7 +131,6 @@
  (a) An adult in custody assigned to mental health special housing with suicidal ideation, or attempt, may be placed on suicide precaution .   
 
  (b) The adult in custody will maintain this status until the assigned qualified mental health professional determines that the suicide precaution is no longer necessary, in accordance with the department’s rules on Suicide Prevention in Correctional Facilities (OAR 291-076). 
-
  
  
  
@@ -140,6 +141,21 @@
  Statutes/Other Implemented:  ORS 179.040, 423.020, 423.030 & 423.075 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DOC 43-2026, minor correction filed 12/04/2026, effective 12/04/2026 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -204,44 +220,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

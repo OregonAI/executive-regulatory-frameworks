@@ -79,18 +79,20 @@
  
  
  
- 
  Water Resources Department 
  Chapter 690 
  
  
- 
- 
- 
  Division 77 INSTREAM WATER RIGHTS 
- 690-077-0054 
- Conversion of Minimum Perennial Streamflows to Instream Water Rights
  
+ 
+ 
+ 
+ 
+ 
+ 690-077-0054 
+ 
+ Conversion of Minimum Perennial Streamflows to Instream Water Rights
  
  (1) Pursuant to ORS 537.346, all minimum perennial streamflows established on any waters of this state before June 25, 1988, shall be converted to in-stream water rights. When the Department proposes to convert a minimum perennial streamflow to an in-stream water right under ORS 537.346, the Department shall issue a proposed final order reflecting the proposed conversion. 
 
@@ -113,7 +115,6 @@
  (b) The existing minimum perennial streamflow is not for a public use or exceeds the amounts necessary for the public use; and/or 
 
  (c) The conversion from a minimum streamflow to an instream water right would not be in the public interest. 
-
  
  
  
@@ -121,9 +122,24 @@
  Statutory/Other Authority:  ORS 536.025, ORS 536.027, ORS 536.220, ORS 536.300, ORS 536.310, ORS 537.338 & ORS 537.356 - 537.358 
  
  
- Statutes/Other Implemented:  ORS 537.332 - 537.360, Or Laws 2025, ch 575, sections 2-3 & Or Laws 2025, ch 575, section 5a 
+ Statutes/Other Implemented:  ORS 537.332 - 537.360, ORS 536.076, ORS 536.077 & ORS 536.153 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ WRD 67-2026, minor correction filed 08/11/2026, effective 08/11/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -203,44 +219,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

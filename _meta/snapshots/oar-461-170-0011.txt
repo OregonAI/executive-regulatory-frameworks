@@ -80,17 +80,21 @@
  
  
  
- 
  Department of Human Services 
  Self-Sufficiency Programs - Chapter 461 
  
- 
- 
- 
  Division 170 REPORTING CHANGES 
- 461-170-0011 
- Changes That Must Be Reported
  
+ 
+ 
+ 
+ 
+ 
+ 461-170-0011 
+ 
+   Temporary rule language in effect until 12/31/2026. 
+ 
+ Changes That Must Be Reported
  
  (1) A change in employment status is considered to occur as follows: 
 
@@ -110,9 +114,9 @@
 
  (A) An individual participating in the Change Reporting System (CRS) must report any of the following changes within 10 days of occurrence: 
 
- (i) Effective October 1, 2021, a change in earned income of more than $125. 
+ (i) Effective October 1, 2026, a change in earned income of more than $150. 
 
- (ii) Effective October 1, 2021, a change in unearned income of more than $125. 
+ (ii) Effective October 1, 2026, a change in unearned income of more than $150. 
 
  (iii) An individual with an Able-Bodied Adults Without Dependents (ABAWD) status residing in one of the SNAP time limit areas (see OAR 461-135-0520) who is working, paid or unpaid, must report a change in work hours when work hours fall below 20 hours per week. 
 
@@ -223,7 +227,6 @@
  (L) A change in who pays the shelter costs if the costs will be paid by a non-custodial parent . 
 
  (M) Sale or receipt of a resource that causes total resources to exceed program resource limits. 
-
  
  
  
@@ -242,7 +245,37 @@
  
  
  
+ SSP 45-2026, amend filed 12/17/2026, effective 01/01/2027 
+ 
+ 
+ 
+ 
+
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ SSP 38-2026, temporary amend filed 10/01/2026, effective 10/01/2026 through 03/28/2027 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
  SSP 30-2026, amend filed 07/06/2026, effective 07/06/2026 
+ 
  
  
  
@@ -506,44 +539,6 @@ AFS 80-1989, f. 12-21-89, cert. ef. 2-1-90
  
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

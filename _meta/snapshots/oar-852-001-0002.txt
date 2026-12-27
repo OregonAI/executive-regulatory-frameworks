@@ -79,71 +79,50 @@
  
  
  
- 
  Board of Optometry 
  Chapter 852 
  
  
- 
- 
- 
  Division 1 PROCEDURAL RULES 
+ 
+ 
+ 
+ 
+ 
+ 
  852-001-0002 
+ 
  Definitions
  
- 
  As used in this division: 
-
- (1)  “Active licensee” means an active or telehealth licensee. 
-
- (2) “Appurtenances” means an accessory or auxiliary device to ophthalmic frames. 
-
- (3) “Bandage contact lens” means a continuous-wear soft contact lens used as a therapeutic bandage. 
-
- (4) “Base of operations” is the practice location from which the optometric physician utilizes a mobile facility or a portable unit. 
-
- (5) “Board” means the Oregon Board of Optometry. 
-
- (6) “Contact lens” means a lens designed to fit over the cornea of the eye. 
-
- (7) “Distant site” is the location of the provider of health care services outside of Oregon. 
-
- (8) “Firm” means an individual or firm technically and financially qualified to perform certain types of work classified as personal services. 
-
- (9) Initial prescription is a prescription for spectacles or contact lenses issued within the past 5 years. 
-
- (10) “Lapsed” means license is no longer valid because of failure to renew in a timely manner. 
-
- (11) “Lenses” means pieces of glass or other transparent substances that have two opposite surfaces that are used singly or in combination to aid the human eye in focusing rays of light. These devices are not “contact lenses,” which are designed to fit directly on the surface of the eye (cornea). 
-
- (12) “Mobile facility” is a vehicle that is equipped to render optometric services where an optometric physician examines or treats patients inside the vehicle. 
-
- (13) “Online platform” means any group of technologies that are used for applications, processes or technologies to deliver telehealth optometry care. 
-
- (14) “Ophthalmic contact lens” means a contact lens with or without refractive power, including a plano lens or a cosmetic lens. 
-
- (15) “Optometric physician” means a person who is licensed to practice optometry in the state of Oregon, and is synonymous with “doctor of optometry” and “optometrist.” 
-
- (16) “Originating site” is the location in Oregon of the health care patient or consumer. 
-
- (17) “Patient” means a person in Oregon who receives optometric attention, care, or treatment by an optometric physician or an assistant under the direct supervision of an optometrist. For telehealth the patient must be at least 18 years of age. 
-
- (18) “Portable unit” means optometric equipment the optometric physician transports to a fixed location (e.g., nursing home, assisted living facility, private residence) to render services to the patient. 
-
- (19) “Practice location” is a physical site or mobile facility where an optometric physician provides services. 
-
- (20) “Prescription” means the written prescription, which an optometric physician must immediately release to the patient at the time the doctor would provide spectacles or contact lenses without additional examination. 
-
- (21) “Spectacles” means ophthalmic frames and lenses. 
-
- (22) “Telehealth” is the electronic delivery of optometry care across state lines that complies with the requirements of ORS 683.010 through 683.990 and OAR Chapter 853. Telehealth may include phone applications, online systems, remote patient monitoring devices, 2 way audio, visual or other telecommunications or electronic communications. 
-
- (23) “Telehealth patient notice” means verbal and written notice given to the patient at the time of care that they are receiving telehealth services. Patients receiving refraction only services must receive that notification as well. 
-
- (24) “Telehealth prescription” may only be issued on an intial spectacle or contact lens prescription only after conducting an in-person eye exam prior to delivering telemedicine. 
-
- (25) “Therapeutic contact lens” means a contact lens that contains a topical therapeutic pharmaceutical agent listed in Division 80. 
-
+(1) “Active licensee” means an active licensee. 
+(2) “Appurtenances” means an accessory or auxiliary device to ophthalmic frames. 
+(3) “Bandage contact lens” means a continuous-wear soft contact lens used as a therapeutic bandage. 
+(4) “Base of operations” is the practice location from which the optometric physician utilizes a mobile facility or a portable unit. 
+(5) “Board” means the Oregon Board of Optometry. 
+(6) “Contact lens” means a lens designed to fit over the cornea of the eye. 
+(7) “Distant site” is the location of the provider of health care services outside of Oregon. 
+(8) Electronic signature includes the following: 1) licensee’s full name and 2) Oregon license number. 
+(9) “Fill in location” is a practice location where the licensee works temporarily or sporadically without a regular schedule. 
+(10) “Firm” means an individual or firm technically and financially qualified to perform certain types of work classified as personal services. 
+(11) Initial prescription is a prescription for spectacles or contact lenses issued within the past 5 years. 
+(12) “Lapsed” means license is no longer valid because of failure to renew in a timely manner. 
+(13) “Lenses” means pieces of glass or other transparent substances that have two opposite surfaces that are used singly or in combination to aid the human eye in focusing rays of light. These devices are not “contact lenses,” which are designed to fit directly on the surface of the eye (cornea). 
+(14) “Mobile facility” is a vehicle that is equipped to render optometric services where an optometric physician examines or treats patients inside the vehicle. 
+(15) “Online platform” means any technology, application or process used to deliver telehealth optometry care via the Internet or similar platform. 
+(16) “Ophthalmic contact lens” means a contact lens with or without refractive power, including a plano lens or a cosmetic lens. 
+(17) “Optometric physician” means a person who is licensed to practice optometry in the state of Oregon, and is synonymous with “doctor of optometry” and “optometrist.” 
+(18) “Originating site” is the location in Oregon of the health care patient or consumer. 
+(19) “Patient” means a person in Oregon who receives optometric attention, care, or treatment by an optometric physician or an assistant under the direct supervision of an optometrist. For telemedicine, the patient must be at least 18 years of age. 
+(20) “Petition” means a pre-education determination. Information provided in the petition is not confidential unless specifically protected under Oregon law.  
+(21) “Portable unit” means optometric equipment the optometric physician transports to a fixed location (e.g., nursing home, assisted living facility, private residence) to render services to the patient. 
+(22) “Practice location” is a physical site, online platform or mobile facility where optometry services are provided. 
+(23) “Prescription” means the written prescription, which an optometric physician must immediately release to the patient at the time the doctor would provide spectacles or contact lenses without additional examination. 
+(24) “Spectacles” means ophthalmic frames and lenses. 
+(25) “Telemedicine” means the delivery of optometric clinical health care services to a patient by a licensed optometrist through telehealth. 
+(26) “Telehealth patient notice” means verbal and written notice given to the patient at the time of care that they are receiving telehealth services. Patients receiving refraction only services must receive that notification as well. 
+(27) “Telehealth prescription” may only be issued on an initial spectacle or contact lens prescription only after conducting an in-person eye exam prior to delivering telemedicine. 
+(28) “Therapeutic contact lens” means a contact lens that contains a topical therapeutic pharmaceutical agent listed in Division 80. 
  
  
  
@@ -154,6 +133,21 @@
  Statutes/Other Implemented:  ORS 182.466, 683.010 & 683.335 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ OPT 3-2026, amend filed 11/12/2026, effective 11/12/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -280,42 +274,6 @@
  
  
  
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

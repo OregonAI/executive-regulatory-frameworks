@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 12/01/2026. 
- 
- 
  
  
  
@@ -86,22 +83,24 @@
  Chapter 123 
  
  
- 
- 
- 
  Division 650 ENTERPRISE ZONE CREATION AND AMENDMENT 
+ 
+ 
+ 
+ 
+ 
+ 
  123-650-0001 
+ 
  Purpose and Scope
  
- 
- (1) This division of administrative rules governs the existence, modification and termination of regular enterprise zone areas under ORS 285C.050 to 285C.250 ( Oregon Enterprise Zone Act ) that are: 
+ (1) This division of administrative rules governs the existence, modification and termination of regular enterprise zone areas under ORS 285C.050 to 285C.250 (Oregon Enterprise Zone Act) that are: 
 
  (a) Sponsored by city, port and county governments; and 
 
  (b) Designated initially due to a measure of economic need. 
 
- (2) Subsequent divisions in this chapter address related types of designations and the tax incentives for business firms in the various zones, in particular, see OAR 123-656 for tribally and federally related enterprise zones and OAR 123-668 for guidelines respective to local zone sponsorship. 
-
+ (2) Subsequent divisions in this chapter address related types of designations and the tax incentives for business firms in the various zones; in particular, see OAR Chapter 123, Division 656, for tribally and federally related enterprise zones; Division 662 for electronic commerce enterprise zones Division 668 for related local enterprise zone sponsorship; Division 674 for standard exemption on taxable enterprise zone property; Division 680 for rural renewable energy development zones; and Division 690 for long-term rural enterprise zone incentives. 
  
  
  
@@ -112,6 +111,21 @@
  Statutes/Other Implemented:  ORS 285C.045 & 285C.050 – 285C.250 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ OBDD 22-2026, amend filed 11/24/2026, effective 11/24/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -167,44 +181,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

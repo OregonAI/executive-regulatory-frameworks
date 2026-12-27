@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 12/27/2026. 
- 
- 
  
  
  
@@ -86,13 +83,16 @@
  Department of Consumer and Business Services 
  Building Codes Division - Chapter 918 
  
- 
- 
- 
  Division 674 PREFABRICATED CONSTRUCTION 
- 918-674-0850 
- Contractual Agreements
  
+ 
+ 
+ 
+ 
+ 
+ 918-674-0850 
+ 
+ Contractual Agreements
  
  (1) A prefabricated third-party agency must execute a written contract with any manufacturer of prefabricated buildings for the performance of plan review or inspection services. 
 
@@ -102,13 +102,13 @@
 
  (4) A copy of each contract must be submitted to the division for approval within ten days of signing and not less than 30 days prior to the prefabricated third-party agency commencing work under the contract. 
 
- (5) The division will disapprove any contract found in violation of applicable Oregon law, ORS Chapter 455 or these rules. 
+ (5) The division will disapprove any contract found in violation of applicable Oregon law, ORS Chapter 455, or these rules. 
 
  (6) A prefabricated third-party agency must, within ten days of cancellation of a contract, notify the division in writing of the circumstances that led to the contract cancellation. 
-(7) A prefabricated third-party agency must submit to the division a copy of a renewed contract within ten days of renewal and not less than 30 days prior to the effective date of the renewed contract. 
+
+ (7) A prefabricated third-party agency must submit to the division a copy of a renewed contract within ten days of renewal and not less than 30 days prior to the effective date of the renewed contract. 
 
  [Publications: Publications referenced are available from the agency.] 
-
  
  
  
@@ -119,6 +119,21 @@
  Statutes/Other Implemented:  ORS 455.705 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ BCD 15-2026, amend filed 09/30/2026, effective 10/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -174,44 +189,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

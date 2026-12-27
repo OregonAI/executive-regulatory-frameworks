@@ -80,17 +80,21 @@
  
  
  
- 
  Department of Human Services 
  Self-Sufficiency Programs - Chapter 461 
  
- 
- 
- 
  Division 145 TREATMENTS OF SPECIFIC ASSETS 
- 461-145-0490 
- Social Security Benefits
  
+ 
+ 
+ 
+ 
+ 
+ 461-145-0490 
+ 
+   Temporary rule language in effect until 05/17/2027. 
+ 
+ Social Security Benefits
  
  Except for Supplemental Security Income (SSI) (see OAR 461-145-0510) and death benefits remaining after burial costs (see OAR 461-145-0500), Social Security benefits are treated as follows: 
 
@@ -98,9 +102,9 @@
 
  (2) Except as provided in sections (3) and (4) of this rule, all payments other than monthly payments are counted as periodic or lump-sum income (see OAR 461-140-0110 and 461-140-0120). 
 
- (3) In the REF, REFM, SNAP, TA-DVS, and TANF programs, the representative payee fee paid by an individual who is required by the Social Security Administration to receive payments through a representative payee is excluded. The amount of the exclusion is limited to the amount authorized by the Social Security Administration. 
+ (3) In the Refugee Assistance (REF), Refugee Assistance Medical (REFM), Supplemental Nutrition Assistance Program (SNAP), Temporary Assistance for Domestic Violence Survivors (TA-DVS), and Temporary Assistance for Needy Families (TANF) programs, the representative payee fee paid by an individual who is required by the Social Security Administration to receive payments through a representative payee is excluded. The amount of the exclusion is limited to the amount authorized by the Social Security Administration. 
 
- (4) In the OSIP, OSIPM, and all QMB programs: 
+ (4) For Medicare Savings Programs (see OAR 461-001-0000) and Oregon Supplemental Income Program Medical (OSIPM): 
 
  (a) For the purposes of this section, a payment is retroactive if it is issued in any month after the calendar month for which it is intended. 
 
@@ -108,8 +112,9 @@
 
  (c) When retroactive payments are made through the representative payee of an individual who is required to have a representative payee because of a drug or alcohol use disorder, the retroactive payments may be required to be made in installments. If the payments are made in installments, the total of the benefits to be paid in installments is considered unearned income in the month in which the first installment is made. 
 
- (d) Except in the QMB-BAS, QMB-SMB, and QMB-SMF programs, any remaining amount from a retroactive payment after the month of receipt is excluded as a resource for nine calendar months following the month in which the payment is received. After the nine-month period, any remaining amount is a countable (see OAR 461-001-0000) resource. 
+ (d) For Medicare Savings Programs , and for determining the amount of the participant fee (see OAR 461-001-0035) for the Oregon Supplemental Income Program Medical – Employed Persons with Disabilities (OSIPM-EPD) program, any amount attributable to the most recent annual cost-of-living adjustment (COLA) is excluded during a transition month. For purposes of this rule, a transition month is any month in the year beginning when they COLA takes effect through the month following the month of publication of the revised official poverty level. In Oregon, the transition months are typically January and February. 
 
+ (e) Except for Medicare Savings Programs , any remaining amount from a retroactive payment after the month of receipt is excluded as a resource for nine calendar months following the month in which the payment is received. After the nine-month period, any remaining amount is a countable (see OAR 461-001-0000) resource. 
  
  
  
@@ -117,9 +122,24 @@
  Statutory/Other Authority:  ORS 409.050, 410.070, 411.060, 411.070, 411.083, 411.404, 411.816, 412.014, 412.049, 413.085 & 414.619 
  
  
- Statutes/Other Implemented:  ORS 409.050, 410.070, 411.060, 411.070, 411.083, 411.404, 411.816, 412.014, 412.049, 413.085, 414.619, ORS 409.010 & 414.117 
+ Statutes/Other Implemented:  ORS 409.050, 410.070, 411.060, 411.070, 411.083, 411.404, 411.816, 412.014, 412.049, 413.085, 414.619, ORS 409.010, 414.117, 42 CFR 435.123, 42 CFR 435.124, 42 CFR 435.125 & Sec. 1902(a)(10)(A)(ii)(XIII) of the Social Security Act 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ SSP 42-2026, temporary amend filed 11/19/2026, effective 11/19/2026 through 05/17/2027 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -301,44 +321,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

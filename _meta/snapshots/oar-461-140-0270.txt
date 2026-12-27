@@ -80,18 +80,25 @@
  
  
  
- 
  Department of Human Services 
  Self-Sufficiency Programs - Chapter 461 
  
- 
- 
- 
  Division 140 GENERAL FINANCIAL ELIGIBILITY 
- 461-140-0270 
- Disqualification Due to An Asset Transfer; REF, REFM, TANF 
  
- In the REF, REFM, and TANF programs:  (1) A financial group (see OAR 461-110-0530) in which a member is disqualified due to the transfer of an asset is disqualified for the number of months equal to the uncompensated value (see OAR 461-140-0250) divided by the TANF payment standard (see OAR 461-155-0030).  (2) The disqualification period starts the date the Department imposes the disqualification by terminating benefits for the period calculated above or, in the case of an applicant, by denying benefits for the same period of time measured from the date of application. 
+ 
+ 
+ 
+ 
+ 
+ 461-140-0270 
+ 
+ Disqualification Due to An Asset Transfer; REF, REFM, TANF
+ 
+ In the Refugee (REF), Refugee Medical (REFM), and Temporary Assistance for Needy Families (TANF) programs: 
+
+ (1) A financial group (see OAR 461-110-0530) in which a member is disqualified due to the transfer of an asset is disqualified for the number of months equal to the disqualifying amount (see OAR 461-140-0250) divided by the TANF payment standard (see OAR 461-155-0030). 
+
+ (2) The disqualification period starts the date the Department imposes the disqualification by terminating benefits for the period calculated above or, in the case of an applicant, by denying benefits for the same period of time measured from the date of application. 
  
  
  
@@ -102,6 +109,21 @@
  Statutes/Other Implemented:  ORS 409.010, 411.060, 411.404, 411.632 & 412.049 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ SSP 36-2026, amend filed 09/28/2026, effective 10/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -175,44 +197,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

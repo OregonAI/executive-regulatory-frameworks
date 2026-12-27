@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 09/28/2026. 
- 
- 
  
  
  
@@ -86,13 +83,16 @@
  Department of Human Services 
  Child Welfare Programs - Chapter 413 
  
- 
- 
- 
  Division 200 RESOURCE HOME CERTIFICATION 
- 413-200-0335 
- Standards Regarding the Home Environment
  
+ 
+ 
+ 
+ 
+ 
+ 413-200-0335 
+ 
+ Standards Regarding the Home Environment
  
  The applicant or resource parent must allow Department staff access to each room in the primary residence and each surrounding building and structure on the property, unless the building or residence is a self-contained, separate-entry residence rented to or owned by another individual, and ensure the home and surrounding environment comply with all of the following requirements: 
 
@@ -111,6 +111,8 @@
  (D) A child in the care or custody of the Department under the age of 12 months must be placed on their back for sleep and must only sleep on a firm, flat, and level surface. The use of inclined sleepers and infant loungers for sleep is prohibited and may only be used when the child is closely supervised. 
 
  (E) Use of crib bumpers, weighted sleep products, pillows or other soft materials in the sleeping area of a child in the care or custody of the Department under the age of 12 months is prohibited. 
+
+ (F) Notwithstanding subsections (D) and (E) of this rule, an alternative sleep arrangement may be permitted when an infant has a medical condition that warrants such an arrangement, and a licensed, board‑certified medical doctor, nurse practitioner, or physician assistant who is responsible for the infant’s care recommends the alternative arrangement in writing. The Department may require a second medical opinion and may require the recommending physician to explain the medical basis for their recommendation. 
 
  (c) To respect the privacy of a child in the care or custody of the Department, the home may not use electronic monitoring. Electronic monitoring means the use of video monitoring or listening devices to monitor or record the behavior of a child. Electronic monitoring does not include: 
 
@@ -235,7 +237,6 @@
  (d) Written authorization from the Department must be received by the resource parent prior to transporting, or authorizing transport of a child in the care or custody of the Department placed in the home out of the State of Oregon or outside the United States. 
 
  (e) A resource parent must request approval from the Department no less than 90 days prior to any international travel with a child in the care or custody of the Department. In an emergency, the resource parent must request approval from the Department as soon as the need for international travel becomes known. 
-
  
  
  
@@ -246,6 +247,21 @@
  Statutes/Other Implemented:  ORS 418.005, ORS 409.010, ORS 418.315, ORS 418.625, ORS 418.627, ORS 418.630, ORS 418.635, ORS 418.640, ORS 418.642, ORS 418.643, ORS 418.644, ORS 418.645, ORS 418.647 & ORS 418.648 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ CWP 68-2026, amend filed 08/19/2026, effective 08/20/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -505,44 +521,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

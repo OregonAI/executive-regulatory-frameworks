@@ -25,8 +25,7 @@ last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
 relationships:
-  implements:
-    - ors-312.110
+  implements: []
   implemented_by: []
   references_external: []
   related: []

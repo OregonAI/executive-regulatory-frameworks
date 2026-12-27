@@ -76,9 +76,6 @@
  
  
  
-   Temporary rule language in effect until 07/31/2026. 
- 
- 
  
  
  
@@ -86,13 +83,18 @@
  Chapter 635 
  
  
- 
- 
- 
  Division 42 COLUMBIA RIVER SYSTEM COMMERCIAL FISHERIES 
- 635-042-0180 
- Deep River Select Area Commercial Fishery
  
+ 
+ 
+ 
+ 
+ 
+ 635-042-0180 
+ 
+   Temporary rule language in effect until 12/31/2026. 
+ 
+ Deep River Select Area Commercial Fishery
  
  (1) Salmon (except Chum) may be taken with gillnets for commercial purposes during open fishing periods in Deep River as described below: 
 
@@ -102,43 +104,39 @@
 
  (2) Open fishing periods are established in four segments categorized as the winter season in subsection (2)(a); the spring season in subsection (2)(b); the summer season in subsection (2)(c); and the fall season in subsection (2)(d). 
 
- (a) Winter Season : 
+ (a) Winter Season: 
 
- (A) Open area includes the Deep River Select Area defined in sub-section (1)(a) above.  
+ (A) Open area includes the Deep River Select Area defined in sub-section (1)(a) above. 
 
  (B) The minimum mesh size is 7-inches. 
 
- (C) Open fishing periods are as follows: 
-
- (i) February 15 through March 20, each Sunday, Tuesday, and Thursday from 7:00 p.m. to 9:00 a.m. the following day; and 
-
- (ii) March 23 through April 14, each Monday and Thursday from 7:00 p.m. to 9:00 a.m. the following day. 
-
  (b) Spring Season: 
 
- (A) Open area includes the Deep River Select Area defined in sub-section (1)(a) above.  
+ (A) Open area includes the Deep River Select Area defined in sub-section (1)(a) above. 
 
  (B) The maximum mesh size is 9.75-inches. 
-
- (C) Open fishing periods are as follows: 
-
- (i) April 16 through April 24, each Monday and Thursday from 7:00 p.m. to 9:00 a.m. the following day; 
-
- (ii) April 27 through May 1, each Monday, Wednesday, and Thursday from 7:00 p.m. to 9:00 a.m. the following day; and 
-
- (iii) May 4 through May 29, each Monday, Tuesday, Wednesday, and Thursday from 7:00 p.m. to 9:00 a.m. the following day. 
 
  (c) Summer Season: 
 
- (A) Open area includes the Deep River Select Area defined in sub-section (1)(a) above.  
+ (A) Open area includes the Deep River Select Area defined in sub-section (1)(a) above. 
 
  (B) The maximum mesh size is 9.75-inches. 
 
- (d) Fall Season : 
+ (d) Fall Season: 
 
- (A) Open area includes the Deep River Select Area defined in sub-section (1)(b) above.   
+ (A) Open area includes the Deep River Select Area defined in sub-section (1)(b) above. 
 
- (B) The maximum mesh size is 9.75-inches prior to the second Sunday in September, and 6-inches   thereafter. 
+ (B) The maximum mesh size is 6-inches. 
+
+ (C) The fishery is open as follows: 
+
+ (i) 6:00 p.m. August 24 through 9:00 a.m. August 25; 
+
+ (ii) 6 :00 p.m. August 27 through 9:00 a.m. August 28; 
+
+ (iii) 6:00 p.m. to 9:00 a.m. on Monday, Tuesday, Wednesday, and Thursday nights from August 31 to October 30; and 
+
+ (iv) 6:00 p.m. to 8:00 a.m. on Monday and Wednesday nights from November 2 to November 12. 
 
  (3) Additional gear restrictions include: 
 
@@ -152,8 +150,7 @@
 
  (e) It is unlawful to operate any gillnet gear longer than three-fourths the width of the river which is defined as bank-to-bank, where the water meets the banks, regardless of the time of tide or the water level. 
 
- (f) Nets not specifically authorized for use may be onboard a vessel if properly stored.  A properly stored net is defined as a net on a drum that is fully covered by a tarp (canvas or plastic) and bound with a minimum of ten revolutions of rope with a diameter of 3/8 (0.375) inches or greater. 
-
+ (f) Nets not specifically authorized for use may be onboard a vessel if properly stored. A properly stored net is defined as a net on a drum that is fully covered by a tarp (canvas or plastic) and bound with a minimum of ten revolutions of rope with a diameter of 3/8 (0.375) inches or greater. 
  
  
  
@@ -164,6 +161,21 @@
  Statutes/Other Implemented:  ORS 506.129 & ORS 507.030 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DFW 74-2026, temporary amend filed 08/01/2026, effective 08/01/2026 through 12/31/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -1870,44 +1882,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

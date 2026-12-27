@@ -80,17 +80,19 @@
  
  
  
- 
  Department of Human Services 
  Aging and People with Disabilities and Developmental Disabilities - Chapter 411 
  
- 
- 
- 
  Division 54 RESIDENTIAL CARE AND ASSISTED LIVING FACILITIES 
- 411-054-0025 
- Facility Administration
  
+ 
+ 
+ 
+ 
+ 
+ 411-054-0025 
+ 
+ Facility Administration
  
  (1) FACILITY OPERATION. 
 
@@ -104,21 +106,31 @@
 
  (2) BACKGROUND CHECK REQUIREMENTS. 
 
- (a) Background checks must be submitted to the Department for a criminal fitness determination on all subject individuals in accordance with OAR chapter 407-007-0200 to 407-007-0370, and 407-007-0600 to 0640, including before a subject individual's change in position. 
+ (a) Background check application must be submitted to the Department for a fitness determination on all subject individuals in accordance with OAR 407-007-0200 to 407-007-0370, and 407-007-0600 to 0640, including before a subject individual's change in position. 
 
  (A) On or after July 28, 2009, no individual may be a licensee, or employed in any capacity in a facility, who has been convicted of any of the disqualifying crimes listed in OAR 407-007-0275. 
 
- (B) Subject individuals who are employees and hired before July 28, 2009 are exempt from subsection (a) of this section provided that the employee remains in the same position working for the same employer after July 28, 2009. This exemption is not applicable to licensees. 
+ (B) Subject individuals who are employees and hired before July 28, 2009, are exempt from subsection (A) of this section provided that the employee remains with the facility working for the same employer after July 28, 2009. This exemption is not applicable to licensees. 
 
- (C) Background checks are to be completed every two years on all subject individuals. 
+ (C) Background checks are to be completed every three years on all subject individuals. 
 
- (b) PORTABILITY OF BACKGROUND CHECK APPROVAL. A subject individual may be approved to work in multiple facilities under the same operational entity. The Department's Background Check Request must be completed by the subject individual to show intent to work at various facilities. 
+ (b) PORTABILITY OF BACKGROUND CHECK APPROVAL. 
+
+ (A) A new criminal records check is not required when a subject individual with a valid background check approval moves to another care setting listed in ORS 443.004(2) or (3), provided there is no new potentially disqualifying information. At the time of hire, the facility must submit the subject individual’s identifying information, as required by the Background Check Unit, to verify the approval status and update employer information. 
+
+ (B) If a subject individual was previously approved to work in multiple facilities under the same operational entity, and that intent was identified in the original background check request and approved by the Background Check Unit, an additional submission to the Background Check Unit is not required when moving between facilities within that operational entity. 
 
  (3) EMPLOYMENT APPLICATION. An application for employment in any capacity at a facility must include a question asking whether the applicant has been found to have committed abuse. The licensee must check all potential employees against the Oregon State Board of Nursing (Board) and inquire whether the individual is licensed or certified by the Board and whether there has been any disciplinary action by the Board against the individual or any substantiated abuse findings against a nursing assistant. 
 
- (4) Reasonable precautions must be exercised against any condition that may threaten the health, safety, or welfare of residents. 
+ (4) REQUIRED REPORTING. The employer as defined in OAR 411-003-0005 including the facility owner, operator or management is required to verify training completion of caregivers quarterly to the home or community-based services caregiver qualifications and registry in accordance with OAR chapter 411, division 003. 
 
- (5) REQUIRED POSTINGS. Required postings must be posted in a routinely accessible and conspicuous location to residents and visitors and must be available for inspection at all times. The licensee is responsible for posting the following: 
+ (a) The employer must provide verification that caregivers have completed all components of training as required in OAR 411-054-0070. The verification is completed quarterly and must be in the form and method specified by the Department and in accordance with OAR chapter 411, division 003. 
+
+ (b) Caregivers have the right to opt-out and decline to participate in the home or community-based services caregiver qualifications and registry at any time by completing an opt-out form. If the caregiver decides to opt-out through the employer as outlined in OAR chapter 411, division 003, the employer must retain the documentation. 
+
+ (5) Reasonable precautions must be exercised against any condition that may threaten the health, safety, or welfare of residents 
+
+ (6) REQUIRED POSTINGS. Required postings must be posted in a routinely accessible and conspicuous location to residents and visitors and must be available for inspection at all times. The licensee is responsible for posting the following: 
 
  (a) Facility license. 
 
@@ -126,43 +138,61 @@
 
  (c) The current facility staffing plan, with date(s). 
 
- (d) A copy of the most recent re-licensure survey, including all revisits and plans of correction as applicable. 
+ (d) A copy of the most recent re-licensure survey and annual kitchen survey, including all revisits and plans of correction as applicable. 
 
- (e) The Ombudsman Notification Poster. 
+ (e) The Long-Term Care Ombudsman Notification Poster. 
 
  (f) Resident Rights and Protections, as described in OAR 411-054-0027, including the LGBTQIA2S+ Rights and Protections. 
 
  (g) The LGBTQIA2S+ Nondiscrimination Notice, as described in paragraph (7)(i) of this section, must be posted in all places and on all materials where that notice or those written materials are posted. 
 
- (h) Other notices relevant to residents or visitors required by state or federal law. 
+ (h) Community-based care complaint poster (form number 938502), including Licensing Complaint and Adult Protective Services contact information. 
 
- (6) NOTIFICATION. The facility must notify the Department's Central Office immediately by telephone, fax, or email, (if telephone communication is used the facility must follow-up within 72 hours by written or electronic confirmation) of the following: 
+ (i) Other notices relevant to residents or visitors required by state or federal law. 
 
- (a) Any change of the administrator of record through the submission of the Administrator Reference Summary (SDS 0566). 
+ (7) NOTIFICATION. 
 
- (b) Severe interruption of physical plant services where the health or safety of residents is endangered, such as the provision of heat, light, power, water, or food. 
+ (a) DEPARTMENT CENTRAL OFFICE. The facility must notify the Department's Central Office immediately, but no later than 24 hours by email or fax for the following: 
 
- (c) Occurrence of epidemic disease in the facility. The facility must also notify the Local Public Health Authority as applicable. 
+ (A) Any change of the administrator of record through the submission of the Administrator Reference Summary (SDS 0566). 
 
- (d) Facility fire or any catastrophic event that requires residents to be evacuated from the facility. 
+ (B) Severe interruption of physical plant services where the health or safety of residents is endangered, such as the provision of heat, , light, power, water, or food. The facility should prioritize addressing the safety of all residents. 
 
- (e) Unusual resident death or suicide. 
+ (C) Occurrence of epidemic disease in the facility. The facility must also notify the Local Public Health Authority as applicable. 
 
- (f) A resident who has eloped from the facility and has not been found within 24 hours. 
+ (D) Facility fire or any catastrophic event that requires residents to be evacuated from the facility. The facility should prioritize addressing the safety of all residents. 
 
- (7) POLICIES AND PROCEDURES. The facility must develop and implement written policies and procedures that promote high quality services, health and safety for residents, and incorporate the community-based care principles of individuality, independence, dignity, privacy, choice, and a homelike environment. The facility must develop and implement: 
+ (b) LOCAL DEPARTMENT OFFICE OR LOCAL AAA. The facility must notify the Department immediately of the events listed below once the immediate safety of all residents is addressed, but no later than 24 hours by email or fax, when the following occur: 
 
- (a) A policy on the possession of firearms and ammunition within the facility. The policy must be disclosed in writing and by one other means of communication commonly used by the resident or potential resident in his or her daily living. 
+ (A) A resident death that is accidental, involves suspected suicide, or is not related to a known medical condition or expected course of illness. 
 
- (b) A written policy that prohibits sexual relations between any facility employee and a resident who did not have a pre-existing relationship. 
+ (B) A resident elopement, as defined in OAR 411-054-0005(37). 
 
- (c) Effective methods of responding to and resolving resident complaints. 
+ (C) A resident who is missing, as defined in OAR 411-054-0005(74). 
 
- (d) All additional requirements for written policies and procedures as established in OAR 411-054-0012 (Requirements for New Construction or Initial Licensure), OAR 411-054-0040 (Change of Condition and Monitoring), OAR 411-054-0045 (Resident Health Services), and OAR 411-054-0085 (Refunds and Financial Management). 
+ (D) Injuries that result in the resident being admitted to the hospital. 
 
- (e) A policy on smoking. 
+ (c) ABUSE REPORTING: The facility must notify adult protective services if abuse is suspected. The facility must comply with the reporting requirements outlined in OAR 411-054-0028. 
 
- (A) The smoking policy must be in accordance with: 
+ (d) LOCAL LAW ENFORCEMENT. The facility must notify the local law enforcement agency or 911 immediately for suspected crimes or emergencies, including but not limited to, when a resident has eloped or is missing and is not found after a preliminary search of the building premises. 
+
+ (e) RESIDENT EMERGENCY CONTACT. The facility must notify the resident contacts outlined below immediately when there is an emergency, including when a resident elopes or is missing after a preliminary search of the building premises. 
+
+ (A) The resident's emergency contact as outlined in OAR 411-054-0034(1)(c)(D), when a resident has an emergency contact identified. 
+
+ (B) The resident’s designated representative, when a resident has a designated representative identified. 
+
+ (8) POLICIES AND PROCEDURES. The facility must develop and implement written policies and procedures that promote high quality services, health and safety for residents, and incorporate the community-based care principles of individuality, independence, dignity, privacy, choice, and a homelike environment. 
+
+ (a) The facility must develop and implement the following policies and procedures: 
+
+ (A) A policy on the possession of firearms and ammunition within the facility. The policy must be disclosed in writing and by one other means of communication commonly used by the resident or potential resident in his or her daily living. 
+
+ (B) A written policy that prohibits sexual relations between any facility employee and a resident who did not have a pre-existing relationship. 
+
+ (C) Effective methods of responding to and resolving resident complaints. 
+
+ (D) A policy on smoking. The facility may designate itself as non-smoking. The smoking policy must be in accordance with: 
 
  (i) The Oregon Indoor Clean Air Act, ORS 433.835 to 433.875; 
 
@@ -170,27 +200,59 @@
 
  (iii) Any other applicable state and local laws. 
 
- (B) The facility may designate itself as non-smoking. 
+ (E) A policy for the referral of residents who may be victims of acute sexual assault to the nearest trained sexual assault examiner. The policy must include information regarding the collection of medical and forensic evidence that must be obtained within 84 hours of the incident per OAR 137-084-0030. 
 
- (f) A policy for the referral of residents who may be victims of acute sexual assault to the nearest trained sexual assault examiner. The policy must include information regarding the collection of medical and forensic evidence that must be obtained within 86 hours of the incident. 
+ (F) A policy on facility employees not receiving gifts or money from residents. 
 
- (g) A policy on facility employees not receiving gifts or money from residents. 
+ (G) LGBTQIA2S+ and HIV Nondiscrimination Notice. 
 
- (h) Protocols for preventing and controlling infection, as described in OAR 411-054-0050. 
+ (H) The LGBTQIA2S+ and HIV Nondiscrimination Notice must include the following language: “(Name of care facility) does not discriminate and does not permit discrimination, including but not limited to bullying, abuse or harassment, based on an individual’s actual or perceived sexual orientation, gender identity, gender expression or human immunodeficiency virus status, or based on an individual’s association with another individual on account of the other individual’s actual or perceived sexual orientation, gender identity, gender expression or human immunodeficiency virus status. If you believe you have experienced this kind of discrimination, you may file a complaint with the Oregon Department of Human Services at (provide current contact information).” 
 
- (i) LGBTQIA2S+ Nondiscrimination Notice: 
+ (I) A policy outlining the facility response for resident elopement and missing person. The policy must include: 
 
- 
- “(Name of care facility) does not discriminate and does not permit discrimination, including but not limited to bullying, abuse or harassment, based on an individual’s actual or perceived sexual orientation, gender identity, gender expression or human immunodeficiency virus status, or based on an individual’s association with another individual on account of the other individual’s actual or perceived sexual orientation, gender identity, gender expression or human immunodeficiency virus status. If you believe you have experienced this kind of discrimination, you may file a complaint with the Oregon Department of Human Services at (provide current contact information).” 
- 
+ (i) Contacting the local law enforcement agency, the resident emergency contact, and the resident designated representative when the resident has designated one, immediately after preliminary search of the building premises. 
 
- (j) ABST Policy for accurate and consistent implementation of the ABST. The policy must explain how a facility evaluates and accounts for both scheduled and unscheduled resident needs. 
+ (ii) Notify the Department as outlined in paragraph (7)(b) of this section. 
 
- (8) RECORDS. The facility must ensure the preparation, completeness, accuracy, and preservation of resident records. 
+ (b) The facility must develop and implement the policies and procedures for the following rules: 
+
+ (A) Food preparation including temperatures and distribution policy as outlined in the Food Sanitation Rules. 
+
+ (B) Administrator training policy as outlined in OAR 411-054-0070. 
+
+ (C) Service planning policy as outlined in OAR 411-054-0036. 
+
+ (D) Medication administration policy as outlined in OAR 411-054-0055. 
+
+ (E) Facility closure policy as outlined in OAR 411-054-0010. 
+
+ (F) Abuse reporting policy as outlined in OAR 411-054-0028. 
+
+ (G) Change of condition and monitoring policy as outlined in OAR 411-054-0040. 
+
+ (H) Resident health services policy as outlined in OAR 411-054-0045. 
+
+ (I) Staffing training policy as outlined in OAR 411-054-0070. 
+
+ (J) Facility safety program as outlined in OAR 411-054-0090. 
+
+ (K) Emergency and disaster planning policy(s) as outlined in OAR 411-054-0093. 
+
+ (L) Safe cooking appliances policy as outlined in OAR 411-054-0200. 
+
+ (M) ABST Policy for accurate and consistent implementation of the ABST as outlined in OAR 411-054-0037. The policy must explain how a facility evaluates and accounts for both scheduled and unscheduled resident needs, 24 hours of the day, 7 days a week. 
+
+ (N) Protocols for preventing and controlling infection, as described in OAR 411-054-0050. 
+
+ (O) All additional requirements for written policies and procedures as established in OAR 411-054-0012 (Requirements for New Construction or Initial Licensure), and OAR 411-054-0085 (Refunds and Financial Management). 
+
+ (P) If licensed as an assisted living or residential care facility with an endorsed memory care, the facility must follow all OAR chapter 411, division 57 policy and procedure requirements. 
+
+ (9) RECORDS. The facility must ensure the preparation, completeness, accuracy, and preservation of resident records. 
 
  (a) The facility must develop and implement a written policy that prohibits the falsification of records. 
 
- (b) Unless required or allowed by state or federal law, a facility shall not disclose any personally identifiable information regarding: 
+ (b) Unless required or allowed by state or federal law, a facility must not disclose any personally identifiable information regarding: 
 
  (A) A resident’s sexual orientation; 
 
@@ -200,24 +262,70 @@
 
  (D) A resident’s human immunodeficiency virus status. 
 
- (c) The facility shall take appropriate steps to minimize the likelihood of inadvertent or accidental disclosure of information described in subsection (b) of this section to other residents, visitors or facility staff, except to the minimum extent necessary for facility staff to perform their duties. Facilities must notify residents or resident representatives if the facility inadvertently or accidentally discloses such information to unauthorized persons. 
+ (c) The facility must take appropriate steps to minimize the likelihood of inadvertent or accidental disclosure of information described in subsection (b) of this section to other residents, visitors or facility staff, except to the minimum extent necessary for facility staff to perform their duties. Facilities must notify residents or designated representatives if the facility inadvertently or accidentally discloses such information to unauthorized persons. 
 
  (d) Resident records must be kept for a minimum of three years after the resident is no longer in the facility. 
 
  (e) Upon closure of a facility, the licensee must provide the Department with written notification of the location of all records. 
 
- (9) QUALITY IMPROVEMENT PROGRAM. The facility must develop and conduct an ongoing quality improvement program that evaluates services, resident outcomes, and resident satisfaction. 
+ (10) QUALITY IMPROVEMENT PROGRAM. The facility must develop and conduct an ongoing quality improvement program that evaluates services, resident outcomes, and resident satisfaction. 
+
+ (11) ELECTRONIC MONITORING CONSENT MODEL FORM. If a resident or their designated representative chooses to have a camera or electronic monitoring device in the resident’s room, the resident or their designated representative must complete an Electronic Monitoring Consent form. The form is maintained on the Department’s website for facilities to use. Facilities may develop and use their own forms. The signed form must be maintained in the resident’s records. 
+ 
+ 
+ 
+ 
+ Statutory/Other Authority:  ORS 181.534, 410.070, 441.122, 443.004, 443.012 & 443.450 
+ 
+ 
+ Statutes/Other Implemented:  ORS 181.534, 441.112, 441.114, 443.004, 443.400-443.455 & 443.991 
+ 
+ History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ APD 31-2026, minor correction filed 12/09/2026, effective 12/09/2026 
+ 
+ 
+ 
+ 
+
 
  
  
  
  
- Statutory/Other Authority:  ORS 181.534, 410.070, 441.122, 443.004 & 443.450 
  
  
- Statutes/Other Implemented:  ORS 181.534, 441.112, 441.114, 443.004, 443.400 - 443.455 & 443.991 
  
- History: 
+ APD 30-2026, amend filed 11/20/2026, effective 12/01/2026 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ APD 21-2026, temporary amend filed 08/03/2026, effective 08/10/2026 through 02/05/2027 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -429,44 +537,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

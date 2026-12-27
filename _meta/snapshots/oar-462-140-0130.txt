@@ -79,30 +79,32 @@
  
  
  
- 
  Oregon Racing Commission 
  Chapter 462 
  
  
- 
- 
- 
  Division 140 DUTIES 
- 462-140-0130 
- Race Meet Licensee
  
+ 
+ 
+ 
+ 
+ 
+ 462-140-0130 
+ 
+ Race Meet Licensee
  
  (1) License Application. Applications for racing dates must be on file with the commission at Oregon Racing Commission P.O. Box 366 Gresham, OR 97030 or faxed to (971) 673-0213; or emailed to orc.info@oregon.gov when required by the commission. 
 
  (2) Race Meet Licensee Employees. The race meet licensee shall be responsible for ensuring that all employees are properly licensed and current. The race meet licensee shall provide the licensing department with a complete list of employees at the start of each race meet and thereafter shall maintain and provide the licensing department with any subsequent changes. 
 
- (3) Racing Officials. The race meet licensee shall hire all necessary racing officials and shall submit to the commission for approval the names of all proposed racing officials and their assistants, except commission employees, at least 45 days prior to the proposed race meet. This deadline may be waived by the commission for good cause. Substitutions of racing officials may be made from time to time as provided in OAR 462-140-0060(10). The race meet licensee shall provide the commission, for confirmation, timely updates of the list of officials and their assistants when changes are made. The commission may appoint an employee of the commission to serve as a racing official for any race meet and may require the race meet licensee to pay the employee's compensation. 
+ (3) Racing Officials. The race meet licensee shall hire all necessary racing officials and shall submit to the commission for approval the names of all proposed racing officials and their assistants, except commission employees, at least 45 days prior to the proposed race meet. This deadline may be waived by the commission for good cause. Substitutions of racing officials may be made from time to time as provided in OAR 462-140-0060(10). The race meet licensee shall provide the commission for confirmation, timely updates of the list of officials and their assistants when changes are made. The commission may appoint an employee of the commission to serve as a racing official for any race meet and may require the race meet licensee to pay the employee's compensation. 
 
  (4) Safe and Clean Facilities. The race meet licensee shall provide all facilities necessary for the proper conduct of the race meet and shall take every reasonable precaution to make all areas of the racecourse safe and shall ensure that the paddocks, starting gate, test barn and other equipment with which racing animals may come in contact are kept in a clean condition and free of dangerous surfaces. The race meet licensee shall keep the grounds of the racecourse in a clean condition. 
 
  (5) Commission Offices. The race meet licensee shall provide adequate office space properly equipped and maintained for the use of the commission and its designated representatives. Office space includes, but is not limited to, general offices and stewards' office. Upon request, the race meet licensee shall furnish suitable space and accommodations for fingerprinting and photographing license applicants. 
 
- (6) First Aid. During racing hours the race meet licensee shall provide and equip a first aid room within the racecourse and shall have present on the premises a licensed EMT or paramedic unless otherwise authorized by the board of stewards. 
+ (6) First Aid. During racing hours, the race meet licensee shall provide and equip a first aid room within the racecourse and shall have present on the premises a licensed EMT or paramedic unless otherwise authorized by the board of stewards. 
 
  (7) Equine Ambulance. 
 
@@ -120,11 +122,11 @@
 
  (11) The race meet licensee shall provide adequate racing silks, saddlecloths, head numbers, lead weights, and other standard equipment. 
 
- (12) Photofinish; Timing Devices. The race meet licensee shall provide a sufficient amount of light at the finish line for nighttime and twilight racing and shall install two automatic timing devices approved by the commission, and shall provide a photofinish booth meeting standards set by the commission. (The cost of photofinish services for pari-mutuel races shall be an expense of the commission) 
+ (12) Photofinish; Timing Devices. The race meet licensee shall provide a sufficient amount of light at the finish line for nighttime and twilight racing and shall install two automatic timing devices approved by the commission and shall provide a photofinish booth meeting standards set by the commission. (The cost of photofinish services for pari-mutuel races shall be an expense of the commission) 
 
- (13) Tip Sheets. The race meet licensee may contract with no more than two persons to sell tip sheets on the racecourse during a race meet. Tip sheets obtained from out-of-state host tracks which are part of the race meet licensee's simulcast program shall not count against the limit of two tip sheets. The race meet licensee shall provide booths and utilities for the tip sheet sellers, and may charge a reasonable fee for their use. The race meet licensee shall not allow anyone to sell tip sheets who is not licensed by the commission and shall not allow tip sheets to be sold in wagering areas. Tip sheets must be sold from a booth, and the previous day's sheets and outcomes must be displayed on the front of each booth. Tip sheets must be independently handicapped, and each handicapper must sign and deliver such sheet at least one hour before post time to the commission office located on the racecourse. 
+ (13) Tip Sheets. The race meet licensee may contract with no more than two persons to sell tip sheets on the racecourse during a race meet. Tip sheets obtained from out-of-state host tracks which are part of the race meet licensee's simulcast program shall not count against the limit of two tip sheets. The race meet licensee shall provide booths and utilities for the tip sheet sellers and may charge a reasonable fee for their use. The race meet licensee shall not allow anyone to sell tip sheets who is not licensed by the commission and shall not allow tip sheets to be sold in wagering areas. Tip sheets must be sold from a booth, and the previous day's sheets and outcomes must be displayed on the front of each booth. Tip sheets must be independently handicapped, and each handicapper must sign and deliver such sheets at least one hour before post time to the commission office located on the racecourse. 
 
- (14) Security. The race meet licensee shall provide a sufficient number of security personnel to provide adequate security for all areas of the racecourse, including parking lots, test barn, and stable areas, and shall ensure that unlicensed individuals do not enter restricted areas. The race meet licensee and its security personnel shall cooperate with local authorities and with commission personnel in enforcing the rules of racing and the laws of this state, and shall promptly inform commission stewards of all violations of ORS chapter 462 and the rules of racing. All security reports and records will be made available in a timely manner to commission investigators, the board of stewards and/or the executive director. 
+ (14) Security. The race meet licensee shall provide a sufficient number of security personnel to provide adequate security for all areas of the racecourse, including parking lots, test barn, and stable areas, and shall ensure that unlicensed individuals do not enter restricted areas. The race meet licensee and its security personnel shall cooperate with local authorities and with commission personnel in enforcing the rules of racing and the laws of this state and shall promptly inform commission stewards of all violations of ORS chapter 462 and the rules of racing. All security reports and records will be made available in a timely manner to commission investigators, the board of stewards and/or the executive director. 
 
  (15) Commission Access. Members, employees, and representatives of the commission shall be given full and complete access to any and all areas of the racecourse at which a race meet is being held. 
 
@@ -140,7 +142,7 @@
 
  (21) Communication System. The race meet licensee shall provide an adequate on track/outside communication system as required by the commission. 
 
- (22) Stalls. The race meet licensee shall attempt to be fair and equitable in assigning stall space, and shall provide receiving stalls for horses which are brought onto the racecourse from outside stable space for a race. 
+ (22) Stalls. The race meet licensee shall attempt to be fair and equitable in assigning stall space and shall provide receiving stalls for horses which are brought onto the racecourse from outside stable space for a race. 
 
  (23) Records of Horse Movements. The race meet licensee shall maintain a record of arrival and departure of all horses from the stable area. 
 
@@ -176,7 +178,7 @@
 
  (e) Drainage Ditches or Holes. Any drainage ditch or hole behind the inside rail must be covered with soft material level with the ground surface. 
 
- (f) Lighting. All race track lighting systems for nighttime racing must have an operational emergency generator or battery back-up system which is serviced and tested at least once a month during the track's racing season. Servicing and testing of the emergency lighting system must be documented in writing and available to the commission staff upon request. 
+ (f) Lighting. All racetrack lighting systems for nighttime racing must have an operational emergency generator or battery back-up system which is serviced and tested at least once a month during the track's racing season. Servicing and testing of the emergency lighting system must be documented in writing and available to the commission staff upon request. 
 
  (g) Ambulance. 
 
@@ -188,7 +190,7 @@
 
  (h) All racetracks shall install and have readily accessible an emergency track warning system on all racing and training tracks. The warning system must be approved by the Oregon Racing Commission. 
 
- (i) Safety Committee. Any race track location which has 15 or more race days per year, regardless of the number of race meet licensees, will have a safety committee. The safety committee will be made up of two (2) representatives from the management of the race meet licensee, two (2) representatives from the jockeys riding at the track, two (2) representatives from the horsemen with papers in the race office at the track, and at least one (1) of the state stewards. This committee will be responsible for addressing unsafe conditions on the racecourse including the racing surface and recommending solutions to the conditions to the race meet licensee management, the racing commission executive director and/or the commission. 
+ (i) Safety Committee. Any racetrack location which has 15 or more race days per year, regardless of the number of race meet licensees, will have a safety committee. The safety committee will be made up of two (2) representatives from the management of the race meet licensee, two (2) representatives from the jockeys riding at the track, two (2) representatives from the horsemen with papers in the race office at the track, and at least one (1) of the state stewards. This committee will be responsible for addressing unsafe conditions on the racecourse including the racing surface and recommending solutions to the conditions to the race meet licensee management, the racing commission executive director and/or the commission. 
 
  (29) Assistant Starters. The race meet licensee shall ensure that there is one assistant starter per horse in the race plus at least one assistant starter to shut the tailgates. 
 
@@ -251,7 +253,6 @@
  (33) The racetrack licensee shall be responsible for providing necessary track staff with a Microchip Reader and internet enabled tablet, able to connect to the reader, to view the horse breed registration associated with the “Digital Tattoo”. For fair meets the Commission will have available a Microchip reader and internet enabled tablet. 
 
  (34) Any race meet licensee failing to enforce these rules may be subject to fine or revocation of license. 
-
  
  
  
@@ -262,6 +263,21 @@
  Statutes/Other Implemented:  ORS 462.270 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ RC 33-2026, minor correction filed 08/18/2026, effective 08/18/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -383,44 +399,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

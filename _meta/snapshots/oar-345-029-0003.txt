@@ -80,17 +80,19 @@
  
  
  
- 
  Department of Energy 
  Energy Facility Siting Council - Chapter 345 
  
- 
- 
- 
  Division 29 NOTICE OF VIOLATION, CIVIL PENALTIES, REVOCATION OR SUSPENSION 
- 345-029-0003 
- Applicability of OAR 345-029-0005 through 345-029-0100 
  
+ 
+ 
+ 
+ 
+ 
+ 345-029-0003 
+ 
+ Applicability of OAR 345-029-0005 through 345-029-0100 
  (1) OAR 345-029-0005 through OAR 345-029-0100 apply to violations or potential violations involving energy facilities, including: 
 
  (a) A violation of any term or condition of a site certificate; 
@@ -103,6 +105,7 @@
 
  (2) No provision of these rules precludes the Director or Council from taking any actions authorized under ORS Chapter 469 to protect public health and safety or the environment, including, but not limited to the seeking of injunctive relief or the suspension or revocation of permits or site certificates. 
 
+ (3) It is the intent of the Energy Facility Siting Council that these Division 29 rules, including revisions filed on November 30, 2026, apply to site certificates and site certificate amendments issued thereafter and also apply retroactively to site certificates and site certificate amendments issued prior to November 30, 2026, except to the extent a rule in this division conflicts or is inconsistent with a condition in a site certificate or amendment, the condition controls. 
  
  
  
@@ -120,6 +123,21 @@
  
  
  
+ EFSC 12-2026, amend filed 11/30/2026, effective 11/30/2026 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
  EFSC 1-2021, adopt filed 02/26/2021, effective 02/26/2021 
  
  
@@ -129,44 +147,6 @@
 
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  

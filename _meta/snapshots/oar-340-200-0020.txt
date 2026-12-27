@@ -79,18 +79,20 @@
  
  
  
- 
  Department of Environmental Quality 
  Chapter 340 
  
  
- 
- 
- 
  Division 200 GENERAL AIR POLLUTION PROCEDURES AND DEFINITIONS 
- 340-200-0020 
- General Air Quality Definitions
  
+ 
+ 
+ 
+ 
+ 
+ 340-200-0020 
+ 
+ General Air Quality Definitions
  
  As used in OAR chapter 340, divisions 200 through 268, unless specifically defined otherwise: 
 
@@ -122,7 +124,7 @@
 
  (e) 500 pounds for direct PM2.5 in a PM2.5 nonattainment area; 
 
- (f) The lesser of the amount established in 40 C.F.R. 68.130 or 1,000 pounds; 
+ (f) The lesser of the amount established in 40 CFR § 68.130 or 1,000 pounds; 
 
  (g) An aggregate of 5,000 pounds for all hazardous air pollutants; 
 
@@ -146,7 +148,7 @@
 
  (13) "Applicable requirement" means all of the following as they apply to emissions units in an Oregon Title V Operating Permit program source or ACDP program source, including requirements that have been promulgated or approved by the EPA through rule making at the time of issuance but have future-effective compliance dates: 
 
- (a) Any standard or other requirement provided for in the applicable implementation plan approved or promulgated by the EPA through rulemaking under Title I of the FCAA that implements the relevant requirements of the FCAA, including any revisions to that plan promulgated in 40 C.F.R. part 52; 
+ (a) Any standard or other requirement provided for in the applicable implementation plan approved or promulgated by the EPA through rulemaking under Title I of the FCAA that implements the relevant requirements of the FCAA, including any revisions to that plan promulgated in 40 CFR part 52; 
 
  (b) Any standard or other requirement adopted under OAR 340-200-0040 of the State of Oregon Clean Air Act Implementation Plan that is more stringent than the federal standard or requirement which has not yet been approved by the EPA, and other state-only enforceable air pollution control requirements; 
 
@@ -198,7 +200,7 @@
 
  (22) "Capture system" means the equipment, including but not limited to hoods, ducts, fans, and booths, used to contain, capture and transport a regulated pollutant to a control device. 
 
- (23) "Carbon dioxide equivalent" or "CO2e" means an amount of a greenhouse gas or gases expressed as the equivalent amount of carbon dioxide, and is computed by multiplying the mass of each of the greenhouse gases by the global warming potential published for each gas at 40 C.F.R. part 98, subpart A, Table A–1-Global Warming Potentials, and adding the resulting value for each greenhouse gas to compute the total equivalent amount of carbon dioxide. 
+ (23) "Carbon dioxide equivalent" or "CO2e" means an amount of a greenhouse gas or gases expressed as the equivalent amount of carbon dioxide, and is computed by multiplying the mass of each of the greenhouse gases by the global warming potential published for each gas at 40 CFR part 98, subpart A, Table A–1-Global Warming Potentials, and adding the resulting value for each greenhouse gas to compute the total equivalent amount of carbon dioxide. 
 
  (24) "Categorically insignificant activity" means any of the following listed regulated pollutant emitting activities principally supporting the source or the major industrial group. Categorically insignificant activities must comply with all applicable requirements. 
 
@@ -212,7 +214,7 @@
 
  (B) Any individual natural gas or propane burning equipment with a rating greater than 2.0 million Btu/hour. 
 
- (d) Distillate oil, kerosene, gasoline, natural gas or propane burning equipment brought on site for six months or less for maintenance, construction or similar purposes, such as but not limited to generators, pumps, hot water pressure washers and space heaters, provided that any such equipment that performs the same function as the permanent equipment, must be operated within the source's existing PSEL; 
+ (d) Distillate oil, kerosene, gasoline, natural gas or propane burning equipment used on site for six months or less for maintenance, construction or similar purposes, such as but not limited to generators, pumps, hot water pressure washers and space heaters, provided that any such equipment that performs the same function as the permanent equipment, must be operated within the source's existing PSEL. The six-month period begins on the first date the equipment is used; 
 
  (e) Office activities; 
 
@@ -256,7 +258,7 @@
 
  (y) Pre-treatment of municipal water, including use of deionized water purification systems; 
 
- (z) Electrical charging stations; 
+ (z) Electrical charging s tations; 
 
  (aa) Fire brigade training; 
 
@@ -436,7 +438,7 @@
 
  (49) "Effective date of the program" means the date that the EPA approves the Oregon Title V Operating Permit program submitted by DEQ on a full or interim basis. In case of a partial approval, the "effective date of the program" for each portion of the program is the date of the EPA approval of that portion. 
 
- (50) "Emergency" means any situation arising from sudden and reasonably unforeseeable events beyond the control of the owner or operator, including acts of God, which situation requires immediate corrective action to restore normal operation, and that causes the source to exceed a technology-based emission limitation under the permit, due to unavoidable increases in emissions attributable to the emergency. An emergency does not include noncompliance to the extent caused by improperly designed equipment, lack of preventative maintenance, careless or improper operation, or operator error. 
+ (50) "Emergency" means any situation arising from sudden and reasonably unforeseeable events beyond the control of the owner or operator, including acts of God, which situation requires immediate corrective action to restore normal operation, and that may cause the source to exceed a technology-based emission limitation under the permit, due to unavoidable increases in emissions attributable to the emergency. An emergency does not include noncompliance to the extent caused by improperly designed equipment, lack of preventative maintenance, careless or improper operation, or operator error. 
 
  (51) "Emission" means a release into the atmosphere of any regulated pollutant or any air contaminant. 
 
@@ -448,7 +450,7 @@
 
  (a) Except as provided in subsection (b), a requirement established by a state, local government, or EPA rule; a permit condition or order, which limits the quantity, rate, or concentration of emissions of regulated pollutants on a continuous basis, including any requirements which limit the level of opacity, prescribe equipment, set fuel specifications, or prescribe operation or maintenance procedures for a source to assure continuous emission reduction. 
 
- (b) As used in OAR 340-212-0200 through 340-212-0280, any applicable requirement that constitutes an emission(s) limit, emission(s) limitation, emission(s) standard, standard of performance or means of emission(s) limitation as defined under the FCAA. An emission limitation or standard may be expressed in terms of the pollutant, expressed either as a specific quantity, rate or concentration of emissions, e.g., pounds of SO2 per hour, pounds of SO2 per million British thermal units of fuel input, kilograms of VOC per liter of applied coating solids, or parts per million by volume of SO2, or as the relationship of uncontrolled to controlled emissions, e.g., percentage capture and destruction efficiency of VOC or percentage reduction of SO2. An emission limitation or standard may also be expressed either as a work practice, process or control device parameter, or other form of specific design, equipment, operational, or operation and maintenance requirement. For purposes of 340-212-0200 through 340-212-0280, an emission limitation or standard does not include general operation requirements that an owner or operator may be required to meet, such as requirements to obtain a permit, operate and maintain sources using good air pollution control practices, develop and maintain a malfunction abatement plan, keep records, submit reports, or conduct monitoring. 
+ (b) As used in OAR 340-212-0200 through 340-212-0280, any applicable requirement that constitutes an emission(s) limit, emission(s) limitation, emission(s) standard, standard of performance or means of emission(s) limitation as defined under the FCAA. An emission limitation or standard may be expressed in terms of the pollutant, expressed either as a specific quantity, rate or concentration of emissions, e.g., pounds of SO2 per hour, pounds of SO2 per million British thermal units of fuel input, kilograms of VOC per liter of applied coating solids, or parts per million by volume of SO2, or as the relationship of uncontrolled to controlled emissions, e.g., percentage capture and destruction efficiency of VOC or percentage reduction of SO2. An emission limitation or standard may also be expressed either as a work practice, process or control device parameter, or other form of specific design, equipment, operational, or operation and maintenance requirement. For purposes of 340-212-0200 t hrough 340-212-0280, an emission limitation or standard does not include general operation requirements that an owner or operator may be required to meet, such as requirements to obtain a permit, operate and maintain sources using good air pollution control practices, develop and maintain a malfunction abatement plan, keep records, submit reports, or conduct monitoring. 
 
  (55) "Emission reduction credit banking" means to presently reserve, subject to requirements of OAR chapter 340, division 268, Emission Reduction Credits, emission reductions for use by the reserver or assignee for future compliance with air pollution reduction requirements. 
 
@@ -470,7 +472,7 @@
 
  (58) "EPA" or "Administrator" means the Administrator of the United States Environmental Protection Agency or the Administrator's designee. 
 
- (59) "EPA Method 9" means the method for Visual Determination of the Opacity of Emissions From Stationary Sources described in 40 C.F.R. part 60, Appendix A–4. 
+ (59) "EPA Method 9" means the method for Visual Determination of the Opacity of Emissions From Stationary Sources described in 40 CFR part 60, Appendix A–4. 
 
  (60) "Equivalent method" means any method of sampling and analyzing for a regulated pollutant that has been demonstrated to DEQ's satisfaction to have a consistent and quantitatively known relationship to the reference method, under specified conditions. An equivalent method used to meet an applicable federal requirement for which a reference method is specified must be approved by EPA unless EPA has delegated authority for the approval to DEQ. 
 
@@ -502,7 +504,9 @@
 
  (A) Fossil fuel-fired steam electric plants of more than 250 million BTU/hour heat input; 
 
- (B) Coal cleaning plants with thermal dryer(C) Kraft pulp mills; 
+ (B) Coal cleaning plants with thermal dryer 
+
+ (C) Kraft pulp mills; 
 
  (D) Portland cement plants; 
 
@@ -564,7 +568,7 @@
 
  (D) For PM10 nonattainment areas classified as "serious," sources with the potential to emit 70 tons per year or more of PM10. 
 
- (67) "Final permit" means the version of an Oregon Title V Operating Permit issued by DEQ or LRAPA that has completed all review procedures required by OAR 340-218-0120 through 340-218-0240. 
+ (67) "Final permit" means the version of an Oregon Title V Operating Permit issued by DEQ or LRAPA that has completed all review procedures required by OAR 340-218-0120 through 340- 218-0240. 
 
  (68) "Form" means a paper or electronic form developed by DEQ. 
 
@@ -582,7 +586,7 @@
 
  (b) As used in OAR chapter 340, division 218 means an Oregon Title V Operating Permit established under OAR 340-218-0090. 
 
- (72)(a) "Greenhouse gases" or "GHGs" means the aggregate group of carbon dioxide (CO2), methane (CH4), nitrous oxide (N20), sulfur hexafluoride (SF6), hydrofluorocarbons (HFCs), perfluorocarbons (PFCs), and other fluorinated greenhouse gases or fluorinated GHG as defined in 40 C.F.R. part 98. 
+ (72)(a) "Greenhouse gases" or "GHGs" means the aggregate group of carbon dioxide (CO2), methane (CH4), nitrous oxide (N20), sulfur hexafluoride (SF6), hydrofluorocarbons (HFCs), perfluorocarbons (PFCs), and other fluorinated greenhouse gases or fluorinated GHG as defined in 40 CFR part 98. 
 
  (b) The definition of greenhouse gases in subsection (a) of this section does not include, for purposes of division 216, 218, and 224, carbon dioxide emissions from the combustion or decomposition of biomass except to the extent required by federal law. 
 
@@ -618,7 +622,7 @@
 
  (85) "Lowest Achievable Emission Rate" or "LAER" means that rate of emissions which reflects: the most stringent emission limitation which is contained in the implementation plan of any state for such class or category of source, unless the owner or operator of the proposed source demonstrates that such limitations are not achievable; or the most stringent emission limitation which is achieved in practice by such class or category of source, whichever is more stringent. The application of this term cannot permit a proposed new or modified source to emit any air contaminant in excess of the amount allowable under applicable New Source Performance Standards (NSPS) or standards for hazardous air pollutants. 
 
- (86) "Maintenance area" means any area that was formerly nonattainment for a criteria pollutant but has since met the ambient air quality standard, and EPA has approved a maintenance plan to comply with the standards under 40 C.F.R. 51.110. Maintenance areas are designated by the EQC according to division 204. 
+ (86) "Maintenance area" means any area that was formerly nonattainment for a criteria pollutant but has since met the ambient air quality standard, and EPA has approved a maintenance plan to comply with the standards under 40 CFR 51.110. Maintenance areas are designated by the EQC according to division 204. 
 
  (87) "Maintenance pollutant" means a regulated pollutant for which a maintenance area was formerly designated a nonattainment area. 
 
@@ -706,7 +710,7 @@
 
  (c) Routine maintenance, repair and like-for-like replacement of components unless they increase the expected life of the source or part of a source by using component upgrades that would not otherwise be necessary for the source or part of a source to function. 
 
- (93) "Monitoring" means any form of collecting data on a routine basis to determine or otherwise assess compliance with emission limitations or standards. Monitoring may include record keeping if the records are used to determine or assess compliance with an emission limitation or standard such as records of raw material content and usage, or records documenting compliance with work practice requirements. Monitoring may include conducting compliance method tests, such as the procedures in appendix A to 40 C.F.R. part 60, on a routine periodic basis. Requirements to conduct such tests on a one-time basis, or at such times as a regulatory authority may require on a non-regular basis, are not considered monitoring requirements for purposes of this definition. Monitoring may include one or more than one of the following data collection techniques as appropriate for a particular circumstance: 
+ (93) "Monitoring" means any form of collecting data on a routine basis to determine or otherwise assess compliance with emission limitations or standards. Monitoring may include record keeping if the records are used to determine or assess compliance with an emission limitation or standard such as records of raw material content and usage, or records documenting compliance with work practice requirements. Monitoring may include conducting compliance method tests, such as the procedures in appendix A to 40 CFR part 60, on a routine periodic basis. Requirements to conduct such tests on a one-time basis, or at such times as a regulatory authority may require on a non-regular basis, are not considered monitoring requirements for purposes of this definition. Monitoring may include one or more than one of the following data collection techniques as appropriate for a particular circumstance: 
 
  (a) Continuous emission or opacity monitoring systems. 
 
@@ -726,7 +730,7 @@
 
  (94) "Natural gas" means a naturally occurring mixture of hydrocarbon and nonhydrocarbon gases found in geologic formations beneath the earth's surface, of which the principal component is methane. 
 
- (95) "Netting basis" means an emission rate determined as specified in OAR 340-222-0046. 
+ (95) "Netting basis" means an emission rate determined as specified in OAR 340-222- 0046. 
 
  (96) "Nitrogen oxides" or "NOx" means all oxides of nitrogen except nitrous oxide. 
 
@@ -744,7 +748,7 @@
 
  (103) "Oregon Title V Operating Permit" or “Title V permit” means written authorization issued, renewed, amended, or revised under OAR chapter 340, division 218. 
 
- (104) "Oregon Title V Operating Permit program" or “Title V program” means the Oregon program described in OAR chapter 340, division 218 and approved by the Administrator under 40 C.F.R. part 70. 
+ (104) "Oregon Title V Operating Permit program" or “Title V program” means the Oregon program described in OAR chapter 340, division 218 and approved by the Administrator under 40 CFR part 70. 
 
  (105) "Oregon Title V Operating Permit program source" or “Title V source” means any source subject to the permitting requirements, OAR chapter 340, division 218. 
 
@@ -780,7 +784,7 @@
 
  (a) When used in the context of emissions, means finely divided solid or liquid material, including condensable particulate, other than uncombined water, with an aerodynamic diameter less than or equal to a nominal 10 micrometers, emitted to the ambient air as measured by the test method specified in each applicable rule or, where not specified by rule, in each individual permit; 
 
- (b) When used in the context of ambient concentration, means airborne finely divided solid or liquid material with an aerodynamic diameter less than or equal to a nominal 10 micrometers as measured under 40 C.F.R. part 50, Appendix J or an equivalent method designated under 40 C.F.R. part 53. 
+ (b) When used in the context of ambient concentration, means airborne finely divided solid or liquid material with an aerodynamic diameter less than or equal to a nominal 10 micrometers as measured under 40 CFR part 50, Appendix J or an equivalent method designated under 40 CFR part 53. 
 
  (119) "PM2.5": 
 
@@ -788,7 +792,7 @@
 
  (b) When used in the context of PM2.5 precursor emissions, means sulfur dioxide (SO2) and nitrogen oxides (NOx) emitted to the ambient air as measured by the test method specified in each applicable rule or, where not specified by rule, in each individual permit. 
 
- (c) When used in the context of ambient concentration, means airborne finely divided solid or liquid material with an aerodynamic diameter less than or equal to a nominal 2.5 micrometers as measured under 40 C.F.R. part 50, Appendix L, or an equivalent method designated under 40 C.F.R. part 53. 
+ (c) When used in the context of ambient concentration, means airborne finely divided solid or liquid material with an aerodynamic diameter less than or equal to a nominal 2.5 micrometers as measured under 40 CFR part 50, Appendix L, or an equivalent method designat ed under 40 CFR part 53. 
 
  (120) "PM2.5 fraction" means the fraction of PM2.5 in relation to PM10 for each emissions unit that is included in the netting basis and PSEL. 
 
@@ -818,7 +822,7 @@
 
  (130) “Reattainment pollutant” means a regulated pollutant for which an area is designated a reattainment area. 
 
- (131) "Reference method" means any method of sampling and analyzing for a regulated pollutant as specified in 40 C.F.R. part 52, 60, 61 or 63. 
+ (131) "Reference method" means any method of sampling and analyzing for a regulated pollutant as specified in 40 CFR part 52, 60, 61 or 63. 
 
  (132) "Regional agency" means Lane Regional Air Protection Agency. 
 
@@ -834,7 +838,7 @@
 
  (D) Any Class I or II substance subject to a standard promulgated under or established by Title VI of the FCAA; 
 
- (E) Any pollutant listed under OAR 340-244-0040 or 40 C.F.R. 68.130; 
+ (E) Any pollutant listed under OAR 340-244-0040 or 40 CFR 68.130; 
 
  (F) Greenhouse gases; and 
 
@@ -988,7 +992,7 @@
 
  (ii) 24-hour = 0.07 μg/m3. 
 
- (B) PM10: 24-hour = 0.30 μg/m3. 
+ (B) PM10: 24-hour = 0.30 μg/m3. 
 
  (C) Sulfur dioxide: 
 
@@ -1008,7 +1012,7 @@
 
  (ii) 24-hour = 1.2 μg/m3. 
 
- (B) PM10: 24-hour = 1.0 μg/m3. 
+ (B) PM10: 24-hour = 1.0 μg/m3. 
 
  (C) Sulfur dioxide: 
 
@@ -1040,7 +1044,7 @@
 
  (ii) 24-hour = 1.2 μg/m3. 
 
- (B) PM10: 24-hour = 1.0 μg/m3. 
+ (B) PM10: 24-hour = 1.0 μg/m3. 
 
  (C) Sulfur dioxide: 
 
@@ -1122,7 +1126,7 @@
 
  (179) “Toxic air contaminant” means an air pollutant that has been determined by the EQC to cause, or reasonably be anticipated to cause, adverse effects to human health and is listed in OAR 340-247-8010 Table 1. 
 
- (180) “Type A State NSR” means State NSR as specified in OAR 340-224-0010(2)(a). 
+ (180) “Type A State NSR” means State NSR as specified in OAR 340-224- 0010(2)(a). 
 
  (181) “Type B State NSR” means State NSR that is not Type A State NSR. 
 
@@ -1154,37 +1158,37 @@
 
  (D) 1,1,1-trichloroethane (methyl chloroform); 
 
- (E) 1,1,2-trichloro-1,2,2-trifluoroethane (CFC-113); 
+ (E) 1,1,2-trichloro-1,2,2-trifluoroethane (CFC- 113); 
 
- (F) Trichlorofluoromethane (CFC-11); 
+ (F) Trichlorofluoromethane (CFC- 11); 
 
- (G) Dichlorodifluoromethane (CFC-12); 
+ (G) Dichlorodifluoromethane (CFC- 12); 
 
- (H) Chlorodifluoromethane (HCFC-22); 
+ (H) Chlorodifluoromethane (HCFC- 22); 
 
- (I) Trifluoromethane (HFC-23); 
+ (I) Trifluoromethane (HFC- 23); 
 
- (J) 1,2-dichloro 1,1,2,2-tetrafluoroethane (CFC-114); 
+ (J) 1,2-dichloro 1,1,2,2-tetrafluoroethane (CFC- 114); 
 
- (K) Chloropentafluoroethane (CFC-115); 
+ (K) Chloropentafluoroethane (CFC- 115); 
 
- (L) 1,1,1-trifluoro 2,2-dichloroethane (HCFC-123); 
+ (L) 1,1,1-trifluoro 2,2-dichloroethane (HCFC- 123); 
 
- (M) 1,1,1,2-tetrafluoroethane (HFC-134a); 
+ (M) 1,1,1,2-tetrafluoroethane (HFC- 134a); 
 
- (N) 1,1-dichloro 1-fluoroethane (HCFC-141b); 
+ (N) 1,1-dichloro 1-fluoroethane (HCFC- 141b); 
 
- (O) 1-chloro 1,1-difluoroethane (HCFC-142b); 
+ (O) 1-chloro 1,1-difluoroethane (HCFC- 142b); 
 
- (P) 2-chloro-1,1,1,2-tetrafluoroethane (HCFC-124); 
+ (P) 2-chloro-1,1,1,2-tetrafluoroethane (HCFC- 124); 
 
- (Q) Pentafluoroethane (HFC-125); 
+ (Q) Pentafluoroethane (HFC- 125); 
 
- (R) 1,1,2,2-tetrafluoroethane (HFC-134); 
+ (R) 1,1,2,2-tetrafluoroethane (HFC- 134); 
 
- (S) 1,1,1-trifluoroethane (HFC-143a); 
+ (S) 1,1,1-trifluoroethane (HFC- 143a); 
 
- (T) 1,1-difluoroethane (HFC-152a); 
+ (T) 1,1-difluoroethane (HFC- 152a); 
 
  (U) Parachlorobenzotrifluoride (PCBTF); 
 
@@ -1194,7 +1198,7 @@
 
  (X) Perchloroethylene (tetrachloroethylene); 
 
- (Y) 3,3-dichloro-1,1,1,2,2-pentafluoropropane (HCFC-225ca); 
+ (Y) 3,3-dichloro-1,1,1,2,2-pentafluoropropane (HCFC- 225ca); 
 
  (Z) 1,3-dichloro-1,1,2,2,3-pentafluoropropane (HCFC-225cb); 
 
@@ -1202,7 +1206,7 @@
 
  (BB) Difluoromethane (HFC-32); 
 
- (CC) Ethylfluoride (HFC-161); 
+ (CC) Ethylfluoride (HFC- 161); 
 
  (DD) 1,1,1,3,3,3-hexafluoropropane (HFC-236fa); 
 
@@ -1212,7 +1216,7 @@
 
  (GG) 1,1,1,2,3-pentafluoropropane (HFC-245eb); 
 
- (HH) 1,1,1,3,3-pentafluoropropane (HFC-245fa); 
+ (HH) 1,1,1,3,3-pentafluoropropane (HFC- 245fa); 
 
  (II) 1,1,1,2,3,3-hexafluoropropane (HFC-236ea); 
 
@@ -1220,11 +1224,11 @@
 
  (KK) chlorofluoromethane (HCFC-31); 
 
- (LL) 1 chloro-1-fluoroethane (HCFC-151a); 
+ (LL) 1 chloro-1-fluoroethane (HCFC- 151a); 
 
- (MM) 1,2-dichloro-1,1,2-trifluoroethane (HCFC-123a); 
+ (MM) 1,2-dichloro-1,1,2-trifluoroethane (HCFC- 123a); 
 
- (NN) 1,1,1,2,2,3,3,4,4-nonafluoro-4-methoxy-butane (C4 F9 OCH3 or HFE-7100); 
+ (NN) 1,1,1,2,2,3,3,4,4-nonafluoro-4-methoxy-butane (C4 F9 OCH3 or HFE- 7100); 
 
  (OO) 2-(difluoromethoxymethyl)-1,1,1,2,3,3,3-heptafluoropropane ((CF3 )2 CFCF2 OCH3); 
 
@@ -1234,7 +1238,7 @@
 
  (RR) Methyl acetate; 
 
- (SS) 1,1,1,2,2,3,3-heptafluoro-3-methoxy-propane (n-C3F7OCH3, HFE-7000); 
+ (SS) 1,1,1,2,2,3,3-heptafluoro-3-methoxy-propane (n-C3F7OCH3, HFE- 7000); 
 
  (TT) 3-ethoxy- 1,1,1,2,3,4,4,5,5,6,6,6-dodecafluoro-2-(trifluoromethyl) hexane (HFE-7500); 
 
@@ -1242,7 +1246,7 @@
 
  (VV) Methyl formate (HCOOCH3); 
 
- (WW) 1,1,1,2,2,3,4,5,5,5-decafluoro-3-methoxy-4-trifluoromethyl-pentane (HFE-7300); 
+ (WW) 1,1,1,2,2,3,4,5,5,5-decafluoro-3-methoxy-4-trifluoromethyl-pentane (HFE- 7300); 
 
  (XX) Propylene carbonate; 
 
@@ -1262,7 +1266,7 @@
 
  (FFF) 2,3,3,3-tetrafluoropropene (also known as HFO–1234yf); 
 
- (GGG) 2-amino-2-methyl-1-propanol; 
+ (GGG) 2-amino-2-methyl-1- propanol; 
 
  (HHH) perfluorocarbon compounds which fall into these classes: 
 
@@ -1274,9 +1278,11 @@
 
  (iv) Sulfur containing perfluorocarbons with no unsaturations and with sulfur bonds only to carbon and fluorine; 
 
- (III) cis-1,1,1,4,4,4-hexafluorobut-2-ene (also known as HFO-1336mzz-Z); and 
+ (III) cis-1,1,1,4,4,4-hexafluorobut-2-ene (also known as HFO-1336mzz-Z); 
 
- (JJJ) t-butyl acetate. 
+ (JJJ) t-butyl acetate; and 
+
+ (KKK) 1,1,2,2- Tetrafluoro -1-(2,2,2-trifluoroethoxy) ethane (also known as HFE-347pcf2). 
 
  (b) For purposes of determining compliance with emissions limits, VOC will be measured by an applicable test method in the DEQ Source Sampling Manual referenced in OAR 340-200-0035. Where such a method also measures compounds with negligible photochemical reactivity, these negligibly-reactive compounds may be excluded as VOC if the amount of such compounds is accurately quantified, and DEQ approves the exclusion. 
 
@@ -1288,29 +1294,34 @@
 
  (193) "Year" means any consecutive 12 month period of time. 
 
- 
- NOTE: This rule is included in the State of Oregon Clean Air Act Implementation Plan that EQC adopted under OAR 340-200-0040 with the exception of all references to toxic air contaminants and OAR chapter 340, division 245. 
-
- NOTE: Referenced publications not linked to below are available from the agency. 
-
- NOTE: View a PDF of referenced tables and EPA Methods by clicking on "Tables" link below. 
- 
-
+ [NOTE: This rule is included in the State of Oregon Clean Air Act Implementation Plan that EQC adopted under OAR 340-200-0040 with the exception of all references to toxic air contaminants and OAR chapter 340, division 245. Referenced publications not linked to below are available from the agency.   View a PDF of referenced tables and EPA Methods by clicking on "Tables" link below.] 
  
  
- 
- 
- 
- [ED. NOTE: To view attachments referenced in rule text, click here for PDF copy.] 
+ [ED. NOTE: To view attachments referenced in rule text, click here to view rule.] 
  
  
  
  Statutory/Other Authority:  ORS 468.020 & 468A 
  
  
- Statutes/Other Implemented:  ORS 468A.025, 468A.035, 468A.040, 468A.050, 468A.055, 468A.070, 468A.075, 468A.085, 468A.105, 468A.135, 468A.140, 468A.155, 468A.280, 468A.310, 468A.315, 468A.360, 468A.363, 468A.380, 468A.385, 468A.420, 468A.495, 468A.500, 468A.505, 468A.515, 468A.575, 468A.595, 468A.600, 468A.610, 468A.612, 468A.620, 468A.635, 468A.707, 468A.740, 468A.745, 468A.750, 468A.775, 468A.780, 468A.797, 468A.799, 468A.803, 468A.820 & & Or. Laws 2009, chapter 754 
+ Statutes/Other Implemented:  ORS 468A.025, 468A.035, 468A.040, 468A.050, 468A.055, 468A.070, 468A.075, 468A.085, 468A.105, 468A.135, 468A.140, 468A.155, 468A.280, 468A.310, 468A.315, 468A.360, 468A.363, 468A.380, 468A.385, 468A.420, 468A.495, 468A.500, 468A.505, 468A.515, 468A.575, 468A.595, 468A.600, 468A.610, 468A.612, 468A.620, 468A.635, 468A.707, 468A.740, 468A.745, 468A.750, 468A.775, 468A.780, 468A.797, 468A.799, 468A.803, 468A.820 & Or. Laws 2009, chapter 754 
  
  History: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DEQ 12-2026, amend filed 10/13/2026, effective 10/14/2026 
+ 
+ 
+ 
+ 
+ 
+
+
  
  
  
@@ -1453,44 +1464,6 @@ DEQ 47, f. 8-31-72, cert. ef. 9-15-72
  
 
  
- 
- 
- 
- 
- Please use this link to bookmark or link to this rule. 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- System Requirements 
- Privacy Policy 
- Accessibility Policy 
- Oregon Veterans 
- Oregon.gov 
- 
- 
- 
- 
- Oregon State Archives • 
- 800 Summer Street NE • 
- Salem, OR 97310
- 
- Phone: 503-373-0701 • 
- Fax: 503-373-0953 • 
- Adminrules.Archives@sos.oregon.gov 
- 
- 
- © 2026 Oregon Secretary of State All Rights Reserved
- 
- 
- 
-
  
  
  
